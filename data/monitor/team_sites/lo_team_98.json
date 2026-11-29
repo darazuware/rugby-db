@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-11-28T20:03:14+09:00",
+  "checked_at": "2026-11-29T13:14:29+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "65d605c042ccbfbd"
+      "hash": "d7d1e37e8d4626b8"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "e494180120c89c35"
+      "hash": "eb770e7c3f13cb2e"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3225",
+      "title": "2026.11.29[SUN] TICKET 7市1町にお住まいの400組800名様をIAIスタジアム日本平での試合にご招待！",
+      "date": "2026-11-29"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3290",
       "title": "2026.11.27[FRI] HOST AREA 【ホストエリア活動】第29回ジュビロ磐田メモリアルマラソンにてラグビークリニックを実施しました",

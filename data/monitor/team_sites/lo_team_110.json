@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-11-28T20:03:14+09:00",
+  "checked_at": "2026-11-29T13:14:29+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "14c16a415333a9dd"
+      "hash": "7e4b2ade3b36fade"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "df59f0641dfc5ba3"
+      "hash": "037068cf87203fe1"
     }
   ],
   "items": [
@@ -29,7 +29,7 @@
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1027",
-      "title": "地域・社会貢献 2026年11月26日 NEW 『ナナイロプリズム福岡』の練習に参加しました",
+      "title": "地域・社会貢献 2026年11月26日 『ナナイロプリズム福岡』の練習に参加しました",
       "date": "2026-11-26"
     },
     {

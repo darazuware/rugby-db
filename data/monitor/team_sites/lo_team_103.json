@@ -3,13 +3,13 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス東京",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-11-28T20:03:14+09:00",
+  "checked_at": "2026-11-29T13:14:29+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "79dbf55d7e44ad37"
+      "hash": "38113cbb513c23ce"
     },
     {
       "url": "https://www.bravelupus.com/news/",
@@ -17,6 +17,11 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.bravelupus.com/game/pregame_261128/",
+      "title": "結果詳細",
+      "date": "2026-11-28"
+    },
     {
       "url": "https://www.bravelupus.com/news/261127/",
       "title": "11/28(土) クボタスピアーズ船橋・東京ベイ戦 マッチデープログラム情報",
@@ -51,11 +56,6 @@
       "url": "https://www.bravelupus.com/news/261124/",
       "title": "新商品グッズ数量限定先行販売のお知らせ",
       "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.bravelupus.com/game/pregame_261121/",
-      "title": "結果詳細",
-      "date": "2026-11-21"
     },
     {
       "url": "https://www.bravelupus.com/news/261119/",

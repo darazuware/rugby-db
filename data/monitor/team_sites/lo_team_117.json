@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "クリタウォーターガッシュ昭島",
   "official_url": "https://www.kurita-watergush.jp/",
-  "checked_at": "2026-11-28T20:03:14+09:00",
+  "checked_at": "2026-11-29T13:14:29+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kurita-watergush.jp/",
-      "hash": "ad3d137f48bfbeaa"
+      "hash": "c2b5eee9cc6f4543"
     },
     {
       "url": "https://www.kurita-watergush.jp/news/",
-      "hash": "788ed9839311f816"
+      "hash": "df219f51b316286c"
     }
   ],
   "items": [
@@ -36,6 +36,16 @@
       "url": "https://www.kurita-watergush.jp/game/20261212-wg%e6%98%ad%e5%b3%b6-vs%e6%97%a5%e9%87%8erd/",
       "title": "このゲームの詳細情報はこちら",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/category/community/",
+      "title": "地域貢献",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/20261129-2/",
+      "title": "地域貢献 2026/11/29 【地域活動報告】児童の登校見守り活動④",
+      "date": "2026-11-29"
     },
     {
       "url": "https://www.kurita-watergush.jp/game/20261128-wg%e6%98%ad%e5%b3%b6-vs%e4%b8%ad%e5%9b%bdrr/",
@@ -153,11 +163,6 @@
       "date": "2026-11-10"
     },
     {
-      "url": "https://www.kurita-watergush.jp/category/community/",
-      "title": "地域貢献",
-      "date": "2026-11-09"
-    },
-    {
       "url": "https://www.kurita-watergush.jp/20261109-3/",
       "title": "地域貢献 2026/11/09 【イベント報告】オフィシャルパートナー東亜DKK株式会社様社内イベント参加",
       "date": "2026-11-09"
@@ -241,16 +246,6 @@
       "url": "https://www.kurita-watergush.jp/20261025-2/",
       "title": "私とウォーターガッシュ 公開日：2026/10/25 私とWATER GUSH #13 桃田涼平 WTB/FB ボールを持って走る喜びを原点に。仕事もラグビーも100％の挑戦。 今回の”私とWATER GUSH”は、2026年に加入した桃田涼平選手をご紹介します。幼稚園の頃からラグビーボール… 続きを読む",
       "date": "2026-10-25"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/20261024-2/",
-      "title": "私とウォーターガッシュ 公開日：2026/10/24 私とWATER GUSH #12 楠大輝 LO 「おかげさまで」の気持ちを胸に。 今回の”私とWATER GUSH”は、近畿大学から2026年に加入したルーキーの楠大輝選手です。9歳からラグビーを始… 続きを読む",
-      "date": "2026-10-24"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/20261022-4/",
-      "title": "地域貢献 2026/10/22 【地域活動報告】児童の登校見守り活動③",
-      "date": "2026-10-22"
     }
   ]
 }
