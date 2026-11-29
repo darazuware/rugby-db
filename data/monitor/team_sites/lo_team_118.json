@@ -3,20 +3,25 @@
   "league": "league-one-d3",
   "name": "狭山セコムラガッツ",
   "official_url": "https://www.rugguts.secom.co.jp/",
-  "checked_at": "2026-11-29T13:14:29+09:00",
+  "checked_at": "2026-11-29T20:03:02+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.rugguts.secom.co.jp/",
-      "hash": "77133ee9ccb2df10"
+      "hash": "ef6db91d2298ac4e"
     },
     {
       "url": "https://www.rugguts.secom.co.jp/news/",
-      "hash": "66850a312844068f"
+      "hash": "a1c4062492a994e6"
     }
   ],
   "items": [
+    {
+      "url": "https://www.rugguts.secom.co.jp/results/20270109.html",
+      "title": "試合の詳細",
+      "date": "2027-01-09"
+    },
     {
       "url": "https://www.rugguts.secom.co.jp/results/20261227.html",
       "title": "試合の詳細",
@@ -211,11 +216,6 @@
       "url": "https://www.rugguts.secom.co.jp/results/20260405.html",
       "title": "NTTジャパンラグビー リーグワン 2025-26 D3 第11節 の試合結果を掲載しました。",
       "date": "2026-04-05"
-    },
-    {
-      "url": "https://www.rugguts.secom.co.jp/2026/04/4-27.html",
-      "title": "4 月27日（月）ライチェル、日本経済新聞インタビュー記事掲載のお知らせ",
-      "date": "2026-04-04"
     }
   ]
 }

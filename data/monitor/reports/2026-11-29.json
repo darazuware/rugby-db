@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T13:14:29+09:00",
+  "checked_at": "2026-11-29T20:03:02+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -34,7 +34,9 @@
       "first_run": false,
       "item_count": 39,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://panasonic.co.jp/sports/wildknights/"
+      ],
       "rename_signals": []
     },
     {
@@ -45,17 +47,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 41,
-      "new_items": [
-        {
-          "url": "https://www.bravelupus.com/game/pregame_261128/",
-          "title": "結果詳細",
-          "date": "2026-11-28",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.bravelupus.com/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -141,14 +134,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 33,
-      "new_items": [
-        {
-          "url": "https://www.shizuoka-bluerevs.com/news/3225",
-          "title": "2026.11.29[SUN] TICKET 7市1町にお住まいの400組800名様をIAIスタジアム日本平での試合にご招待！",
-          "date": "2026-11-29",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.shizuoka-bluerevs.com/",
         "https://www.shizuoka-bluerevs.com/news"
@@ -188,10 +174,7 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [
-        "https://www.kyudenvoltex.com/",
-        "https://www.kyudenvoltex.com/news/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -246,8 +229,7 @@
       "item_count": 25,
       "new_items": [],
       "changed_pages": [
-        "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/"
+        "https://hanazono-liners.jp/"
       ],
       "rename_signals": []
     },
@@ -285,14 +267,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 46,
-      "new_items": [
-        {
-          "url": "https://www.kurita-watergush.jp/20261129-2/",
-          "title": "地域貢献 2026/11/29 【地域活動報告】児童の登校見守り活動④",
-          "date": "2026-11-29",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.kurita-watergush.jp/",
         "https://www.kurita-watergush.jp/news/"
@@ -307,8 +282,18 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.rugguts.secom.co.jp/results/20270109.html",
+          "title": "試合の詳細",
+          "date": "2027-01-09",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.rugguts.secom.co.jp/",
+        "https://www.rugguts.secom.co.jp/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -320,9 +305,7 @@
       "first_run": false,
       "item_count": 15,
       "new_items": [],
-      "changed_pages": [
-        "https://rrrfc.red/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -333,10 +316,17 @@
       "status": "ok",
       "first_run": false,
       "item_count": 45,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.skyactivs.com/news/5166",
+          "title": "2026.11.16[MON] ACTIVITY 「キーレックス ファミリーデー2026」に参加しました",
+          "date": "2026-11-16",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://www.skyactivs.com/",
-        "https://www.skyactivs.com/news/2091"
+        "https://www.skyactivs.com/news"
       ],
       "rename_signals": []
     },
@@ -385,22 +375,10 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://www.rugby-japan.jp/news/54365",
-          "title": "ネーションズチャンピオンシップ2026 ＜ファイナルズ・ウィークエンド＞ ウェールズ代表戦 試合後コメント 2026.11.29 （日） 15人制男子日本代表",
+          "url": "https://www.rugby-japan.jp/news/54283",
+          "title": "（11/29更新）第63回全国大学ラグビーフットボール選手権大会 大会概要及び試合日程について 2026.11.29 （日） 大学",
           "date": "2026-11-29",
-          "category": "squad"
-        },
-        {
-          "url": "https://www.rugby-japan.jp/news/54361",
-          "title": "女子セブンズ日本代表（サクラセブンズ） HSBC SVNS 2027 ドバイ大会 1 日目試合結果と 2 日目試合スケジュールのお知らせ 2026.11.29 （日） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
-          "date": "2026-11-29",
-          "category": "squad"
-        },
-        {
-          "url": "https://www.rugby-japan.jp/news/54333",
-          "title": "「ネーションズチャンピオンシップ2026 ＜ファイナルズ・ウィークエンド＞ （南半球5位 対 北半球5位）」 日本代表 対 ウェールズ代表 試合結果のお知らせ 2026.11.29 （日） 15人制男子日本代表 WBB 日本代表戦 ネーションズチャンピオンシップ",
-          "date": "2026-11-29",
-          "category": "squad"
+          "category": null
         }
       ],
       "rename_signals": []
@@ -416,29 +394,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
-      "url": "https://www.rugby-japan.jp/news/54365",
-      "title": "ネーションズチャンピオンシップ2026 ＜ファイナルズ・ウィークエンド＞ ウェールズ代表戦 試合後コメント 2026.11.29 （日） 15人制男子日本代表",
-      "date": "2026-11-29",
-      "category": "squad"
-    },
-    {
-      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
-      "url": "https://www.rugby-japan.jp/news/54361",
-      "title": "女子セブンズ日本代表（サクラセブンズ） HSBC SVNS 2027 ドバイ大会 1 日目試合結果と 2 日目試合スケジュールのお知らせ 2026.11.29 （日） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
-      "date": "2026-11-29",
-      "category": "squad"
-    },
-    {
-      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
-      "url": "https://www.rugby-japan.jp/news/54333",
-      "title": "「ネーションズチャンピオンシップ2026 ＜ファイナルズ・ウィークエンド＞ （南半球5位 対 北半球5位）」 日本代表 対 ウェールズ代表 試合結果のお知らせ 2026.11.29 （日） 15人制男子日本代表 WBB 日本代表戦 ネーションズチャンピオンシップ",
-      "date": "2026-11-29",
-      "category": "squad"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "ヤクルトレビンズ戸田: 記事リンクを抽出できない（JS描画の可能性）: https://www.yakult.co.jp/sports/rugby/",
