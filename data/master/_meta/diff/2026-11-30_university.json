@@ -1,0 +1,5340 @@
+{
+  "league": "university",
+  "signings": [
+    {
+      "id": "univ_京都大学__吉本悠吾",
+      "name_en": null,
+      "name_ja": "吉本 悠吾",
+      "team_id": null
+    },
+    {
+      "id": "univ_京都大学__森惇",
+      "name_en": null,
+      "name_ja": "森 惇",
+      "team_id": null
+    },
+    {
+      "id": "univ_京都大学__池田光志",
+      "name_en": null,
+      "name_ja": "池田 光志",
+      "team_id": null
+    },
+    {
+      "id": "univ_同志社大学__南悠介",
+      "name_en": "YUSUKE MINAMI",
+      "name_ja": "南 悠介",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__セホビストー勇貴",
+      "name_en": null,
+      "name_ja": "セホビストー 勇貴",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__三浦陸",
+      "name_en": null,
+      "name_ja": "三浦 陸",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__三輪駿太",
+      "name_en": null,
+      "name_ja": "三輪 駿太",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__下境洋",
+      "name_en": null,
+      "name_ja": "下境 洋",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__中務汰一",
+      "name_en": null,
+      "name_ja": "中務 汰一",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__中島優大",
+      "name_en": null,
+      "name_ja": "中島 優大",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__中川裕喜",
+      "name_en": null,
+      "name_ja": "中川 裕喜",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__中村駿人",
+      "name_en": null,
+      "name_ja": "中村 駿人",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__中森彩斗",
+      "name_en": null,
+      "name_ja": "中森 彩斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__二木進次郎",
+      "name_en": null,
+      "name_ja": "二木 進次郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__井澤賢進",
+      "name_en": null,
+      "name_ja": "井澤 賢進",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__今崎仁",
+      "name_en": null,
+      "name_ja": "今崎 仁",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__今村太一",
+      "name_en": null,
+      "name_ja": "今村 太一",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__今村琉慈",
+      "name_en": null,
+      "name_ja": "今村 琉慈",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__佐藤大智",
+      "name_en": null,
+      "name_ja": "佐藤 大智",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__佐藤弘彬",
+      "name_en": null,
+      "name_ja": "佐藤 弘彬",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__佐藤愛佳",
+      "name_en": null,
+      "name_ja": "佐藤 愛佳",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__佐藤智哉",
+      "name_en": null,
+      "name_ja": "佐藤 智哉",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__佐藤瑛斗",
+      "name_en": null,
+      "name_ja": "佐藤 瑛斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__原田明輝",
+      "name_en": null,
+      "name_ja": "原田 明輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__只野智也",
+      "name_en": null,
+      "name_ja": "只野 智也",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__吉水大輝",
+      "name_en": null,
+      "name_ja": "吉水 大輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__大久保怜",
+      "name_en": null,
+      "name_ja": "大久保 怜",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__大谷亜蓮",
+      "name_en": null,
+      "name_ja": "大谷 亜蓮",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__奥野裕次郎",
+      "name_en": null,
+      "name_ja": "奥野 裕次郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__小口篤",
+      "name_en": null,
+      "name_ja": "小口 篤",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__小山田レオ",
+      "name_en": null,
+      "name_ja": "小山田 レオ",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__小柳出琉久",
+      "name_en": null,
+      "name_ja": "小柳出 琉久",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__小瀬村凜",
+      "name_en": null,
+      "name_ja": "小瀬村 凜",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__小田悠之介",
+      "name_en": null,
+      "name_ja": "小田 悠之介",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__山下丈二",
+      "name_en": null,
+      "name_ja": "山下 丈二",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__山内青空",
+      "name_en": null,
+      "name_ja": "山内 青空",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__岡田健",
+      "name_en": null,
+      "name_ja": "岡田 健",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__岩崎煌生",
+      "name_en": null,
+      "name_ja": "岩崎 煌生",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__岩崎貴寿",
+      "name_en": null,
+      "name_ja": "岩崎 貴寿",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__川原田蒼士",
+      "name_en": null,
+      "name_ja": "川原田 蒼士",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__川瀬雄介",
+      "name_en": null,
+      "name_ja": "川瀬 雄介",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__後藤武尊",
+      "name_en": null,
+      "name_ja": "後藤 武尊",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__徳久千太郎",
+      "name_en": null,
+      "name_ja": "徳久 千太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__戸田愛佳",
+      "name_en": null,
+      "name_ja": "戸田 愛佳",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__斉藤丈一郎",
+      "name_en": null,
+      "name_ja": "斉藤 丈一郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__木村叶夢",
+      "name_en": null,
+      "name_ja": "木村 叶夢",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__村中亮太",
+      "name_en": null,
+      "name_ja": "村中 亮太",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__松崎大志",
+      "name_en": null,
+      "name_ja": "松崎 大志",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__松野力也",
+      "name_en": null,
+      "name_ja": "松野 力也",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__板野拓友",
+      "name_en": null,
+      "name_ja": "板野 拓友",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__林悠太",
+      "name_en": null,
+      "name_ja": "林 悠太",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__柏原弘季",
+      "name_en": null,
+      "name_ja": "柏原 弘季",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__柿崎広太朗",
+      "name_en": null,
+      "name_ja": "柿崎 広太朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__梶原健汰",
+      "name_en": null,
+      "name_ja": "梶原 健汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__森田藍太郎",
+      "name_en": null,
+      "name_ja": "森田 藍太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__櫻田悠眞",
+      "name_en": null,
+      "name_ja": "櫻田 悠眞",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__殿川弘樹",
+      "name_en": null,
+      "name_ja": "殿川 弘樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__永井大成",
+      "name_en": null,
+      "name_ja": "永井 大成",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__池田太陽",
+      "name_en": null,
+      "name_ja": "池田 太陽",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__清水将太郎",
+      "name_en": null,
+      "name_ja": "清水 将太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__渡邊慶史",
+      "name_en": null,
+      "name_ja": "渡邊 慶史",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__田村武士",
+      "name_en": null,
+      "name_ja": "田村 武士",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__石川航平",
+      "name_en": null,
+      "name_ja": "石川 航平",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__神園然",
+      "name_en": null,
+      "name_ja": "神園 然",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__稲山洛大郎",
+      "name_en": null,
+      "name_ja": "稲山 洛大郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__竹島理紗",
+      "name_en": null,
+      "name_ja": "竹島 理紗",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__蕪木陽太",
+      "name_en": null,
+      "name_ja": "蕪木 陽太",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__藤間悠太",
+      "name_en": null,
+      "name_ja": "藤間 悠太",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__蟹江海晴",
+      "name_en": null,
+      "name_ja": "蟹江 海晴",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__遠藤裕人",
+      "name_en": null,
+      "name_ja": "遠藤 裕人",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__野村映登",
+      "name_en": null,
+      "name_ja": "野村 映登",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__金城敬",
+      "name_en": null,
+      "name_ja": "金城 敬",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__金澤彰汰",
+      "name_en": null,
+      "name_ja": "金澤 彰汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__金田奈琉",
+      "name_en": null,
+      "name_ja": "金田 奈琉",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__鈴木士穏",
+      "name_en": null,
+      "name_ja": "鈴木 士穏",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__高橋尚大",
+      "name_en": null,
+      "name_ja": "高橋 尚大",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__高江椋大",
+      "name_en": null,
+      "name_ja": "高江 椋大",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__鶴田英士",
+      "name_en": null,
+      "name_ja": "鶴田 英士",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__齋藤源輝",
+      "name_en": null,
+      "name_ja": "齋藤 源輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__サムペニ-オツコロ",
+      "name_en": null,
+      "name_ja": "サムペニ・オツコロ",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__マラカイ-ナワイ",
+      "name_en": null,
+      "name_ja": "マラカイ・ナワイ",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__下林樹平",
+      "name_en": null,
+      "name_ja": "下林 樹平",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__中一晟",
+      "name_en": null,
+      "name_ja": "中 一晟",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__中村公次朗",
+      "name_en": null,
+      "name_ja": "中村 公次朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__中村春太朗",
+      "name_en": null,
+      "name_ja": "中村 春太朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__中西隆翔",
+      "name_en": null,
+      "name_ja": "中西 隆翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__中辻大凱",
+      "name_en": null,
+      "name_ja": "中辻 大凱",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__丹羽来綺",
+      "name_en": null,
+      "name_ja": "丹羽 来綺",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__五島悠翔",
+      "name_en": null,
+      "name_ja": "五島 悠翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__佐川大樹",
+      "name_en": null,
+      "name_ja": "佐川 大樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__佐藤倫",
+      "name_en": null,
+      "name_ja": "佐藤 倫",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__初鹿野樹",
+      "name_en": null,
+      "name_ja": "初鹿野 樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__北池天将",
+      "name_en": null,
+      "name_ja": "北池 天将",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__半田翔彰",
+      "name_en": null,
+      "name_ja": "半田 翔彰",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__南良汰",
+      "name_en": null,
+      "name_ja": "南 良汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__古寺将希",
+      "name_en": null,
+      "name_ja": "古寺 将希",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__吉田丞志",
+      "name_en": null,
+      "name_ja": "吉田 丞志",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__吉田勇玖",
+      "name_en": null,
+      "name_ja": "吉田 勇玖",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__和田舟",
+      "name_en": null,
+      "name_ja": "和田 舟",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__國生愛斗",
+      "name_en": null,
+      "name_ja": "國生 愛斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__堀内圭太",
+      "name_en": null,
+      "name_ja": "堀内 圭太",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__塚原拓哉",
+      "name_en": null,
+      "name_ja": "塚原 拓哉",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__増田嵩良",
+      "name_en": null,
+      "name_ja": "増田 嵩良",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__大塚惟士",
+      "name_en": null,
+      "name_ja": "大塚 惟士",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__大宮悠希",
+      "name_en": null,
+      "name_ja": "大宮 悠希",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__大宮碧海",
+      "name_en": null,
+      "name_ja": "大宮 碧海",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__大矢凱",
+      "name_en": null,
+      "name_ja": "大矢 凱",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__宮地信輔",
+      "name_en": null,
+      "name_ja": "宮地 信輔",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__寺田大悟",
+      "name_en": null,
+      "name_ja": "寺田 大悟",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__小柳海斗",
+      "name_en": null,
+      "name_ja": "小柳 海斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__小池将聖",
+      "name_en": null,
+      "name_ja": "小池 将聖",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__小野勇気",
+      "name_en": null,
+      "name_ja": "小野 勇気",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__尾形仁",
+      "name_en": null,
+      "name_ja": "尾形 仁",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__山元健生",
+      "name_en": null,
+      "name_ja": "山元 健生",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__山宮銀志",
+      "name_en": null,
+      "name_ja": "山宮 銀志",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__山本真也",
+      "name_en": null,
+      "name_ja": "山本 真也",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__山根壮太",
+      "name_en": null,
+      "name_ja": "山根 壮太",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__山田志道",
+      "name_en": null,
+      "name_ja": "山田 志道",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__岡亮太",
+      "name_en": null,
+      "name_ja": "岡 亮太",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__岩崎倫也",
+      "name_en": null,
+      "name_ja": "岩崎 倫也",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__岩波優人",
+      "name_en": null,
+      "name_ja": "岩波 優人",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__峰村彩希",
+      "name_en": null,
+      "name_ja": "峰村 彩希",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__川内柊",
+      "name_en": null,
+      "name_ja": "川内 柊",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__工藤日菜子",
+      "name_en": null,
+      "name_ja": "工藤 日菜子",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__市ノ川瑛仁",
+      "name_en": null,
+      "name_ja": "市ノ川 瑛仁",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__後藤翔大",
+      "name_en": null,
+      "name_ja": "後藤 翔大",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__戸島勇",
+      "name_en": null,
+      "name_ja": "戸島 勇",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__斎藤楓太",
+      "name_en": null,
+      "name_ja": "斎藤 楓太",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__新井大智",
+      "name_en": null,
+      "name_ja": "新井 大智",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__新村周作",
+      "name_en": null,
+      "name_ja": "新村 周作",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__早川生真",
+      "name_en": null,
+      "name_ja": "早川 生真",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__有馬徹平",
+      "name_en": null,
+      "name_ja": "有馬 徹平",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__杉山巧誠",
+      "name_en": null,
+      "name_ja": "杉山 巧誠",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__村井春輝",
+      "name_en": null,
+      "name_ja": "村井 春輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__松下亮介",
+      "name_en": null,
+      "name_ja": "松下 亮介",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__松下和佳奈",
+      "name_en": null,
+      "name_ja": "松下 和佳奈",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__林蒼大",
+      "name_en": null,
+      "name_ja": "林 蒼大",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__柴田爽翔",
+      "name_en": null,
+      "name_ja": "柴田 爽翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__森本福壽郎",
+      "name_en": null,
+      "name_ja": "森本 福壽郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__橋口幹太",
+      "name_en": null,
+      "name_ja": "橋口 幹太",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__櫻井喜丸",
+      "name_en": null,
+      "name_ja": "櫻井 喜丸",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__比嘉亮多",
+      "name_en": null,
+      "name_ja": "比嘉 亮多",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__永澤広成",
+      "name_en": null,
+      "name_ja": "永澤 広成",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__池田怜士人",
+      "name_en": null,
+      "name_ja": "池田 怜士人",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__浦川直輝",
+      "name_en": null,
+      "name_ja": "浦川 直輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__渡邉叶多",
+      "name_en": null,
+      "name_ja": "渡邉 叶多",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__濱野右慶",
+      "name_en": null,
+      "name_ja": "濱野 右慶",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__片渕築",
+      "name_en": null,
+      "name_ja": "片渕 築",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__生方碧空",
+      "name_en": null,
+      "name_ja": "生方 碧空",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__用松寛信",
+      "name_en": null,
+      "name_ja": "用松 寛信",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__田中惇平",
+      "name_en": null,
+      "name_ja": "田中 惇平",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__田中隼人",
+      "name_en": null,
+      "name_ja": "田中 隼人",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__田所壯心",
+      "name_en": null,
+      "name_ja": "田所 壯心",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__田村佳大",
+      "name_en": null,
+      "name_ja": "田村 佳大",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__白倉羽琉",
+      "name_en": null,
+      "name_ja": "白倉 羽琉",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__石川莉央",
+      "name_en": null,
+      "name_ja": "石川 莉央",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__神崎朝飛",
+      "name_en": null,
+      "name_ja": "神崎 朝飛",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__秀島聡太郎",
+      "name_en": null,
+      "name_ja": "秀島 聡太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__筒井晴太郎",
+      "name_en": null,
+      "name_ja": "筒井 晴太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__若林望",
+      "name_en": null,
+      "name_ja": "若林 望",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__菅沼直樹",
+      "name_en": null,
+      "name_ja": "菅沼 直樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__藤原悠希",
+      "name_en": null,
+      "name_ja": "藤原 悠希",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__藤岡樹",
+      "name_en": null,
+      "name_ja": "藤岡 樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__藤本虎太郎",
+      "name_en": null,
+      "name_ja": "藤本 虎太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__藤田凌",
+      "name_en": null,
+      "name_ja": "藤田 凌",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__西塚康晟",
+      "name_en": null,
+      "name_ja": "西塚 康晟",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__豊廣匠成",
+      "name_en": null,
+      "name_ja": "豊廣 匠成",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__貝谷憲吾",
+      "name_en": null,
+      "name_ja": "貝谷 憲吾",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__赤羽栄悟",
+      "name_en": null,
+      "name_ja": "赤羽 栄悟",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__阿部遵介",
+      "name_en": null,
+      "name_ja": "阿部 遵介",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__青山修輔",
+      "name_en": null,
+      "name_ja": "青山 修輔",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__須藤大智",
+      "name_en": null,
+      "name_ja": "須藤 大智",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__馬場健太",
+      "name_en": null,
+      "name_ja": "馬場 健太",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__高野大誠",
+      "name_en": null,
+      "name_ja": "高野 大誠",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__髙山双",
+      "name_en": null,
+      "name_ja": "髙山 双",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__黒嵜柊希",
+      "name_en": null,
+      "name_ja": "黒嵜 柊希",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__黒田周平",
+      "name_en": null,
+      "name_ja": "黒田 周平",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本大学__齋藤慶尚",
+      "name_en": null,
+      "name_ja": "齋藤 慶尚",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治大学__長橋駿",
+      "name_en": null,
+      "name_ja": "長橋 駿",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__アグゥ玲央マティンス",
+      "name_en": null,
+      "name_ja": "アグゥ 玲央 マティンス",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__アルメイダ聖",
+      "name_en": null,
+      "name_ja": "アルメイダ聖",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__シオネ-テネフフ",
+      "name_en": null,
+      "name_ja": "シオネ・テネフフ",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__ナモア-ファタフェヒ",
+      "name_en": null,
+      "name_ja": "ナモア・ファタフェヒ",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__ハービーレキサス雄健",
+      "name_en": null,
+      "name_ja": "ハービーレキサス雄健",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__バレンタインジョー",
+      "name_en": null,
+      "name_ja": "バレンタイン ジョー",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__フォラウ隼人",
+      "name_en": null,
+      "name_ja": "フォラウ 隼人",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__フープススティーブン武蔵",
+      "name_en": null,
+      "name_ja": "フープススティーブン武蔵",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__ラトゥ-カヴェインガフォラウ",
+      "name_en": null,
+      "name_ja": "ラトゥ・カヴェインガフォラウ",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__ルナ仁鼓",
+      "name_en": null,
+      "name_ja": "ルナ 仁鼓",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__ルナ郷倫",
+      "name_en": null,
+      "name_ja": "ルナ 郷倫",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__ロケティ-ブルースネオル",
+      "name_en": null,
+      "name_ja": "ロケティ・ブルースネオル",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__上村嵐",
+      "name_en": null,
+      "name_ja": "上村 嵐",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__中山二千翔",
+      "name_en": null,
+      "name_ja": "中山 二千翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__中村理応",
+      "name_en": null,
+      "name_ja": "中村 理応",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__亀田翔蹴",
+      "name_en": null,
+      "name_ja": "亀田翔蹴",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__五十嵐舜悟",
+      "name_en": null,
+      "name_ja": "五十嵐 舜悟",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__井戸川ラトレル",
+      "name_en": null,
+      "name_ja": "井戸川 ラトレル",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__井颯太郎",
+      "name_en": null,
+      "name_ja": "井 颯太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__伊丸真生",
+      "name_en": null,
+      "name_ja": "伊丸 真生",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__各務陽向",
+      "name_en": null,
+      "name_ja": "各務 陽向",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__吉川慎之介",
+      "name_en": null,
+      "name_ja": "吉川 慎之介",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__吉川昌宗",
+      "name_en": null,
+      "name_ja": "吉川 昌宗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__吉川歩輝",
+      "name_en": null,
+      "name_ja": "吉川 歩輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__吉村由",
+      "name_en": null,
+      "name_ja": "吉村 由",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__吉野アレサンドロ",
+      "name_en": null,
+      "name_ja": "吉野 アレサンドロ",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__坂本琥珀",
+      "name_en": null,
+      "name_ja": "坂本 琥珀",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__大槻神戸",
+      "name_en": null,
+      "name_ja": "大槻 神戸",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__小峰佳士",
+      "name_en": null,
+      "name_ja": "小峰 佳士",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__小菅優斗",
+      "name_en": null,
+      "name_ja": "小菅 優斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__山下源也",
+      "name_en": null,
+      "name_ja": "山下 源也",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__山口英之介",
+      "name_en": null,
+      "name_ja": "山口 英之介",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__山岡洋祐",
+      "name_en": null,
+      "name_ja": "山岡 洋祐",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__山本圭悟",
+      "name_en": null,
+      "name_ja": "山本 圭悟",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__山田羅斗",
+      "name_en": null,
+      "name_ja": "山田 羅斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__岡田恭和",
+      "name_en": null,
+      "name_ja": "岡田 恭和",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__岩崎ヴィージェー純",
+      "name_en": null,
+      "name_ja": "岩崎ヴィージェー純",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__新井靖憲",
+      "name_en": null,
+      "name_ja": "新井 靖憲",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__日髙創太",
+      "name_en": null,
+      "name_ja": "日髙 創太",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__早坂悠吾",
+      "name_en": null,
+      "name_ja": "早坂 悠吾",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__松嶋礼",
+      "name_en": null,
+      "name_ja": "松嶋 礼",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__根岸悠羽",
+      "name_en": null,
+      "name_ja": "根岸 悠羽",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__梅木颯斗",
+      "name_en": null,
+      "name_ja": "梅木 颯斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__植松進之輔",
+      "name_en": null,
+      "name_ja": "植松 進之輔",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__橋本泰成",
+      "name_en": null,
+      "name_ja": "橋本 泰成",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__永吉天馬",
+      "name_en": null,
+      "name_ja": "永吉 天馬",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__池渕紅志郎",
+      "name_en": null,
+      "name_ja": "池渕 紅志郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__浅尾至音",
+      "name_en": null,
+      "name_ja": "浅尾 至音",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__湯浅虎太郎",
+      "name_en": null,
+      "name_ja": "湯浅 虎太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__玉水天規",
+      "name_en": null,
+      "name_ja": "玉水 天規",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__生田旭",
+      "name_en": null,
+      "name_ja": "生田 旭",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__白幡塁斗",
+      "name_en": null,
+      "name_ja": "白幡 塁斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__真鍋逸平",
+      "name_en": null,
+      "name_ja": "真鍋 逸平",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__石掛諒眞",
+      "name_en": null,
+      "name_ja": "石掛 諒眞",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__神真広",
+      "name_en": null,
+      "name_ja": "神 真広",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__荒木好摩",
+      "name_en": null,
+      "name_ja": "荒木 好摩",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__菅瑞揮",
+      "name_en": null,
+      "name_ja": "菅 瑞揮",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__藤春大悟",
+      "name_en": null,
+      "name_ja": "藤春 大悟",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__金井悠隼",
+      "name_en": null,
+      "name_ja": "金井 悠隼",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__阿久田広大",
+      "name_en": null,
+      "name_ja": "阿久田 広大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__阿部正英",
+      "name_en": null,
+      "name_ja": "阿部 正英",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__髙田哲也",
+      "name_en": null,
+      "name_ja": "髙田 哲也",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__黒岩稜",
+      "name_en": null,
+      "name_ja": "黒岩 稜",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__黒須楓",
+      "name_en": null,
+      "name_ja": "黒須 楓",
+      "team_id": null
+    },
+    {
+      "id": "univ_東洋大学__黒須樟",
+      "name_en": null,
+      "name_ja": "黒須 樟",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__イザイア-バイケイヌク",
+      "name_en": null,
+      "name_ja": "イザイア・バイケイヌク",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__ウェスリー-トンガ",
+      "name_en": null,
+      "name_ja": "ウェスリー・トンガ",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__カストン-フォヌア",
+      "name_en": null,
+      "name_ja": "カストン・フォヌア",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__コンラッド-セブンスター",
+      "name_en": null,
+      "name_ja": "コンラッド・セブンスター",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__ヘンドリック-スミス",
+      "name_en": null,
+      "name_ja": "ヘンドリック・スミス",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__ポエットカー若",
+      "name_en": null,
+      "name_ja": "ポエットカー 若",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__ランギ-トゥポウ",
+      "name_en": null,
+      "name_ja": "ランギ・トゥポウ",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__ヴィンセント-ロバーツ",
+      "name_en": null,
+      "name_ja": "ヴィンセント・ロバーツ",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__三原魁生",
+      "name_en": null,
+      "name_ja": "三原 魁生",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__三澤匠吾",
+      "name_en": null,
+      "name_ja": "三澤 匠吾",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__三輪煌士",
+      "name_en": null,
+      "name_ja": "三輪 煌士",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__上翔太郎",
+      "name_en": null,
+      "name_ja": "上翔太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__上谷川和馬",
+      "name_en": null,
+      "name_ja": "上谷川 和馬",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__上野大惺",
+      "name_en": null,
+      "name_ja": "上野 大惺",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__下村昊",
+      "name_en": null,
+      "name_ja": "下村 昊",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__下江健太",
+      "name_en": null,
+      "name_ja": "下江 健太",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__下釜烈志",
+      "name_en": null,
+      "name_ja": "下釜 烈志",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__中尾優人",
+      "name_en": null,
+      "name_ja": "中尾 優人",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__中尾和",
+      "name_en": null,
+      "name_ja": "中尾 和",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__中山寛哉",
+      "name_en": null,
+      "name_ja": "中山 寛哉",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__中村太志朗",
+      "name_en": null,
+      "name_ja": "中村 太志朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__中村水飛",
+      "name_en": null,
+      "name_ja": "中村 水飛",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__中村直人",
+      "name_en": null,
+      "name_ja": "中村 直人",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__中村隼祐",
+      "name_en": null,
+      "name_ja": "中村 隼祐",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__中靏直宏",
+      "name_en": null,
+      "name_ja": "中靏 直宏",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__久下蒼介",
+      "name_en": null,
+      "name_ja": "久下 蒼介",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__久保田純正",
+      "name_en": null,
+      "name_ja": "久保田 純正",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__亀井丈一郎",
+      "name_en": null,
+      "name_ja": "亀井 丈一郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__今津虎之介",
+      "name_en": null,
+      "name_ja": "今津 虎之介",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__今聡",
+      "name_en": null,
+      "name_ja": "今 聡",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__今西るか",
+      "name_en": null,
+      "name_ja": "今西 るか",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__伊藤健晴",
+      "name_en": null,
+      "name_ja": "伊藤 健晴",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__但木陽",
+      "name_en": null,
+      "name_ja": "但木 陽",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__佐々木天晴",
+      "name_en": null,
+      "name_ja": "佐々木 天晴",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__佐々木天雅",
+      "name_en": null,
+      "name_ja": "佐々木 天雅",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__佐々木悠汰",
+      "name_en": null,
+      "name_ja": "佐々木 悠汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__佐口広樹",
+      "name_en": null,
+      "name_ja": "佐口 広樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__佐藤春樹",
+      "name_en": null,
+      "name_ja": "佐藤 春樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__兵庫大晟",
+      "name_en": null,
+      "name_ja": "兵庫 大晟",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__原絆生",
+      "name_en": null,
+      "name_ja": "原 絆生",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__原谷颯汰",
+      "name_en": null,
+      "name_ja": "原谷 颯汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__古谷開",
+      "name_en": null,
+      "name_ja": "古谷 開",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__古里匠眞",
+      "name_en": null,
+      "name_ja": "古里 匠眞",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__和田唯聖",
+      "name_en": null,
+      "name_ja": "和田 唯聖",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__和田寛大",
+      "name_en": null,
+      "name_ja": "和田 寛大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__埜村莉宇",
+      "name_en": null,
+      "name_ja": "埜村 莉宇",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__堀田倭",
+      "name_en": null,
+      "name_ja": "堀田 倭",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__塩野修悟",
+      "name_en": null,
+      "name_ja": "塩野 修悟",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__増田一平",
+      "name_en": null,
+      "name_ja": "増田 一平",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__大橋蓮音",
+      "name_en": null,
+      "name_ja": "大橋 蓮音",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__大沢櫂",
+      "name_en": null,
+      "name_ja": "大沢 櫂",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__大畠弘成",
+      "name_en": null,
+      "name_ja": "大畠 弘成",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__大石幹太",
+      "name_en": null,
+      "name_ja": "大石 幹太",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__大石陸翔",
+      "name_en": null,
+      "name_ja": "大石 陸翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__大野陽世",
+      "name_en": null,
+      "name_ja": "大野 陽世",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__宇野賢太朗",
+      "name_en": null,
+      "name_ja": "宇野 賢太朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__安田尊",
+      "name_en": null,
+      "name_ja": "安田 尊",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__寺岡大翔",
+      "name_en": null,
+      "name_ja": "寺岡 大翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__小室嘉維都",
+      "name_en": null,
+      "name_ja": "小室 嘉維都",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__小嶋悠照",
+      "name_en": null,
+      "name_ja": "小嶋 悠照",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__小川原樹",
+      "name_en": null,
+      "name_ja": "小川原 樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__小松原洸陽",
+      "name_en": null,
+      "name_ja": "小松原 洸陽",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__小松颯汰",
+      "name_en": null,
+      "name_ja": "小松 颯汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__小林功弥",
+      "name_en": null,
+      "name_ja": "小林 功弥",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__小櫃佑紀",
+      "name_en": null,
+      "name_ja": "小櫃 佑紀",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__小池哲平",
+      "name_en": null,
+      "name_ja": "小池 哲平",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__小濱由路",
+      "name_en": null,
+      "name_ja": "小濱 由路",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__山中勝晶",
+      "name_en": null,
+      "name_ja": "山中 勝晶",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__山中晴勇",
+      "name_en": null,
+      "name_ja": "山中 晴勇",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__山口幸信",
+      "name_en": null,
+      "name_ja": "山口 幸信",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__山口廉太",
+      "name_en": null,
+      "name_ja": "山口 廉太",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__山家奨",
+      "name_en": null,
+      "name_ja": "山家 奨",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__山崎寛人",
+      "name_en": null,
+      "name_ja": "山崎 寛人",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__山本航大",
+      "name_en": null,
+      "name_ja": "山本 航大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__山直佑梧",
+      "name_en": null,
+      "name_ja": "山直 佑梧",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__山﨑海陽",
+      "name_en": null,
+      "name_ja": "山﨑 海陽",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__山﨑由太郎",
+      "name_en": null,
+      "name_ja": "山﨑 由太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__山﨑颯太",
+      "name_en": null,
+      "name_ja": "山﨑 颯太",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__岡田千慈",
+      "name_en": null,
+      "name_ja": "岡田 千慈",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__川上拓夢",
+      "name_en": null,
+      "name_ja": "川上 拓夢",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__川上聖翔",
+      "name_en": null,
+      "name_ja": "川上 聖翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__川村航平",
+      "name_en": null,
+      "name_ja": "川村 航平",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__市原広大",
+      "name_en": null,
+      "name_ja": "市原 広大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__市村旅人",
+      "name_en": null,
+      "name_ja": "市村 旅人",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__平井蓮太朗",
+      "name_en": null,
+      "name_ja": "平井 蓮太朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__平坂亮輔",
+      "name_en": null,
+      "name_ja": "平坂 亮輔",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__張剛士",
+      "name_en": null,
+      "name_ja": "張 剛士",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__志田葉",
+      "name_en": null,
+      "name_ja": "志田 葉",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__戸田公大",
+      "name_en": null,
+      "name_ja": "戸田 公大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__戸簾樹人",
+      "name_en": null,
+      "name_ja": "戸簾 樹人",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__手塚慈英",
+      "name_en": null,
+      "name_ja": "手塚 慈英",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__新垣勇人",
+      "name_en": null,
+      "name_ja": "新垣 勇人",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__朝倉晴樹",
+      "name_en": null,
+      "name_ja": "朝倉 晴樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__杉山秀太",
+      "name_en": null,
+      "name_ja": "杉山 秀太",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__松本賢志郎",
+      "name_en": null,
+      "name_ja": "松本 賢志郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__松本陽山",
+      "name_en": null,
+      "name_ja": "松本 陽山",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__林連太郎",
+      "name_en": null,
+      "name_ja": "林 連太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__林龍之介",
+      "name_en": null,
+      "name_ja": "林 龍之介",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__柿本健吾",
+      "name_en": null,
+      "name_ja": "柿本 健吾",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__森夕次郎",
+      "name_en": null,
+      "name_ja": "森 夕次郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__樋口翔礼",
+      "name_en": null,
+      "name_ja": "樋口 翔礼",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__橋場皓生",
+      "name_en": null,
+      "name_ja": "橋場 皓生",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__正木空馬",
+      "name_en": null,
+      "name_ja": "正木 空馬",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__水島功太郎",
+      "name_en": null,
+      "name_ja": "水島 功太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__永瀬由太郎",
+      "name_en": null,
+      "name_ja": "永瀬 由太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__永田拳",
+      "name_en": null,
+      "name_ja": "永田 拳",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__江原幹宙",
+      "name_en": null,
+      "name_ja": "江原 幹宙",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__池田侑平",
+      "name_en": null,
+      "name_ja": "池田 侑平",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__池田翔大",
+      "name_en": null,
+      "name_ja": "池田 翔大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__浅香奏大",
+      "name_en": null,
+      "name_ja": "浅香 奏大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__浦本明惟",
+      "name_en": null,
+      "name_ja": "浦本 明惟",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__清藤ジャスティン",
+      "name_en": null,
+      "name_ja": "清藤 ジャスティン",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__渡邉拓斗",
+      "name_en": null,
+      "name_ja": "渡邉 拓斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__澤田力",
+      "name_en": null,
+      "name_ja": "澤田 力",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__濱田琉斗",
+      "name_en": null,
+      "name_ja": "濱田琉斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__牛尾豪希",
+      "name_en": null,
+      "name_ja": "牛尾 豪希",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__田中八雲",
+      "name_en": null,
+      "name_ja": "田中 八雲",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__田之上煌己",
+      "name_en": null,
+      "name_ja": "田之上 煌己",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__田浦剛成",
+      "name_en": null,
+      "name_ja": "田浦 剛成",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__畠山聖悠",
+      "name_en": null,
+      "name_ja": "畠山 聖悠",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__矢澤嵐",
+      "name_en": null,
+      "name_ja": "矢澤 嵐",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__石原陽",
+      "name_en": null,
+      "name_ja": "石原 陽",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__石川友琉",
+      "name_en": null,
+      "name_ja": "石川 友琉",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__石川晄ノ介",
+      "name_en": null,
+      "name_ja": "石川 晄ノ介",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__石川裕大",
+      "name_en": null,
+      "name_ja": "石川 裕大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__石川里来",
+      "name_en": null,
+      "name_ja": "石川 里来",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__石松晃治",
+      "name_en": null,
+      "name_ja": "石松 晃治",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__石添義人",
+      "name_en": null,
+      "name_ja": "石添 義人",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__神林湧真",
+      "name_en": null,
+      "name_ja": "神林 湧真",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__神田夢大",
+      "name_en": null,
+      "name_ja": "神田 夢大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__福山寛大",
+      "name_en": null,
+      "name_ja": "福山 寛大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__福岡遼",
+      "name_en": null,
+      "name_ja": "福岡 遼",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__秋元健太",
+      "name_en": null,
+      "name_ja": "秋元 健太",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__稲垣浩至郎",
+      "name_en": null,
+      "name_ja": "稲垣 浩至郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__立花幹太",
+      "name_en": null,
+      "name_ja": "立花 幹太",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__篠田晃成",
+      "name_en": null,
+      "name_ja": "篠田 晃成",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__納冨暉生",
+      "name_en": null,
+      "name_ja": "納冨 暉生",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__細川聖",
+      "name_en": null,
+      "name_ja": "細川 聖",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__綿谷龍",
+      "name_en": null,
+      "name_ja": "綿谷 龍",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__羽根田陸",
+      "name_en": null,
+      "name_ja": "羽根田 陸",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__臼井碧",
+      "name_en": null,
+      "name_ja": "臼井 碧",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__芳野修",
+      "name_en": null,
+      "name_ja": "芳野 修",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__草場壮史",
+      "name_en": null,
+      "name_ja": "草場 壮史",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__菅原巧帆",
+      "name_en": null,
+      "name_ja": "菅原 巧帆",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__萩原俊輔",
+      "name_en": null,
+      "name_ja": "萩原 俊輔",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__薙野隼輝",
+      "name_en": null,
+      "name_ja": "薙野 隼輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__藤原蒼士",
+      "name_en": null,
+      "name_ja": "藤原 蒼士",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__藤澤幸謙",
+      "name_en": null,
+      "name_ja": "藤澤 幸謙",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__藤﨑惺夷",
+      "name_en": null,
+      "name_ja": "藤﨑 惺夷",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__西絃太",
+      "name_en": null,
+      "name_ja": "西 絃太",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__設樂大弥",
+      "name_en": null,
+      "name_ja": "設樂 大弥",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__説田万次郎",
+      "name_en": null,
+      "name_ja": "説田 万次郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__谷風陽大",
+      "name_en": null,
+      "name_ja": "谷風 陽大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__足立英都",
+      "name_en": null,
+      "name_ja": "足立 英都",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__辻口豪都",
+      "name_en": null,
+      "name_ja": "辻口 豪都",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__辻村和真",
+      "name_en": null,
+      "name_ja": "辻村 和真",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__都築陽音",
+      "name_en": null,
+      "name_ja": "都築 陽音",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__野口柊",
+      "name_en": null,
+      "name_ja": "野口 柊",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__野口涼",
+      "name_en": null,
+      "name_ja": "野口 涼",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__金子蒼生",
+      "name_en": null,
+      "name_ja": "金子 蒼生",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__金澤壱樹",
+      "name_en": null,
+      "name_ja": "金澤 壱樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__鈴木浩介",
+      "name_en": null,
+      "name_ja": "鈴木 浩介",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__鈴木秀典",
+      "name_en": null,
+      "name_ja": "鈴木 秀典",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__長瀬鉄平",
+      "name_en": null,
+      "name_ja": "長瀬 鉄平",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__長谷川颯",
+      "name_en": null,
+      "name_ja": "長谷川 颯",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__阪井光太朗",
+      "name_en": null,
+      "name_ja": "阪井 光太朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__阿部輝",
+      "name_en": null,
+      "name_ja": "阿部 輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__雨宮蒼生",
+      "name_en": null,
+      "name_ja": "雨宮 蒼生",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__青野寛大",
+      "name_en": null,
+      "name_ja": "青野 寛大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__飯島慎太郎",
+      "name_en": null,
+      "name_ja": "飯島 慎太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__高元颯也",
+      "name_en": null,
+      "name_ja": "高元 颯也",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__髙橋時生",
+      "name_en": null,
+      "name_ja": "髙橋 時生",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__髙野晃太郎",
+      "name_en": null,
+      "name_ja": "髙野 晃太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__髙﨑大我",
+      "name_en": null,
+      "name_ja": "髙﨑 大我",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__鬼頭慶",
+      "name_en": null,
+      "name_ja": "鬼頭 慶",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__黒澤航希",
+      "name_en": null,
+      "name_ja": "黒澤 航希",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__黒田遥斗",
+      "name_en": null,
+      "name_ja": "黒田 遥斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__齊藤歩輝",
+      "name_en": null,
+      "name_ja": "齊藤 歩輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__三浦幹太",
+      "name_en": null,
+      "name_ja": "三浦 幹太",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__上原大尚",
+      "name_en": null,
+      "name_ja": "上原 大尚",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__上村陸人",
+      "name_en": null,
+      "name_ja": "上村 陸人",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__中原侑温",
+      "name_en": null,
+      "name_ja": "中原 侑温",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__中尾日南汰",
+      "name_en": null,
+      "name_ja": "中尾 日南汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__中村謙",
+      "name_en": null,
+      "name_ja": "中村 謙",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__伊東愛晄",
+      "name_en": null,
+      "name_ja": "伊東 愛晄",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__佐々木陸",
+      "name_en": null,
+      "name_ja": "佐々木 陸",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__佐川一眞",
+      "name_en": null,
+      "name_ja": "佐川 一眞",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__児玉拓也",
+      "name_en": null,
+      "name_ja": "児玉 拓也",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__前野日生",
+      "name_en": null,
+      "name_ja": "前野 日生",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__加藤廉太郎",
+      "name_en": null,
+      "name_ja": "加藤廉太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__北村優",
+      "name_en": null,
+      "name_ja": "北村 優",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__吉田頼生",
+      "name_en": null,
+      "name_ja": "吉田 頼生",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__和山学弥",
+      "name_en": null,
+      "name_ja": "和山 学弥",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__坂田賢之介",
+      "name_en": null,
+      "name_ja": "坂田 賢之介",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__大平一颯",
+      "name_en": null,
+      "name_ja": "大平 一颯",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__大沢空",
+      "name_en": null,
+      "name_ja": "大沢 空",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__大累遼真",
+      "name_en": null,
+      "name_ja": "大累 遼真",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__守安史成",
+      "name_en": null,
+      "name_ja": "守安 史成",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__安田颯汰",
+      "name_en": null,
+      "name_ja": "安田 颯汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__宮本和弥",
+      "name_en": null,
+      "name_ja": "宮本 和弥",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__宮本空",
+      "name_en": null,
+      "name_ja": "宮本 空",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__小林利仁",
+      "name_en": null,
+      "name_ja": "小林 利仁",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__小野寺正太郎",
+      "name_en": null,
+      "name_ja": "小野寺 正太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__小関僚",
+      "name_en": null,
+      "name_ja": "小関 僚",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__尾関仁",
+      "name_en": null,
+      "name_ja": "尾関 仁",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__山内滉太",
+      "name_en": null,
+      "name_ja": "山内 滉太",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__山崎祐吾",
+      "name_en": null,
+      "name_ja": "山崎 祐吾",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__山形銀",
+      "name_en": null,
+      "name_ja": "山形 銀",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__山本一輝",
+      "name_en": null,
+      "name_ja": "山本 一輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__岡本優心",
+      "name_en": null,
+      "name_ja": "岡本 優心",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__岩倉颯汰",
+      "name_en": null,
+      "name_ja": "岩倉 颯汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__工藤大和",
+      "name_en": null,
+      "name_ja": "工藤 大和",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__弓良堅斗",
+      "name_en": null,
+      "name_ja": "弓良 堅斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__德山凌聖",
+      "name_en": null,
+      "name_ja": "德山 凌聖",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__志村悠成",
+      "name_en": null,
+      "name_ja": "志村 悠成",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__星野瑛太",
+      "name_en": null,
+      "name_ja": "星野 瑛太",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__木本慶祐",
+      "name_en": null,
+      "name_ja": "木本 慶祐",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__本山淳祥",
+      "name_en": null,
+      "name_ja": "本山 淳祥",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__本橋陽助",
+      "name_en": null,
+      "name_ja": "本橋 陽助",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__朱啓太朗",
+      "name_en": null,
+      "name_ja": "朱 啓太朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__村瀬開",
+      "name_en": null,
+      "name_ja": "村瀬開",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__松本潤之介",
+      "name_en": null,
+      "name_ja": "松本 潤之介",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__林友來",
+      "name_en": null,
+      "name_ja": "林 友來",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__森下響介",
+      "name_en": null,
+      "name_ja": "森下 響介",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__森将太郎",
+      "name_en": null,
+      "name_ja": "森 将太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__森川全",
+      "name_en": null,
+      "name_ja": "森川 全",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__植浦慎仁",
+      "name_en": null,
+      "name_ja": "植浦 慎仁",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__横溝育朗",
+      "name_en": null,
+      "name_ja": "横溝 育朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__橋本基",
+      "name_en": null,
+      "name_ja": "橋本 基",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__深澤真汰",
+      "name_en": null,
+      "name_ja": "深澤 真汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__渡辺圭祐",
+      "name_en": null,
+      "name_ja": "渡辺 圭祐",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__渡邉幹太",
+      "name_en": null,
+      "name_ja": "渡邉 幹太",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__澤村勇介",
+      "name_en": null,
+      "name_ja": "澤村 勇介",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__炭竈柚斗",
+      "name_en": null,
+      "name_ja": "炭竈 柚斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__石山潤",
+      "name_en": null,
+      "name_ja": "石山 潤",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__神取千裕",
+      "name_en": null,
+      "name_ja": "神取 千裕",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__福本亘",
+      "name_en": null,
+      "name_ja": "福本 亘",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__福本耀",
+      "name_en": null,
+      "name_ja": "福本 耀",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__立山一希",
+      "name_en": null,
+      "name_ja": "立山 一希",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__竹内勇太朗",
+      "name_en": null,
+      "name_ja": "竹内 勇太朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__箕輪大地",
+      "name_en": null,
+      "name_ja": "箕輪 大地",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__花澤祐太",
+      "name_en": null,
+      "name_ja": "花澤 祐太",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__菅原幹太",
+      "name_en": null,
+      "name_ja": "菅原 幹太",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__藤倉悠輝",
+      "name_en": null,
+      "name_ja": "藤倉 悠輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__藤田豪太郎",
+      "name_en": null,
+      "name_ja": "藤田 豪太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__虎岩壱悟",
+      "name_en": null,
+      "name_ja": "虎岩 壱悟",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__西垣眞之介",
+      "name_en": null,
+      "name_ja": "西垣 眞之介",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__諏訪賢介",
+      "name_en": null,
+      "name_ja": "諏訪 賢介",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__越智伊織",
+      "name_en": null,
+      "name_ja": "越智 伊織",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__足達将太",
+      "name_en": null,
+      "name_ja": "足達 将太",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__野島大翔",
+      "name_en": null,
+      "name_ja": "野島 大翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__金田遼平",
+      "name_en": null,
+      "name_ja": "金田 遼平",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__鈴木心温",
+      "name_en": null,
+      "name_ja": "鈴木心温",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__鈴木颯太",
+      "name_en": null,
+      "name_ja": "鈴木 颯太",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__阿部史門",
+      "name_en": null,
+      "name_ja": "阿部 史門",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__須田琥珀",
+      "name_en": null,
+      "name_ja": "須田 琥珀",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__高橋幸輝",
+      "name_en": null,
+      "name_ja": "高橋 幸輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__龍田勇輝",
+      "name_en": null,
+      "name_ja": "龍田 勇輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_法政大学__𠮷浦太我",
+      "name_en": null,
+      "name_ja": "𠮷浦 太我",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__JeffreyTuraga",
+      "name_en": null,
+      "name_ja": "Jeffrey Turaga",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__LepaniwaqadauBolawaqatabu",
+      "name_en": null,
+      "name_ja": "Lepani waqadau Bolawaqatabu",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__NamoaFeletilikiSchaaf",
+      "name_en": null,
+      "name_ja": "Namoa Feletiliki Schaaf",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__PotgieterJayden",
+      "name_en": null,
+      "name_ja": "Potgieter Jayden",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__SanailaRokotuivuna",
+      "name_en": null,
+      "name_ja": "Sanaila Rokotuivuna",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__ShinJiwon",
+      "name_en": null,
+      "name_ja": "Shin Jiwon",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__スマイラ-ノア",
+      "name_en": null,
+      "name_ja": "スマイラ・ノア",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__上西凉太郎",
+      "name_en": null,
+      "name_ja": "上西 凉太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__中川快星",
+      "name_en": null,
+      "name_ja": "中川 快星",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__中川輝也",
+      "name_en": null,
+      "name_ja": "中川 輝也",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__中澤謙心",
+      "name_en": null,
+      "name_ja": "中澤 謙心",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__中野莉音",
+      "name_en": null,
+      "name_ja": "中野 莉音",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__二木心大",
+      "name_en": null,
+      "name_ja": "二木 心大",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__伊藤倖人",
+      "name_en": null,
+      "name_ja": "伊藤 倖人",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__伊藤大翔",
+      "name_en": null,
+      "name_ja": "伊藤 大翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__伊藤珀翔",
+      "name_en": null,
+      "name_ja": "伊藤 珀翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__佐藤椋介",
+      "name_en": null,
+      "name_ja": "佐藤 椋介",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__佐藤颯太",
+      "name_en": null,
+      "name_ja": "佐藤 颯太",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__佐野真之介",
+      "name_en": null,
+      "name_ja": "佐野 真之介",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__冨永凱士",
+      "name_en": null,
+      "name_ja": "冨永 凱士",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__出口亮太",
+      "name_en": null,
+      "name_ja": "出口 亮太",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__前田唯登",
+      "name_en": null,
+      "name_ja": "前田 唯登",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__加藤アディナン",
+      "name_en": null,
+      "name_ja": "加藤 アディナン",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__加藤光",
+      "name_en": null,
+      "name_ja": "加藤 光",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__加藤大地",
+      "name_en": null,
+      "name_ja": "加藤 大地",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__北野煌",
+      "name_en": null,
+      "name_ja": "北野 煌",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__原創之助",
+      "name_en": null,
+      "name_ja": "原 創之助",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__及川勝太",
+      "name_en": null,
+      "name_ja": "及川 勝太",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__古瀬剛",
+      "name_en": null,
+      "name_ja": "古瀬 剛",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__吉村雄羽",
+      "name_en": null,
+      "name_ja": "吉村 雄羽",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__吉田快斗",
+      "name_en": null,
+      "name_ja": "吉田 快斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__和久田漸",
+      "name_en": null,
+      "name_ja": "和久田 漸",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__園田虎之介",
+      "name_en": null,
+      "name_ja": "園田 虎之介",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__土井雄斗",
+      "name_en": null,
+      "name_ja": "土井 雄斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__土方倖矢",
+      "name_en": null,
+      "name_ja": "土方 倖矢",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__土田基偉",
+      "name_en": null,
+      "name_ja": "土田 基偉",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__大方心斗",
+      "name_en": null,
+      "name_ja": "大方 心斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__大津慶咲",
+      "name_en": null,
+      "name_ja": "大津 慶咲",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__大野遼太郎",
+      "name_en": null,
+      "name_ja": "大野 遼太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__奈良夏",
+      "name_en": null,
+      "name_ja": "奈良 夏",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__安部龍生",
+      "name_en": null,
+      "name_ja": "安部 龍生",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__宮入蓮",
+      "name_en": null,
+      "name_ja": "宮入 蓮",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__宮里流空",
+      "name_en": null,
+      "name_ja": "宮里 流空",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__寳起慎之助",
+      "name_en": null,
+      "name_ja": "寳起 慎之助",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__對馬瑛弍",
+      "name_en": null,
+      "name_ja": "對馬 瑛弍",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__小栁昊大",
+      "name_en": null,
+      "name_ja": "小栁 昊大",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__小河平太郎",
+      "name_en": null,
+      "name_ja": "小河 平太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__小澤天",
+      "name_en": null,
+      "name_ja": "小澤 天",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__小野塚勇太",
+      "name_en": null,
+      "name_ja": "小野塚 勇太",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__山下仁大",
+      "name_en": null,
+      "name_ja": "山下 仁大",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__山中俐玖",
+      "name_en": null,
+      "name_ja": "山中 俐玖",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__山口健志",
+      "name_en": null,
+      "name_ja": "山口 健志",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__山口遼馬",
+      "name_en": null,
+      "name_ja": "山口 遼馬",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__岡本煌汰",
+      "name_en": null,
+      "name_ja": "岡本 煌汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__岡田聖悟",
+      "name_en": null,
+      "name_ja": "岡田 聖悟",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__岡田隼",
+      "name_en": null,
+      "name_ja": "岡田 隼",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__岩舘圭太",
+      "name_en": null,
+      "name_ja": "岩舘 圭太",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__川上将虎",
+      "name_en": null,
+      "name_ja": "川上 将虎",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__川野辺顕",
+      "name_en": null,
+      "name_ja": "川野辺 顕",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__康誠嗣",
+      "name_en": null,
+      "name_ja": "康 誠嗣",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__弓削樹",
+      "name_en": null,
+      "name_ja": "弓削 樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__後藤應良",
+      "name_en": null,
+      "name_ja": "後藤 應良",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__手嶋風碧",
+      "name_en": null,
+      "name_ja": "手嶋 風碧",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__斉藤歩夢",
+      "name_en": null,
+      "name_ja": "斉藤 歩夢",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__新城幸希",
+      "name_en": null,
+      "name_ja": "新城 幸希",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__日下部哉太",
+      "name_en": null,
+      "name_ja": "日下部 哉太",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__日野結心",
+      "name_en": null,
+      "name_ja": "日野 結心",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__會田創大",
+      "name_en": null,
+      "name_ja": "會田 創大",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__木下凛太郎",
+      "name_en": null,
+      "name_ja": "木下 凛太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__木村煌",
+      "name_en": null,
+      "name_ja": "木村 煌",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__本田聖成",
+      "name_en": null,
+      "name_ja": "本田 聖成",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__本間宇輝",
+      "name_en": null,
+      "name_ja": "本間 宇輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__杉井龍哉",
+      "name_en": null,
+      "name_ja": "杉井 龍哉",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__李慶洙",
+      "name_en": null,
+      "name_ja": "李 慶洙",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__松元樹",
+      "name_en": null,
+      "name_ja": "松元 樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__松原昊志",
+      "name_en": null,
+      "name_ja": "松原 昊志",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__松本悠生",
+      "name_en": null,
+      "name_ja": "松本 悠生",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__染谷莉央",
+      "name_en": null,
+      "name_ja": "染谷 莉央",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__梁潤生",
+      "name_en": null,
+      "name_ja": "梁 潤生",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__植木秀哉",
+      "name_en": null,
+      "name_ja": "植木 秀哉",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__横山敢大",
+      "name_en": null,
+      "name_ja": "横山 敢大",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__正司貫太",
+      "name_en": null,
+      "name_ja": "正司 貫太",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__比嘉政将",
+      "name_en": null,
+      "name_ja": "比嘉 政将",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__永井勇羽",
+      "name_en": null,
+      "name_ja": "永井 勇羽",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__永原大聖",
+      "name_en": null,
+      "name_ja": "永原 大聖",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__永岡玖遠",
+      "name_en": null,
+      "name_ja": "永岡 玖遠",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__永木應介",
+      "name_en": null,
+      "name_ja": "永木 應介",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__永野匠翔",
+      "name_en": null,
+      "name_ja": "永野 匠翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__河合元輝",
+      "name_en": null,
+      "name_ja": "河合 元輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__河合真南斗",
+      "name_en": null,
+      "name_ja": "河合 真南斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__河村凛太郎",
+      "name_en": null,
+      "name_ja": "河村 凛太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__海野敬哉",
+      "name_en": null,
+      "name_ja": "海野 敬哉",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__湯田藍琉",
+      "name_en": null,
+      "name_ja": "湯田 藍琉",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__澁澤歩夢",
+      "name_en": null,
+      "name_ja": "澁澤 歩夢",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__濱谷陸斗",
+      "name_en": null,
+      "name_ja": "濱谷 陸斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__瀨﨑敬也",
+      "name_en": null,
+      "name_ja": "瀨﨑 敬也",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__熊谷宇太矢",
+      "name_en": null,
+      "name_ja": "熊谷 宇太矢",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__田積拓斗",
+      "name_en": null,
+      "name_ja": "田積 拓斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__甲斐翔大",
+      "name_en": null,
+      "name_ja": "甲斐 翔大",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__白庄司悠太",
+      "name_en": null,
+      "name_ja": "白庄司 悠太",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__白石呂偉",
+      "name_en": null,
+      "name_ja": "白石 呂偉",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__益田遥眞",
+      "name_en": null,
+      "name_ja": "益田 遥眞",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__石﨑遥夢",
+      "name_en": null,
+      "name_ja": "石﨑 遥夢",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__福山太陽",
+      "name_en": null,
+      "name_ja": "福山 太陽",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__福永拳士",
+      "name_en": null,
+      "name_ja": "福永 拳士",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__福永琉士",
+      "name_en": null,
+      "name_ja": "福永 琉士",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__福部峻也",
+      "name_en": null,
+      "name_ja": "福部 峻也",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__竹本悠希",
+      "name_en": null,
+      "name_ja": "竹本 悠希",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__笠村晃太郎",
+      "name_en": null,
+      "name_ja": "笠村 晃太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__笹岡友輝",
+      "name_en": null,
+      "name_ja": "笹岡 友輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__荒井幹太",
+      "name_en": null,
+      "name_ja": "荒井 幹太",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__荻原干城",
+      "name_en": null,
+      "name_ja": "荻原 干城",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__菊池優詩",
+      "name_en": null,
+      "name_ja": "菊池 優詩",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__西加匠海",
+      "name_en": null,
+      "name_ja": "西加 匠海",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__西山智也",
+      "name_en": null,
+      "name_ja": "西山 智也",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__西村仁",
+      "name_en": null,
+      "name_ja": "西村 仁",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__西條歩",
+      "name_en": null,
+      "name_ja": "西條 歩",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__谷口咲稀",
+      "name_en": null,
+      "name_ja": "谷口 咲稀",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__豊田晃清",
+      "name_en": null,
+      "name_ja": "豊田 晃清",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__辰野佑吏",
+      "name_en": null,
+      "name_ja": "辰野 佑吏",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__辻原悠輝",
+      "name_en": null,
+      "name_ja": "辻原 悠輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__野口峻",
+      "name_en": null,
+      "name_ja": "野口 峻",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__野村魁人",
+      "name_en": null,
+      "name_ja": "野村 魁人",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__金井善",
+      "name_en": null,
+      "name_ja": "金井 善",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__金森珀",
+      "name_en": null,
+      "name_ja": "金森 珀",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__鈴木柊一郎",
+      "name_en": null,
+      "name_ja": "鈴木 柊一郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__長谷川煌英",
+      "name_en": null,
+      "name_ja": "長谷川 煌英",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__長谷川煌詞",
+      "name_en": null,
+      "name_ja": "長谷川 煌詞",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__阿部虎生",
+      "name_en": null,
+      "name_ja": "阿部 虎生",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__隈江隆希",
+      "name_en": null,
+      "name_ja": "隈江 隆希",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__髙山羚太",
+      "name_en": null,
+      "name_ja": "髙山 羚太",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__齋藤丈太郎",
+      "name_en": null,
+      "name_ja": "齋藤 丈太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_流通経済大学__齋藤孔",
+      "name_en": null,
+      "name_ja": "齋藤 孔",
+      "team_id": null
+    },
+    {
+      "id": "univ_甲南大学__垣田拓紀",
+      "name_en": "Hiroki Kakita",
+      "name_ja": "垣田 拓紀",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__BrendanGouws",
+      "name_en": null,
+      "name_ja": "Brendan Gouws",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__OERSENERNESTO",
+      "name_en": null,
+      "name_ja": "OERSEN ERNESTO",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__SIMIONECAKAUNIQIO",
+      "name_en": null,
+      "name_ja": "SIMIONE CAKAUNIQIO",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__TEVITAAFEAKI",
+      "name_en": null,
+      "name_ja": "TEVITA AFEAKI",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__VEASIOSIUA",
+      "name_en": null,
+      "name_ja": "VEA SIOSIUA",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__VilikesaRimorimo",
+      "name_en": null,
+      "name_ja": "Vilikesa Rimorimo",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__一瀬隼人",
+      "name_en": null,
+      "name_ja": "一瀬 隼人",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__下井田雄斗",
+      "name_en": null,
+      "name_ja": "下井田 雄斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__中村泰己",
+      "name_en": null,
+      "name_ja": "中村 泰己",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__中鶴間巧磨",
+      "name_en": null,
+      "name_ja": "中鶴間 巧磨",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__久尾朝陽",
+      "name_en": null,
+      "name_ja": "久尾 朝陽",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__久田卓",
+      "name_en": null,
+      "name_ja": "久田 卓",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__五十嵐大晴",
+      "name_en": null,
+      "name_ja": "五十嵐 大晴",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__今澤郁海",
+      "name_en": null,
+      "name_ja": "今澤 郁海",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__今田武蔵",
+      "name_en": null,
+      "name_ja": "今田 武蔵",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__伊藤史歩",
+      "name_en": null,
+      "name_ja": "伊藤 史歩",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__佐藤奏太",
+      "name_en": null,
+      "name_ja": "佐藤 奏太",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__佐藤礼二郎",
+      "name_en": null,
+      "name_ja": "佐藤 礼二郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__佐藤陽翔",
+      "name_en": null,
+      "name_ja": "佐藤 陽翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__俣野太一",
+      "name_en": null,
+      "name_ja": "俣野 太一",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__内倉武人",
+      "name_en": null,
+      "name_ja": "内倉 武人",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__冨田将生",
+      "name_en": null,
+      "name_ja": "冨田 将生",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__加藤唯斗",
+      "name_en": null,
+      "name_ja": "加藤 唯斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__加藤真矢",
+      "name_en": null,
+      "name_ja": "加藤 真矢",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__加藤藍斗",
+      "name_en": null,
+      "name_ja": "加藤 藍斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__原口凌河",
+      "name_en": null,
+      "name_ja": "原口 凌河",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__原田来輝",
+      "name_en": null,
+      "name_ja": "原田 来輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__吉富恋音",
+      "name_en": null,
+      "name_ja": "吉富 恋音",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__吉田海里",
+      "name_en": null,
+      "name_ja": "吉田 海里",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__吉田碧那",
+      "name_en": null,
+      "name_ja": "吉田 碧那",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__和知航生",
+      "name_en": null,
+      "name_ja": "和知 航生",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__土屋舞央",
+      "name_en": null,
+      "name_ja": "土屋 舞央",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__塚越陽",
+      "name_en": null,
+      "name_ja": "塚越 陽",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__大久保太智",
+      "name_en": null,
+      "name_ja": "大久保 太智",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__大橋武生",
+      "name_en": null,
+      "name_ja": "大橋 武生",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__女屋拓大",
+      "name_en": null,
+      "name_ja": "女屋 拓大",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__宮下隆誠",
+      "name_en": null,
+      "name_ja": "宮下 隆誠",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__宮川晴登",
+      "name_en": null,
+      "name_ja": "宮川 晴登",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__小林蒼天",
+      "name_en": null,
+      "name_ja": "小林 蒼天",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__小澤勇斗",
+      "name_en": null,
+      "name_ja": "小澤 勇斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__小田木教斉",
+      "name_en": null,
+      "name_ja": "小田木 教斉",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__小田翼",
+      "name_en": null,
+      "name_ja": "小田 翼",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__小磯泰毅",
+      "name_en": null,
+      "name_ja": "小磯 泰毅",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__小菅渓太",
+      "name_en": null,
+      "name_ja": "小菅 渓太",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__山上慶吾",
+      "name_en": null,
+      "name_ja": "山上 慶吾",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__山下航汰",
+      "name_en": null,
+      "name_ja": "山下 航汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__山内海愛",
+      "name_en": null,
+      "name_ja": "山内 海愛",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__山田一雅",
+      "name_en": null,
+      "name_ja": "山田 一雅",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__岩崎瑛汰",
+      "name_en": null,
+      "name_ja": "岩崎 瑛汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__岩本楓摩",
+      "name_en": null,
+      "name_ja": "岩本 楓摩",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__岩重拓海",
+      "name_en": null,
+      "name_ja": "岩重 拓海",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__島村竜矢",
+      "name_en": null,
+      "name_ja": "島村 竜矢",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__平尾晃太",
+      "name_en": null,
+      "name_ja": "平尾 晃太",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__平岡駈琉",
+      "name_en": null,
+      "name_ja": "平岡 駈琉",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__平野大翔",
+      "name_en": null,
+      "name_ja": "平野 大翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__志賀健造",
+      "name_en": null,
+      "name_ja": "志賀 健造",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__惣坊漣",
+      "name_en": null,
+      "name_ja": "惣坊 漣",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__文野郁巳",
+      "name_en": null,
+      "name_ja": "文野 郁巳",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__明田川航羽",
+      "name_en": null,
+      "name_ja": "明田川 航羽",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__星野光李",
+      "name_en": null,
+      "name_ja": "星野 光李",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__杉田猛",
+      "name_en": null,
+      "name_ja": "杉田 猛",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__杉田脩",
+      "name_en": null,
+      "name_ja": "杉田 脩",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__林凛太朗",
+      "name_en": null,
+      "name_ja": "林 凛太朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__林暖流",
+      "name_en": null,
+      "name_ja": "林 暖流",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__森晃大",
+      "name_en": null,
+      "name_ja": "森 晃大",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__横山翔",
+      "name_en": null,
+      "name_ja": "横山 翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__橋本優真",
+      "name_en": null,
+      "name_ja": "橋本 優真",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__橋本大尊",
+      "name_en": null,
+      "name_ja": "橋本 大尊",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__橋本宗",
+      "name_en": null,
+      "name_ja": "橋本 宗",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__武曽博利",
+      "name_en": null,
+      "name_ja": "武曽 博利",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__毛内孝樹",
+      "name_en": null,
+      "name_ja": "毛内 孝樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__水谷康生",
+      "name_en": null,
+      "name_ja": "水谷 康生",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__河野遼太郎",
+      "name_en": null,
+      "name_ja": "河野 遼太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__浅場悠斗",
+      "name_en": null,
+      "name_ja": "浅場 悠斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__浪内迅",
+      "name_en": null,
+      "name_ja": "浪内 迅",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__深田爽和",
+      "name_en": null,
+      "name_ja": "深田 爽和",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__渡邉大樹",
+      "name_en": null,
+      "name_ja": "渡邉 大樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__溝口貴大",
+      "name_en": null,
+      "name_ja": "溝口 貴大",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__澤田晃希",
+      "name_en": null,
+      "name_ja": "澤田 晃希",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__田中夢都",
+      "name_en": null,
+      "name_ja": "田中 夢都",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__畠山凛星",
+      "name_en": null,
+      "name_ja": "畠山 凛星",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__矢後泰一",
+      "name_en": null,
+      "name_ja": "矢後 泰一",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__石丸獅旺",
+      "name_en": null,
+      "name_ja": "石丸 獅旺",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__礒元渓太",
+      "name_en": null,
+      "name_ja": "礒元 渓太",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__笠原璃王",
+      "name_en": null,
+      "name_ja": "笠原 璃王",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__脇拓己",
+      "name_en": null,
+      "name_ja": "脇 拓己",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__花田大赳",
+      "name_en": null,
+      "name_ja": "花田 大赳",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__若林慶",
+      "name_en": null,
+      "name_ja": "若林 慶",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__菅谷侑生",
+      "name_en": null,
+      "name_ja": "菅谷 侑生",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__藁谷大輝",
+      "name_en": null,
+      "name_ja": "藁谷 大輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__藤原陵介",
+      "name_en": null,
+      "name_ja": "藤原 陵介",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__西濱綾生",
+      "name_en": null,
+      "name_ja": "西濱 綾生",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__赤川健心",
+      "name_en": null,
+      "name_ja": "赤川 健心",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__赤木謙心",
+      "name_en": null,
+      "name_ja": "赤木 謙心",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__辻颯真",
+      "name_en": null,
+      "name_ja": "辻 颯真",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__近藤龍之介",
+      "name_en": null,
+      "name_ja": "近藤 龍之介",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__野島剛生",
+      "name_en": null,
+      "name_ja": "野島 剛生",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__金井忠好",
+      "name_en": null,
+      "name_ja": "金井 忠好",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__鈴木大貴",
+      "name_en": null,
+      "name_ja": "鈴木 大貴",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__鈴木新",
+      "name_en": null,
+      "name_ja": "鈴木 新",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__鈴木誠基",
+      "name_en": null,
+      "name_ja": "鈴木 誠基",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__阿部耕作",
+      "name_en": null,
+      "name_ja": "阿部 耕作",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__須山岬",
+      "name_en": null,
+      "name_ja": "須山 岬",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__須賀若葉",
+      "name_en": null,
+      "name_ja": "須賀 若葉",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__飯塚寛太",
+      "name_en": null,
+      "name_ja": "飯塚 寛太",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__高森将太",
+      "name_en": null,
+      "name_ja": "高森 将太",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__高橋遼成",
+      "name_en": null,
+      "name_ja": "高橋 遼成",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__魚住将汰",
+      "name_en": null,
+      "name_ja": "魚住 将汰",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__麻木悠嗣",
+      "name_en": null,
+      "name_ja": "麻木 悠嗣",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__黒木幹太",
+      "name_en": null,
+      "name_ja": "黒木 幹太",
+      "team_id": null
+    },
+    {
+      "id": "univ_立正大学__齋藤勇斗",
+      "name_en": null,
+      "name_ja": "齋藤 勇斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_青山学院大学__金子さわ",
+      "name_en": null,
+      "name_ja": "金子 さわ",
+      "team_id": null
+    }
+  ],
+  "transfers": [],
+  "departures": [],
+  "first_caps": [],
+  "caps_updates": [],
+  "pending_departures": [
+    {
+      "id": "univ_同志社大学__土手野蒼空",
+      "name_en": "SORA DOTENO",
+      "name_ja": "土手野 蒼空",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__小西恵美",
+      "name_en": null,
+      "name_ja": "小西 恵美",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__石倉俊二",
+      "name_en": null,
+      "name_ja": "石倉 俊二",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__石川慎二",
+      "name_en": null,
+      "name_ja": "石川 慎二",
+      "team_id": null
+    },
+    {
+      "id": "univ_専修大学__竹内明彦",
+      "name_en": null,
+      "name_ja": "竹内 明彦",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__三浦胡音",
+      "name_en": null,
+      "name_ja": "三浦　胡音",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__下別府良誠",
+      "name_en": null,
+      "name_ja": "下別府　良誠",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__中村然",
+      "name_en": null,
+      "name_ja": "中村　然",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__伊原甫",
+      "name_en": null,
+      "name_ja": "伊原　甫",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__前田優悟",
+      "name_en": null,
+      "name_ja": "前田　優悟",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__友松英太郎",
+      "name_en": null,
+      "name_ja": "友松　英太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__吉田大倭",
+      "name_en": null,
+      "name_ja": "吉田　大倭",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__大山航平",
+      "name_en": null,
+      "name_ja": "大山　航平",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__大谷勇太",
+      "name_en": null,
+      "name_ja": "大谷　勇太",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__室橋建太朗",
+      "name_en": null,
+      "name_ja": "室橋　建太朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__富岡遼太郎",
+      "name_en": null,
+      "name_ja": "富岡　遼太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__對馬喜生",
+      "name_en": null,
+      "name_ja": "對馬　喜生",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__小林伽帆",
+      "name_en": null,
+      "name_ja": "小林　伽帆",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__山田健太郎",
+      "name_en": null,
+      "name_ja": "山田　健太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__岩本聖生",
+      "name_en": null,
+      "name_ja": "岩本　聖生",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__岩永陸",
+      "name_en": null,
+      "name_ja": "岩永　陸",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__杉浦来願",
+      "name_en": null,
+      "name_ja": "杉浦　来願",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__永井柊太",
+      "name_en": null,
+      "name_ja": "永井　柊太",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__猪俣望",
+      "name_en": null,
+      "name_ja": "猪俣　望",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__猿田龍之資",
+      "name_en": null,
+      "name_ja": "猿田　龍之資",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__石川浩大",
+      "name_en": null,
+      "name_ja": "石川　浩大",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__神原功樹",
+      "name_en": null,
+      "name_ja": "神原　功樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__綿引咲良",
+      "name_en": null,
+      "name_ja": "綿引　咲良",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__花井遥祐",
+      "name_en": null,
+      "name_ja": "花井　遥祐",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__西巻悠",
+      "name_en": null,
+      "name_ja": "西巻　悠",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__長崎海斗",
+      "name_en": null,
+      "name_ja": "長崎　海斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__関根暖",
+      "name_en": null,
+      "name_ja": "関根　暖",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__青木萌衣",
+      "name_en": null,
+      "name_ja": "青木　萌衣",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__須山徹一",
+      "name_en": null,
+      "name_ja": "須山　徹一",
+      "team_id": null
+    },
+    {
+      "id": "univ_成城大学__齋藤洸太",
+      "name_en": null,
+      "name_ja": "齋藤　洸太",
+      "team_id": null
+    },
+    {
+      "id": "univ_日本体育大学__本多彩乃",
+      "name_en": null,
+      "name_ja": "本多 彩乃",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__上西里奈",
+      "name_en": null,
+      "name_ja": "上西 里奈",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__下別府亙誠",
+      "name_en": null,
+      "name_ja": "下別府 亙誠",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__下條友成",
+      "name_en": null,
+      "name_ja": "下條 友成",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__中村海惺",
+      "name_en": null,
+      "name_ja": "中村 海惺",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__中湊太",
+      "name_en": null,
+      "name_ja": "中 湊太",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__久留康太郎",
+      "name_en": null,
+      "name_ja": "久留 康太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__井戸川蓮",
+      "name_en": null,
+      "name_ja": "井戸川 蓮",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__今井禅",
+      "name_en": null,
+      "name_ja": "今井 禅",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__今尾正",
+      "name_en": null,
+      "name_ja": "今尾 正",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__佐々木遼河",
+      "name_en": null,
+      "name_ja": "佐々木 遼河",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__佐武翔",
+      "name_en": null,
+      "name_ja": "佐武 翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__佐藤克樹",
+      "name_en": null,
+      "name_ja": "佐藤 克樹",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__佐藤凌吾",
+      "name_en": null,
+      "name_ja": "佐藤 凌吾",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__倉上克",
+      "name_en": null,
+      "name_ja": "倉上 克",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__加藤大輝",
+      "name_en": null,
+      "name_ja": "加藤 大輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__加藤陽",
+      "name_en": null,
+      "name_ja": "加藤 陽",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__吉田匠杜",
+      "name_en": null,
+      "name_ja": "吉田 匠杜",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__塚目隼多",
+      "name_en": null,
+      "name_ja": "塚目 隼多",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__小井沼咲來",
+      "name_en": null,
+      "name_ja": "小井沼 咲來",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__小林大翔",
+      "name_en": null,
+      "name_ja": "小林 大翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__小林静太郎",
+      "name_en": null,
+      "name_ja": "小林 静太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__小野洋敏",
+      "name_en": null,
+      "name_ja": "小野 洋敏",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__山口健真",
+      "name_en": null,
+      "name_ja": "山口 健真",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__山口隆真",
+      "name_en": null,
+      "name_ja": "山口 隆真",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__山形朔空",
+      "name_en": null,
+      "name_ja": "山形 朔空",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__山本耕太郎",
+      "name_en": null,
+      "name_ja": "山本 耕太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__山村早瑛",
+      "name_en": null,
+      "name_ja": "山村 早瑛",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__山田太郎",
+      "name_en": null,
+      "name_ja": "山田 太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__山邉陸",
+      "name_en": null,
+      "name_ja": "山邉 陸",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__岡野陸斗",
+      "name_en": null,
+      "name_ja": "岡野 陸斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__川口龍士",
+      "name_en": null,
+      "name_ja": "川口 龍士",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__平山翔太",
+      "name_en": null,
+      "name_ja": "平山 翔太",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__後藤深山",
+      "name_en": null,
+      "name_ja": "後藤 深山",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__早坂透真",
+      "name_en": null,
+      "name_ja": "早坂 透真",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__早稲田翔馬",
+      "name_en": null,
+      "name_ja": "早稲田 翔馬",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__春日清冴",
+      "name_en": null,
+      "name_ja": "春日 清冴",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__望月仁斗",
+      "name_en": null,
+      "name_ja": "望月 仁斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__木村瑛侍",
+      "name_en": null,
+      "name_ja": "木村 瑛侍",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__本多晃太朗",
+      "name_en": null,
+      "name_ja": "本多 晃太朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__本田愛",
+      "name_en": null,
+      "name_ja": "本田 愛",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__板倉季未",
+      "name_en": null,
+      "name_ja": "板倉 季未",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__柏木大翔",
+      "name_en": null,
+      "name_ja": "柏木 大翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__桑原健",
+      "name_en": null,
+      "name_ja": "桑原 健",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__森堅奨",
+      "name_en": null,
+      "name_ja": "森 堅奨",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__森泰良",
+      "name_en": null,
+      "name_ja": "森 泰良",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__森田眞乃介",
+      "name_en": null,
+      "name_ja": "森田 眞乃介",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__植杉俊介",
+      "name_en": null,
+      "name_ja": "植杉 俊介",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__植野貴順",
+      "name_en": null,
+      "name_ja": "植野 貴順",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__榎原諒人",
+      "name_en": null,
+      "name_ja": "榎原 諒人",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__橋爪響",
+      "name_en": null,
+      "name_ja": "橋爪 響",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__比護葵",
+      "name_en": null,
+      "name_ja": "比護 葵",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__水上一心",
+      "name_en": null,
+      "name_ja": "水上 一心",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__水口陽琉",
+      "name_en": null,
+      "name_ja": "水口 陽琉",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__永井千穂莉",
+      "name_en": null,
+      "name_ja": "永井 千穂莉",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__河野謙辰",
+      "name_en": null,
+      "name_ja": "河野 謙辰",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__浅水詩音",
+      "name_en": null,
+      "name_ja": "浅水 詩音",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__深津祐貴",
+      "name_en": null,
+      "name_ja": "深津 祐貴",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__渡辺太翔",
+      "name_en": null,
+      "name_ja": "渡辺 太翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__玉野井遥",
+      "name_en": null,
+      "name_ja": "玉野井 遥",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__田中大也",
+      "name_en": null,
+      "name_ja": "田中 大也",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__田中新ノ助",
+      "name_en": null,
+      "name_ja": "田中 新ノ助",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__田川寧々",
+      "name_en": null,
+      "name_ja": "田川 寧々",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__白土宏志朗",
+      "name_en": null,
+      "name_ja": "白土 宏志朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__矢澤悠斗",
+      "name_en": null,
+      "name_ja": "矢澤 悠斗",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__矢野七尚",
+      "name_en": null,
+      "name_ja": "矢野 七尚",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__矢野巧真",
+      "name_en": null,
+      "name_ja": "矢野 巧真",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__窪陸翔",
+      "name_en": null,
+      "name_ja": "窪 陸翔",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__綿引悠理",
+      "name_en": null,
+      "name_ja": "綿引 悠理",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__脇田爽大",
+      "name_en": null,
+      "name_ja": "脇田 爽大",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__荒井大輔",
+      "name_en": null,
+      "name_ja": "荒井 大輔",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__荒井祐颯",
+      "name_en": null,
+      "name_ja": "荒井 祐颯",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__菅原礼名",
+      "name_en": null,
+      "name_ja": "菅原 礼名",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__萩壱成",
+      "name_en": null,
+      "name_ja": "萩 壱成",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__藤力来",
+      "name_en": null,
+      "name_ja": "藤 力来",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__西脇維一朗",
+      "name_en": null,
+      "name_ja": "西脇 維一朗",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__角田妃春",
+      "name_en": null,
+      "name_ja": "角田 妃春",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__谷口聖潤",
+      "name_en": null,
+      "name_ja": "谷口 聖潤",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__谷崎健祐",
+      "name_en": null,
+      "name_ja": "谷崎 健祐",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__野田七愛",
+      "name_en": null,
+      "name_ja": "野田 七愛",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__金子准弥",
+      "name_en": null,
+      "name_ja": "金子 准弥",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__金谷虹輝",
+      "name_en": null,
+      "name_ja": "金谷 虹輝",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__錦織夢生",
+      "name_en": null,
+      "name_ja": "錦織 夢生",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__須永健心",
+      "name_en": null,
+      "name_ja": "須永 健心",
+      "team_id": null
+    },
+    {
+      "id": "univ_明治学院大学__高橋幸太郎",
+      "name_en": null,
+      "name_ja": "高橋 幸太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__上瑛人",
+      "name_en": null,
+      "name_ja": "上 瑛人",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__中垣征一郎",
+      "name_en": null,
+      "name_ja": "中垣 征一郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__亀井亮衛",
+      "name_en": null,
+      "name_ja": "亀井 亮衛",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__倉橋直希",
+      "name_en": null,
+      "name_ja": "倉橋 直希",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__古瀨拓真",
+      "name_en": null,
+      "name_ja": "古瀨 拓真",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__望月三稜",
+      "name_en": null,
+      "name_ja": "望月 三稜",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__朝山拓也",
+      "name_en": null,
+      "name_ja": "朝山 拓也",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__松村奏和",
+      "name_en": null,
+      "name_ja": "松村 奏和",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__橘希奈",
+      "name_en": null,
+      "name_ja": "橘 希奈",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__玉置雄大",
+      "name_en": null,
+      "name_ja": "玉置 雄大",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__目黒麟太郎",
+      "name_en": null,
+      "name_ja": "目黒 麟太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__福元倫太郎",
+      "name_en": null,
+      "name_ja": "福元 倫太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__虫明穣二",
+      "name_en": null,
+      "name_ja": "虫明 穣二",
+      "team_id": null
+    },
+    {
+      "id": "univ_東京大学__須貝ののか",
+      "name_en": null,
+      "name_ja": "須貝 ののか",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__清水虎鉄",
+      "name_en": "Shimizu Kotetsu",
+      "name_ja": "清水　虎鉄",
+      "team_id": null
+    },
+    {
+      "id": "univ_東海大学__長瀨鉄平",
+      "name_en": "Teppei Nagase",
+      "name_ja": "長瀨 鉄平",
+      "team_id": null
+    },
+    {
+      "id": "univ_甲南大学__峯新太郎",
+      "name_en": "Shintaro Mine",
+      "name_ja": "峯 新太郎",
+      "team_id": null
+    },
+    {
+      "id": "univ_筑波大学__川島元希",
+      "name_en": null,
+      "name_ja": "川島 元希",
+      "team_id": null
+    },
+    {
+      "id": "univ_龍谷大学__中山俊哉",
+      "name_en": null,
+      "name_ja": "中山　俊哉",
+      "team_id": null
+    }
+  ],
+  "newly_finished_rounds": []
+}

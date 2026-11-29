@@ -42,6 +42,19 @@ al('関西学院', '関西学院高等部')
 al('青山学院', '青山学院高等部')
 al('駒場東邦', '駒場東邦中')
 al('都立青山', '青山')
+al('中部大春日丘', '中部大春日ヶ丘')
+al('東海大浦安', '東海大学付属浦安', '東海大学附属浦安', '東海大学浦安')
+al('東海大甲府', '東海大学付属甲府')
+al('東海大静岡翔洋', '東海大学付属静岡翔洋', '東海大学静岡翔洋', '東海大翔洋')
+al('東海大相模', '東海大学相模', '東海大学附属相模')
+al('八千代松陰', '八千代松蔭')
+al('長崎北陽台', '北陽台')
+al('帝京', '帝京大学系属帝京')
+al('名古屋', '名古屋学院名古屋中学校名古屋', '学校法人名古屋学院名古屋中学校名古屋')
+al('公文国際学園', '公文国際学園高等部')
+al('東海大福岡', '東海大学付属福岡')
+al('法政大高', '法政大学')
+al('九州学院', '九州学')
 al('東海大仰星', '東海大付属仰星', '東海大学附属大阪仰星')
 al('東海大相模', '東海大付属相模', '東海大附属相模')
 al('東海大福岡', '東海大付属福岡', '東海大学附属福岡')
@@ -56,12 +69,21 @@ al('函館ラ・サール', '函館ラ・サール')
 
 def nh(h):
     h = h.strip().replace('出身：', '').replace('出身:', '')
-    if '・' in h and re.search(r'(スクール|クラブ|中学校|アカデミー|ラガーズ)', h.split('・')[0]): h = h.split('・')[-1]
+    h = h.replace('日本航空高等学校石川', '日本航空石川').replace('日本航空高校石川', '日本航空石川')
+    h = re.sub(r'高等高校$', '高校', h)
+    h = h.replace('"', '').strip()
+    h = re.split(r'[➝➞→]', h)[-1].strip()
+    h = re.sub(r'^学校法人\s*\S+\s+', '', h)
+    if '・' in h and 'ラ・サール' not in h:
+        x, y = h.rsplit('・', 1)
+        y0 = re.sub(r'(高等学校|高校|中学校|中学)$', '', y.strip())
+        x0 = re.sub(r'(中学校|中学|高等学校|高校)$', '', x.strip())
+        h = x0 if (y0 == '' or x0.endswith(y0)) else y
     h = re.sub(r'[（(][^）)]*[）)]$', '', h).strip()
     h = h.split(' / ')[0]
     if h.startswith('徳島県立'): h = '徳島' + h[4:]
-    h = re.sub(r'^(東京都立|名古屋市立|大阪府立|..県立|宮城県|県立|都立|府立|道立|市立)', '', h)
-    for _ in range(2): h = re.sub(r'(中高等学校|高等学校|高校|中高級学校|高級学校|高級|高)$', '', h)
+    h = re.sub(r'^(東京都立|名古屋市立|京都市立|尼崎市立|大阪府立|.{2,3}県立|宮城県|県立|都立|府立|道立|市立)', '', h)
+    for _ in range(2): h = re.sub(r'(中学高等学校|中高等学校|高等学校|高校|高等部|中高級学校|高級学校|高級|高)$', '', h)
     return ALIAS.get(h, h)
 
 P = []
@@ -101,6 +123,29 @@ if cmd == 'stats':
     for g in sorted({x['gy'] for x in p if x['gy']}):
         v = [x for x in p if x['gy'] == g]
         print('卒業予定', g, len(v), C.Counter(x['H'] for x in v).most_common(5))
+    sys.exit()
+
+if cmd == 'md':
+    def bars(items):
+        mx = max(n for _, n in items)
+        return '<div class="ob-bars">\n' + ''.join(f'<div class="ob-bar "><span>{k}</span><i style="width:{max(1, round(n * 100 / mx))}%"></i><b>{n}</b></div>\n' for k, n in items) + '</div>'
+    nb = int(sys.argv[3]) if len(sys.argv) > 3 else 12
+    print('### UBARS'); print(bars([(su(u), n) for u, n in U.most_common()]))
+    print('### HBARS'); print(bars(H.most_common(nb)))
+    print('### UTABLE'); print('| 大学 | 人数 | 出身高校の数 | 多い出身高校 |\n|---|---|---|---|')
+    for u, n in U.most_common():
+        hs = C.Counter(x['H'] for x in p if x['U'] == u)
+        top = [f'{k}{m}' for k, m in hs.most_common(6) if m >= 2][:6] or [f'{k}{m}' for k, m in hs.most_common(2)]
+        print(f'| {su(u)} | {n} | {len(hs)} | {"、".join(top)} |')
+    print('### HTABLE'); print('| 高校 | 人数 | 進学先の数 | 多い進学先 |\n|---|---|---|---|')
+    for h, n in H.most_common(nb):
+        c = C.Counter(x['U'] for x in p if x['H'] == h)
+        top = [f'{su(k)}{m}' for k, m in c.most_common(5) if m >= 2] or [f'{su(k)}{m}' for k, m in c.most_common(2)]
+        print(f'| {h} | {n} | {len(c)} | {"、".join(top)} |')
+    print('### GTABLE'); print('| 卒業予定 | 人数 | 多い出身高校 |\n|---|---|---|')
+    for g in sorted({x['gy'] for x in p if x['gy']}):
+        v = [x for x in p if x['gy'] == g]
+        print(f'| {g}年 | {len(v)} | {"、".join(f"{k}{m}" for k, m in C.Counter(x["H"] for x in v).most_common(5))} |')
     sys.exit()
 
 if cmd == 'svg':

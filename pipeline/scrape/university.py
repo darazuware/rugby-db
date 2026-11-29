@@ -49,6 +49,7 @@ from bs4 import BeautifulSoup
 
 from pipeline import llm_fallback
 from pipeline.transform import normalize
+from pipeline.scrape import university_sites
 
 _HEADERS = {
     "User-Agent": (
@@ -97,19 +98,19 @@ DIVISIONS: dict[str, dict] = {
     },
     "kanto_league_1": {
         "label": "関東大学リーグ戦1部",
-        "source_url": "https://www.rugby.or.jp/univ/sheet/2652/",
+        # 2026年度の所属8校（星取表 2903 で確認、2026-11-29）。大東文化大学は1部の8校に入っていない。
+        "source_url": "https://www.rugby.or.jp/univ/sheet/2903/",
         "teams": [
-            # 旧 daito-rfc.com は実質空ページ（2026-08-12確認）。daitorugby.com に移行。
-            ("大東文化大学", "https://daitorugby.com/members/"),
+            # 東洋・東海・流経・法政・立正・日大・専修は university_sites.CUSTOM の個別抽出を使う。
             ("東洋大学", "https://toyorugby.com/category/member/"),
-            ("東海大学", "http://seagales.com/member/"),
-            # トップページには一覧が無く、profile1.html に全部員のプロフィールが
-            # まとまっている（2026-08-12確認）。
+            ("東海大学", "https://seagales.com/member/"),
             ("流通経済大学", "https://rku-rugby.jp/profile1.html"),
-            ("法政大学", "https://hosei-rugby.org/"),
-            ("立正大学", "http://www.ris.ac.jp/sports/rugby/index.html"),
+            ("法政大学", "https://hosei-rugby.org/team%20/%20player%20/%20all"),
+            ("立正大学", "https://www.ris.ac.jp/sports/rugby/memberlist/"),
             ("日本大学", "http://www.nurfc.net/member/"),
-            ("関東学院大学", "http://www.kgu-rugby.net/"),
+            # 公式の部員名簿は「該当するメンバーが見つかりませんでした」（2026-11-29確認）。
+            ("関東学院大学", "http://www.kgu-rugby.net/member_list/"),
+            ("専修大学", "http://www.senshurugby.com/member_list/"),
         ],
     },
     "kanto_league_2": {
@@ -117,7 +118,7 @@ DIVISIONS: dict[str, dict] = {
         "source_url": "https://www.rugby.or.jp/univ/sheet/2668/",
         "teams": [
             ("中央大学", "http://www.curfcsc.jp/"),
-            ("専修大学", "http://www.senshurugby.com/"),
+            ("大東文化大学", "https://daitorugby.com/members/"),
             ("山梨学院大学", "http://www.ygu.ac.jp/sports/rugby/"),
             ("拓殖大学", "http://www.takushoku-rugby.com/"),
             ("白鷗大学", "http://hakuoh-rugby.com/"),
@@ -582,6 +583,16 @@ def _grade_from_llm_text(g: Optional[str]) -> Optional[int]:
 def _collect_team(team_name: str, url: str) -> dict:
     """1校分の名簿ページ取得 -> raw records（{kanji,kana,grade,position,school_raw,...}）。"""
     warnings: list[str] = []
+    custom = university_sites.CUSTOM.get(team_name)
+    if custom is not None:
+        try:
+            records = custom(url, _get_html)
+        except Exception as exc:  # 構造変更等。汎用抽出へフォールバック
+            records = []
+            warnings.append(f"university {team_name}: 個別抽出で例外 {exc!r}、汎用抽出へ")
+        if records:
+            return {"records": records, "warnings": warnings, "used_llm": False}
+        warnings.append(f"university {team_name}: 個別抽出0件、汎用抽出へ")
     html = _get_html(url)
     time.sleep(_SLEEP)
     if html is None:
