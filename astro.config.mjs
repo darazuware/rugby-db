@@ -7,6 +7,7 @@ import vercel from '@astrojs/vercel';
 
 import sitemap from '@astrojs/sitemap';
 import thinPages from './data/manual/thin_pages.json' with { type: 'json' };
+import lowProsePaths from './data/manual/low_prose_noindex.json' with { type: 'json' };
 import remarkBreakAfterPeriod from './src/plugins/remarkBreakAfterPeriod.mjs';
 import { readdirSync, readFileSync } from 'node:fs';
 
@@ -19,6 +20,7 @@ const thinPaths = new Set([
   ...thinPages.players.map((s) => `/players/${s}/`),
   ...thinPages.teams,
   ...noindexNews,
+  ...lowProsePaths, // 文章がほぼ無いチーム・選手ページ(Layout側でもnoindex)
   '/dream-team/', '/magazine/', '/sitemap/', '/notice/saimoni-vunilagi/',
   // 出身校データ未整備の間は noindex（schools/index.astro）なのでサイトマップからも外す
   '/schools/',
