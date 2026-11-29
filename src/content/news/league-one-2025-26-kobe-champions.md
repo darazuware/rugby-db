@@ -10,9 +10,9 @@ tags: ["リーグワン", "コベルコ神戸スティーラーズ", "優勝", "
 
 日本ラグビーの最高峰、ジャパンラグビー リーグワン2025-26シーズンは、ラグビー史に永遠に刻まれるであろう劇的な結末を迎えました。
 
-シーズン最終盤まで熾烈なデッドヒートを繰り広げた**コベルコ[神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)**と**[埼玉パナソニックワイルドナイツ](/teams/league-one/saitama-panasonic-wild-knights/)**。両者ともにレギュラーシーズンで「16勝2敗」という驚異的な成績を残す中、レギュラーシーズン1位を分けたのはボーナスポイントの積み重ねによる、わずか**「勝点1」**の差でした。
+シーズン最終盤まで熾烈なデッドヒートを繰り広げたコベルコ[神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)と[埼玉パナソニックワイルドナイツ](/teams/league-one/saitama-panasonic-wild-knights/)。両者ともにレギュラーシーズンで「16勝2敗」という驚異的な成績を残す中、レギュラーシーズン1位を分けたのはボーナスポイントの積み重ねによる、わずか「勝点1」の差でした。
 
-レギュラーシーズン最終結果、[コベルコ神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)が**勝点75**、埼玉[パナソニック](/teams/league-one/saitama-panasonic-wild-knights/)ワイルドナイツが**勝点74**。そして2026年6月7日、MUFGスタジアム（国立競技場）で行われたプレーオフ決勝で[クボタスピアーズ船橋・東京ベイ](/teams/league-one/kubota-spears-funabashi-tokyo-bay/)を22-13で破りました。
+レギュラーシーズン最終結果、[コベルコ神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)が勝点75、埼玉[パナソニック](/teams/league-one/saitama-panasonic-wild-knights/)ワイルドナイツが勝点74。そして2026年6月7日、MUFGスタジアム（国立競技場）で行われたプレーオフ決勝で[クボタスピアーズ船橋・東京ベイ](/teams/league-one/kubota-spears-funabashi-tokyo-bay/)を22-13で破りました。
 
 かつて日本選手権7連覇という黄金時代を築き上げ、関西ラグビーの象徴として君臨し続けた「赤の王者」が、リーグワン発足後初となる悲願の戴冠を成し遂げました。
 
@@ -24,10 +24,10 @@ tags: ["リーグワン", "コベルコ神戸スティーラーズ", "優勝", "
 
 | 順位 | チーム名 | 試合数 | 勝 | 分 | 負 | 勝点 |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| **1** | **コベルコ[神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)** | 18 | 16 | 0 | 2 | **75** |
-| **2** | [埼玉パナソニックワイルドナイツ](/teams/league-one/saitama-panasonic-wild-knights/) | 18 | 16 | 0 | 2 | **74** |
-| **3** | [クボタスピアーズ船橋・東京ベイ](/teams/league-one/kubota-spears-funabashi-tokyo-bay/) | 18 | 14 | 0 | 4 | **70** |
-| **4** | [東京サントリーサンゴリアス](/teams/league-one/tokyo-suntory-sungoliath/) | 18 | 9 | 0 | 9 | **48** |
+| 1 | コベルコ[神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/) | 18 | 16 | 0 | 2 | 75 |
+| 2 | [埼玉パナソニックワイルドナイツ](/teams/league-one/saitama-panasonic-wild-knights/) | 18 | 16 | 0 | 2 | 74 |
+| 3 | [クボタスピアーズ船橋・東京ベイ](/teams/league-one/kubota-spears-funabashi-tokyo-bay/) | 18 | 14 | 0 | 4 | 70 |
+| 4 | [東京サントリーサンゴリアス](/teams/league-one/tokyo-suntory-sungoliath/) | 18 | 9 | 0 | 9 | 48 |
 
 16勝2敗同士で並んだ神戸と埼玉。最後はボーナスポイントの積み重ねが明暗を分けました。
 
@@ -41,13 +41,13 @@ tags: ["リーグワン", "コベルコ神戸スティーラーズ", "優勝", "
 フォワード陣を牽引したのは、リーグワン出場54試合を誇るロック、`BRODIE RETALLICK`（[ブロディ・レタリック](/teams/league-one/kobelco-kobe-steelers/#p-brodie-retallick-483969)）選手。彼のラインアウトの支配力、そして接点（ブレイクダウン）での冷徹な仕事ぶりは、若手FW陣に「勝者のメンタリティ」を注入しました。緊迫した局面でも一切ブレないその背中は、チーム全体の支柱となりました。
 
 ### 覚醒した若き司令塔：[李承信](/players/seungsin-lee-483953/) (Seungsin Lee) の正確無比なリード
-アタックのタクトを振ったのは、[日本代表](/national-teams/japan/)でも司令塔（フライハーフ）を務める**[李承信](/players/seungsin-lee-483953/) (Seungsin Lee)** 選手。プレッシャーのかかる決勝の舞台でも、冷静なゲームメイクと正確なゴールキックで着実に得点を積み重ねました。シーズンを通じて成長し続けた彼が、スティーラーズを名実ともに日本一のクラブへと導きました。
+アタックのタクトを振ったのは、[日本代表](/national-teams/japan/)でも司令塔（フライハーフ）を務める[李承信](/players/seungsin-lee-483953/) (Seungsin Lee) 選手。プレッシャーのかかる決勝の舞台でも、冷静なゲームメイクと正確なゴールキックで着実に得点を積み重ねました。シーズンを通じて成長し続けた彼が、スティーラーズを名実ともに日本一のクラブへと導きました。
 
 ### フィジカルの象徴：[ティエナン・コストリー](/players/tiennan-costley-483942/) (Tiennan Costley) と [具智元](/teams/league-one/kobelco-kobe-steelers/#p-jiwon-gu-483964) (Jiwon Gu)
-強靭な肉体でグラウンドを駆け回ったバックローの**[ティエナン・コストリー](/players/tiennan-costley-483942/) (Tiennan Costley)** 選手は、爆発的な突破力と執念のジャッカルで何度もチームの窮地を救いました。また、プロップの**[具智元](/teams/league-one/kobelco-kobe-steelers/#p-jiwon-gu-483964) (Jiwon Gu)** 選手は、スクラムの最前線に立ち続け、スティーラーズのスクラムをリーグ最強へと押し上げました。
+強靭な肉体でグラウンドを駆け回ったバックローの[ティエナン・コストリー](/players/tiennan-costley-483942/) (Tiennan Costley) 選手は、爆発的な突破力と執念のジャッカルで何度もチームの窮地を救いました。また、プロップの[具智元](/teams/league-one/kobelco-kobe-steelers/#p-jiwon-gu-483964) (Jiwon Gu) 選手は、スクラムの最前線に立ち続け、スティーラーズのスクラムをリーグ最強へと押し上げました。
 
 ### 40歳の鉄人：[山下裕史](/players/hiroshi-yamashita-483967/) (Hiroshi Yamashita) の魂
-そして忘れてはならないのが、40歳を迎えた今なおスクラムの最前線で体を張り続けたベテランプロップ、**[山下裕史](/players/hiroshi-yamashita-483967/) (Hiroshi Yamashita)** 選手の存在です。後半の重要な局面でピッチに登場し、相手のスクラムを封じ込めるその姿は、神戸ラグビーの泥臭さと誇りを象徴していました。
+そして忘れてはならないのが、40歳を迎えた今なおスクラムの最前線で体を張り続けたベテランプロップ、[山下裕史](/players/hiroshi-yamashita-483967/) (Hiroshi Yamashita) 選手の存在です。後半の重要な局面でピッチに登場し、相手のスクラムを封じ込めるその姿は、神戸ラグビーの泥臭さと誇りを象徴していました。
 
 ---
 
@@ -69,7 +69,7 @@ tags: ["リーグワン", "コベルコ神戸スティーラーズ", "優勝", "
 
 [コベルコ神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)の戴冠により、日本のラグビー界はさらなる戦国時代へと突入します。王座を守る神戸、奪還を誓う埼玉、そして追うクボタや[サントリー](/teams/league-one/tokyo-suntory-sungoliath/)。来シーズン以降のリーグワンからも、目が離せません。
 
-**神戸の皆さん、そしてコベルコ[神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)の選手・スタッフの皆さん、本当におめでとうございます！**
+神戸の皆さん、そしてコベルコ[神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)の選手・スタッフの皆さん、本当におめでとうございます！
 
 ---
 *[コベルコ神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)の優勝メンバーや最新の選手スタッツは、[選手名鑑ページ](/players/)、および[コベルコ神戸スティーラーズ詳細](/teams/league-one/kobelco-kobe-steelers)からご確認いただけます。*

@@ -27,7 +27,7 @@ draft: true
 
 ## 日本代表メンバー（登録23名）
 
-前回のイングランド代表戦（11月14日）から先発を **9人** 入れ替えました。新たに先発に入ったのは大塚壮二郎、[佐藤健次](/players/kenji-sato-484033/)、[祝原涼介](/players/ryosuke-iwaihara-484849/)、[マキシファウルア](/players/faulua-makisi-483767/)、[小村真也](/players/shinya-komura-486439/)、[ジョネ・ナイカブラ](/teams/league-one/toshiba-brave-lupus-tokyo/#p-jone-naikabula-484356)、[チャーリー・ローレンス](/players/charlie-lawrence-484728/)、李智寿、[松永拓朗](/players/takuro-matsunaga-484365/)。
+前回のイングランド代表戦（11月14日）から先発を 9人入れ替えました。新たに先発に入ったのは大塚壮二郎、[佐藤健次](/players/kenji-sato-484033/)、[祝原涼介](/players/ryosuke-iwaihara-484849/)、[マキシファウルア](/players/faulua-makisi-483767/)、[小村真也](/players/shinya-komura-486439/)、[ジョネ・ナイカブラ](/teams/league-one/toshiba-brave-lupus-tokyo/#p-jone-naikabula-484356)、[チャーリー・ローレンス](/players/charlie-lawrence-484728/)、李智寿、[松永拓朗](/players/takuro-matsunaga-484365/)。
 
 共同キャプテン: [ワーナー・ディアンズ](/players/warner-dearns/)、[齋藤直人](/players/naoto-saito/)
 
@@ -57,14 +57,14 @@ draft: true
 |:--:|:---|:---|:---|:---|:--:|
 | 16 | [原田衛](/players/mamoru-harada/) | 東芝ブレイブルーパス武蔵 | 慶應義塾大学 | 175cm/101kg | 22 |
 | 17 | 紙森陽太 | クボタスピアーズ船橋・東京ベイ | 近畿大学 | 172cm/105kg | 5 |
-| 18 | [タウファ・ラトゥ](/teams/league-one/toyota-verblitz/#p-taufa-latu-485505) | トヨタヴェルブリッツ | 白鴎大学 | 183cm/120kg | **0** |
+| 18 | [タウファ・ラトゥ](/teams/league-one/toyota-verblitz/#p-taufa-latu-485505) | トヨタヴェルブリッツ | 白鴎大学 | 183cm/120kg | 0 |
 | 19 | [マイケル・ストーバーグ](/players/michael-stolberg-484344/) | 東芝ブレイブルーパス武蔵 | アングリカン・チャーチ・グラマースクール | 202cm/116kg | 9 |
 | 20 | ルアン・ボタ | クボタスピアーズ船橋・東京ベイ | ジュグランド高校 | 205cm/120kg | 1 |
 | 21 | [ティエナン・コストリー](/players/tiennan-costley-483942/) | コベルコ神戸スティーラーズ | IPU環太平洋大学 | 192cm/102kg | 21 |
 | 22 | [藤原忍](/players/shinobu-fujiwara-485500/) | クボタスピアーズ船橋・東京ベイ | 天理大学 | 171cm/76kg | 23 |
 | 23 | [北原璃久](/players/riku-kitahara-484659/) | 栃木ホンダヒート | オタゴ大学 | 170cm/78kg | 2 |
 
-**初キャップ候補**: タウファ・ラトゥ（キャップ数0。出場すれば代表デビュー）
+初キャップ候補: タウファ・ラトゥ（キャップ数0。出場すれば代表デビュー）
 
 ◎＝キャプテン
 

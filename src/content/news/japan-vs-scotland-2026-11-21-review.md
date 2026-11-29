@@ -7,7 +7,7 @@ source_diff: "jrfu_game_29986"
 draft: true
 ---
 
-2026年11月21日、Scottish Gas Murrayfield Stadium。ネーションズチャンピオンシップ2026で[日本代表](/national-teams/japan/)は[スコットランド代表](/national-teams/scotland/)と対戦し、**5-67** で敗戦しました。
+2026年11月21日、Scottish Gas Murrayfield Stadium。ネーションズチャンピオンシップ2026で[日本代表](/national-teams/japan/)は[スコットランド代表](/national-teams/scotland/)と対戦し、5-67 で敗戦しました。
 
 ---
 

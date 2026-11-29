@@ -1,9 +1,9 @@
 ---
-title: "ラグビー移籍・代表キャップ動向まとめ（2026年8月）"
+title: "ラグビー移籍動向まとめ（2026年8月）"
 description: "2026年8月のリーグワンにおける加入を中心に一覧でまとめた月次レポート。"
 pubDate: 2026-08-31
 category: "NEWS"
-tags: ["移籍", "加入", "キャップ更新", "月次まとめ"]
+tags: ["移籍", "加入", "月次まとめ"]
 draft: false
 ---
 2026年8月に確認された、加入の動きをリーグワンを中心にまとめた。掲載は合計40件。各選手名のリンクから所属チームの名簿に進める。
@@ -52,14 +52,6 @@ draft: false
 - [タニエル・テレア](/players/tanielu-terea/)が栃木ホンダヒート（リーグワン）に加入した。
 - [栗田バットリン 瞳志](/players/toshi-kurita-butlin/)が[埼玉パナソニックワイルドナイツ](/teams/league-one/saitama-panasonic-wild-knights/)（リーグワン）に加入した。
 - [河嶋 凜太郎](/teams/league-one/chugoku-electric-red-regulions/#p-rintaro-kawasima-484285)が[中国電力レッドレグリオンズ](/teams/league-one/chugoku-electric-red-regulions/)（リーグワン）に加入した。
-
-## 7月の移籍まとめ（旧7月月次レポート）
-
-### Top14：初キャップ（1件）
-
-2026年7月に代表で初キャップを記録した選手は1名。
-
-- [Ruben VAN HEERDEN](/teams/top14/montpellier/#p-ruben-van-heerden)がSouth Africa代表で初キャップを記録した。
 
 ## 注目移籍・発表
 

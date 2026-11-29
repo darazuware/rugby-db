@@ -7,7 +7,7 @@ source_diff: "jrfu_game_30146"
 draft: true
 ---
 
-2026年11月14日、トゥイッケナムスタジアム（イングランド）。ネーションズチャンピオンシップ2026で[日本代表](/national-teams/japan/)は[イングランド代表](/national-teams/england/)と対戦し、**15-78** で敗戦しました。
+2026年11月14日、トゥイッケナムスタジアム（イングランド）。ネーションズチャンピオンシップ2026で[日本代表](/national-teams/japan/)は[イングランド代表](/national-teams/england/)と対戦し、15-78 で敗戦しました。
 
 ---
 

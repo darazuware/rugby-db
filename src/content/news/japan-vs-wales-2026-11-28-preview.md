@@ -27,7 +27,7 @@ draft: true
 
 ## 日本代表メンバー（登録23名）
 
-前回のスコットランド代表戦（11月21日）から先発を **8人** 入れ替えました。新たに先発に入ったのは紙森陽太、[原田衛](/players/mamoru-harada/)、[タウファ・ラトゥ](/teams/league-one/toyota-verblitz/#p-taufa-latu-485505)、[マイケル・ストーバーグ](/players/michael-stolberg-484344/)、[北原璃久](/players/riku-kitahara-484659/)、[ティエナン・コストリー](/players/tiennan-costley-483942/)、[サミソニ・トゥア](/players/samisoni-tua-483497/)、[根塚洸雅](/teams/league-one/kubota-spears-funabashi-tokyo-bay/#p-koga-nezuka-483760)。
+前回のスコットランド代表戦（11月21日）から先発を 8人入れ替えました。新たに先発に入ったのは紙森陽太、[原田衛](/players/mamoru-harada/)、[タウファ・ラトゥ](/teams/league-one/toyota-verblitz/#p-taufa-latu-485505)、[マイケル・ストーバーグ](/players/michael-stolberg-484344/)、[北原璃久](/players/riku-kitahara-484659/)、[ティエナン・コストリー](/players/tiennan-costley-483942/)、[サミソニ・トゥア](/players/samisoni-tua-483497/)、[根塚洸雅](/teams/league-one/kubota-spears-funabashi-tokyo-bay/#p-koga-nezuka-483760)。
 
 共同キャプテン: [ワーナー・ディアンズ](/players/warner-dearns/)、[齋藤直人](/players/naoto-saito/)
 
