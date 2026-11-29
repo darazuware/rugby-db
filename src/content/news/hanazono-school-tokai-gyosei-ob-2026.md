@@ -78,29 +78,29 @@ draft: true
 
 ## 東海大仰星出身の歴代ラグビー日本代表
 
-15人制の日本代表キャップを持つ東海大仰星出身者は、確認できた範囲で19人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。
+15人制の日本代表キャップを持つ東海大仰星出身者は、確認できた範囲で19人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。右の数字は代表キャップです。
 
-| 選手 | ポジション | 生年 | 代表キャップ |
-|---|---|---|---|
-| 織田己知範 | WTB | 1973 | 5 |
-| 大畑大介 | WTB | 1975 | 58 |
-| 木下剛 | PR | 1975 | 2 |
-| 大東功一 | FB | 1979 | 7 |
-| 佐藤貴志 | SH | 1981 | 4 |
-| 吉田朋生 | SH | 1982 | 25 |
-| 正面健司 | SO | 1983 | 2 |
-| 豊田真人 | No8 | 1984 | 1 |
-| 宇薄岳央 | FB | 1985 | 7 |
-| 上野隆太 | HO | 1985 | 1 |
-| 西川征克 | FL | 1987 | 3 |
-| 木津武士 | HO | 1988 | 44 |
-| 山中亮平 | SO・FB | 1988 | 30 |
-| 安井龍太 | FL | 1989 | 2 |
-| 北出卓也 | HO | 1992 | 1 |
-| 野口竜司 | FB | 1995 | 14 |
-| 池田悠希 | CTB | 1995 | 2 |
-| 根塚洸雅 | WTB | 1998 | 4 |
-| 長田智希 | CTB・WTB | 1999 | 27 |
+<div class="ob-nat">
+<div><b>織田己知範</b><small>WTB・1973年生</small><strong>5</strong></div>
+<div><b>大畑大介</b><small>WTB・1975年生</small><strong>58</strong></div>
+<div><b>木下剛</b><small>PR・1975年生</small><strong>2</strong></div>
+<div><b>大東功一</b><small>FB・1979年生</small><strong>7</strong></div>
+<div><b>佐藤貴志</b><small>SH・1981年生</small><strong>4</strong></div>
+<div><b>吉田朋生</b><small>SH・1982年生</small><strong>25</strong></div>
+<div><b>正面健司</b><small>SO・1983年生</small><strong>2</strong></div>
+<div><b>豊田真人</b><small>No8・1984年生</small><strong>1</strong></div>
+<div><b>宇薄岳央</b><small>FB・1985年生</small><strong>7</strong></div>
+<div><b>上野隆太</b><small>HO・1985年生</small><strong>1</strong></div>
+<div><b>西川征克</b><small>FL・1987年生</small><strong>3</strong></div>
+<div><b>木津武士</b><small>HO・1988年生</small><strong>44</strong></div>
+<div><b>山中亮平</b><small>SO・FB・1988年生</small><strong>30</strong></div>
+<div><b>安井龍太</b><small>FL・1989年生</small><strong>2</strong></div>
+<div><b>北出卓也</b><small>HO・1992年生</small><strong>1</strong></div>
+<div><b>野口竜司</b><small>FB・1995年生</small><strong>14</strong></div>
+<div><b>池田悠希</b><small>CTB・1995年生</small><strong>2</strong></div>
+<div><b>根塚洸雅</b><small>WTB・1998年生</small><strong>4</strong></div>
+<div><b>長田智希</b><small>CTB・WTB・1999年生</small><strong>27</strong></div>
+</div>
 
 キャップ数の上位は大畑大介の58、木津武士の44、山中亮平の30です。
 

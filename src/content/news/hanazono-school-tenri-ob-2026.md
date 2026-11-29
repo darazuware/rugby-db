@@ -84,23 +84,23 @@ draft: true
 
 ## 天理出身の歴代ラグビー日本代表
 
-15人制の日本代表キャップを持つ天理出身者は、確認できた範囲で13人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。
+15人制の日本代表キャップを持つ天理出身者は、確認できた範囲で13人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。右の数字は代表キャップです。
 
-| 選手 | ポジション | 生年 | 代表キャップ |
-|---|---|---|---|
-| 須藤孝 | FL | 1934 | 3 |
-| 大久保吉則 | SH | 1941 | 3 |
-| 蒲原忠正 | SO | 1944 | 14 |
-| 後川光夫 | HO | 1945 | 12 |
-| 犬伏一誠 | CTB | 1945 | 1 |
-| 田中伸典 | WTB | 1954 | 15 |
-| 氏野博隆 | WTB | 1955 | 12 |
-| 井上雅浩 | HO | 1957 | 5 |
-| 西田英樹 | SH | 1972 | 1 |
-| 八ッ橋修身 | FB | 1974 | 12 |
-| 鷲谷正直 | LO | 1976 | 2 |
-| 立川理道 | SO・CTB | 1989 | 62 |
-| 井上大介 | SH | 1989 | 2 |
+<div class="ob-nat">
+<div><b>須藤孝</b><small>FL・1934年生</small><strong>3</strong></div>
+<div><b>大久保吉則</b><small>SH・1941年生</small><strong>3</strong></div>
+<div><b>蒲原忠正</b><small>SO・1944年生</small><strong>14</strong></div>
+<div><b>後川光夫</b><small>HO・1945年生</small><strong>12</strong></div>
+<div><b>犬伏一誠</b><small>CTB・1945年生</small><strong>1</strong></div>
+<div><b>田中伸典</b><small>WTB・1954年生</small><strong>15</strong></div>
+<div><b>氏野博隆</b><small>WTB・1955年生</small><strong>12</strong></div>
+<div><b>井上雅浩</b><small>HO・1957年生</small><strong>5</strong></div>
+<div><b>西田英樹</b><small>SH・1972年生</small><strong>1</strong></div>
+<div><b>八ッ橋修身</b><small>FB・1974年生</small><strong>12</strong></div>
+<div><b>鷲谷正直</b><small>LO・1976年生</small><strong>2</strong></div>
+<div><b>立川理道</b><small>SO・CTB・1989年生</small><strong>62</strong></div>
+<div><b>井上大介</b><small>SH・1989年生</small><strong>2</strong></div>
+</div>
 
 キャップ数の上位は立川理道の62、田中伸典の15、蒲原忠正の14です。
 

@@ -77,32 +77,32 @@ draft: true
 
 ## 常翔学園出身の歴代ラグビー日本代表
 
-15人制の日本代表キャップを持つ常翔学園出身者は、確認できた範囲で20人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。
+15人制の日本代表キャップを持つ常翔学園出身者は、確認できた範囲で20人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。右の数字は代表キャップです。
 
-| 選手 | ポジション | 生年 | 代表キャップ |
-|---|---|---|---|
-| 河瀬泰治（大阪工大高出身） | LO | 1959 | 10 |
-| 藤田剛（大阪工大高出身） | HO | 1961 | 32 |
-| 高田健造（大阪工大高出身） | FL | 1961 | 1 |
-| 東田哲也（大阪工大高出身） | WTB | 1962 | 1 |
-| 宮本勝文（大阪工大高出身） | FL | 1966 | 10 |
-| 弘津英司（大阪工大高出身） | HO | 1967 | 1 |
-| 元木由記雄（大阪工大高出身） | CTB | 1971 | 79 |
-| 大原勝治（大阪工大高出身） | SH | 1971 | 6 |
-| 赤塚隆（大阪工大高出身） | LO | 1973 | 6 |
-| 伊藤宏明（大阪工大高出身） | SO | 1975 | 2 |
-| 辻本裕（大阪工大高出身） | HO | 1975 | 1 |
-| 文原俊和（大阪工大高出身） | PR | 1975 | 1 |
-| 松原裕司（大阪工大高出身） | HO | 1979 | 23 |
-| 金澤良（大阪工大高出身） | CTB | 1981 | 3 |
-| 森田恭平（大阪工大高出身） | SO | 1984 | 8 |
-| 松井千士 | WTB | 1994 | 2 |
-| 海士広大 | PR | 1994 | 1 |
-| 高橋汰地 | WTB | 1996 | 2 |
-| 石田吉平 | WTB | 2000 | 13 |
-| 為房慶次朗 | PR | 2001 | 25 |
+<div class="ob-nat">
+<div><b>河瀬泰治</b><small>LO・1959年生・大阪工大高</small><strong>10</strong></div>
+<div><b>藤田剛</b><small>HO・1961年生・大阪工大高</small><strong>32</strong></div>
+<div><b>高田健造</b><small>FL・1961年生・大阪工大高</small><strong>1</strong></div>
+<div><b>東田哲也</b><small>WTB・1962年生・大阪工大高</small><strong>1</strong></div>
+<div><b>宮本勝文</b><small>FL・1966年生・大阪工大高</small><strong>10</strong></div>
+<div><b>弘津英司</b><small>HO・1967年生・大阪工大高</small><strong>1</strong></div>
+<div><b>元木由記雄</b><small>CTB・1971年生・大阪工大高</small><strong>79</strong></div>
+<div><b>大原勝治</b><small>SH・1971年生・大阪工大高</small><strong>6</strong></div>
+<div><b>赤塚隆</b><small>LO・1973年生・大阪工大高</small><strong>6</strong></div>
+<div><b>伊藤宏明</b><small>SO・1975年生・大阪工大高</small><strong>2</strong></div>
+<div><b>辻本裕</b><small>HO・1975年生・大阪工大高</small><strong>1</strong></div>
+<div><b>文原俊和</b><small>PR・1975年生・大阪工大高</small><strong>1</strong></div>
+<div><b>松原裕司</b><small>HO・1979年生・大阪工大高</small><strong>23</strong></div>
+<div><b>金澤良</b><small>CTB・1981年生・大阪工大高</small><strong>3</strong></div>
+<div><b>森田恭平</b><small>SO・1984年生・大阪工大高</small><strong>8</strong></div>
+<div><b>松井千士</b><small>WTB・1994年生</small><strong>2</strong></div>
+<div><b>海士広大</b><small>PR・1994年生</small><strong>1</strong></div>
+<div><b>高橋汰地</b><small>WTB・1996年生</small><strong>2</strong></div>
+<div><b>石田吉平</b><small>WTB・2000年生</small><strong>13</strong></div>
+<div><b>為房慶次朗</b><small>PR・2001年生</small><strong>25</strong></div>
+</div>
 
-キャップ数の上位は元木由記雄の79、藤田剛の32、為房慶次朗の25です。かっこ内は旧校名での出身者です。
+キャップ数の上位は元木由記雄の79、藤田剛の32、為房慶次朗の25です。旧校名の出身者には校名を添えています。
 
 ## 常翔学園ラグビー部OB一覧（32人）
 

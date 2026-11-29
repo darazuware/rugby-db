@@ -99,28 +99,28 @@ draft: true
 
 ## 東福岡出身の歴代ラグビー日本代表
 
-15人制の日本代表キャップを持つ東福岡出身者は、確認できた範囲で18人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。
+15人制の日本代表キャップを持つ東福岡出身者は、確認できた範囲で18人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。右の数字は代表キャップです。
 
-| 選手 | ポジション | 生年 | 代表キャップ |
-|---|---|---|---|
-| 村田亙 | SH | 1968 | 41 |
-| 月田伸一 | SH | 1975 | 9 |
-| 松尾大樹 | HO | 1976 | 5 |
-| 熊谷皇紀 | LO | 1978 | 26 |
-| 和田耕二 | SH・WTB | 1985 | 5 |
-| 豊田将万 | FL | 1986 | 9 |
-| 有田隆平 | PR・HO | 1989 | 9 |
-| 垣永真之介 | PR | 1991 | 12 |
-| 小川高廣 | SH | 1991 | 3 |
-| 布巻峻介 | FL・CTB | 1992 | 7 |
-| 北川賢吾 | PR | 1992 | 3 |
-| 藤田慶和 | WTB・FB | 1993 | 31 |
-| 鹿尾貫太 | CTB | 1995 | 2 |
-| 古川聖人 | FL | 1996 | 3 |
-| 小林賢太 | PR | 1999 | 9 |
-| 福井翔大 | FL・No8 | 1999 | 3 |
-| 廣瀬雄也 | CTB | 2001 | 10 |
-| 木原三四郎 | PR | 2003 | 1 |
+<div class="ob-nat">
+<div><b>村田亙</b><small>SH・1968年生</small><strong>41</strong></div>
+<div><b>月田伸一</b><small>SH・1975年生</small><strong>9</strong></div>
+<div><b>松尾大樹</b><small>HO・1976年生</small><strong>5</strong></div>
+<div><b>熊谷皇紀</b><small>LO・1978年生</small><strong>26</strong></div>
+<div><b>和田耕二</b><small>SH・WTB・1985年生</small><strong>5</strong></div>
+<div><b>豊田将万</b><small>FL・1986年生</small><strong>9</strong></div>
+<div><b>有田隆平</b><small>PR・HO・1989年生</small><strong>9</strong></div>
+<div><b>垣永真之介</b><small>PR・1991年生</small><strong>12</strong></div>
+<div><b>小川高廣</b><small>SH・1991年生</small><strong>3</strong></div>
+<div><b>布巻峻介</b><small>FL・CTB・1992年生</small><strong>7</strong></div>
+<div><b>北川賢吾</b><small>PR・1992年生</small><strong>3</strong></div>
+<div><b>藤田慶和</b><small>WTB・FB・1993年生</small><strong>31</strong></div>
+<div><b>鹿尾貫太</b><small>CTB・1995年生</small><strong>2</strong></div>
+<div><b>古川聖人</b><small>FL・1996年生</small><strong>3</strong></div>
+<div><b>小林賢太</b><small>PR・1999年生</small><strong>9</strong></div>
+<div><b>福井翔大</b><small>FL・No8・1999年生</small><strong>3</strong></div>
+<div><b>廣瀬雄也</b><small>CTB・2001年生</small><strong>10</strong></div>
+<div><b>木原三四郎</b><small>PR・2003年生</small><strong>1</strong></div>
+</div>
 
 キャップ数の上位は村田亙の41、藤田慶和の31、熊谷皇紀の26です。
 

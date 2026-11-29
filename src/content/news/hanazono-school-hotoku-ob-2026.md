@@ -84,26 +84,26 @@ draft: true
 
 ## 報徳学園出身の歴代ラグビー日本代表
 
-15人制の日本代表キャップを持つ報徳学園出身者は、確認できた範囲で16人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。
+15人制の日本代表キャップを持つ報徳学園出身者は、確認できた範囲で16人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。右の数字は代表キャップです。
 
-| 選手 | ポジション | 生年 | 代表キャップ |
-|---|---|---|---|
-| 今里良三 | SH | 1947 | 23 |
-| 大東和美 | HO | 1948 | 6 |
-| 吉田純司 | FL | 1949 | 1 |
-| 植山信幸 | FB | 1952 | 20 |
-| 矢島鉄朗 | FB | 1955 | 3 |
-| 萩本光威 | SH | 1959 | 1 |
-| 田中澄憲 | SH | 1975 | 3 |
-| 高木重保 | PR | 1977 | 5 |
-| 田邉淳 | FB | 1978 | 3 |
-| 水山尚範 | HO | 1982 | 3 |
-| 松下馨 | WTB・FB | 1983 | 7 |
-| 日和佐篤 | SH | 1987 | 51 |
-| 仲村慎祐 | PR | 1987 | 6 |
-| 庭井祐輔 | HO | 1991 | 10 |
-| 梶村祐介 | CTB | 1995 | 7 |
-| 植田和磨 | WTB | 2002 | 12 |
+<div class="ob-nat">
+<div><b>今里良三</b><small>SH・1947年生</small><strong>23</strong></div>
+<div><b>大東和美</b><small>HO・1948年生</small><strong>6</strong></div>
+<div><b>吉田純司</b><small>FL・1949年生</small><strong>1</strong></div>
+<div><b>植山信幸</b><small>FB・1952年生</small><strong>20</strong></div>
+<div><b>矢島鉄朗</b><small>FB・1955年生</small><strong>3</strong></div>
+<div><b>萩本光威</b><small>SH・1959年生</small><strong>1</strong></div>
+<div><b>田中澄憲</b><small>SH・1975年生</small><strong>3</strong></div>
+<div><b>高木重保</b><small>PR・1977年生</small><strong>5</strong></div>
+<div><b>田邉淳</b><small>FB・1978年生</small><strong>3</strong></div>
+<div><b>水山尚範</b><small>HO・1982年生</small><strong>3</strong></div>
+<div><b>松下馨</b><small>WTB・FB・1983年生</small><strong>7</strong></div>
+<div><b>日和佐篤</b><small>SH・1987年生</small><strong>51</strong></div>
+<div><b>仲村慎祐</b><small>PR・1987年生</small><strong>6</strong></div>
+<div><b>庭井祐輔</b><small>HO・1991年生</small><strong>10</strong></div>
+<div><b>梶村祐介</b><small>CTB・1995年生</small><strong>7</strong></div>
+<div><b>植田和磨</b><small>WTB・2002年生</small><strong>12</strong></div>
+</div>
 
 キャップ数の上位は日和佐篤の51、今里良三の23、植山信幸の20です。
 

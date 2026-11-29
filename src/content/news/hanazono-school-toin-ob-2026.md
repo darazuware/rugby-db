@@ -76,22 +76,22 @@ draft: true
 
 ## 桐蔭学園出身の歴代ラグビー日本代表
 
-15人制の日本代表キャップを持つ桐蔭学園出身者は、確認できた範囲で12人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。
+15人制の日本代表キャップを持つ桐蔭学園出身者は、確認できた範囲で12人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。右の数字は代表キャップです。
 
-| 選手 | ポジション | 生年 | 代表キャップ |
-|---|---|---|---|
-| 四宮洋平 | WTB | 1978 | 3 |
-| 望月雄太 | FL | 1981 | 7 |
-| 後藤翔太 | SH | 1983 | 8 |
-| 小澤直輝 | FL・No8 | 1988 | 4 |
-| 小倉順平 | SO | 1992 | 4 |
-| 松島幸太朗 | WTB・FB | 1993 | 55 |
-| 堀越康介 | PR・HO | 1995 | 7 |
-| 祝原涼介 | PR | 1996 | 6 |
-| 齋藤直人 | SH | 1997 | 41 |
-| 原田衛 | HO | 1999 | 24 |
-| 佐藤健次 | HO | 2003 | 17 |
-| 矢崎由高 | FB | 2004 | 11 |
+<div class="ob-nat">
+<div><b>四宮洋平</b><small>WTB・1978年生</small><strong>3</strong></div>
+<div><b>望月雄太</b><small>FL・1981年生</small><strong>7</strong></div>
+<div><b>後藤翔太</b><small>SH・1983年生</small><strong>8</strong></div>
+<div><b>小澤直輝</b><small>FL・No8・1988年生</small><strong>4</strong></div>
+<div><b>小倉順平</b><small>SO・1992年生</small><strong>4</strong></div>
+<div><b>松島幸太朗</b><small>WTB・FB・1993年生</small><strong>55</strong></div>
+<div><b>堀越康介</b><small>PR・HO・1995年生</small><strong>7</strong></div>
+<div><b>祝原涼介</b><small>PR・1996年生</small><strong>6</strong></div>
+<div><b>齋藤直人</b><small>SH・1997年生</small><strong>41</strong></div>
+<div><b>原田衛</b><small>HO・1999年生</small><strong>24</strong></div>
+<div><b>佐藤健次</b><small>HO・2003年生</small><strong>17</strong></div>
+<div><b>矢崎由高</b><small>FB・2004年生</small><strong>11</strong></div>
+</div>
 
 キャップ数の上位は松島幸太朗の55、齋藤直人の41、原田衛の24です。
 

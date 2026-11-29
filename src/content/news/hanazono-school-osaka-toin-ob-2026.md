@@ -77,18 +77,18 @@ draft: true
 
 ## 大阪桐蔭出身の歴代ラグビー日本代表
 
-15人制の日本代表キャップを持つ大阪桐蔭出身者は、確認できた範囲で8人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。
+15人制の日本代表キャップを持つ大阪桐蔭出身者は、確認できた範囲で8人です（2026年11月28日のウェールズ戦終了時点）。生年順に並べています。右の数字は代表キャップです。
 
-| 選手 | ポジション | 生年 | 代表キャップ |
-|---|---|---|---|
-| 高柳健一 | PR | 1976 | 1 |
-| 林泰基 | SO・CTB | 1985 | 3 |
-| 北川勇次 | LO | 1986 | 6 |
-| 西原忠佑 | FL | 1988 | 3 |
-| 古畑翔 | PR | 1996 | 1 |
-| 紙森陽太 | PR | 1999 | 7 |
-| 江良颯 | HO | 2001 | 11 |
-| 奥井章仁 | FL・No8 | 2001 | 2 |
+<div class="ob-nat">
+<div><b>高柳健一</b><small>PR・1976年生</small><strong>1</strong></div>
+<div><b>林泰基</b><small>SO・CTB・1985年生</small><strong>3</strong></div>
+<div><b>北川勇次</b><small>LO・1986年生</small><strong>6</strong></div>
+<div><b>西原忠佑</b><small>FL・1988年生</small><strong>3</strong></div>
+<div><b>古畑翔</b><small>PR・1996年生</small><strong>1</strong></div>
+<div><b>紙森陽太</b><small>PR・1999年生</small><strong>7</strong></div>
+<div><b>江良颯</b><small>HO・2001年生</small><strong>11</strong></div>
+<div><b>奥井章仁</b><small>FL・No8・2001年生</small><strong>2</strong></div>
+</div>
 
 キャップ数の上位は江良颯の11、紙森陽太の7、北川勇次の6です。
 
