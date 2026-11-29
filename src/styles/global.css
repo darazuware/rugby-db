@@ -482,3 +482,20 @@
 .ob-nat b { font-weight: 900; font-size: 0.92rem; }
 .ob-nat small { font-size: 0.68rem; font-weight: 600; opacity: 0.6; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .ob-nat strong { margin-left: auto; font-size: 1.05rem; font-weight: 900; color: #036bc2; font-variant-numeric: tabular-nums; }
+
+/* ブログ風レイアウト */
+.blog-article { border-radius: 0.5rem; box-shadow: none; }
+.blog-article > header { background: transparent; color: var(--foreground); padding-bottom: 0; }
+.blog-article > header h1 { font-size: 1.55rem; line-height: 1.45; letter-spacing: 0; border-bottom: 4px solid #036bc2; padding-bottom: 0.7rem; margin-bottom: 0.8rem; }
+.blog-article > header span { letter-spacing: 0; }
+.blog-article .prose { font-size: 1rem; line-height: 1.9; }
+.blog-article .prose h2 { font-size: 1.22rem; line-height: 1.5; font-style: normal; letter-spacing: 0; color: #fff; background: #036bc2; border: 0; border-radius: 4px; padding: 0.65rem 0.9rem; margin: 2.8rem 0 1.2rem; }
+.blog-article .prose h3, .blog-article .prose h4 { font-size: 1.08rem; line-height: 1.5; font-style: normal; border: 0; border-left: 6px solid #036bc2; border-bottom: 1px solid var(--border-color); border-radius: 0; background: transparent; padding: 0.35rem 0 0.35rem 0.7rem; margin: 2rem 0 0.9rem; }
+.blog-toc { border: 2px solid #036bc2; border-radius: 6px; padding: 0.9rem 1.1rem 1rem; margin: 0 0 1.8rem; }
+.blog-toc p { margin: 0 0 0.4rem; text-align: center; font-weight: 900; font-size: 0.95rem; color: #036bc2; }
+.blog-toc ol { margin: 0; padding: 0; list-style: none; counter-reset: toc; }
+.blog-toc li { counter-increment: toc; display: flex; gap: 0.5rem; padding: 0.3rem 0; border-top: 1px dashed var(--border-color); font-size: 0.88rem; line-height: 1.5; }
+.blog-toc li::before { content: counter(toc); font-weight: 900; color: #036bc2; min-width: 1.2rem; text-align: right; }
+.blog-toc a { color: var(--foreground); text-decoration: none; font-weight: 700; }
+.blog-article > header .flex-wrap { display: none; }
+.blog-article .ob-bar span { white-space: normal; overflow: visible; }
