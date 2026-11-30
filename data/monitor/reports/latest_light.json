@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T15:14:52+09:00",
+  "checked_at": "2026-11-30T17:10:03+09:00",
   "teams": [],
   "sources": [
     {
@@ -11,14 +11,8 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://league-one.jp/news/6289",
-          "title": "クラブ 日野レッドドルフィンズ、2026-27シーズン キャプテン決定のお知らせ 2026.11.30",
-          "date": "2026-11-30",
-          "category": "roster"
-        },
-        {
-          "url": "https://league-one.jp/news/6288",
-          "title": "クラブ 日野レッドドルフィンズ、2026-27シーズン スローガンのお知らせ 2026.11.30",
+          "url": "https://league-one.jp/news/6290",
+          "title": "クラブ 埼玉パナソニックワイルドナイツ、代表交代のお知らせ 2026.11.30",
           "date": "2026-11-30",
           "category": null
         }
@@ -32,7 +26,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54362",
+          "title": "【チケット情報】第63回全国大学ラグビーフットボール選手権大会 準決勝・決勝 2026.11.30 （月） 大学 チケット 大学選手権",
+          "date": "2026-11-30",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -46,15 +47,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "リーグワン公式",
-      "url": "https://league-one.jp/news/6289",
-      "title": "クラブ 日野レッドドルフィンズ、2026-27シーズン キャプテン決定のお知らせ 2026.11.30",
-      "date": "2026-11-30",
-      "category": "roster"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
