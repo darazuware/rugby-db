@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "クボタスピアーズ船橋・東京ベイ",
   "official_url": "http://www.kubota-spears.com/",
-  "checked_at": "2026-11-29T20:03:02+09:00",
+  "checked_at": "2026-11-30T13:53:36+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kubota-spears.com/",
-      "hash": "583bcb0bf4f94a5c"
+      "hash": "bcb7a5eab4f19b6f"
     },
     {
       "url": "https://www.kubota-spears.com/news/",
-      "hash": "a703cb599ad1ee5d"
+      "hash": "477eda6ba56e5d7a"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kubota-spears.com/photo/",
+      "title": "2026.11.30 ニュース・トピックス",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://www.kubota-spears.com/calendar/006/2026/1128/1430_00.html",
+      "title": "2026.11.30 ニュース・トピックス",
+      "date": "2026-11-30"
+    },
     {
       "url": "https://www.kubota-spears.com/news/2026/11/25/140000.html",
       "title": "2026.11.25 ニュース・トピックス",
@@ -26,11 +36,6 @@
       "url": "https://www.kubota-spears.com/news/2026/11/25/120000.html",
       "title": "2026.11.25 ニュース・トピックス",
       "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.kubota-spears.com/photo/",
-      "title": "2026.11.24 ニュース・トピックス",
-      "date": "2026-11-24"
     },
     {
       "url": "https://www.kubota-spears.com/goods/2026/11/24/150000.html",
@@ -311,11 +316,6 @@
       "url": "https://www.kubota-spears.com/goods/2026/06/24/160000.html",
       "title": "2026.06.24 グッズ",
       "date": "2026-06-24"
-    },
-    {
-      "url": "https://www.kubota-spears.com/goods/2026/06/12/144500.html",
-      "title": "2026.06.12 グッズ",
-      "date": "2026-06-12"
     }
   ]
 }

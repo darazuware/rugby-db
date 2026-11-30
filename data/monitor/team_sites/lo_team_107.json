@@ -3,13 +3,13 @@
   "league": "league-one-d1",
   "name": "横浜キヤノンイーグルス",
   "official_url": "https://www.canon-eagles.jp/",
-  "checked_at": "2026-11-29T20:03:02+09:00",
+  "checked_at": "2026-11-30T13:53:36+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.canon-eagles.jp/",
-      "hash": "13f112ab1e633f52"
+      "hash": "06ec8efa81d0d05c"
     },
     {
       "url": "https://www.canon-eagles.jp/news/",
@@ -21,11 +21,6 @@
     }
   ],
   "items": [
-    {
-      "url": "https://www.canon-eagles.jp/gameinfo/info/2026-2027/20261128.html",
-      "title": "詳細・チケット情報",
-      "date": "2026-11-28"
-    },
     {
       "url": "https://www.canon-eagles.jp/news/info/20261127.html",
       "title": "2026.11.27 TEAM 12/26 vs 栃木H 練習試合のお知らせ",

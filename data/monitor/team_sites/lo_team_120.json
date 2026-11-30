@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "マツダスカイアクティブズ広島",
   "official_url": "https://www.skyactivs.com/",
-  "checked_at": "2026-11-29T20:03:02+09:00",
+  "checked_at": "2026-11-30T13:53:36+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.skyactivs.com/",
-      "hash": "30215ab8f44c69b3"
+      "hash": "47e4d54ff2f776e3"
     },
     {
       "url": "https://www.skyactivs.com/news",
-      "hash": "b5cb649ff6186bb8"
+      "hash": "7d106ee9aacedabf"
     },
     {
       "url": "https://www.skyactivs.com/news/2091",
@@ -30,6 +30,11 @@
   ],
   "items": [
     {
+      "url": "https://www.skyactivs.com/news/5194",
+      "title": "2026.11.29[SUN] ACTIVITY 「インクルーシブスポーツフェスタ広島2026_ハンザヨット体験会」に参加しました",
+      "date": "2026-11-29"
+    },
+    {
       "url": "https://www.skyactivs.com/news/5107",
       "title": "2026.11.26[THU] GAME 【メンバー発表】vsトヨタヴェルブリッツ",
       "date": "2026-11-26"
@@ -40,9 +45,19 @@
       "date": "2026-11-24"
     },
     {
+      "url": "https://www.skyactivs.com/news/5206",
+      "title": "2026.11.23[MON] ACTIVITY 「第43回西中国ラグビースクール交流会」に参加しました",
+      "date": "2026-11-23"
+    },
+    {
       "url": "https://www.skyactivs.com/news/5092",
       "title": "2026.11.19[THU] GAME 【メンバー発表】vs丸和MOMOTARO’S成田",
       "date": "2026-11-19"
+    },
+    {
+      "url": "https://www.skyactivs.com/news/5182",
+      "title": "2026.11.16[MON] ACTIVITY 「ワイテックオープンデー2026」に参加しました",
+      "date": "2026-11-16"
     },
     {
       "url": "https://www.skyactivs.com/news/5166",
@@ -213,21 +228,6 @@
       "url": "https://www.skyactivs.com/news/4490",
       "title": "2026.07.31[FRI] ACTIVITY 西区トップアスリートとわくわくうんどうかいに参加しました",
       "date": "2026-07-31"
-    },
-    {
-      "url": "https://www.skyactivs.com/news/4477",
-      "title": "2026.07.20[MON] ACTIVITY 広島国際大学オープンキャンパスに参加しました",
-      "date": "2026-07-20"
-    },
-    {
-      "url": "https://www.skyactivs.com/news/4460",
-      "title": "2026.07.16[THU] ACTIVITY 広島東洋カープ「CCダンス」に出演しました",
-      "date": "2026-07-16"
-    },
-    {
-      "url": "https://www.skyactivs.com/news/4447",
-      "title": "2026.07.13[MON] ACTIVITY 夏の交通安全運動（庚午小学校前）に参加しました",
-      "date": "2026-07-13"
     },
     {
       "url": "https://www.skyactivs.com/20250308STARTINGMEMBERS.pdf",

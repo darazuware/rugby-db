@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-11-29T20:03:02+09:00",
+  "checked_at": "2026-11-30T13:53:36+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "ea3a5980450cc4a0"
+      "hash": "4e30b5cb506ee2e4"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "0586f78ade5da416"
+      "hash": "13a5a11c681cbf75"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -25,6 +25,21 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37034/",
+      "title": "2026/11/30 グッズ 2026-27シーズン オフィシャルグッズ第2弾発売のお知らせ",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post36857/",
+      "title": "2026/11/30 ファンクラブ NTTリーグワン2026-27のホストゲームにおける有料会員「先行入場」の実施と「プレミアム会員専用待機列」の設置について",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://www.kobesteelers.com/interview/post37079/",
+      "title": "2026/11/30 チーム 【試合レポート】11月28日(土) プレシーズンマッチ 花園近鉄ライナーズ戦",
+      "date": "2026-11-30"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post36994/",
       "title": "2026/11/27 メディア ラジオ関西 コベルコ神戸スティーラーズ応援番組「Kobe Steelers Girls Talk」放送開始のお知らせ",
@@ -209,21 +224,6 @@
       "url": "https://www.kobesteelers.com/news/post36269/",
       "title": "2026/11/13 グッズ 2026-27シーズン 第1回 プレーヤーズネームタオル 受注販売のお知らせ",
       "date": "2026-11-13"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36258/",
-      "title": "2026/11/13 チケット ラグビー観戦が初めての方へ！おすすめの観戦席をご紹介",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36264/",
-      "title": "2026/11/12 イベント 【選手イベント参加情報】11月21日(土) 御影クラッセにコベルコ神戸スティーラーズがやってくる！",
-      "date": "2026-11-12"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36247/",
-      "title": "2026/11/12 メディア 11月15日(日)大下 貴志選手「第106回全国高校ラグビー大会 大阪地区決勝」ゲスト解説のお知らせ",
-      "date": "2026-11-12"
     },
     {
       "url": "https://www.kobesteelers.com/photolibrary/post36174/",

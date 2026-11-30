@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "狭山セコムラガッツ",
   "official_url": "https://www.rugguts.secom.co.jp/",
-  "checked_at": "2026-11-29T20:03:02+09:00",
+  "checked_at": "2026-11-30T13:53:36+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.rugguts.secom.co.jp/",
-      "hash": "ef6db91d2298ac4e"
+      "hash": "9f5ecb27970f6121"
     },
     {
       "url": "https://www.rugguts.secom.co.jp/news/",
-      "hash": "a1c4062492a994e6"
+      "hash": "aaaa403eecddac3d"
     }
   ],
   "items": [
@@ -36,6 +36,11 @@
       "url": "https://www.rugguts.secom.co.jp/2026/08/ntt-2026-27-d2202686.html",
       "title": "NTTジャパンラグビー リーグワン2026-27 D2の試合日程のお知らせ（2026年11月13日更新） 2026.08.06 お知らせ",
       "date": "2026-11-13"
+    },
+    {
+      "url": "https://www.rugguts.secom.co.jp/2026/11/124.html",
+      "title": "12月4日（金）プレシーズンマッチ 中止のお知らせ",
+      "date": "2026-11-12"
     },
     {
       "url": "https://www.rugguts.secom.co.jp/2026/10/post-32.html",
@@ -114,7 +119,7 @@
     },
     {
       "url": "https://www.rugguts.secom.co.jp/2026/07/post-23.html",
-      "title": "チーム名変更のお知らせ 2026.07.07 news",
+      "title": "チーム名変更のお知らせ",
       "date": "2026-07-07"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.rugguts.secom.co.jp/2026/04/fun-festival20260613.html",
       "title": "ファン感謝祭のお知らせ",
       "date": "2026-04-08"
-    },
-    {
-      "url": "https://www.rugguts.secom.co.jp/results/20260405.html",
-      "title": "NTTジャパンラグビー リーグワン 2025-26 D3 第11節 の試合結果を掲載しました。",
-      "date": "2026-04-05"
     }
   ]
 }

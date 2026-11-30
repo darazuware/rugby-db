@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-11-29T20:03:02+09:00",
+  "checked_at": "2026-11-30T13:53:36+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "e5a15a71eac22b93"
+      "hash": "a48c85074d70e468"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "3e6b991c2e197b6e"
+      "hash": "ff13d5833bb5bfc7"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
       "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://docomo-rugby.jp/game/report.html?id=354",
+      "title": "試合情報 2026年11月30日 【プレシーズンマッチ】 トヨタヴェルブリッツ",
+      "date": "2026-11-30"
     },
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=9004",
@@ -221,11 +226,6 @@
       "url": "https://docomo-rugby.jp/news/detail.html?id=8870",
       "title": "お知らせ 2026年9月8日 ホストタウン活動スケジュール掲載開始のお知らせ",
       "date": "2026-09-08"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8867",
-      "title": "お知らせ 2026年9月7日 レッハリラグビー教室 in 和歌山 開催のお知らせ",
-      "date": "2026-09-07"
     }
   ]
 }

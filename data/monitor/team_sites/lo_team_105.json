@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "三重ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-11-29T20:03:02+09:00",
+  "checked_at": "2026-11-30T13:53:36+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "c2540ffb2957156e"
+      "hash": "2b1bc2bd99d0472d"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "1c836a4801122a72"
+      "hash": "8344d2a0947181ef"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://www.honda-heat.jp/hostgame/2026_27/20261212.html",
       "title": "スライダー再生 スライダー停止",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2503/",
+      "title": "トピックス 2026.11.30 栃木ホンダヒート2026-27シーズン 協賛パートナー決定のお知らせ（追加）",
+      "date": "2026-11-30"
     },
     {
       "url": "https://www.honda-heat.jp/news/2505/",
@@ -135,11 +140,6 @@
     {
       "url": "https://www.honda-heat.jp/news/2467/",
       "title": "チケット 2026.11.6 【チケット】2026-27シーズン企画チケット①TARPシート",
-      "date": "2026-11-06"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2429/",
-      "title": "試合概要 2026.11.6 【2026/11/06更新】NTTジャパンラグビー リーグワン2026-27 試合日程決定のお知らせ",
       "date": "2026-11-06"
     },
     {
