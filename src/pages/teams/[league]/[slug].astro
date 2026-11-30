@@ -23,6 +23,8 @@ import { isIndexablePlayerSlug } from "../../../lib/master";
 import AccommodationButton from "../../../components/AccommodationButton.astro";
 import PRNotice from "../../../components/PRNotice.astro";
 import { getVenueArea } from "../../../lib/venueAreas";
+import WatchButton from "../../../components/WatchButton.astro";
+import { getWatchProviders, PR_NOTICE_TEXT } from "../../../lib/affiliates";
 
 const { league: leagueParam, slug } = Astro.params;
 const team: any = teamsData.find((t: any) => t.league === leagueParam && t.slug === slug);
@@ -31,6 +33,7 @@ if (!team) {
     return Astro.redirect("/404");
 }
 const league = team.league;
+const hasWatch = getWatchProviders(league).length > 0;
 
 const getTeamMapping = (teamName: string) =>
     findTeamNameMapping(teamNamesJp as any, league, teamName);
@@ -454,11 +457,17 @@ const teamStanding = leagueStandings.find((s: any) =>
                             >
                             )}
                         </div>
+                        {hasWatch && (
+                            <div class="mt-6 flex flex-wrap items-center gap-3">
+                                <span class="text-[10px] font-bold text-white/70">※ {PR_NOTICE_TEXT}</span>
+                                <WatchButton leagueId={league} compact />
+                            </div>
+                        )}
                     </div>
                 </div>
 
                 <div class="p-5 sm:p-10" id="info">
-                    {getVenueArea(team.home_ground) && <PRNotice />}
+                    {!hasWatch && getVenueArea(team.home_ground) && <PRNotice />}
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
                         <div class="space-y-8">
                             <h2
