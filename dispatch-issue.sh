@@ -3,7 +3,7 @@
 # rugby-db GitHub Issue Dispatcher
 # 使用方法: ./dispatch-issue.sh "修正: バグの説明"
 
-TOKEN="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"
+TOKEN="${GITHUB_TOKEN:-}"
 REPO="darazuware/rugby-db"
 API_URL="https://api.github.com/repos/$REPO/issues"
 
@@ -11,6 +11,11 @@ TITLE="$1"
 
 if [ -z "$TITLE" ]; then
     echo "使用方法: ./dispatch-issue.sh '修正: バグの説明'"
+    exit 1
+fi
+
+if [ -z "$TOKEN" ]; then
+    echo "エラー: 環境変数 GITHUB_TOKEN が未設定です" >&2
     exit 1
 fi
 

@@ -23,10 +23,8 @@ npm run build    # 本番ビルド（dist/）
     findingsがある週のみ `weekly-audit` ラベルでGitHub Issueを自動起票。実行結果は毎回Discordに通知。
 
 ## セキュリティ注意事項
-- `.github_token` が過去コミット `f368e4747` で誤ってリポジトリに追加されていました（現在は `.gitignore` 済みで追跡外）。
-  **当該トークンは漏洩済みとみなし、GitHub側で失効・再発行してください。** 詳細・対応手順は [Issue #1](https://github.com/darazuware/rugby-db/issues/1) 参照。
-- **`dispatch_issue.py` に同種のGitHub Personal Access Tokenがハードコードされたまま現在も追跡下にあります**
-  （`.github_token` とは別に、コード内に直書きされた状態が今も残っています）。このトークンも漏洩済みとして
-  GitHub側で失効・再発行し、`dispatch_issue.py` から `TOKEN = "..."` を削除して環境変数/Secrets経由に
-  置き換えることを推奨します（実装AIはトークンを再発行できないため、対応要否をユーザーに委ねます）。
+- 認証情報はコードやドキュメントに直書きしない。`dispatch-issue.sh` と `dispatch_issue.py` は環境変数 `GITHUB_TOKEN` から読む。
+- 過去に直書きしていた GitHub Personal Access Token は失効済み（2026-12-01）。Git の履歴には残るが、履歴の書き換えはしていない。
+- 過去コミット `f368e4747` には `.github_token` が含まれる（現在は追跡外）。経緯は [Issue #1](https://github.com/darazuware/rugby-db/issues/1) 参照。
+- `docs/NEWS_SYSTEM_SETUP.md` と過去の `archive/list_models.py` に直書きされていた Google APIキーは、現行ファイルからは除去した。履歴には残るため、Google側で失効・再発行すること。
 - `.env` / `.github_token` は `.gitignore` 済み。Secrets は GitHub Actions の Secrets 機能を使い、コードや `.env` に書かない。

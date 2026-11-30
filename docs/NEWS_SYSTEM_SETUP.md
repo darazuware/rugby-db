@@ -49,7 +49,7 @@ pip3 install --break-system-packages google-generativeai pillow beautifulsoup4 r
 ### 方法1: 環境変数（推奨）
 
 ```bash
-export GEMINI_API_KEY='AIzaSyCA5Ke0DXp5Q15oJ44fD1BdLsjluRIv7d0'
+export GEMINI_API_KEY='your-api-key-here'
 ```
 
 永続化する場合は `~/.zshrc` または `~/.bash_profile` に追加：
