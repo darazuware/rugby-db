@@ -3,7 +3,7 @@
   "league": "league-one-d2",
   "name": "日野レッドドルフィンズ",
   "official_url": "https://hino-reddolphins.com/",
-  "checked_at": "2026-11-30T13:53:36+09:00",
+  "checked_at": "2026-11-30T20:03:44+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
@@ -13,10 +13,15 @@
     },
     {
       "url": "https://hino-reddolphins.com/api/wp/v2/posts?per_page=20",
-      "hash": "b175723896bd5781"
+      "hash": "3c75f355aa00adea"
     }
   ],
   "items": [
+    {
+      "url": "https://hino-reddolphins.com/2026-11-30/",
+      "title": "2026-27シーズン キャプテン決定のお知らせ",
+      "date": "2026-11-30"
+    },
     {
       "url": "https://hino-reddolphins.com/2026-11-27/",
       "title": "11月14日（土）イオンモール多摩平の森『たまもりスポーツイベント』に参加しました",
@@ -71,11 +76,6 @@
       "url": "https://hino-reddolphins.com/2026-11-11/",
       "title": "11月3日（火・祝）スポーツフェスタ古河2026に参加しました",
       "date": "2026-11-11"
-    },
-    {
-      "url": "https://hino-reddolphins.com/2026-11-10/",
-      "title": "11/4 日野市役所へ表敬訪問しました",
-      "date": "2026-11-10"
     }
   ]
 }

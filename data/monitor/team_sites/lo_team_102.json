@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-11-30T13:53:36+09:00",
+  "checked_at": "2026-11-30T20:03:44+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "ca7ff7ff175be0f2"
+      "hash": "5b356377e159f18f"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "05d30b7f9a4d2f1b"
+      "hash": "d4e14d373673062a"
     }
   ],
   "items": [
@@ -36,6 +36,11 @@
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261205/",
       "title": "試合詳細",
       "date": "2026-12-05"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261130_01/",
+      "title": "チーム 2026年11月30日 代表交代のお知らせ ニュースを見る",
+      "date": "2026-11-30"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261127_03/",
@@ -91,11 +96,6 @@
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261102_01/",
       "title": "活動レポート 2026年11月02日 ルーキーに聞く #4 ～ジュアン ウーストハイゼン「優しき巨人」が目指す未来 ニュースを見る",
       "date": "2026-11-02"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261031/",
-      "title": "チーム 2026年10月31日 10月31日(土) 強化試合 6戦目 日本製鉄釜石シーウェイブス戦 試合結果 ニュースを見る",
-      "date": "2026-10-31"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261016_01/",

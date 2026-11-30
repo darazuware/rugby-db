@@ -3,24 +3,29 @@
   "league": "league-one-d1",
   "name": "横浜キヤノンイーグルス",
   "official_url": "https://www.canon-eagles.jp/",
-  "checked_at": "2026-11-30T13:53:36+09:00",
+  "checked_at": "2026-11-30T20:03:44+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.canon-eagles.jp/",
-      "hash": "06ec8efa81d0d05c"
+      "hash": "192d2264be5f2ac2"
     },
     {
       "url": "https://www.canon-eagles.jp/news/",
-      "hash": "9f5a06cd331f3f3d"
+      "hash": "f8ea0a3d82c32cf4"
     },
     {
       "url": "https://www.canon-eagles.jp/news/info/2026.html",
-      "hash": "d63208d3cb2f0803"
+      "hash": "96df0e6c0746ea08"
     }
   ],
   "items": [
+    {
+      "url": "https://www.canon-eagles.jp/news/info/20261130.html",
+      "title": "2026.11.30 TEAM （12/20 第2節）2026-27シーズンホストゲームでの託児サービス実施のお知らせ",
+      "date": "2026-11-30"
+    },
     {
       "url": "https://www.canon-eagles.jp/news/info/20261127.html",
       "title": "2026.11.27 TEAM 12/26 vs 栃木H 練習試合のお知らせ",
@@ -80,11 +85,6 @@
       "url": "https://www.canon-eagles.jp/news/info/20261113.html",
       "title": "2026.11.13 TEAM 12月20日（日）ホスト開幕戦 スペシャルゲストに「T.N.T」来場決定！",
       "date": "2026-11-13"
-    },
-    {
-      "url": "https://www.canon-eagles.jp/news/info/20261112.html",
-      "title": "2026.11.12 TEAM ネーションズチャンピオンシップ2026 イングランド代表戦に横浜キヤノンイーグルスの選手が選出されました",
-      "date": "2026-11-12"
     }
   ]
 }

@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "日本製鉄釜石シーウェイブス",
   "official_url": "https://kamaishi-seawaves.com/",
-  "checked_at": "2026-11-30T13:53:36+09:00",
+  "checked_at": "2026-11-30T20:03:44+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://kamaishi-seawaves.com/",
-      "hash": "2ff24521e76e8b34"
+      "hash": "c84d5df58c5c232d"
     },
     {
       "url": "https://kamaishi-seawaves.com/news/",
-      "hash": "8d1a0a15e0417084"
+      "hash": "634cd10ad7a013df"
     },
     {
       "url": "https://kamaishi-seawaves.com/news/info/",
-      "hash": "d3cd657c067212b2"
+      "hash": "a119134cae541535"
     }
   ],
   "items": [
