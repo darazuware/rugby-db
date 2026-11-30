@@ -44,9 +44,6 @@ const isMatchReview = /-review$/.test(slug);
 const isJapanMatch = /^japan-vs-.+-(preview|review)$/.test(slug);
 const slotKind = isMatchReview || /^how-to-watch/.test(slug) ? "watch" : /^rwc2027-travel/.test(slug) ? "travel" : /^rugby-gear/.test(slug) ? "gear" : null;
 
-// 本文に Instagram 埋め込みがあるときだけ embed.js を読み込む
-const hasInstagram = /instagram-media/.test(entry.body ?? "");
-
 const formatDate = (date: Date) => {
   return date.toLocaleDateString("ja-JP", {
     year: "numeric",
@@ -152,7 +149,6 @@ const formatDate = (date: Date) => {
       </div>
     </article>
   </div>
-  {hasInstagram && <script async src="https://www.instagram.com/embed.js"></script>}
 </Layout>
 
 <style is:global>

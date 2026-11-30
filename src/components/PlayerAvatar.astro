@@ -2,21 +2,19 @@
 /**
  * PlayerAvatar.astro
  * 選手アバター（06、P4-4で完成形）。表示優先順:
- *   ① data/manual/instagram_accounts.json に登録がある → Instagram公式埋め込み
- *   ② public/illustrations/{playerId}.webp が存在する → AIイラスト
- *   ③ どちらも無い → イニシャル＋チームカラーのプレースホルダーSVG（追加アセット不要）
- * 上位が無ければ下位へ自動フォールバックする（ファイル/登録の存在で判定）。
+ *   ① public/illustrations/{playerId}.webp が存在する → AIイラスト
+ *   ② 無い → イニシャル＋チームカラーのプレースホルダーSVG（追加アセット不要）
+ * Instagramの埋め込みは掲載しない（アフィリエイト審査対応。リンクのみ可）。
+ * 上位が無ければ下位へ自動フォールバックする（ファイルの存在で判定）。
  *
- * playerId を渡さない呼び出しは③のみで動作する（後方互換）。
+ * playerId を渡さない呼び出しは②のみで動作する（後方互換）。
  *
  * isMinor=true（10のポリシー: 未成年は写真・AIイラスト掲載禁止）の場合は
- * ①②の判定自体を行わず、常に③のイニシャルプレースホルダーへ強制フォールバックする。
+ * ①の判定自体を行わず、常に②のイニシャルプレースホルダーへ強制フォールバックする。
  * これは呼び出し側（各ページ）の実装ミスに依存しないコード側の強制。
  */
 import { existsSync } from "node:fs";
 import { join } from "node:path";
-import InstagramEmbed from "./InstagramEmbed.astro";
-import instagramAccounts from "../../data/manual/instagram_accounts.json";
 
 interface Props {
   name: string | null;
@@ -24,9 +22,9 @@ interface Props {
   color?: string | null;
   size?: number;
   class?: string;
-  /** master の player.id。① Instagram登録 / ② イラスト配置の判定に使う。省略時は③のみ。 */
+  /** master の player.id。① イラスト配置の判定に使う。省略時は②のみ。 */
   playerId?: string | null;
-  /** true の場合、①②を無視し常に③（イニシャルプレースホルダー）を表示する（10のポリシー）。 */
+  /** true の場合、①を無視し常に②（イニシャルプレースホルダー）を表示する（10のポリシー）。 */
   isMinor?: boolean;
 }
 
@@ -38,11 +36,6 @@ const {
   playerId = null,
   isMinor = false,
 } = Astro.props;
-
-type InstagramAccount = { username: string; post_url: string };
-const accounts = instagramAccounts as Record<string, InstagramAccount>;
-const instagramEntry: InstagramAccount | null =
-  !isMinor && playerId != null ? (accounts[playerId] ?? null) : null;
 
 const illustrationPath =
   !isMinor && playerId != null
@@ -94,13 +87,7 @@ const label = initials(name);
 ---
 
 {
-  instagramEntry ? (
-    <InstagramEmbed
-      postUrl={instagramEntry.post_url}
-      username={instagramEntry.username}
-      class={className}
-    />
-  ) : hasIllustration ? (
+  hasIllustration ? (
     <img
       src={`/illustrations/${playerId}.webp`}
       width={size}

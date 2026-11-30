@@ -126,7 +126,7 @@ FERは、アルコベンダス（クラブ）の関係者3名がパスポート�
 
 主将ジョン・サバラは、所属する[ポー](/teams/top14/pau/)（Section Paloise）でのプレーをInstagramで発信しています。
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DNs-dZSUAVh/" data-instgrm-version="14" style="max-width:540px;width:100%;margin:1.5rem auto;"></blockquote>
+[@jon.zabala のInstagram投稿を見る](https://www.instagram.com/p/DNs-dZSUAVh/)
 
 7人中6人がフランスのクラブ。しかもサバラはフランスの育成システム出身（JIFF資格保持者）です。
 

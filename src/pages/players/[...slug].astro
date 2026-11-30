@@ -513,13 +513,16 @@ const nameVariantsText = nameVariants.length
                 >@{igEmbed.account}</a>
               </p>
             )}
-            <blockquote
-              class="instagram-media"
-              data-instgrm-permalink={igEmbed.permalink}
-              data-instgrm-version="14"
-              style="max-width:540px;width:100%;margin:0 auto;"
-            ></blockquote>
-            <script async src="https://www.instagram.com/embed.js"></script>
+            {!igEmbed.account && (
+              <p class="text-foreground/60 text-sm">
+                <a
+                  href={igEmbed.permalink}
+                  class="text-yellow-600 font-bold hover:text-yellow-500"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Instagram投稿を見る</a>
+              </p>
+            )}
           </section>
         )}
 

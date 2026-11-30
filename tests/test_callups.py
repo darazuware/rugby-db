@@ -169,3 +169,10 @@ def test_compact_call_up_section_drops_photos():
     assert "**FW（フォワード）**: [A](/players/a/)、B\n\n**前回招集" in out
     assert "instagram" not in out and "**前回招集から新たに選出**\nB" in out
     assert news_gen.compact_call_up_section(out) == out
+    linked = sec.replace("選手フォト", "選手のInstagram")
+    assert "instagram" not in news_gen.compact_call_up_section(linked).lower()
+
+
+def test_instagram_is_link_only():
+    md = news_gen.instagram_link("https://www.instagram.com/p/x/", "@a")
+    assert md == "[@a のInstagram投稿を見る](https://www.instagram.com/p/x/)"

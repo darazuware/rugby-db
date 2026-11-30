@@ -118,7 +118,7 @@ def team_md(name: Optional[str]) -> Optional[str]:
     return f"[{name}]({url})" if url else name
 
 
-# --- 検証済み Instagram 埋め込み（手動キュレーション） -----------------------
+# --- 検証済み Instagram 投稿リンク（手動キュレーション） -----------------------
 # data/manual/instagram_embeds.json に「本人公式アカウントをブラウザで確認済み」の
 # 投稿だけを player_id 単位で置く。捏造・未確認アカウントは載せない（03_VALIDATION）。
 _IG_EMBEDS_CACHE: Optional[dict[str, dict]] = None
@@ -133,12 +133,9 @@ def _ig_embeds() -> dict[str, dict]:
     return _IG_EMBEDS_CACHE
 
 
-def instagram_block(permalink: str) -> str:
-    return (
-        f'<blockquote class="instagram-media" data-instgrm-permalink="{permalink}" '
-        f'data-instgrm-version="14" style="max-width:540px;width:100%;margin:1.5rem auto;">'
-        f"</blockquote>"
-    )
+def instagram_link(permalink: str, label: str) -> str:
+    """埋め込みは掲載しない（アフィリエイト審査対応）。投稿への通常リンクだけを出す。"""
+    return f"[{label} のInstagram投稿を見る]({permalink})"
 
 
 def team_display_name(team: Optional[dict]) -> Optional[str]:
@@ -463,7 +460,7 @@ def _call_up_body(ev: dict, players_by_id: dict[str, dict], *, compact: bool = F
             lines.extend(_call_up_member_line(m, players_by_id) for m in ms)
         lines.append("")
 
-    # 検証済みInstagram写真（本人公式アカウントのみ）をメンバー順に埋め込む。
+    # 検証済みInstagram投稿（本人公式アカウントのみ）へのリンクをメンバー順に並べる。
     # キーは選手ページのslug（選手ページ側と共有）。
     embeds = {} if compact else _ig_embeds()
     def _emb_for(m: dict) -> Optional[dict]:
@@ -471,17 +468,15 @@ def _call_up_body(ev: dict, players_by_id: dict[str, dict], *, compact: bool = F
         return embeds.get(p.get("slug")) if p and p.get("slug") else None
     photo_members = [m for m in members if _emb_for(m)]
     if photo_members:
-        lines.append(f"{photo_heading} 選手フォト")
+        lines.append(f"{photo_heading} 選手のInstagram")
         lines.append("")
         for m in photo_members:
             emb = _emb_for(m)
             name = _player_md(m, players_by_id) or player_display_name(m) or ""
             acct = emb.get("account")
-            cap = f"{name}（Instagram [@{acct}](https://www.instagram.com/{acct}/)）" if acct else name
-            lines.append(cap)
-            lines.append("")
-            lines.append(instagram_block(emb["permalink"]))
-            lines.append("")
+            label = f"@{acct}" if acct else player_display_name(m)
+            lines.append(f"- {name}：{instagram_link(emb['permalink'], label)}")
+        lines.append("")
 
     new_members = ev.get("new_members", [])
     if ev.get("has_previous") and new_members:
@@ -531,7 +526,7 @@ def call_up_section(news_id: str, pub_date: str, title: str, body: str) -> str:
     lines = body.strip().split("\n")
     if lines and lines[0].endswith("が発表された。"):
         lines = lines[1:]
-    text = re.sub(r"^## 選手フォト$", "### 選手フォト", "\n".join(lines).strip(), flags=re.M)
+    text = re.sub(r"^## 選手のInstagram$", "### 選手のInstagram", "\n".join(lines).strip(), flags=re.M)
     return f"<!-- callup:{news_id} {pub_date} -->\n## {title}\n\n{text}\n"
 
 
@@ -550,7 +545,7 @@ def compact_call_up_section(sec: str) -> str:
             group = None
 
     for line in sec.split("\n"):
-        if re.match(r"^#{2,3} 選手フォト$", line):
+        if re.match(r"^#{2,3} (選手フォト|選手のInstagram)$", line):
             flush()
             photo = True
             continue
