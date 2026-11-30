@@ -5,6 +5,7 @@
 // 重要: 現在のURLは各サービスの公式サイト（アフィリエイトIDなし）。
 // 実際のアフィリエイトリンクはユーザーがASP管理画面から取得し、本ファイルに直接貼ること。
 // AIはこのファイルに実ID（ASPリンク）を書かない。
+// 例外: wowow のアクセストレード提携リンクはオーナー指示で反映済み。
 
 export const AFFILIATE_LINK_ATTRS = {
     rel: "sponsored noopener",
@@ -22,7 +23,7 @@ export interface WatchProvider {
 export const WATCH_PROVIDERS: Record<string, WatchProvider> = {
     dazn: { id: "dazn", name: "DAZN", url: "https://www.dazn.com/ja-JP/welcome" },
     jsports: { id: "jsports", name: "J SPORTS", url: "https://www.jsports.co.jp/rugby/" },
-    wowow: { id: "wowow", name: "WOWOW", url: "https://www.wowow.co.jp/" },
+    wowow: { id: "wowow", name: "WOWOW", url: "https://h.accesstrade.net/sp/cc?rk=0100plab00on8j" },
     skyperfectv: { id: "skyperfectv", name: "スカパー!", url: "https://www.skyperfectv.co.jp/" },
 };
 
@@ -133,7 +134,7 @@ export const ASP_LINKS: Record<string, string> = {
     // 配信サービス
     dazn: "",
     jsports: "",
-    wowow: "",
+    wowow: "https://h.accesstrade.net/sp/cc?rk=0100plab00on8j",
     skyperfectv: "",
     // 用品（Amazon/楽天 等）
     "gear-spikes": "",
