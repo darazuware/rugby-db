@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-27T19:06:13+09:00",
+  "checked_at": "2026-11-30T11:09:29+09:00",
   "teams": [],
   "sources": [
     {
@@ -19,7 +19,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54364",
+          "title": "女子セブンズ日本代表（サクラセブンズ）HSBC SVNS 2027 ドバイ大会2日目（最終日）試合結果のお知らせ 2026.11.30 （月） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
+          "date": "2026-11-30",
+          "category": "squad"
+        },
+        {
+          "url": "https://www.rugby-japan.jp/news/54363",
+          "title": "日本ラグビーフットボール協会創立100周年記念 特別番組 「ラグビーと私～100年の物語～」 放送決定 ～あなたの思い出が番組化される！本日より募集開始～ 2026.11.30 （月）",
+          "date": "2026-11-30",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -33,7 +46,15 @@
       "rename_signals": []
     }
   ],
-  "highlights": [],
+  "highlights": [
+    {
+      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
+      "url": "https://www.rugby-japan.jp/news/54364",
+      "title": "女子セブンズ日本代表（サクラセブンズ）HSBC SVNS 2027 ドバイ大会2日目（最終日）試合結果のお知らせ 2026.11.30 （月） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
+      "date": "2026-11-30",
+      "category": "squad"
+    }
+  ],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
