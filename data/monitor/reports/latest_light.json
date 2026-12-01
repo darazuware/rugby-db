@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T13:09:47+09:00",
+  "checked_at": "2026-12-01T15:13:55+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,14 +9,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://league-one.jp/news/6292",
-          "title": "クラブ トヨタヴェルブリッツ、2026-27シーズン パートナー決定のお知らせ 2026.12.01",
-          "date": "2026-12-01",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
@@ -26,7 +19,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54367",
+          "title": "第77回全国地区対抗大学ラグビーフットボール大会 実施概要のお知らせ 2026.12.01 （火） 大学",
+          "date": "2026-12-01",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
