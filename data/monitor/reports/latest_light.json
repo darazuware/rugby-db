@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T17:10:34+09:00",
+  "checked_at": "2026-12-01T19:08:13+09:00",
   "teams": [],
   "sources": [
     {
@@ -19,14 +19,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://www.rugby-japan.jp/news/54343",
-          "title": "女子セブンズ日本代表（サクラセブンズ） UAE・南アフリカ遠征参加メンバーのお知らせ 2026.12.01 （火） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
-          "date": "2026-12-01",
-          "category": "squad"
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
@@ -40,15 +33,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
-      "url": "https://www.rugby-japan.jp/news/54343",
-      "title": "女子セブンズ日本代表（サクラセブンズ） UAE・南アフリカ遠征参加メンバーのお知らせ 2026.12.01 （火） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
-      "date": "2026-12-01",
-      "category": "squad"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
