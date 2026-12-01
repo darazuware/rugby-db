@@ -210,6 +210,11 @@ const roundsForSidebar = groupedForSidebar.map(g => ({
                 <div class="flex flex-wrap items-center gap-4 mt-4">
                     <PRNotice />
                     <WatchButton leagueId={league} />
+                    {league === "league-one" && (
+                        <a href="/news/league-one-how-to-watch/" class="text-xs font-bold text-yellow-400 underline">
+                            リーグワンの視聴方法まとめ →
+                        </a>
+                    )}
                 </div>
 
                 {/* モバイル用ジャンプボタン - スクロール追従 */}

@@ -131,7 +131,7 @@ const formatDate = (date: Date) => {
         {isJapanMatch && <RelatedMatchArticles slug={slug} />}
         {isJapanMatch && <ScoringLegend />}
 
-        {slug === "league-one-how-to-watch" && <WatchButton leagueId="league-one" class="mt-10" />}
+        {slug === "league-one-how-to-watch" && <WatchButton leagueId="league-one" guide class="mt-10" />}
 
         {slotKind && <AffiliateSlot kind={slotKind} ids={isMatchReview ? ["jsports", "dazn"] : undefined} />}
 
