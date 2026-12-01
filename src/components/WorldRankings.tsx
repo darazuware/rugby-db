@@ -14,9 +14,11 @@ interface Props {
     mens: RankingEntry[];
     womens: RankingEntry[];
     updatedAt: string;
+    /** 男子ランキング表の直上に出す内容 */
+    children?: React.ReactNode;
 }
 
-const WorldRankings: React.FC<Props> = ({ mens, womens, updatedAt }) => {
+const WorldRankings: React.FC<Props> = ({ mens, womens, updatedAt, children }) => {
     const [category, setCategory] = useState<'mens' | 'womens'>('mens');
     const data = category === 'mens' ? mens : womens;
 
@@ -51,6 +53,9 @@ const WorldRankings: React.FC<Props> = ({ mens, womens, updatedAt }) => {
                     Last Updated: {updatedAt}
                 </div>
             </div>
+
+            {/* 本文は男子の数値の話なので、女子タブでは隠す */}
+            <div className="mb-6" hidden={category !== 'mens'}>{children}</div>
 
             <div className="bg-card/30 backdrop-blur-xl border border-border-dim rounded-[2.5rem] overflow-hidden shadow-2xl relative">
                 {/* Decorative gradients */}

@@ -5,6 +5,7 @@ import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import JSONLD from "../../components/JSONLD.astro";
 import PRNotice from "../../components/PRNotice.astro";
 import OverseasTravelButtons from "../../components/OverseasTravelButtons.astro";
+import EditorBox from "../../components/EditorBox.astro";
 
 const rwc = JSON.parse(fs.readFileSync(new URL("../../../data/manual/rwc2027.json", import.meta.url), "utf-8"));
 // 出場国名（プール表の日本語短縮名）→ 各国ハブページの slug。
@@ -216,6 +217,16 @@ const jsonLdData = {
                 ))}
               </tbody>
             </table>
+          </div>
+          <div class="mt-6">
+            <EditorBox
+              title="プールE、日本の勝ち筋を考えてみる"
+              lines={[
+                "相手はフランス、サモア、アメリカ。フランス戦（10月9日・ブリスベン）は正直いちばん厳しい。",
+                "鍵は初戦のサモア戦（10月3日・ニューカッスル）。ここを勝てば、アメリカ戦を勝って2勝で決勝トーナメントが見える。",
+                "落としても3位の成績上位4に入る道はあるけど、初戦で転ぶと全部苦しくなる。まずサモア戦。",
+              ]}
+            />
           </div>
         </section>
 

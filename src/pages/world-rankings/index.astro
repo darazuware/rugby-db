@@ -1,10 +1,19 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import WorldRankingsComponent from "../../components/WorldRankings";
+import EditorBox from "../../components/EditorBox.astro";
 import { getWorldRankings } from "../../lib/worldRankings";
 
 // BFF経由でデータ取得。失敗時はキャッシュJSONにフォールバック。
 const rankingsData = await getWorldRankings();
+
+// 手動更新対象: 下の順位・レーティングポイント・点差は固定の文章で、ランキングの自動更新では変わらない。
+// 表の数値と食い違ったら、この本文を手で直す（2026-11-30 時点の数値）。
+const highlightLines = [
+    "1位フランス（90.58）と2位アイルランド（90.43）の差は0.15。ほぼ同点で、次に当たればすぐ入れ替わる。",
+    "日本は13位（74.26）。すぐ上の12位ジョージアとは0.60差で、ここが今の日本の「壁」。",
+    "個人的にはこの0.60をどう詰めるかが、2027年W杯のプール順位にも直結すると思って見ている。",
+];
 ---
 
 <Layout 
@@ -35,7 +44,9 @@ const rankingsData = await getWorldRankings();
                 mens={rankingsData.mens} 
                 womens={rankingsData.womens}
                 updatedAt={rankingsData.updated_at}
-            />
+            >
+                <EditorBox title="今週の世界ランキング、ここだけ見ればいい" lines={highlightLines} />
+            </WorldRankingsComponent>
         )}
     </div>
 </Layout>

@@ -1,0 +1,15 @@
+---
+// 編集部の見どころボックス（黄×黒）。本文は承認済みの文章を各ページから渡す。
+interface Props {
+  title: string;
+  lines: string[];
+}
+const { title, lines } = Astro.props;
+---
+
+<aside class="overflow-hidden rounded-lg border-2 border-[var(--brand)] bg-black">
+  <h2 class="bg-[var(--brand)] px-4 py-2 text-base md:text-lg font-black text-[var(--on-brand)]">{title}</h2>
+  <div class="space-y-1 px-4 py-3 text-sm md:text-base font-bold leading-relaxed text-white">
+    {lines.map((line) => <p>{line}</p>)}
+  </div>
+</aside>
