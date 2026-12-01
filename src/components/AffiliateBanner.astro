@@ -19,7 +19,8 @@ interface BannerInfo {
 }
 
 const getBannerInfo = (leagueId?: string): BannerInfo | null => {
-    const providers = getWatchProviders(leagueId ?? "league-one");
+    // league 未指定（他リーグの選手ページ等）では、注記付きの提携先は出さない
+    const providers = getWatchProviders(leagueId ?? "league-one").filter((p) => leagueId || !p.note);
     const primary = providers[0];
     // 視聴サービス未登録のリーグ（urc / premiership 等）はバナー自体を出さない
     if (!primary) return null;
@@ -64,6 +65,8 @@ const getBannerInfo = (leagueId?: string): BannerInfo | null => {
 };
 
 const banner = getBannerInfo(league);
+// 先頭以外の注記付き提携先（リーグワンのスカパー！）は2つ目のボタンで出す
+const extras = league ? getWatchProviders(league).slice(1).filter((p) => p.note) : [];
 ---
 
 {banner && (
@@ -120,6 +123,17 @@ const banner = getBannerInfo(league);
                 {banner.buttonText}
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
             </a>
+            {extras.map((p) => (
+                <div class="flex flex-col gap-2">
+                    <a href={p.url}
+                       target={AFFILIATE_LINK_ATTRS.target}
+                       rel={AFFILIATE_LINK_ATTRS.rel}
+                       class="inline-flex items-center justify-center px-8 py-4 bg-yellow-400 text-black rounded-2xl font-black text-base hover:bg-white transition-all">
+                        {p.name}で見る
+                    </a>
+                    <span class="text-[10px] font-bold text-white/70">{p.note}</span>
+                </div>
+            ))}
             {
                 type !== "card" && (
                     <span class="hidden md:inline-block text-xs font-bold text-foreground/40 italic">

@@ -6,6 +6,7 @@ import { isLive } from "../../lib/news";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import MagazineBanner from "../../components/MagazineBanner.astro";
 import AffiliateSlot from "../../components/AffiliateSlot.astro";
+import WatchButton from "../../components/WatchButton.astro";
 import ScoringLegend from "../../components/ScoringLegend.astro";
 import RelatedMatchArticles from "../../components/RelatedMatchArticles.astro";
 
@@ -129,6 +130,8 @@ const formatDate = (date: Date) => {
 
         {isJapanMatch && <RelatedMatchArticles slug={slug} />}
         {isJapanMatch && <ScoringLegend />}
+
+        {slug === "league-one-how-to-watch" && <WatchButton leagueId="league-one" class="mt-10" />}
 
         {slotKind && <AffiliateSlot kind={slotKind} ids={isMatchReview ? ["jsports", "dazn"] : undefined} />}
 

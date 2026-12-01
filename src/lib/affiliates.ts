@@ -5,7 +5,7 @@
 // 重要: 現在のURLは各サービスの公式サイト（アフィリエイトIDなし）。
 // 実際のアフィリエイトリンクはユーザーがASP管理画面から取得し、本ファイルに直接貼ること。
 // AIはこのファイルに実ID（ASPリンク）を書かない。
-// 例外: wowow のアクセストレード提携リンクはオーナー指示で反映済み。
+// 例外: wowow のアクセストレード提携リンクと skyperfectv のA8.net提携リンクはオーナー指示で反映済み。
 
 export const AFFILIATE_LINK_ATTRS = {
     rel: "sponsored noopener",
@@ -17,22 +17,32 @@ export interface WatchProvider {
     name: string;
     /** ASP経由の視聴導線URL。本番URLはユーザーが貼るまでプレースホルダーのまま。 */
     url: string;
+    /** 提携リンク。試合カード等の compact 表示でも省略しない */
+    affiliate?: boolean;
+    /** ボタンの近くに出す注記（PR表記を含める） */
+    note?: string;
 }
 
 // 視聴サービス定義（ASP切替時はここだけ差し替える）
 export const WATCH_PROVIDERS: Record<string, WatchProvider> = {
     dazn: { id: "dazn", name: "DAZN", url: "https://www.dazn.com/ja-JP/welcome" },
     jsports: { id: "jsports", name: "J SPORTS", url: "https://www.jsports.co.jp/rugby/" },
-    wowow: { id: "wowow", name: "WOWOW", url: "https://h.accesstrade.net/sp/cc?rk=0100plab00on8j" },
-    skyperfectv: { id: "skyperfectv", name: "スカパー!", url: "https://www.skyperfectv.co.jp/" },
+    wowow: { id: "wowow", name: "WOWOW", url: "https://h.accesstrade.net/sp/cc?rk=0100plab00on8j", affiliate: true },
+    skyperfectv: {
+        id: "skyperfectv",
+        name: "スカパー！",
+        url: "https://px.a8.net/svt/ejp?a8mat=4AV1SI+Q73EA+461Y+6D4GI",
+        affiliate: true,
+        note: "PR｜スカパー！ではJ SPORTS 1〜4を視聴できます（要契約）",
+    },
 };
 
 // リーグID → 視聴サービス対応表
 export const LEAGUE_WATCH_MAP: Record<string, string[]> = {
-    "league-one": ["jsports", "dazn"],
-    "league-one-d1": ["jsports", "dazn"],
-    "league-one-d2": ["jsports", "dazn"],
-    "league-one-d3": ["jsports", "dazn"],
+    "league-one": ["jsports", "skyperfectv", "dazn"],
+    "league-one-d1": ["jsports", "skyperfectv", "dazn"],
+    "league-one-d2": ["jsports", "skyperfectv", "dazn"],
+    "league-one-d3": ["jsports", "skyperfectv", "dazn"],
     "top14": ["dazn"],
     "super-rugby": ["wowow"],
     // urc / premiership は国内視聴手段が未検証のため未登録（既存記事は「国内配信なし」と記載、

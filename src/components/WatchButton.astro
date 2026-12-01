@@ -12,9 +12,11 @@ interface Props {
 }
 
 const { leagueId, compact = false, class: className = "" } = Astro.props;
+// compact は先頭1件＋提携リンク
 const providers = compact
-    ? getWatchProviders(leagueId).slice(0, 1)
+    ? getWatchProviders(leagueId).filter((p, i) => i === 0 || p.affiliate)
     : getWatchProviders(leagueId);
+const notes = providers.flatMap((p) => (p.note ? [p.note] : []));
 ---
 
 {
@@ -33,6 +35,9 @@ const providers = compact
                 >
                     {compact ? `${p.name}で見る` : `この試合を見る（${p.name}）`}
                 </a>
+            ))}
+            {notes.map((note) => (
+                <span class="basis-full text-[10px] font-bold opacity-70">{note}</span>
             ))}
         </div>
     )
