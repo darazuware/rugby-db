@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-01T13:20:00+09:00",
+  "checked_at": "2026-12-01T20:04:31+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "a6f13b0c059b1a4b"
+      "hash": "e0b1fb148d9c8c9f"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "46ce2d6d0056f0af"
+      "hash": "2a9b4a5bec71215b"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
       "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9007",
+      "title": "お知らせ 2026年12月1日 大阪市 横山英幸市長を表敬訪問しました",
+      "date": "2026-12-01"
     },
     {
       "url": "https://docomo-rugby.jp/game/report.html?id=354",
@@ -221,11 +226,6 @@
       "url": "https://docomo-rugby.jp/news/detail.html?id=8874",
       "title": "お知らせ 2026年9月15日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 SA広島戦試合会場決定のお知らせ",
       "date": "2026-09-15"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8870",
-      "title": "お知らせ 2026年9月8日 ホストタウン活動スケジュール掲載開始のお知らせ",
-      "date": "2026-09-08"
     }
   ]
 }

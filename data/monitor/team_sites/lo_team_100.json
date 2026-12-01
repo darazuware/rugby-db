@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-01T13:20:00+09:00",
+  "checked_at": "2026-12-01T20:04:31+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "d4bbe15ae58479f4"
+      "hash": "8bacb99e6c87a47a"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "a9249bbc3ab57741"
+      "hash": "246c595b8675165c"
     }
   ],
   "items": [
+    {
+      "url": "https://urayasu-d-rocks.com/news/event/index_2110.html",
+      "title": "イベント 2026.12.01 2026.12.17 浦安Dパーク開放イベント「ウェルネスプロジェクト～ヨガイベント～」実施のお知らせ",
+      "date": "2026-12-01"
+    },
     {
       "url": "https://urayasu-d-rocks.com/news/game/index_2108.html",
       "title": "ゲーム 2026.11.27 【12月20日(日) 栃木H戦】特設サイト公開および宮城県民ご招待企画 応募期間延長のお知らせ",
@@ -59,7 +64,7 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/team/index_2091.html",
-      "title": "チーム 2026.11.20 2026-27シーズン プロモーションビデオ公開のお知らせ",
+      "title": "2026.11.20 ニュース 2026-27シーズン プロモーションビデオ公開のお知らせ",
       "date": "2026-11-20"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://urayasu-d-rocks.com/news/fanclub/index_2066.html",
       "title": "2026.10.24 ニュース 2026.10.30「D-Rockersテーマ別対話会（試合イベントの部）」開催のお知らせ",
       "date": "2026-10-24"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/fanclub/index_2065.html",
-      "title": "2026.10.23 ニュース 2026.10.29「第2回 Club D-Rockers交流会」開催のお知らせ",
-      "date": "2026-10-23"
     }
   ]
 }

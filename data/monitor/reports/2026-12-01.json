@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T13:20:00+09:00",
+  "checked_at": "2026-12-01T20:04:31+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -9,7 +9,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://urayasu-d-rocks.com/news/event/index_2110.html",
+          "title": "イベント 2026.12.01 2026.12.17 浦安Dパーク開放イベント「ウェルネスプロジェクト～ヨガイベント～」実施のお知らせ",
+          "date": "2026-12-01",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://urayasu-d-rocks.com/",
         "https://urayasu-d-rocks.com/news/"
@@ -26,8 +33,20 @@
       "item_count": 60,
       "new_items": [
         {
-          "url": "https://www.kobesteelers.com/member/",
-          "title": "2026/12/1 チーム 選手・スタッフ一覧ページ更新しました",
+          "url": "https://www.kobesteelers.com/news/post37063/",
+          "title": "2026/12/1 チーム 弘津 英司ディレクターが2025-26シーズン 日本トップリーグ連携機構「トップリーグトロフィー」を受賞しました",
+          "date": "2026-12-01",
+          "category": null
+        },
+        {
+          "url": "https://www.kobesteelers.com/news/post36891/",
+          "title": "2026/12/1 メディア 12月7日(月)、11日(金)ラグビーわんだほー！～ラグビー情報番組～特別編 リーグワン 2026-27のミカタ放送のお知らせ",
+          "date": "2026-12-01",
+          "category": null
+        },
+        {
+          "url": "https://www.kobesteelers.com/news/post36860/",
+          "title": "2026/12/1 チケット NTTリーグワン2026-27 第1節 トヨタヴェルブリッツ戦 自由席エリア拡大のお知らせ",
           "date": "2026-12-01",
           "category": null
         }
@@ -47,8 +66,15 @@
       "official_url": "https://panasonic.co.jp/sports/wildknights/",
       "status": "ok",
       "first_run": false,
-      "item_count": 38,
-      "new_items": [],
+      "item_count": 39,
+      "new_items": [
+        {
+          "url": "https://panasonic.co.jp/sports/wildknights/team/schedule/",
+          "title": "チーム 2026年12月01日 12月度チームスケジュール ニュースを見る",
+          "date": "2026-12-01",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://panasonic.co.jp/sports/wildknights/",
         "https://panasonic.co.jp/sports/wildknights/news/"
@@ -75,29 +101,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4421/",
-          "title": "2026.11.30 コラム 【プレシーズンマッチレポート】 vsスカイアクティブズ広島",
-          "date": "2026-11-30",
-          "category": null
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4422/",
-          "title": "2026.11.29 コラム 【プレシーズンマッチレポート】vsレッドハリケーンズ大阪",
-          "date": "2026-11-29",
-          "category": null
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4420/",
-          "title": "2026.11.29 【Preseason Match Report】 vs MAZDA SKYACTIVS HIROSHIMA",
-          "date": "2026-11-29",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://verblitz.toyotatimes-sports.toyota/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -108,17 +113,9 @@
       "status": "ok",
       "first_run": false,
       "item_count": 28,
-      "new_items": [
-        {
-          "url": "https://www.honda-heat.jp/news/2506/",
-          "title": "トピックス 2026.12.1 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ",
-          "date": "2026-12-01",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
-        "https://www.honda-heat.jp/",
-        "https://www.honda-heat.jp/news/"
+        "https://www.honda-heat.jp/"
       ],
       "rename_signals": []
     },
@@ -130,20 +127,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261201.html-0",
-          "title": "2026-12-01 選手と行く！全緑応援バスツアー 第2弾 1/9（土）埼玉WK戦 参加者募集",
-          "date": "2026-12-01",
-          "category": null
-        },
-        {
-          "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261201.html",
-          "title": "2026-12-01 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ",
-          "date": "2026-12-01",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.mhi.com/jp/company/sports/dynaboars/",
         "https://www.mhi.com/jp/company/sports/dynaboars/news"
@@ -157,25 +141,18 @@
       "official_url": "https://www.canon-eagles.jp/",
       "status": "ok",
       "first_run": false,
-      "item_count": 12,
+      "item_count": 13,
       "new_items": [
         {
-          "url": "https://www.canon-eagles.jp/news/info/20261201.html",
-          "title": "2026.12.01 TEAM ホストエリアパートナー契約締結のお知らせ 株式会社崎陽軒",
-          "date": "2026-12-01",
-          "category": "roster"
-        },
-        {
-          "url": "https://www.canon-eagles.jp/news/info/20261201-2.html",
-          "title": "2026.12.01 TEAM 「横濱ハーバースペシャルマッチ」の開催が決定しました",
+          "url": "https://www.canon-eagles.jp/academy/class/monthly_rugby.html",
+          "title": "2026.12.01 ACADEMY 横浜キヤノンイーグルス×新横浜公園 ラグビー教室（12月12日）",
           "date": "2026-12-01",
           "category": null
         }
       ],
       "changed_pages": [
         "https://www.canon-eagles.jp/",
-        "https://www.canon-eagles.jp/news/",
-        "https://www.canon-eagles.jp/news/info/2026.html"
+        "https://www.canon-eagles.jp/news/"
       ],
       "rename_signals": []
     },
@@ -189,16 +166,22 @@
       "item_count": 5,
       "new_items": [
         {
-          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261201a.html",
-          "title": "富士通株式会社とオフィシャルパートナー新規契約のお知らせ",
+          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261201d.html",
+          "title": "株式会社リコー創立90周年記念企画「PENTAX Papilio III WR BlackRams Tokyo model」発売のお知らせ",
           "date": "2026-12-01",
           "category": null
         },
         {
-          "url": "https://blackrams-tokyo.com/news/members/2026-2027/20261130a.html",
-          "title": "マット・テイラー ヘッドアシスタントコーチ退団のお知らせ",
-          "date": "2026-11-30",
-          "category": "roster"
+          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261201c.html",
+          "title": "2026-27シーズン出陣式 新グッズ販売のお知らせ",
+          "date": "2026-12-01",
+          "category": null
+        },
+        {
+          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261201b.html",
+          "title": "12月1日から世田谷区を黒く染める「ブラックラムズウィーク」初開催のお知らせ",
+          "date": "2026-12-01",
+          "category": null
         }
       ],
       "changed_pages": [
@@ -215,10 +198,7 @@
       "first_run": false,
       "item_count": 60,
       "new_items": [],
-      "changed_pages": [
-        "https://www.kubota-spears.com/",
-        "https://www.kubota-spears.com/news/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -231,9 +211,27 @@
       "item_count": 33,
       "new_items": [
         {
-          "url": "https://www.shizuoka-bluerevs.com/news/3271",
-          "title": "2026.11.30[MON] EVENT 【Rev-1お笑い大集合！】よしもと芸人4組の来場が決定！",
-          "date": "2026-11-30",
+          "url": "https://www.shizuoka-bluerevs.com/news/3294",
+          "title": "2026.12.1[TUE] GOODS ＜2026-27勝守・必勝祈願熊手＞ 見付天神 矢奈比賣神社にて授与開始",
+          "date": "2026-12-01",
+          "category": null
+        },
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3292",
+          "title": "2026.12.1[TUE] SPONSOR オフィシャルパートナー(2026-27シーズン)のご紹介",
+          "date": "2026-12-01",
+          "category": null
+        },
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3287",
+          "title": "2026.12.1[TUE] SCHOOL ＜12月ラグビースクール体験者限定！＞体験会参加でホーム開幕戦の豪華2大特典をGET！",
+          "date": "2026-12-01",
+          "category": null
+        },
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3283",
+          "title": "2026.11.27[FRI] FAN CLUB 12/27(日)は＜CLUB REVS特別企画＞を実施！",
+          "date": "2026-11-27",
           "category": null
         }
       ],
@@ -263,19 +261,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 42,
-      "new_items": [
-        {
-          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1201-01/",
-          "title": "MEDIA 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ 2026.12.01",
-          "date": "2026-12-01",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.jreast.co.jp/greenwarriors/",
-        "https://www.jreast.co.jp/greenwarriors/news/2026/",
-        "https://www.jreast.co.jp/greenwarriors/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -286,9 +273,29 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.kyudenvoltex.com/news/1029",
+          "title": "地域・社会貢献 2026年12月01日 NEW 九州電力香椎競技場でラグビークリニックを開催しました",
+          "date": "2026-12-01",
+          "category": null
+        },
+        {
+          "url": "https://www.kyudenvoltex.com/news/1028",
+          "title": "試合情報 2026年12月01日 NEW 【リーグワン | ビジター】12/13(日)JR東日本グリーンウォリアーズ東葛戦のお知らせ",
+          "date": "2026-12-01",
+          "category": null
+        },
+        {
+          "url": "https://www.kyudenvoltex.com/news/1022",
+          "title": "お知らせ 2026年12月01日 NEW 【リーグワン 1/17開催】北九州市民無料招待&ホスト2試合連続来場者優待",
+          "date": "2026-12-01",
+          "category": null
+        }
+      ],
       "changed_pages": [
-        "https://www.kyudenvoltex.com/"
+        "https://www.kyudenvoltex.com/",
+        "https://www.kyudenvoltex.com/news/"
       ],
       "rename_signals": []
     },
@@ -301,7 +308,9 @@
       "first_run": false,
       "item_count": 47,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://blue-sharks.jp/"
+      ],
       "rename_signals": []
     },
     {
@@ -326,14 +335,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 13,
-      "new_items": [
-        {
-          "url": "https://kamaishi-seawaves.com/news/info/33585/",
-          "title": "お知らせ 2026.12.1 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ",
-          "date": "2026-12-01",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://kamaishi-seawaves.com/",
         "https://kamaishi-seawaves.com/news/",
@@ -351,8 +353,7 @@
       "item_count": 25,
       "new_items": [],
       "changed_pages": [
-        "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/"
+        "https://hanazono-liners.jp/"
       ],
       "rename_signals": []
     },
@@ -376,7 +377,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 42,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://docomo-rugby.jp/news/detail.html?id=9007",
+          "title": "お知らせ 2026年12月1日 大阪市 横山英幸市長を表敬訪問しました",
+          "date": "2026-12-01",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://docomo-rugby.jp/",
         "https://docomo-rugby.jp/news/"
@@ -407,7 +415,10 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://www.rugguts.secom.co.jp/",
+        "https://www.rugguts.secom.co.jp/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -419,11 +430,7 @@
       "first_run": false,
       "item_count": 15,
       "new_items": [],
-      "changed_pages": [
-        "https://rrrfc.red/",
-        "https://rrrfc.red/blog/",
-        "https://rrrfc.red/categories/news/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -436,7 +443,6 @@
       "item_count": 45,
       "new_items": [],
       "changed_pages": [
-        "https://www.skyactivs.com/",
         "https://www.skyactivs.com/news/2091"
       ],
       "rename_signals": []
@@ -498,22 +504,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "リコーブラックラムズ東京",
-      "url": "https://blackrams-tokyo.com/news/members/2026-2027/20261130a.html",
-      "title": "マット・テイラー ヘッドアシスタントコーチ退団のお知らせ",
-      "date": "2026-11-30",
-      "category": "roster"
-    },
-    {
-      "source": "横浜キヤノンイーグルス",
-      "url": "https://www.canon-eagles.jp/news/info/20261201.html",
-      "title": "2026.12.01 TEAM ホストエリアパートナー契約締結のお知らせ 株式会社崎陽軒",
-      "date": "2026-12-01",
-      "category": "roster"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "ヤクルトレビンズ戸田: 記事リンクを抽出できない（JS描画の可能性）: https://www.yakult.co.jp/sports/rugby/",

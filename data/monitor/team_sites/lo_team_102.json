@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-01T13:20:00+09:00",
+  "checked_at": "2026-12-01T20:04:31+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "8c8cfcd1e690add4"
+      "hash": "966610c8181cfb89"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "287fb32c08b413c2"
+      "hash": "f7acba45f1f7d95d"
     }
   ],
   "items": [
@@ -36,6 +36,11 @@
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261205/",
       "title": "試合詳細",
       "date": "2026-12-05"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/team/schedule/",
+      "title": "チーム 2026年12月01日 12月度チームスケジュール ニュースを見る",
+      "date": "2026-12-01"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261130_01/",

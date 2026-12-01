@@ -3,20 +3,35 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-01T13:20:00+09:00",
+  "checked_at": "2026-12-01T20:04:31+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "5bd86b472402409e"
+      "hash": "9a046a25ba69b3d4"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "037068cf87203fe1"
+      "hash": "dc79decb5bbeebc0"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kyudenvoltex.com/news/1029",
+      "title": "地域・社会貢献 2026年12月01日 NEW 九州電力香椎競技場でラグビークリニックを開催しました",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1028",
+      "title": "試合情報 2026年12月01日 NEW 【リーグワン | ビジター】12/13(日)JR東日本グリーンウォリアーズ東葛戦のお知らせ",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1022",
+      "title": "お知らせ 2026年12月01日 NEW 【リーグワン 1/17開催】北九州市民無料招待&ホスト2試合連続来場者優待",
+      "date": "2026-12-01"
+    },
     {
       "url": "https://www.kyudenvoltex.com/news/1025",
       "title": "チケット・ 試合情報",
@@ -103,11 +118,6 @@
       "date": "2026-10-16"
     },
     {
-      "url": "https://www.kyudenvoltex.com/news/1012",
-      "title": "地域・社会貢献 2026年10月15日 JAPAN BASEでラグビークリニックを開催しました",
-      "date": "2026-10-15"
-    },
-    {
       "url": "https://www.kyudenvoltex.com/news/1011",
       "title": "チーム 2026年10月07日 2026年度 新加入スタッフのお知らせ",
       "date": "2026-10-07"
@@ -131,11 +141,6 @@
       "url": "https://www.kyudenvoltex.com/news/1005",
       "title": "お知らせ 2026年09月07日 「ジャパンラグビー リーグワン ライジング 2026」一部試合開催中止のお知らせ",
       "date": "2026-09-07"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/1003",
-      "title": "お知らせ 2026年09月01日 今後のチーム活動に関するお知らせ",
-      "date": "2026-09-01"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/996",
@@ -176,11 +181,6 @@
       "url": "https://www.kyudenvoltex.com/news/979",
       "title": "試合情報 2026年04月23日 【FC会員限定】「ファン感謝DAY Charger大放電祭り」参加募集のお知らせ",
       "date": "2026-04-23"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/976",
-      "title": "試合情報 2026年04月17日 【リーグワン | ホスト】4/24(金) 豊田自動織機シャトルズ愛知戦のお知らせ(4/17更新)",
-      "date": "2026-04-17"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/978",

@@ -3,20 +3,35 @@
   "league": "league-one-d1",
   "name": "静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-01T13:20:00+09:00",
+  "checked_at": "2026-12-01T20:04:31+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "b08c977f51bd4d66"
+      "hash": "7a0640e8d1161fd3"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "9c1e50afb6d147c5"
+      "hash": "971af1a1399535b9"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3294",
+      "title": "2026.12.1[TUE] GOODS ＜2026-27勝守・必勝祈願熊手＞ 見付天神 矢奈比賣神社にて授与開始",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3292",
+      "title": "2026.12.1[TUE] SPONSOR オフィシャルパートナー(2026-27シーズン)のご紹介",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3287",
+      "title": "2026.12.1[TUE] SCHOOL ＜12月ラグビースクール体験者限定！＞体験会参加でホーム開幕戦の豪華2大特典をGET！",
+      "date": "2026-12-01"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3293",
       "title": "2026.11.30[MON] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（11/24～11/27）",
@@ -45,6 +60,11 @@
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3288",
       "title": "2026.11.27[FRI] GOODS 2027卓上カレンダー販売開始！新グッズ情報（vs.東京サントリーサンゴリアス／ヤマハ大久保グラウンド）",
+      "date": "2026-11-27"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3283",
+      "title": "2026.11.27[FRI] FAN CLUB 12/27(日)は＜CLUB REVS特別企画＞を実施！",
       "date": "2026-11-27"
     },
     {
@@ -96,26 +116,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3277",
       "title": "2026.11.18[WED] SDGs 磐田市資源循環アワードを受賞",
       "date": "2026-11-18"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3268",
-      "title": "2026.11.18[WED] TEAM チーム名変更に関するお知らせ",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3266",
-      "title": "2026.11.18[WED] SPONSOR 第5節のマッチデーパートナーに西静岡ヤクルト販売株式会社が決定",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3275",
-      "title": "2026.11.17[TUE] HOST AREA 【ホストエリア活動】菊川市 令和8年度新規採用職員・令和9年度内定者合同研修にてタグラグビーでのチームビルディングを実施しました",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3274",
-      "title": "2026.11.17[TUE] HOST AREA 【ホストエリア活動】平野ビニール工業株式会社 社員向けチームビルディング研修にてタグラグビーを実施しました",
-      "date": "2026-11-17"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3259",

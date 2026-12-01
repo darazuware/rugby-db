@@ -3,28 +3,43 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-01T13:20:00+09:00",
+  "checked_at": "2026-12-01T20:04:31+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "4ba1a5141f46fbb4"
+      "hash": "0e1febb7dc8c3f9b"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "5dce3069f9643178"
+      "hash": "643c19919228f729"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
-      "hash": "c22b6380742b73c6"
+      "hash": "eda6afa3acaf6aeb"
     },
     {
       "url": "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/",
-      "hash": "e45d6d801505a8a3"
+      "hash": "6b487de350fa024d"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37063/",
+      "title": "2026/12/1 チーム 弘津 英司ディレクターが2025-26シーズン 日本トップリーグ連携機構「トップリーグトロフィー」を受賞しました",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post36891/",
+      "title": "2026/12/1 メディア 12月7日(月)、11日(金)ラグビーわんだほー！～ラグビー情報番組～特別編 リーグワン 2026-27のミカタ放送のお知らせ",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post36860/",
+      "title": "2026/12/1 チケット NTTリーグワン2026-27 第1節 トヨタヴェルブリッツ戦 自由席エリア拡大のお知らせ",
+      "date": "2026-12-01"
+    },
     {
       "url": "https://www.kobesteelers.com/member/",
       "title": "2026/12/1 チーム 選手・スタッフ一覧ページ更新しました",
@@ -211,16 +226,6 @@
       "date": "2026-11-16"
     },
     {
-      "url": "https://www.kobesteelers.com/interview/post36520/",
-      "title": "2026/11/16 チーム 【試合レポート】 11月14日(土) プレシーズンマッチ 静岡ブルーレヴズ戦",
-      "date": "2026-11-16"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36410/",
-      "title": "2026/11/13 社会貢献 【選手イベント参加情報】11月18日(水)兵庫県東灘警察署の一日署長に山下 裕史選手が任命されました",
-      "date": "2026-11-13"
-    },
-    {
       "url": "https://www.kobesteelers.com/news/post36334/",
       "title": "2026/11/13 お知らせ 11月20日(金)「コベルコ神戸スティーラーズ ドライブ応援キャンペーン」募集開始のお知らせ",
       "date": "2026-11-13"
@@ -319,11 +324,6 @@
       "url": "https://www.kobesteelers.com/news/post32450/",
       "title": "2026/3/13 お知らせ 神戸市営地下鉄総合運動公園駅のエスカレーター改修工事について",
       "date": "2026-03-13"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post30504/",
-      "title": "2026/1/23 お知らせ サーバーメンテナンスのお知らせ",
-      "date": "2026-01-23"
     }
   ]
 }
