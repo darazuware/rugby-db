@@ -3,24 +3,29 @@
   "league": "league-one-d2",
   "name": "日本製鉄釜石シーウェイブス",
   "official_url": "https://kamaishi-seawaves.com/",
-  "checked_at": "2026-11-30T20:03:44+09:00",
+  "checked_at": "2026-12-01T13:20:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://kamaishi-seawaves.com/",
-      "hash": "c84d5df58c5c232d"
+      "hash": "72b1ceeebcd591d5"
     },
     {
       "url": "https://kamaishi-seawaves.com/news/",
-      "hash": "634cd10ad7a013df"
+      "hash": "8bf2d2e6dc41d5ad"
     },
     {
       "url": "https://kamaishi-seawaves.com/news/info/",
-      "hash": "a119134cae541535"
+      "hash": "b163197e46857f9d"
     }
   ],
   "items": [
+    {
+      "url": "https://kamaishi-seawaves.com/news/info/33585/",
+      "title": "お知らせ 2026.12.1 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ",
+      "date": "2026-12-01"
+    },
     {
       "url": "https://kamaishi-seawaves.com/news/info/33562/",
       "title": "お知らせ 2026.11.27 NTTリーグワン2026-27 ホストゲーム 福島県いわき市 自治体連携ご招待キャンペーンのお知らせ",
@@ -80,11 +85,6 @@
       "url": "https://kamaishi-seawaves.com/news/info/33084/",
       "title": "お知らせ 2026.10.27 事業部移転のお知らせ",
       "date": "2026-10-27"
-    },
-    {
-      "url": "https://kamaishi-seawaves.com/news/info/33038/",
-      "title": "お知らせ 2026.10.23 釜石鵜住居復興スタジアムで津波避難訓練を実施しました",
-      "date": "2026-10-23"
     }
   ]
 }

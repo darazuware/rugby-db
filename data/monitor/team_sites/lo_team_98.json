@@ -3,23 +3,28 @@
   "league": "league-one-d1",
   "name": "静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-11-30T20:03:44+09:00",
+  "checked_at": "2026-12-01T13:20:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "65e1771b22c5e90e"
+      "hash": "b08c977f51bd4d66"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "f388c6531b92a615"
+      "hash": "9c1e50afb6d147c5"
     }
   ],
   "items": [
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3293",
       "title": "2026.11.30[MON] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（11/24～11/27）",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3271",
+      "title": "2026.11.30[MON] EVENT 【Rev-1お笑い大集合！】よしもと芸人4組の来場が決定！",
       "date": "2026-11-30"
     },
     {
@@ -121,11 +126,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3257",
       "title": "TICKET 2026/11/17 10名以上で10%お得 団体観戦チケット",
       "date": "2026-11-17"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3272",
-      "title": "2026.11.16[MON] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（11/9～11/14）",
-      "date": "2026-11-16"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3258",

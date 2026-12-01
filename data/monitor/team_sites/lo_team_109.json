@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "NECグリーンロケッツ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-11-30T20:03:44+09:00",
+  "checked_at": "2026-12-01T13:20:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "57ecc1737a0d5d07"
+      "hash": "8bc69de0ff064e25"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "45c373d97ddc3d6e"
+      "hash": "3fc498c9f8b40187"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/",
-      "hash": "176f716e46ea57e0"
+      "hash": "7228c23fc3c2977e"
     }
   ],
   "items": [
@@ -35,6 +35,11 @@
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-04/",
       "title": "試合情報",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1201-01/",
+      "title": "MEDIA 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ 2026.12.01",
+      "date": "2026-12-01"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1126-01/",

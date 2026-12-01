@@ -3,16 +3,26 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-11-30T20:03:44+09:00",
+  "checked_at": "2026-12-01T13:20:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "2a4f62a5135b2909"
+      "hash": "ce3e456d781175fa"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261201a.html",
+      "title": "富士通株式会社とオフィシャルパートナー新規契約のお知らせ",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://blackrams-tokyo.com/news/members/2026-2027/20261130a.html",
+      "title": "マット・テイラー ヘッドアシスタントコーチ退団のお知らせ",
+      "date": "2026-11-30"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/team/2026-2027/20261127a.html",
       "title": "2026-27シーズン スローガン及びキービジュアルのお知らせ",
@@ -24,19 +34,9 @@
       "date": "2026-11-26"
     },
     {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261126a.html",
-      "title": "株式会社FROMとオフィシャルパートナー新規契約のお知らせ",
-      "date": "2026-11-26"
-    },
-    {
       "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261126a.html",
       "title": "11月28日(土) プレシーズンマッチ2026 浦安D-Rocks戦 メンバーのお知らせ",
       "date": "2026-11-26"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/fanzone/2026-2027/20261125c.html",
-      "title": "2026-27ブラックラムズ東京ファンクラブ『RAMOVE』来場登録のお知らせ",
-      "date": "2026-11-25"
     }
   ]
 }

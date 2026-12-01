@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-11-30T20:03:44+09:00",
+  "checked_at": "2026-12-01T13:20:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "af75b321668e389b"
+      "hash": "e41b7161e70970b5"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "7c663e0cc921dee9"
+      "hash": "19fe4499262ea977"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261201.html-0",
+      "title": "2026-12-01 選手と行く！全緑応援バスツアー 第2弾 1/9（土）埼玉WK戦 参加者募集",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261201.html",
+      "title": "2026-12-01 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ",
+      "date": "2026-12-01"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261127.html",
       "title": "2026-11-27 日本代表｜チャーリー・ローレンス選手、淺岡俊亮選手がウェールズ代表戦の試合登録メンバーに選出",
@@ -49,12 +59,12 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261118.html",
-      "title": "2026-11-18 日本代表｜淺岡俊亮選手がヨーロッパ遠征ならびにネーションズチャンピオンシップの大会登録メンバーに選出",
+      "title": "2026-11-18 [ チーム ] [ メディア ] 日本代表｜淺岡俊亮選手がヨーロッパ遠征ならびにネーションズチャンピオンシップの大会登録メンバーに選出",
       "date": "2026-11-18"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261117.html",
-      "title": "2026-11-17 南アフリカ代表｜カート＝リー・アレンゼ選手が3試合連続でスターティングメンバーに選出（アイルランド代表戦）",
+      "title": "2026-11-17 [ チーム ] [ メディア ] 南アフリカ代表｜カート＝リー・アレンゼ選手が3試合連続でスターティングメンバーに選出（アイルランド代表戦）",
       "date": "2026-11-17"
     },
     {
@@ -206,16 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20260908.html-0#2",
       "title": "2026-09-19 [ イベント ] 9/22（火）相模原での一般公開練習は中止とさせていただきます",
       "date": "2026-09-19"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20260915.html",
-      "title": "2026-09-15 [ チーム ] [ メディア ] 男子セブンズ日本代表｜男子SDS別府合宿 参加メンバーに服部選手・吉本選手が選出",
-      "date": "2026-09-15"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/ticket.html",
-      "title": "2026-09-11 [ チーム ] 2026-27シーズン チケット情報を更新しました",
-      "date": "2026-09-11"
     }
   ]
 }
