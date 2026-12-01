@@ -8,13 +8,15 @@ interface Props {
     leagueId?: string | null;
     /** 1件のみ表示するコンパクト表示（試合カード内など） */
     compact?: boolean;
+    /** compact で先頭1件だけにする（試合カードが大量に並ぶページ用） */
+    primaryOnly?: boolean;
     class?: string;
 }
 
-const { leagueId, compact = false, class: className = "" } = Astro.props;
-// compact は先頭1件＋提携リンク
+const { leagueId, compact = false, primaryOnly = false, class: className = "" } = Astro.props;
+// compact は先頭1件＋提携リンク（primaryOnly なら先頭1件のみ）
 const providers = compact
-    ? getWatchProviders(leagueId).filter((p, i) => i === 0 || p.affiliate)
+    ? getWatchProviders(leagueId).filter((p, i) => i === 0 || (!primaryOnly && p.affiliate))
     : getWatchProviders(leagueId);
 const notes = providers.flatMap((p) => (p.note ? [p.note] : []));
 ---
