@@ -12,8 +12,9 @@ interface TeamStanding {
 interface LeagueData {
     id: string;
     name: string;
+    name_jp: string;
     fullName: string;
-    accentColor: string;
+    accent: string;
     teams: TeamStanding[];
 }
 
@@ -27,10 +28,11 @@ const StandingsWidget: React.FC<Props> = ({ leagueStandings }) => {
             {leagueStandings.map((league) => (
                 <div
                     key={league.id}
-                    className="group relative bg-card border border-border-dim rounded-[2.5rem] overflow-hidden hover:border-border-dim/80 transition-all duration-500 hover:shadow-2xl hover:shadow-black/20"
+                    data-accent={league.accent}
+                    className="group relative bg-card border border-border-dim rounded-2xl overflow-hidden hover:border-border-dim/80 transition-all duration-500 hover:shadow-2xl hover:shadow-black/20"
                 >
                     {/* Top Accent Bar */}
-                    <div className={`h-2 w-full ${league.accentColor}`}></div>
+                    <div className="h-2 w-full bg-[var(--accent)]"></div>
 
                     <div className="p-8">
                         <div className="flex justify-between items-start mb-8">
@@ -39,10 +41,10 @@ const StandingsWidget: React.FC<Props> = ({ leagueStandings }) => {
                                     {league.name}
                                 </h3>
                                 <span className="text-[11px] font-black text-foreground/40 uppercase tracking-[0.25em]">
-                                    STANDINGS TOP 3
+                                    順位表 上位3チーム
                                 </span>
                             </div>
-                            <div className={`p-2.5 rounded-2xl bg-foreground/5 border border-border-dim ${league.accentColor.replace('bg-', 'text-')}`}>
+                            <div className="p-2.5 rounded-2xl bg-[var(--accent)] text-[var(--on-accent)]">
                                 <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                                 </svg>
@@ -60,7 +62,7 @@ const StandingsWidget: React.FC<Props> = ({ leagueStandings }) => {
                                     className="standings-row flex items-center justify-between p-4 rounded-3xl bg-foreground/[0.04] border border-border-dim/50 hover:bg-foreground/[0.08] hover:border-border-dim transition-all group/item shadow-sm relative z-10"
                                 >
                                     <div className="flex items-center gap-4">
-                                        <span className={`w-8 h-8 flex items-center justify-center rounded-xl font-black text-sm ${idx === 0 ? 'bg-yellow-400 text-black shadow-lg shadow-yellow-400/20' : 'bg-background text-foreground/40'
+                                        <span className={`w-8 h-8 flex items-center justify-center rounded-xl font-black text-sm ${idx === 0 ? 'bg-[var(--accent)] text-[var(--on-accent)] shadow-lg' : 'bg-background text-foreground/40'
                                             }`}>
                                             {idx + 1}
                                         </span>
@@ -72,13 +74,13 @@ const StandingsWidget: React.FC<Props> = ({ leagueStandings }) => {
                                                 </span>
                                             </div>
                                             <span className="league-category text-[10px] font-black text-foreground/40 uppercase tracking-widest">
-                                                {league.fullName.split(' ')[0]}{' '}CLUB
+                                                {league.name_jp}
                                             </span>
                                         </div>
                                     </div>
                                     <div className="points-wrapper text-right ml-4 flex flex-col items-end gap-1">
                                         <span className="points-label block text-[10px] font-black text-foreground/40 uppercase leading-none">
-                                            PTS
+                                            勝点
                                         </span>
                                         <span className="points-value text-2xl font-black text-foreground italic tracking-tighter tabular-nums leading-none">
                                             {team.points && team.points !== '0' ? team.points : '-'}
@@ -91,9 +93,9 @@ const StandingsWidget: React.FC<Props> = ({ leagueStandings }) => {
 
                         <a
                             href={`/teams/${league.id}`}
-                            className="mt-8 w-full py-4 rounded-3xl bg-foreground/5 border border-border-dim text-foreground font-black text-xs uppercase tracking-widest hover:bg-yellow-400 hover:text-black hover:border-yellow-400 transition-all flex items-center justify-center gap-3 active:scale-95 shadow-lg"
+                            className="mt-8 w-full py-4 rounded-3xl bg-foreground/5 border border-border-dim text-foreground font-black text-xs uppercase tracking-widest hover:bg-[var(--accent)] hover:text-[var(--on-accent)] hover:border-[var(--accent)] transition-all flex items-center justify-center gap-3 active:scale-95 shadow-lg"
                         >
-                            View Full Standings
+                            順位表を見る
                             <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M9 5l7 7-7 7" />
                             </svg>

@@ -10,19 +10,15 @@ import { teamPageHref } from "../lib/teamPages";
 import teamsData from "../../data/teams.json";
 import teamNamesJp from "../../data/team_names_jp.json";
 import { getLiveNews } from "../lib/news";
+import { toCard } from "../lib/newsCards";
+import ArticleCard from "../components/ArticleCard.astro";
+import HeroCarousel from "../components/HeroCarousel.astro";
 import { findTeamNameMapping } from "../utils/team_utils";
 
 const allNews = await getLiveNews();
-const latestNews = allNews.slice(0, 5);
-// ランダム表示用のプール（クライアント側でシャッフル）
-const newsPool = allNews.map(n => ({
-	slug: n.slug,
-	title: n.data.title,
-	description: (n.data.description || "").slice(0, 120),
-	category: n.data.category || "NEWS",
-	date: n.data.pubDate.toLocaleDateString("ja-JP", { year: "numeric", month: "2-digit", day: "2-digit" }),
-}));
-const pickupInitial = newsPool.slice(0, 6);
+const cards = allNews.map(toCard);
+// 一覧は新しい順に24本
+const latestCards = cards.slice(0, 24);
 
 const getTeamMapping = (leagueId: string, teamName: string) =>
     findTeamNameMapping(teamNamesJp as any, leagueId, teamName, true);
@@ -52,65 +48,65 @@ const mapStandings = (leagueId: string) => {
 const leagueStandings = [
 	{
 		id: "league-one",
+		accent: "league-one",
 		name: "LEAGUE ONE",
 		name_jp: "リーグワン",
 		fullName: "ジャパンラグビー リーグワン",
 		title: "Japan Rugby League One",
-		accentColor: "bg-[#E60012]",
 		teams: mapStandings("league-one"),
 	},
 	{
 		id: "super-rugby",
+		accent: "super-rugby",
 		name: "SUPER RUGBY",
 		name_jp: "スーパーラグビー",
 		fullName: "Super Rugby Pacific",
 		title: "Super Rugby Pacific",
-		accentColor: "bg-[#0055A4]",
 		teams: mapStandings("super-rugby"),
 	},
 	{
 		id: "top14",
+		accent: "top14",
 		name: "TOP 14",
 		name_jp: "トップ14",
 		fullName: "Top 14 France",
 		title: "Top 14 France",
-		accentColor: "bg-[#C5A059]",
 		teams: mapStandings("top14"),
 	},
 	{
 		id: "urc",
+		accent: "default",
 		name: "URC",
 		name_jp: "URC",
 		fullName: "United Rugby Championship",
 		title: "United Rugby Championship",
-		accentColor: "bg-[#003366]",
 		teams: mapStandings("urc"),
 	},
 	{
 		id: "premiership",
+		accent: "default",
 		name: "PREM",
 		name_jp: "プレミアシップ",
 		fullName: "Gallagher Premiership",
 		title: "Gallagher Premiership",
-		accentColor: "bg-[#FE5000]",
 		teams: mapStandings("premiership"),
 	},
 	{
 		id: "high-school",
+		accent: "high-school",
 		name: "HIGH SCHOOL",
 		name_jp: "高校ラグビー",
 		fullName: "National High School Rugby",
 		title: "High School Rugby",
-		accentColor: "bg-yellow-400",
 		teams: [],
 	},
 	{
 		id: "university",
+		accent: "university",
 		name: "UNIVERSITY",
 		name_jp: "大学ラグビー",
 		fullName: "National University Rugby",
 		title: "University Rugby",
-		accentColor: "bg-emerald-500",
 		teams: [],
 	},
 ];
@@ -120,178 +116,45 @@ const leagueStandings = [
 	title="RUGBY PICKS | 日本語で読むラグビーメディア｜リーグワン・日本代表・世界の最新ニュース"
 	description="RUGBY PICKS（ラグビーピックス）は、リーグワン・日本代表・海外リーグの試合結果、移籍、注目選手を日本語で届けるラグビーメディア。ニュース、順位表、戦績、選手名鑑、RWC2027特集を掲載。"
 >
-    {/* ヒーローセクション - サイドバーの横でも見栄えが良いように調整 */}
-    <section class="relative overflow-hidden mb-16 rounded-[2rem] sm:rounded-[2.5rem] bg-card/30 border border-border-dim/50 p-6 sm:p-8 md:p-16">
-        <div class="relative z-10">
-            <span class="inline-block px-4 py-1.5 bg-yellow-400 text-black font-black text-[10px] rounded-full mb-6 tracking-widest uppercase italic">
-                Japanese Rugby Media
-            </span>
-            <h1 class="text-5xl md:text-7xl font-black font-display italic mb-6 leading-none uppercase tracking-tighter">
-                Rugby <span class="text-yellow-400">Picks</span>
-            </h1>
-            <p class="text-base md:text-lg text-foreground/70 font-bold mb-10 max-w-xl leading-relaxed">
-                リーグワン・日本代表・海外リーグの試合と選手を、日本語で。<br class="hidden md:block" />
-                試合レポート、移籍情報、RWC2027特集を毎日更新。
-            </p>
-            <div class="flex flex-wrap gap-4">
-                <a href="/news" class="px-8 py-4 bg-yellow-400 text-black font-black text-sm rounded-xl hover:bg-white hover:scale-105 transition-all shadow-xl shadow-yellow-400/20 group flex items-center gap-2">
-                    最新ニュース <span class="group-hover:translate-x-1 transition-transform">→</span>
-                </a>
-            </div>
-        </div>
+    <h1 class="sr-only">RUGBY PICKS（ラグビーピックス）</h1>
 
-        {/* 装飾用背景テキスト */}
-        <div aria-hidden="true" class="absolute -bottom-10 -right-10 text-9xl font-black font-display italic opacity-[0.02] select-none whitespace-nowrap pointer-events-none uppercase">
-            RUGBY
-        </div>
-    </section>
+    <HeroCarousel cards={cards} />
 
-    {/* ピックアップ記事（読み込みごとにランダム入れ替え） */}
     <section class="mb-16">
-        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
-            <div>
-                <h2 class="text-3xl md:text-4xl font-black font-display italic tracking-tighter uppercase">
-                    Pick <span class="text-yellow-400">Up</span>
-                </h2>
-                <p class="text-sm text-foreground/60 font-bold mt-2">
-                    全{newsPool.length}本の記事からランダムで6本。
-                </p>
-            </div>
-            <div class="flex items-center gap-3">
-                <button
-                    type="button"
-                    id="pickup-shuffle"
-                    class="px-5 py-3 bg-foreground/5 border border-border-dim text-foreground/60 font-black text-[11px] rounded-xl uppercase tracking-widest hover:bg-yellow-400 hover:text-black hover:border-yellow-400 transition-all"
-                >
-                    ↻ Shuffle
-                </button>
-                <a href="/news/" class="px-5 py-3 bg-yellow-400 text-black font-black text-[11px] rounded-xl uppercase tracking-widest hover:bg-white transition-all">
-                    全記事を見る →
-                </a>
-            </div>
+        <div class="flex items-end justify-between gap-4 mb-5">
+            <h2 class="text-2xl md:text-3xl font-black font-display italic tracking-tighter">記事一覧</h2>
+            <a href="/news/" class="px-4 py-2 rounded-full bg-[var(--accent)] text-[var(--on-accent)] font-black text-xs whitespace-nowrap">全{cards.length}本を見る →</a>
         </div>
-
-        <div id="pickup-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {pickupInitial.map(item => (
-                <a
-                    href={`/news/${item.slug}/`}
-                    class="group bg-card rounded-[2rem] border border-border-dim p-6 hover:border-yellow-400 transition-all flex flex-col h-full"
-                >
-                    <div class="flex items-center gap-3 mb-4">
-                        <span class="bg-yellow-400 text-black text-[10px] font-black px-2 py-0.5 rounded uppercase tracking-widest">{item.category}</span>
-                        <time class="text-xs text-foreground/40 font-bold font-mono">{item.date}</time>
-                    </div>
-                    <h3 class="text-lg font-black text-foreground group-hover:text-yellow-400 transition-colors mb-3 leading-tight">{item.title}</h3>
-                    <p class="text-sm text-foreground/60 line-clamp-3 mb-6">{item.description}</p>
-                    <div class="mt-auto flex items-center justify-between text-[11px] font-black uppercase tracking-widest text-foreground/20 group-hover:text-yellow-400/60 transition-colors">
-                        <span>Read More</span><span>→</span>
-                    </div>
-                </a>
-            ))}
-        </div>
-
-        <script type="application/json" id="pickup-data" set:html={JSON.stringify(newsPool)} is:inline />
-        <script is:inline>
-            (() => {
-                const grid = document.getElementById("pickup-grid");
-                const raw = document.getElementById("pickup-data");
-                const btn = document.getElementById("pickup-shuffle");
-                if (!grid || !raw) return;
-                let pool = [];
-                try { pool = JSON.parse(raw.textContent || "[]"); } catch { return; }
-                if (pool.length < 7) return;
-
-                const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-                const card = (item) => `
-                    <a href="/news/${esc(item.slug)}/" class="group bg-card rounded-[2rem] border border-border-dim p-6 hover:border-yellow-400 transition-all flex flex-col h-full">
-                        <div class="flex items-center gap-3 mb-4">
-                            <span class="bg-yellow-400 text-black text-[10px] font-black px-2 py-0.5 rounded uppercase tracking-widest">${esc(item.category)}</span>
-                            <time class="text-xs text-foreground/40 font-bold font-mono">${esc(item.date)}</time>
-                        </div>
-                        <h3 class="text-lg font-black text-foreground group-hover:text-yellow-400 transition-colors mb-3 leading-tight">${esc(item.title)}</h3>
-                        <p class="text-sm text-foreground/60 line-clamp-3 mb-6">${esc(item.description)}</p>
-                        <div class="mt-auto flex items-center justify-between text-[11px] font-black uppercase tracking-widest text-foreground/20 group-hover:text-yellow-400/60 transition-colors">
-                            <span>Read More</span><span>→</span>
-                        </div>
-                    </a>`;
-
-                const shuffle = () => {
-                    const picks = [];
-                    const used = new Set();
-                    while (picks.length < 6) {
-                        const i = Math.floor(Math.random() * pool.length);
-                        if (used.has(i)) continue;
-                        used.add(i);
-                        picks.push(pool[i]);
-                    }
-                    grid.innerHTML = picks.map(card).join("");
-                };
-
-                shuffle();
-                btn?.addEventListener("click", shuffle);
-            })();
-        </script>
-    </section>
-
-    {/* 最新ニュース */}
-    <section class="mb-16">
-        <h2 class="text-3xl md:text-4xl font-black font-display italic tracking-tighter uppercase mb-8">
-            Latest <span class="text-yellow-400">News</span>
-        </h2>
-        <div class="divide-y divide-border-dim border-y border-border-dim">
-            {latestNews.map((item, i) => (
-                <a href={`/news/${item.slug}/`} class="group flex items-start gap-5 py-5 hover:bg-foreground/[0.03] transition-colors px-2">
-                    <span class="text-2xl font-black font-display italic text-yellow-400/40 w-10 shrink-0 leading-none pt-0.5">
-                        {String(i + 1).padStart(2, "0")}
-                    </span>
-                    <div class="min-w-0">
-                        <h3 class="font-black text-foreground group-hover:text-yellow-400 transition-colors leading-tight mb-2">
-                            {item.data.title}
-                        </h3>
-                        <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-widest text-foreground/30">
-                            <span>{item.data.category || "NEWS"}</span>
-                            <time class="font-mono">{item.data.pubDate.toLocaleDateString("ja-JP", { year: "numeric", month: "2-digit", day: "2-digit" })}</time>
-                        </div>
-                    </div>
-                </a>
+        <div class="card-grid">
+            {latestCards.map((card, i) => (
+                <ArticleCard {...card} number={i + 1} meta={`${card.competition}・${card.date}`} />
             ))}
         </div>
     </section>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
-        {leagueStandings.map(league => (
-            <div class={`group p-6 bg-card backdrop-blur-sm border-2 ${league.id === 'high-school' || league.id === 'university' ? 'border-yellow-400/20' : 'border-border-dim'} rounded-[2.5rem] hover:border-yellow-400 transition-all text-left relative overflow-hidden`}>
-                <div aria-hidden="true" class="absolute top-0 right-0 p-6 opacity-[0.03] pointer-events-none">
-                    <span class="text-6xl font-black italic tracking-tighter uppercase">{league.name.split(' ')[0]}</span>
-                </div>
-                
-                <div class="flex items-center gap-3 mb-4">
-                    <div class={`w-1.5 h-6 ${league.accentColor} rounded-full`}></div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 mb-16">
+        {leagueStandings.map(league => {
+            // 高校・大学は試合結果ページを持たないため名鑑リンクのみ
+            const isStudent = league.id === 'high-school' || league.id === 'university';
+            return (
+                <div data-accent={league.accent} class="p-5 bg-card border border-border-dim border-t-4 border-t-[var(--accent)] rounded-2xl">
                     <p class="text-[10px] font-black text-foreground/60 uppercase tracking-widest italic">{league.name}</p>
-                </div>
-                <h3 class="text-2xl font-black font-display text-foreground tracking-tighter italic mb-8 leading-tight">
-                    {league.name_jp}
-                </h3>
-                {(() => {
-                    // 高校・大学は試合結果ページを持たないため名鑑リンクのみ
-                    const isStudent = league.id === 'high-school' || league.id === 'university';
-                    return (
-                        <div class={`grid ${isStudent ? 'grid-cols-1' : 'grid-cols-2'} gap-3`}>
-                            <a href={isStudent ? `/players?league=${league.id}` : `/teams/${league.id}`}
-                               class="py-4 bg-yellow-400 text-black text-center font-black text-[11px] rounded-2xl hover:bg-white transition-all shadow-xl shadow-yellow-400/10 uppercase tracking-widest">
-                                PLAYER LIST
+                    <h3 class="text-xl font-black text-foreground mt-1 mb-4 leading-tight">{league.name_jp}</h3>
+                    <div class={`grid ${isStudent ? 'grid-cols-1' : 'grid-cols-2'} gap-3`}>
+                        <a href={isStudent ? `/players?league=${league.id}` : `/teams/${league.id}`}
+                           class="py-3 bg-[var(--accent)] text-[var(--on-accent)] text-center font-black text-xs rounded-full hover:opacity-85 transition-opacity">
+                            選手名鑑
+                        </a>
+                        {!isStudent && (
+                            <a href={`/results?league=${league.id}`}
+                               class="py-3 text-foreground/80 text-center font-black text-xs rounded-full border border-border-dim hover:border-[var(--accent)] transition-colors">
+                                戦績
                             </a>
-                            {!isStudent && (
-                                <a href={`/results?league=${league.id}`}
-                                   class="py-4 bg-foreground/5 text-foreground/70 text-center font-black text-[11px] rounded-2xl hover:bg-foreground hover:text-background transition-all border border-border-dim uppercase tracking-widest whitespace-nowrap overflow-hidden text-ellipsis">
-                                    RESULTS
-                                </a>
-                            )}
-                        </div>
-                    );
-                })()}
-            </div>
-        ))}
+                        )}
+                    </div>
+                </div>
+            );
+        })}
     </div>
 
     <section class="mb-16">

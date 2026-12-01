@@ -1,0 +1,34 @@
+---
+// 縦長の記事カード（アイキャッチ全面＋下部の黒グラデーションに文字）。色は data-accent の --accent を参照する。
+import type { Accent } from "../lib/newsCards";
+
+interface Props {
+    href: string;
+    accent: Accent;
+    image?: string | null;
+    latin: string;
+    hook: string;
+    headline: string;
+    sub?: string;
+    meta: string;
+    /** 通し番号（一覧のみ） */
+    number?: number;
+    large?: boolean;
+    eager?: boolean;
+}
+const { href, accent, image, latin, hook, headline, sub, meta, number, large = false, eager = false } = Astro.props;
+---
+
+<a href={href} class:list={["pc-card", large && "pc-lg"]} data-accent={accent}>
+    {image
+        ? <img class="pc-img" src={image} alt="" loading={eager ? "eager" : "lazy"} decoding="async" />
+        : <span class="pc-ph" aria-hidden="true"><span>{latin}</span></span>}
+    <span class="pc-shade" aria-hidden="true"></span>
+    {number !== undefined && <span class="pc-num" aria-hidden="true">{String(number).padStart(2, "0")}</span>}
+    <span class="pc-body">
+        {hook && <span class="pc-hook">{hook}</span>}
+        <span class="pc-title">{headline}</span>
+        {sub && <span class="pc-sub">{sub}</span>}
+        <span class="pc-meta">{meta}</span>
+    </span>
+</a>

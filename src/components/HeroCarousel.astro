@@ -1,0 +1,101 @@
+---
+// トップのカバー風カルーセル。カテゴリチップで切り替えると、このセクションの --accent が変わる。
+import ArticleCard from "./ArticleCard.astro";
+import { SECTIONS, type Card } from "../lib/newsCards";
+
+interface Props { cards: Card[] }
+const { cards } = Astro.props;
+
+const decks = SECTIONS.map((s) => {
+    const articles = cards.filter((c) => c.accent === s.id).slice(0, 8);
+    const items = [
+        ...articles.map((c) => ({ ...c, meta: `${c.competition}・${c.date}` })),
+        ...s.pages.map((p) => ({
+            href: p.href, accent: s.id, image: null, latin: s.latin,
+            hook: s.label, headline: p.title, sub: "", meta: s.latin,
+        })),
+    ];
+    // 最新の記事を2枚目に置き、最初の表示で両隣が見えるようにする
+    const start = items.length >= 3 ? 1 : 0;
+    if (start === 1) [items[0], items[1]] = [items[1], items[0]];
+    return { ...s, items, start };
+});
+const first = decks[0];
+---
+
+<section class="hc mb-12" data-accent={first.id} data-hc>
+    <div class="hc-chips" role="tablist" aria-label="大会カテゴリ">
+        {decks.map((d, i) => (
+            <button type="button" role="tab" class="hc-chip" id={`hc-tab-${d.id}`} aria-controls={`hc-deck-${d.id}`}
+                aria-selected={i === 0 ? "true" : "false"} data-target={d.id}>{d.label}</button>
+        ))}
+    </div>
+
+    {decks.map((d, i) => (
+        <div class="hc-deck" role="tabpanel" id={`hc-deck-${d.id}`} aria-labelledby={`hc-tab-${d.id}`} data-deck={d.id} data-start={d.start} hidden={i !== 0}>
+            <h2 class="hc-heading"><span aria-hidden="true"></span>{d.latin}</h2>
+            <div class="hc-view">
+                <ul class="hc-track">
+                    {d.items.map((item, n) => (
+                        <li class:list={["hc-item", n === d.start && "is-center"]}>
+                            <ArticleCard {...item} large eager={i === 0 && n <= 2} />
+                        </li>
+                    ))}
+                </ul>
+                <button type="button" class="hc-arrow hc-prev" data-step="-1" aria-label="前のカード">‹</button>
+                <button type="button" class="hc-arrow hc-next" data-step="1" aria-label="次のカード">›</button>
+            </div>
+        </div>
+    ))}
+</section>
+
+<script>
+    document.querySelectorAll<HTMLElement>("[data-hc]").forEach((root) => {
+        const decks = Array.from(root.querySelectorAll<HTMLElement>("[data-deck]"));
+        const chips = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-target]"));
+        const parts = (deck: HTMLElement) => ({
+            track: deck.querySelector<HTMLElement>(".hc-track")!,
+            items: Array.from(deck.querySelectorAll<HTMLElement>(".hc-item")),
+        });
+        const leftOf = (track: HTMLElement, item: HTMLElement) =>
+            item.offsetLeft - (track.clientWidth - item.offsetWidth) / 2;
+        const nearest = (track: HTMLElement, items: HTMLElement[]) =>
+            items.reduce((best, item, i) =>
+                Math.abs(leftOf(track, item) - track.scrollLeft) < Math.abs(leftOf(track, items[best]) - track.scrollLeft) ? i : best, 0);
+        const mark = (items: HTMLElement[], index: number) =>
+            items.forEach((item, i) => item.classList.toggle("is-center", i === index));
+        const center = (deck: HTMLElement) => {
+            const { track, items } = parts(deck);
+            const start = Number(deck.dataset.start) || 0;
+            track.scrollTo({ left: leftOf(track, items[start]), behavior: "instant" });
+            mark(items, start);
+        };
+
+        decks.forEach((deck) => {
+            const { track, items } = parts(deck);
+            let frame = 0;
+            track.addEventListener("scroll", () => {
+                cancelAnimationFrame(frame);
+                frame = requestAnimationFrame(() => mark(items, nearest(track, items)));
+            }, { passive: true });
+            deck.querySelectorAll<HTMLButtonElement>("[data-step]").forEach((button) => {
+                button.addEventListener("click", () => {
+                    const next = Math.max(0, Math.min(items.length - 1, nearest(track, items) + Number(button.dataset.step)));
+                    track.scrollTo({ left: leftOf(track, items[next]), behavior: "smooth" });
+                });
+            });
+        });
+
+        chips.forEach((chip) => chip.addEventListener("click", () => {
+            const id = chip.dataset.target!;
+            root.dataset.accent = id;
+            chips.forEach((c) => c.setAttribute("aria-selected", String(c === chip)));
+            decks.forEach((deck) => { deck.hidden = deck.dataset.deck !== id; });
+            const deck = decks.find((d) => d.dataset.deck === id);
+            if (deck) center(deck);
+        }));
+
+        const visible = decks.find((d) => !d.hidden);
+        if (visible) center(visible);
+    });
+</script>
