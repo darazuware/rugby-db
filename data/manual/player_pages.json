@@ -1,6 +1,6 @@
 {
  "_note": "scripts/build_player_pages.py が生成。force_include/force_exclude のみ手編集可",
- "generated_at": "2026-11-30T12:47:12+00:00",
+ "generated_at": "2026-12-01T01:09:18+00:00",
  "criteria": "K1|K2|K3(mention>=2)",
  "force_include": [
   "lo_484310"
@@ -191,6 +191,13 @@
   {
    "id": "lo_483755",
    "slug": "opeti-helu-483755",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_483760",
+   "slug": "koga-nezuka-483760",
    "reasons": [
     "K3"
    ]
@@ -447,6 +454,13 @@
    ]
   },
   {
+   "id": "lo_484712",
+   "slug": "takuro-hojo-484712",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
    "id": "lo_484728",
    "slug": "charlie-lawrence-484728",
    "reasons": [
@@ -485,6 +499,13 @@
    "reasons": [
     "K1",
     "K2",
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_484854",
+   "slug": "yuragi-muto-484854",
+   "reasons": [
     "K3"
    ]
   },
@@ -637,7 +658,8 @@
    "id": "lo_493618",
    "slug": "shunsuke-uenobo-493618",
    "reasons": [
-    "K1"
+    "K1",
+    "K3"
    ]
   },
   {
@@ -781,7 +803,8 @@
    "slug": "univ-早稲田大学-矢崎由高",
    "reasons": [
     "K1",
-    "K2"
+    "K2",
+    "K3"
    ]
   }
  ]
