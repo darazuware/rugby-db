@@ -93,7 +93,7 @@ SOの本職は[トヨタヴェルブリッツ](/teams/league-one/toyota-verblitz
 | ポジション | 選手 | 所属 | 身長/体重 | 年齢 | キャップ |
 |:---|:---|:---|:---|:---|---:|
 | PR(1) | 大塚壮二郎 | 関西学院大学 | 178cm/110kg | 22 | 9 |
-| PR(1) | [紙森陽太](/players/yota-kamimori-483754/) | クボタスピアーズ船橋・東京ベイ | 172cm/105kg | 27 | 3 |
+| PR(1) | [紙森陽太](/teams/league-one/kubota-spears-funabashi-tokyo-bay/#p-yota-kamimori-483754) | クボタスピアーズ船橋・東京ベイ | 172cm/105kg | 27 | 3 |
 | PR(1) | 木村星南 | 東芝ブレイブルーパス武蔵 | 175cm/105kg | 27 | 5 |
 | HO | [佐藤健次](/players/kenji-sato-484033/) | 埼玉パナソニックワイルドナイツ | 177cm/108kg | 23 | 13 |
 | HO | 原田衛 | 東芝ブレイブルーパス武蔵 | 175cm/101kg | 27 | 20 |
