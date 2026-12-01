@@ -233,6 +233,14 @@ def _classify_school_regex(name: str) -> Optional[str]:
     return school_types.classify(s)
 
 
+_NAME_NOTE_RE = re.compile(r"\s*※\s*\d+[.．]?")
+
+
+def _strip_name_note(name: Optional[str]) -> Optional[str]:
+    """協会の名簿で氏名に付く注番号（例「渡邊 晴斗 ※1.」）を外す。"""
+    return (_NAME_NOTE_RE.sub("", name).strip() or None) if name else name
+
+
 def _parse_detail(html: str, detail_url: str) -> dict:
     """詳細ページHTML -> raw dict（氏名/所属/身長体重/生年月日/SNS/出身校自由記述）。"""
     soup = BeautifulSoup(html, "html.parser")
@@ -248,6 +256,8 @@ def _parse_detail(html: str, detail_url: str) -> dict:
         # 想定と異なる場合のみ使用）。
         strong = soup.select_one("strong.name") or soup.select_one("strong.jp")
         name_ja = strong.get_text(strip=True) if strong else None
+
+    name_ja = _strip_name_note(name_ja)
 
     position_el = soup.select_one("span.position")
     position = position_el.get_text(strip=True) if position_el else None
@@ -574,8 +584,8 @@ def _cell_ja_en(cell) -> tuple[Optional[str], Optional[str]]:
     ps = [p for p in ps if p]
     if not ps:
         t = _nfc(cell.get_text(" ", strip=True).replace("\xa0", " ").strip())
-        return (t or None, None)
-    return (ps[0] or None, (ps[1] if len(ps) > 1 else None) or None)
+        return (_strip_name_note(t), None)
+    return (_strip_name_note(ps[0]), (ps[1] if len(ps) > 1 else None) or None)
 
 
 def parse_call_up_article(html: str, url: str) -> Optional[dict]:
