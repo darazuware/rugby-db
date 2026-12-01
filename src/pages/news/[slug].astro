@@ -7,6 +7,7 @@ import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import MagazineBanner from "../../components/MagazineBanner.astro";
 import AffiliateSlot from "../../components/AffiliateSlot.astro";
 import WatchButton from "../../components/WatchButton.astro";
+import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import ScoringLegend from "../../components/ScoringLegend.astro";
 import RelatedMatchArticles from "../../components/RelatedMatchArticles.astro";
 
@@ -35,6 +36,12 @@ const { Content, headings } = await entry.render();
 // ブログ風レイアウト（学校別の出身選手記事）
 const isBlog = /^hanazono-school-/.test(slug);
 const toc = isBlog ? headings.filter((h) => h.depth === 2) : [];
+// 本文中の <!-- watch:サービスID --> の位置に、そのサービスの視聴ボタンを差し込む。
+// 分割結果は [HTML, ID, HTML, ID, ..., HTML] の順。印がない記事は null（通常描画）。
+const watchMarker = /<!--\s*watch:([a-z]+)\s*-->/g;
+const bodyParts = entry.body.match(watchMarker)
+  ? (await (await AstroContainer.create()).renderToString(Content)).split(watchMarker)
+  : null;
 const articleDescription =
   entry.data.description ?? `${entry.data.title}に関するRUGBY PICKSのニュース記事です。`;
 const articlePublishedAt = entry.data.pubDate.toISOString();
@@ -125,13 +132,17 @@ const formatDate = (date: Date) => {
               </ol>
             </nav>
           )}
-          <Content />
+          {bodyParts
+            ? bodyParts.map((part, i) =>
+                i % 2
+                  ? <WatchButton providerId={part} guide class="not-prose my-6 [&>a]:!no-underline" />
+                  : <Fragment set:html={part} />
+              )
+            : <Content />}
         </div>
 
         {isJapanMatch && <RelatedMatchArticles slug={slug} />}
         {isJapanMatch && <ScoringLegend />}
-
-        {slug === "league-one-how-to-watch" && <WatchButton leagueId="league-one" guide class="mt-10" />}
 
         {slotKind && <AffiliateSlot kind={slotKind} ids={isMatchReview ? ["jsports", "dazn"] : undefined} />}
 

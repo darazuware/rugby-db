@@ -2,10 +2,12 @@
 // 「この試合を見る」視聴ボタン。
 // リーグ→視聴サービス対応表（src/lib/affiliates.ts）を引いてリンクを出す。
 // 設置対象: チーム/リーグ/試合系ページのみ（参照: docs/renewal/07_AFFILIATE.md）
-import { getWatchProviders, AFFILIATE_LINK_ATTRS } from "../lib/affiliates";
+import { getWatchProviders, WATCH_PROVIDERS, AFFILIATE_LINK_ATTRS } from "../lib/affiliates";
 
 interface Props {
     leagueId?: string | null;
+    /** 指定すると、そのサービスのボタンだけを出す（記事本文中の個別ボタン用） */
+    providerId?: string;
     /** 1件のみ表示するコンパクト表示（試合カード内など） */
     compact?: boolean;
     /** compact で先頭1件だけにする（試合カードが大量に並ぶページ用） */
@@ -15,9 +17,11 @@ interface Props {
     class?: string;
 }
 
-const { leagueId, compact = false, primaryOnly = false, guide = false, class: className = "" } = Astro.props;
+const { leagueId, providerId, compact = false, primaryOnly = false, guide = false, class: className = "" } = Astro.props;
 // compact は先頭1件＋提携リンク（primaryOnly なら先頭1件のみ）
-const providers = compact
+const providers = providerId
+    ? [WATCH_PROVIDERS[providerId]].filter(Boolean)
+    : compact
     ? getWatchProviders(leagueId).filter((p, i) => i === 0 || (!primaryOnly && p.affiliate))
     : getWatchProviders(leagueId);
 const notes = providers.flatMap((p) => (p.note ? [p.note] : []));
