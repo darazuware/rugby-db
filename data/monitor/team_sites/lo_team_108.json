@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-02T13:19:09+09:00",
+  "checked_at": "2026-12-02T20:04:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "d9ded0b448881daa"
+      "hash": "bd34032d587c189b"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261202a.html",
+      "title": "12月5日(土) 「2026-27シーズン出陣式」詳細情報",
+      "date": "2026-12-02"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261201d.html",
       "title": "株式会社リコー創立90周年記念企画「PENTAX Papilio III WR BlackRams Tokyo model」発売のお知らせ",
@@ -32,11 +37,6 @@
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261201a.html",
       "title": "富士通株式会社とオフィシャルパートナー新規契約のお知らせ",
       "date": "2026-12-01"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/members/2026-2027/20261130a.html",
-      "title": "マット・テイラー ヘッドアシスタントコーチ退団のお知らせ",
-      "date": "2026-11-30"
     }
   ]
 }

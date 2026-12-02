@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "NECグリーンロケッツ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-02T13:19:09+09:00",
+  "checked_at": "2026-12-02T20:04:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "8bc69de0ff064e25"
+      "hash": "053bc80e1fca1779"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "3fc498c9f8b40187"
+      "hash": "8ca8b6e287eb3277"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/",
-      "hash": "7228c23fc3c2977e"
+      "hash": "b19c753538f494d7"
     }
   ],
   "items": [
@@ -35,6 +35,11 @@
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-04/",
       "title": "試合情報",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1126-02/",
+      "title": "EVENT グリウォリ電車運行開始のお知らせ 2026.12.02",
+      "date": "2026-12-02"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1201-01/",
@@ -103,7 +108,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1028-01/",
-      "title": "EVENT 柏市逆井小学校タグラグビー教室 2026.10.28",
+      "title": "記事の詳細を見る",
       "date": "2026-10-28"
     },
     {

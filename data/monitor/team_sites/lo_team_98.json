@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-02T13:19:09+09:00",
+  "checked_at": "2026-12-02T20:04:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "0d7786f365bbb4d6"
+      "hash": "2e97004213902b8d"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "ef3caadeca2557b8"
+      "hash": "8765135241b3657b"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3299",
+      "title": "2026.12.2[WED] GOODS オフィシャルファンブック2026-27は12/5(土)に発売",
+      "date": "2026-12-02"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3294",
       "title": "2026.12.1[TUE] GOODS ＜2026-27勝守・必勝祈願熊手＞ 見付天神 矢奈比賣神社にて授与開始",
@@ -111,11 +116,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3262",
       "title": "FAN CLUB 2026/11/20 12/20開幕戦 会員限定イベント参加者募集",
       "date": "2026-11-20"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3277",
-      "title": "2026.11.18[WED] SDGs 磐田市資源循環アワードを受賞",
-      "date": "2026-11-18"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3259",

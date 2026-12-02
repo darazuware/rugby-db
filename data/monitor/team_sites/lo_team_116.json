@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-02T13:19:09+09:00",
+  "checked_at": "2026-12-02T20:04:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "c921cb2e11dd2c40"
+      "hash": "55a73a835a551865"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "1cd725a2d8383013"
+      "hash": "ab0b1ad1ca36ea84"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
       "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://docomo-rugby.jp/csr/detail.html?id=9016",
+      "title": "SUSTAINABILITY 2026年12月2日 【2026年11月】サステナNEWS",
+      "date": "2026-12-02"
     },
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=9007",
@@ -221,11 +226,6 @@
       "url": "https://docomo-rugby.jp/csr/detail.html?id=8886",
       "title": "SUSTAINABILITY 2026年10月1日 【2026年9月】サステナNEWS",
       "date": "2026-10-01"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8885",
-      "title": "お知らせ 2026年9月28日 ALESSA様の訃報に接して",
-      "date": "2026-09-28"
     }
   ]
 }

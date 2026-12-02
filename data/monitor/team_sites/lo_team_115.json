@@ -3,13 +3,13 @@
   "league": "league-one-d2",
   "name": "日野レッドドルフィンズ",
   "official_url": "https://hino-reddolphins.com/",
-  "checked_at": "2026-12-02T13:19:09+09:00",
+  "checked_at": "2026-12-02T20:04:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hino-reddolphins.com/",
-      "hash": "5ae999d200b9e5b1"
+      "hash": "81f41dd7686d3bc3"
     },
     {
       "url": "https://hino-reddolphins.com/api/wp/v2/posts?per_page=20",
