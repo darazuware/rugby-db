@@ -3,28 +3,28 @@
   "league": "league-one-d2",
   "name": "豊田自動織機シャトルズ愛知",
   "official_url": "https://shuttles-aichi.com/",
-  "checked_at": "2026-12-01T20:04:31+09:00",
+  "checked_at": "2026-12-02T13:19:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://shuttles-aichi.com/",
-      "hash": "89fa164d5d4b69d6"
+      "hash": "69f3783536116058"
     },
     {
       "url": "https://shuttles-aichi.com/news/",
-      "hash": "412b1d8540eabe09"
+      "hash": "b016e55e99f64f1a"
     }
   ],
   "items": [
     {
-      "url": "https://shuttles-aichi.com/news/obu-city-higashiyama-elementary-school-tag-rugby-visiting-lesson-implementation-report/",
-      "title": "フォトギャラリー お知らせ 26年11月09日 大府市立東山小学校 タグラグビー訪問授業 実施報告",
+      "url": "https://shuttles-aichi.com/news/matchday-program-vol-1/",
+      "title": "お知らせ 26年11月15日 マッチデープログラム vol.1",
       "date": "2026-11-21"
     },
     {
-      "url": "https://shuttles-aichi.com/news/matchday-program-vol-1/",
-      "title": "お知らせ 26年11月15日 マッチデープログラム vol.1",
+      "url": "https://shuttles-aichi.com/news/making-a-promo-video-for-nagoya-tech/",
+      "title": "お知らせ 26年12月02日 名古屋デザインテクノロジー専門学校との産学連携プロジェクトでプロモーション動画を制作しました！",
       "date": "2026-11-21"
     },
     {
@@ -45,11 +45,6 @@
     {
       "url": "https://shuttles-aichi.com/news/12-4-notice-of-match-information/",
       "title": "お知らせ 26年11月26日 12/4(金)試合情報のお知らせ",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://shuttles-aichi.com/news/",
-      "title": "ニュース一覧",
       "date": "2026-11-21"
     },
     {

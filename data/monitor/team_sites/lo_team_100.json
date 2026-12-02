@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-01T20:04:31+09:00",
+  "checked_at": "2026-12-02T13:19:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "8bacb99e6c87a47a"
+      "hash": "e803715bac49634d"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "246c595b8675165c"
+      "hash": "099a4dc648b93ed1"
     }
   ],
   "items": [
+    {
+      "url": "https://urayasu-d-rocks.com/news/game/index_2111.html",
+      "title": "ゲーム 2026.12.02 【メンバー発表】2026-27シーズン プレシーズンマッチ⑦ vs 横浜キヤノンイーグルス（12月4日）",
+      "date": "2026-12-02"
+    },
     {
       "url": "https://urayasu-d-rocks.com/news/event/index_2110.html",
       "title": "イベント 2026.12.01 2026.12.17 浦安Dパーク開放イベント「ウェルネスプロジェクト～ヨガイベント～」実施のお知らせ",
@@ -69,7 +74,7 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/goods/index_2099.html",
-      "title": "グッズ 2026.11.20 「D-Rocks ONLINE STORE」リニューアルオープンのお知らせ",
+      "title": "2026.11.20 ニュース 「D-Rocks ONLINE STORE」リニューアルオープンのお知らせ",
       "date": "2026-11-20"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://urayasu-d-rocks.com/news/game/index_2062.html",
       "title": "2026.10.26 ニュース 2026-27シーズン プレシーズンマッチ 日程更新のお知らせ（11/22 江東BS戦）",
       "date": "2026-10-26"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/fanclub/index_2066.html",
-      "title": "2026.10.24 ニュース 2026.10.30「D-Rockersテーマ別対話会（試合イベントの部）」開催のお知らせ",
-      "date": "2026-10-24"
     }
   ]
 }

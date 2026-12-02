@@ -3,28 +3,38 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-01T20:04:31+09:00",
+  "checked_at": "2026-12-02T13:19:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "0e1febb7dc8c3f9b"
+      "hash": "dbacad1a5e0b93fd"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "643c19919228f729"
+      "hash": "6653d0a3be80af77"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
-      "hash": "eda6afa3acaf6aeb"
+      "hash": "033bcc267b80c536"
     },
     {
       "url": "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/",
-      "hash": "6b487de350fa024d"
+      "hash": "9c4ffd7525c71733"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37186/",
+      "title": "2026/12/2 普及 【レポート】神戸市立東垂水小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post36990/",
+      "title": "2026/12/2 ファンクラブ 冬のラグビー観戦をもっと快適に！防寒グッズ貸出サービスのお知らせ",
+      "date": "2026-12-02"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37063/",
       "title": "2026/12/1 チーム 弘津 英司ディレクターが2025-26シーズン 日本トップリーグ連携機構「トップリーグトロフィー」を受賞しました",
@@ -214,16 +224,6 @@
       "url": "https://www.kobesteelers.com/news/post36405/",
       "title": "2026/11/17 普及 【レポート】神戸市立月が丘小学校でタグラグビー教室を実施しました",
       "date": "2026-11-17"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36333/",
-      "title": "2026/11/17 ファンクラブ 12月4日(金)プレミアム会員/ゴールド会員/リモート＋G会員限定 プレシーズンマッチ観戦スタンド利用希望者募集のお知らせ",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36400/",
-      "title": "2026/11/16 パートナー 【レポート】11月6日(金) 大和ハウス工業株式会社「石橋信夫記念館・総合技術研究所」を訪問しました",
-      "date": "2026-11-16"
     },
     {
       "url": "https://www.kobesteelers.com/news/post36334/",

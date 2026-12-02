@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス東京",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-01T20:04:31+09:00",
+  "checked_at": "2026-12-02T13:19:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "38113cbb513c23ce"
+      "hash": "22027395abf98e9e"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "d8a9c7d899a0fffd"
+      "hash": "fc0e806e2763df30"
     }
   ],
   "items": [
+    {
+      "url": "https://www.bravelupus.com/news/all_story/",
+      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.211更新）",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/",
+      "title": "記事一覧",
+      "date": "2026-12-01"
+    },
     {
       "url": "https://www.bravelupus.com/game/pregame_261128/",
       "title": "結果詳細",
@@ -41,11 +51,6 @@
       "url": "https://www.bravelupus.com/news/261024/",
       "title": "(11/26更新) 【プレシーズンマッチ】11/28（土）vs クボタスピアーズ船橋・東京ベイ 観戦について",
       "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/all_story/",
-      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.209更新）",
-      "date": "2026-11-25"
     },
     {
       "url": "https://www.bravelupus.com/news/260909/",

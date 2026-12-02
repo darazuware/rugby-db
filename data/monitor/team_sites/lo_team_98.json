@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-01T20:04:31+09:00",
+  "checked_at": "2026-12-02T13:19:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "7a0640e8d1161fd3"
+      "hash": "0d7786f365bbb4d6"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "971af1a1399535b9"
+      "hash": "ef3caadeca2557b8"
     }
   ],
   "items": [
@@ -29,7 +29,7 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3287",
-      "title": "2026.12.1[TUE] SCHOOL ＜12月ラグビースクール体験者限定！＞体験会参加でホーム開幕戦の豪華2大特典をGET！",
+      "title": "SCHOOL 2026/12/1 12月スクール体験で開幕戦に親子ご招待",
       "date": "2026-12-01"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3225",
-      "title": "2026.11.29[SUN] TICKET 7市1町にお住まいの400組800名様をIAIスタジアム日本平での試合にご招待！",
+      "title": "TICKET 2026/11/29 【公式LINEで応募】7市1町の方を400組ご招待",
       "date": "2026-11-29"
     },
     {
@@ -104,12 +104,12 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3265",
-      "title": "2026.11.20[FRI] SCHOOL ＜女性・女子向けタグラグビー体験会＞REVS WOMEN'S RUGBY DAY を12/11(金)開催！",
+      "title": "SCHOOL 2026/11/20 12/11 女性向けタグラグビー体験 参加無料",
       "date": "2026-11-20"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3262",
-      "title": "2026.11.20[FRI] FAN CLUB 12/20(日)ホーム開幕戦を選手の近くで！CLUB REVS会員限定イベントの参加者募集",
+      "title": "FAN CLUB 2026/11/20 12/20開幕戦 会員限定イベント参加者募集",
       "date": "2026-11-20"
     },
     {
@@ -143,11 +143,6 @@
       "date": "2026-11-06"
     },
     {
-      "url": "https://www.shizuoka-bluerevs.com/news/3199",
-      "title": "SCHOOL 2026/9/28 秋の新規入会キャンペーン",
-      "date": "2026-09-28"
-    },
-    {
       "url": "https://www.shizuoka-bluerevs.com/news/3190",
       "title": "OTHERS 2026/9/17 スポンサーセールス担当スタッフ募集(キャリア採用)",
       "date": "2026-09-17"
@@ -156,11 +151,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3188",
       "title": "EVENT 2026/9/16 愛車で静岡とホーム開幕戦を青く染めよう！",
       "date": "2026-09-16"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3167",
-      "title": "TEAM 2026/8/25 【11月】トレーニングを一般公開",
-      "date": "2026-08-25"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3039",

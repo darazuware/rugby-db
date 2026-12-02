@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "三重ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-01T20:04:31+09:00",
+  "checked_at": "2026-12-02T13:19:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "ff74b961483d4d56"
+      "hash": "a69644f9d910e151"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "6be61f2ba821145f"
+      "hash": "a1f0aabd47592a12"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://www.honda-heat.jp/hostgame/2026_27/20261212.html",
       "title": "スライダー再生 スライダー停止",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2507/",
+      "title": "トピックス 2026.12.1 HEAT BINDER （ホストゲーム会場でのボランティアスタッフ）募集のご案内",
+      "date": "2026-12-01"
     },
     {
       "url": "https://www.honda-heat.jp/news/2506/",
@@ -136,11 +141,6 @@
       "url": "https://www.honda-heat.jp/news/2466/",
       "title": "チケット 2026.11.7 【チケット】2026-27シーズン企画チケット②HAB ( HEAT AND BEER ) 立見席",
       "date": "2026-11-07"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2467/",
-      "title": "チケット 2026.11.6 【チケット】2026-27シーズン企画チケット①TARPシート",
-      "date": "2026-11-06"
     },
     {
       "url": "https://www.honda-heat.jp/news/2474/",

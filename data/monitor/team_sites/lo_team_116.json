@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-01T20:04:31+09:00",
+  "checked_at": "2026-12-02T13:19:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "e0b1fb148d9c8c9f"
+      "hash": "c921cb2e11dd2c40"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "2a9b4a5bec71215b"
+      "hash": "1cd725a2d8383013"
     }
   ],
   "items": [
@@ -25,6 +25,26 @@
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=9007",
       "title": "お知らせ 2026年12月1日 大阪市 横山英幸市長を表敬訪問しました",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://docomo-rugby.jp/kids/academy/report/detail.html?id=9015",
+      "title": "【U15クラス】11月活動レポート 2026年12月1日",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://docomo-rugby.jp/kids/academy/report/detail.html?id=9014",
+      "title": "【U12アドバンスクラス】11月活動レポート 2026年12月1日",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://docomo-rugby.jp/kids/academy/report/detail.html?id=9013",
+      "title": "【U12エントリークラス】11月活動レポート 2026年12月1日",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://docomo-rugby.jp/kids/",
+      "title": "MORE",
       "date": "2026-12-01"
     },
     {
@@ -84,22 +104,17 @@
     },
     {
       "url": "https://docomo-rugby.jp/kids/academy/report/detail.html?id=8981",
-      "title": "【U15クラス】10月活動レポート 2026年10月30日",
+      "title": "アカデミー 2026年10月30日 【U15クラス】10月活動レポート",
       "date": "2026-10-30"
     },
     {
       "url": "https://docomo-rugby.jp/kids/academy/report/detail.html?id=8980",
-      "title": "【U12アドバンスクラス】10月活動レポート 2026年10月30日",
+      "title": "アカデミー 2026年10月30日 【U12アドバンスクラス】10月活動レポート",
       "date": "2026-10-30"
     },
     {
       "url": "https://docomo-rugby.jp/kids/academy/report/detail.html?id=8978",
-      "title": "【U12エントリークラス】10月活動レポート 2026年10月30日",
-      "date": "2026-10-30"
-    },
-    {
-      "url": "https://docomo-rugby.jp/kids/",
-      "title": "MORE",
+      "title": "アカデミー 2026年10月30日 【U12エントリークラス】10月活動レポート",
       "date": "2026-10-30"
     },
     {
@@ -211,21 +226,6 @@
       "url": "https://docomo-rugby.jp/news/detail.html?id=8885",
       "title": "お知らせ 2026年9月28日 ALESSA様の訃報に接して",
       "date": "2026-09-28"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8881",
-      "title": "お知らせ 2026年9月24日 ラグビー体験イベント in イオンモール堺北花田 開催のお知らせ",
-      "date": "2026-09-24"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8879",
-      "title": "お知らせ 2026年9月15日 セタ・タマニバル選手 フィジー代表選出のお知らせ",
-      "date": "2026-09-15"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8874",
-      "title": "お知らせ 2026年9月15日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 SA広島戦試合会場決定のお知らせ",
-      "date": "2026-09-15"
     }
   ]
 }
