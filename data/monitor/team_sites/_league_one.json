@@ -1,7 +1,13 @@
 {
-  "checked_at": "2026-12-02T11:11:35+09:00",
+  "checked_at": "2026-12-02T13:09:50+09:00",
   "url": "https://league-one.jp/news/",
   "items": [
+    {
+      "url": "https://league-one.jp/news/6293",
+      "title": "クラブ ヤクルトレビンズ戸田、2026-27シーズン新加入選手について 2026.12.02",
+      "date": "2026-12-02",
+      "category": "roster"
+    },
     {
       "url": "https://league-one.jp/news/6292",
       "title": "クラブ トヨタヴェルブリッツ、2026-27シーズン パートナー決定のお知らせ 2026.12.01",
@@ -46,11 +52,6 @@
       "url": "https://league-one.jp/news/6284",
       "title": "クラブ 三菱重工相模原ダイナボアーズ、「LEADS TO THE OCEAN -海につづくプロジェクト-」参画のお知らせ 2026.11.26",
       "date": "2026-11-26"
-    },
-    {
-      "url": "https://league-one.jp/news/6283",
-      "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 レフリーパネル決定のお知らせ 2026.11.25",
-      "date": "2026-11-25"
     }
   ]
 }
