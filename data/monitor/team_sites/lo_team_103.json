@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス東京",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-03T13:18:27+09:00",
+  "checked_at": "2026-12-03T20:04:41+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "c04838d35a913e9b"
+      "hash": "5081cff6700b0cfd"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "9afb46cf3fa743f9"
+      "hash": "a88b4063020f9a91"
     }
   ],
   "items": [

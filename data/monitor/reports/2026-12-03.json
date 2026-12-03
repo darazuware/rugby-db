@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T13:18:27+09:00",
+  "checked_at": "2026-12-03T20:04:41+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -9,8 +9,18 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://urayasu-d-rocks.com/news/partner/index_2113.html",
+          "title": "パートナー 2026.12.03 2026-27シーズン 第2節（栃木ホンダヒート戦） 冠マッチパートナー決定のお知らせ",
+          "date": "2026-12-03",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://urayasu-d-rocks.com/",
+        "https://urayasu-d-rocks.com/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -23,29 +33,27 @@
       "item_count": 60,
       "new_items": [
         {
-          "url": "https://www.kobesteelers.com/news/post37190/",
-          "title": "2026/12/3 普及 【レポート】神戸市立唐櫃小学校でタグラグビー教室を実施しました",
+          "url": "https://www.kobesteelers.com/news/post37236/",
+          "title": "2026/12/3 メディア 12月4日(金)Kiss FM KOBE「トライ！コベルコ神戸スティーラーズ」コーナー再開のお知らせ",
           "date": "2026-12-03",
           "category": null
         },
         {
-          "url": "https://www.kobesteelers.com/news/post37111/",
-          "title": "2026/12/3 ファンクラブ 2026-27シーズンファンクラブ「ポイントサービス」について",
+          "url": "https://www.kobesteelers.com/news/post37235/",
+          "title": "2026/12/3 メディア 12月7日(月)～BAN-BANラジオ「スピリッツ！GOGO神戸スティーラーズ！」スタートのお知らせ",
           "date": "2026-12-03",
           "category": null
         },
         {
-          "url": "https://www.kobesteelers.com/game/post34946/",
-          "title": "2026/12/3 試合 12月4日(金)プレシーズンマッチ レッドハリケーンズ大阪戦 出場メンバーのお知らせ",
+          "url": "https://www.kobesteelers.com/news/post37195/",
+          "title": "2026/12/3 チーム プレシーズンマッチ・トレーニングマッチのご観戦にあたってのお願い",
           "date": "2026-12-03",
           "category": null
         }
       ],
       "changed_pages": [
         "https://www.kobesteelers.com/",
-        "https://www.kobesteelers.com/news/",
-        "https://www.kobesteelers.com/news/cat_news/information/",
-        "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/"
+        "https://www.kobesteelers.com/news/"
       ],
       "rename_signals": []
     },
@@ -57,8 +65,18 @@
       "status": "ok",
       "first_run": false,
       "item_count": 39,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261203_01/",
+          "title": "お知らせ 2026年12月03日 「IKOUポータブルチェア」の貸出開始について ニュースを見る",
+          "date": "2026-12-03",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://panasonic.co.jp/sports/wildknights/",
+        "https://panasonic.co.jp/sports/wildknights/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -69,14 +87,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 42,
-      "new_items": [
-        {
-          "url": "https://www.bravelupus.com/news/261202/",
-          "title": "2026沖縄キャンプがスタートしました",
-          "date": "2026-12-02",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.bravelupus.com/",
         "https://www.bravelupus.com/news/"
@@ -93,8 +104,8 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4409/",
-          "title": "2026.12.3 グッズ 【イヤーブック2026-27】販売開始、試合当日の投票企画のお知らせ",
+          "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4409",
+          "title": "【イヤーブック2026-27】販売開始、試合当日の投票企画のお知らせ グッズ 2026.12.03",
           "date": "2026-12-03",
           "category": null
         }
@@ -143,7 +154,9 @@
       "first_run": false,
       "item_count": 15,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://www.canon-eagles.jp/news/info/2026.html"
+      ],
       "rename_signals": []
     },
     {
@@ -154,7 +167,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 5,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261203a.html",
+          "title": "昭和女子大学×BlackRamsTokyo 昭和女子大学と連携し「かわいいから始まるカフェ企画」を開催",
+          "date": "2026-12-03",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://blackrams-tokyo.com/"
       ],
@@ -196,10 +216,7 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [
-        "https://www.suntory.co.jp/culture-sports/sungoliath/",
-        "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -222,8 +239,18 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.kyudenvoltex.com/news/1031",
+          "title": "チーム 2026年12月03日 NEW 2026-27シーズン新加入選手(追加)のお知らせ",
+          "date": "2026-12-03",
+          "category": "roster"
+        }
+      ],
+      "changed_pages": [
+        "https://www.kyudenvoltex.com/",
+        "https://www.kyudenvoltex.com/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -235,9 +262,7 @@
       "first_run": false,
       "item_count": 47,
       "new_items": [],
-      "changed_pages": [
-        "https://blue-sharks.jp/topics/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -262,26 +287,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 15,
-      "new_items": [
-        {
-          "url": "https://kamaishi-seawaves.com/news/info/33649/",
-          "title": "お知らせ 2026.12.3 【NTTリーグワン2026-27 開幕戦】マッチデースポンサー・マッチデータイトル・マッチデープログラム決定のお知らせ",
-          "date": "2026-12-03",
-          "category": null
-        },
-        {
-          "url": "https://kamaishi-seawaves.com/news/game/33699/",
-          "title": "試合情報 2026.12.3 NTTジャパンラグビー リーグワン2026-27 D3 第2節／丸和MOMOTARO’S成田戦",
-          "date": "2026-12-03",
-          "category": null
-        },
-        {
-          "url": "https://kamaishi-seawaves.com/news/game/33676/",
-          "title": "試合情報 2026.12.3 NTTジャパンラグビー リーグワン2026-27 D3 第1節／中国電力レッドレグリオンズ戦",
-          "date": "2026-12-03",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://kamaishi-seawaves.com/",
         "https://kamaishi-seawaves.com/news/",
@@ -299,8 +305,7 @@
       "item_count": 25,
       "new_items": [],
       "changed_pages": [
-        "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/"
+        "https://hanazono-liners.jp/"
       ],
       "rename_signals": []
     },
@@ -324,17 +329,9 @@
       "status": "ok",
       "first_run": false,
       "item_count": 42,
-      "new_items": [
-        {
-          "url": "https://docomo-rugby.jp/game/member.html?id=355",
-          "title": "試合情報 2026年12月3日 【プレシーズンマッチ】 コベルコ神戸スティーラーズ メンバー発表",
-          "date": "2026-12-03",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
-        "https://docomo-rugby.jp/",
-        "https://docomo-rugby.jp/news/"
+        "https://docomo-rugby.jp/"
       ],
       "rename_signals": []
     },
@@ -362,7 +359,10 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://www.rugguts.secom.co.jp/",
+        "https://www.rugguts.secom.co.jp/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -386,9 +386,7 @@
       "first_run": false,
       "item_count": 45,
       "new_items": [],
-      "changed_pages": [
-        "https://www.skyactivs.com/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -448,7 +446,15 @@
       "rename_signals": []
     }
   ],
-  "highlights": [],
+  "highlights": [
+    {
+      "source": "九州電力キューデンヴォルテクス",
+      "url": "https://www.kyudenvoltex.com/news/1031",
+      "title": "チーム 2026年12月03日 NEW 2026-27シーズン新加入選手(追加)のお知らせ",
+      "date": "2026-12-03",
+      "category": "roster"
+    }
+  ],
   "league_rename_news": [],
   "warnings": [
     "ヤクルトレビンズ戸田: 記事リンクを抽出できない（JS描画の可能性）: https://www.yakult.co.jp/sports/rugby/",

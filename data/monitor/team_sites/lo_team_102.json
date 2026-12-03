@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-03T13:18:27+09:00",
+  "checked_at": "2026-12-03T20:04:41+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "966610c8181cfb89"
+      "hash": "76b4685317f24ee8"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "f7acba45f1f7d95d"
+      "hash": "84f8a35d5f6f059d"
     }
   ],
   "items": [
@@ -36,6 +36,11 @@
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261205/",
       "title": "試合詳細",
       "date": "2026-12-05"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261203_01/",
+      "title": "お知らせ 2026年12月03日 「IKOUポータブルチェア」の貸出開始について ニュースを見る",
+      "date": "2026-12-03"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/team/schedule/",
@@ -196,11 +201,6 @@
       "url": "https://panasonic.co.jp/sports/wildknights/news/2025/20251030_01/",
       "title": "お知らせ 2025年10月30日 深谷市とパナソニック スポーツ株式会社との地域活性化に関する包括連携協定の締結の... ニュースを見る",
       "date": "2025-10-30"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2025/20251002_01/",
-      "title": "お知らせ 2025年10月02日 10月11日 強化試合4戦目 相模原DB戦 試合会場および運営変更のお知らせ ニュースを見る",
-      "date": "2025-10-02"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2025/20250421_01/",

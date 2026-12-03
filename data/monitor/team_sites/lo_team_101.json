@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-03T13:18:27+09:00",
+  "checked_at": "2026-12-03T20:04:41+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "11726b52afaa31e5"
+      "hash": "ae550ee6b949ebbf"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "cb0517ba003159bf"
+      "hash": "6e89fbb44cec11e2"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -25,6 +25,21 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37236/",
+      "title": "2026/12/3 メディア 12月4日(金)Kiss FM KOBE「トライ！コベルコ神戸スティーラーズ」コーナー再開のお知らせ",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37235/",
+      "title": "2026/12/3 メディア 12月7日(月)～BAN-BANラジオ「スピリッツ！GOGO神戸スティーラーズ！」スタートのお知らせ",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37195/",
+      "title": "2026/12/3 チーム プレシーズンマッチ・トレーニングマッチのご観戦にあたってのお願い",
+      "date": "2026-12-03"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37190/",
       "title": "2026/12/3 普及 【レポート】神戸市立唐櫃小学校でタグラグビー教室を実施しました",
@@ -208,21 +223,6 @@
     {
       "url": "https://www.kobesteelers.com/news/post36849/",
       "title": "2026/11/19 メディア 11月19日(木)「NEWS×情報 キャッチ＋」出演のお知らせ",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36841/",
-      "title": "2026/11/19 普及 【レポート】神戸市立藍那小学校でタグラグビー教室を実施しました",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36823/",
-      "title": "2026/11/19 イベント・地域連携 【イベントレポート】「第11回 Kobeっこ親善ラグビー大会」にコーロクンが参加しました",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36819/",
-      "title": "2026/11/19 イベント・地域連携 【イベントレポート】「神戸マラソンEXPO 2026」にてチームPRを行いました",
       "date": "2026-11-19"
     },
     {

@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-03T13:18:27+09:00",
+  "checked_at": "2026-12-03T20:04:41+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "9a046a25ba69b3d4"
+      "hash": "dbd8079827f4ce76"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "dc79decb5bbeebc0"
+      "hash": "6fa9c37504ca03e3"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kyudenvoltex.com/news/1031",
+      "title": "チーム 2026年12月03日 NEW 2026-27シーズン新加入選手(追加)のお知らせ",
+      "date": "2026-12-03"
+    },
     {
       "url": "https://www.kyudenvoltex.com/news/1029",
       "title": "地域・社会貢献 2026年12月01日 NEW 九州電力香椎競技場でラグビークリニックを開催しました",
@@ -181,11 +186,6 @@
       "url": "https://www.kyudenvoltex.com/news/979",
       "title": "試合情報 2026年04月23日 【FC会員限定】「ファン感謝DAY Charger大放電祭り」参加募集のお知らせ",
       "date": "2026-04-23"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/978",
-      "title": "チーム 2026年04月13日 2025-26シーズン退団選手のお知らせ(4/13)",
-      "date": "2026-04-13"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/950",
