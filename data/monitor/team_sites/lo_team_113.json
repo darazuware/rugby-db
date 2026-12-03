@@ -3,24 +3,39 @@
   "league": "league-one-d2",
   "name": "日本製鉄釜石シーウェイブス",
   "official_url": "https://kamaishi-seawaves.com/",
-  "checked_at": "2026-12-02T20:04:48+09:00",
+  "checked_at": "2026-12-03T13:18:27+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://kamaishi-seawaves.com/",
-      "hash": "e9f325a45766b45d"
+      "hash": "0958c3225a72f199"
     },
     {
       "url": "https://kamaishi-seawaves.com/news/",
-      "hash": "b931c07a3b2e6809"
+      "hash": "adef0591f0d5691b"
     },
     {
       "url": "https://kamaishi-seawaves.com/news/info/",
-      "hash": "76d5032c66750e99"
+      "hash": "5764fc5c8eecb5c5"
     }
   ],
   "items": [
+    {
+      "url": "https://kamaishi-seawaves.com/news/info/33649/",
+      "title": "お知らせ 2026.12.3 【NTTリーグワン2026-27 開幕戦】マッチデースポンサー・マッチデータイトル・マッチデープログラム決定のお知らせ",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://kamaishi-seawaves.com/news/game/33699/",
+      "title": "試合情報 2026.12.3 NTTジャパンラグビー リーグワン2026-27 D3 第2節／丸和MOMOTARO’S成田戦",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://kamaishi-seawaves.com/news/game/33676/",
+      "title": "試合情報 2026.12.3 NTTジャパンラグビー リーグワン2026-27 D3 第1節／中国電力レッドレグリオンズ戦",
+      "date": "2026-12-03"
+    },
     {
       "url": "https://kamaishi-seawaves.com/news/info/33585/",
       "title": "お知らせ 2026.12.1 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ",
@@ -80,11 +95,6 @@
       "url": "https://kamaishi-seawaves.com/news/info/32026/",
       "title": "お知らせ 2026.11.6 NTTジャパンラグビー リーグワン2026-27 ディビジョン3 試合日程・会場決定のお知らせ",
       "date": "2026-11-06"
-    },
-    {
-      "url": "https://kamaishi-seawaves.com/news/info/33084/",
-      "title": "お知らせ 2026.10.27 事業部移転のお知らせ",
-      "date": "2026-10-27"
     }
   ]
 }

@@ -3,28 +3,43 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-02T20:04:48+09:00",
+  "checked_at": "2026-12-03T13:18:27+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "fc3869504992f7ef"
+      "hash": "11726b52afaa31e5"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "fbd9dd2c3f872e51"
+      "hash": "cb0517ba003159bf"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
-      "hash": "f8448192d1421d4a"
+      "hash": "53df091f2c7d3d5a"
     },
     {
       "url": "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/",
-      "hash": "52aa3c6a816071af"
+      "hash": "822a32b156931039"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37190/",
+      "title": "2026/12/3 普及 【レポート】神戸市立唐櫃小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37111/",
+      "title": "2026/12/3 ファンクラブ 2026-27シーズンファンクラブ「ポイントサービス」について",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://www.kobesteelers.com/game/post34946/",
+      "title": "2026/12/3 試合 12月4日(金)プレシーズンマッチ レッドハリケーンズ大阪戦 出場メンバーのお知らせ",
+      "date": "2026-12-03"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37186/",
       "title": "2026/12/2 普及 【レポート】神戸市立東垂水小学校でタグラグビー教室を実施しました",
@@ -209,21 +224,6 @@
       "url": "https://www.kobesteelers.com/news/post36819/",
       "title": "2026/11/19 イベント・地域連携 【イベントレポート】「神戸マラソンEXPO 2026」にてチームPRを行いました",
       "date": "2026-11-19"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36533/",
-      "title": "2026/11/19 チーム 11月21日(土)「ネーションズチャンピオンシップ2026」スコットランド代表戦メンバー選出のお知らせ",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36799/",
-      "title": "2026/11/18 ファンクラブ プレミアム・ゴールド・リモート＋G会員限定イベント「クラブハウスツアー2026秋」を実施しました",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36405/",
-      "title": "2026/11/17 普及 【レポート】神戸市立月が丘小学校でタグラグビー教室を実施しました",
-      "date": "2026-11-17"
     },
     {
       "url": "https://www.kobesteelers.com/news/post36334/",

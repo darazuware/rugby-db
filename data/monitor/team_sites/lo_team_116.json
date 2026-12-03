@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-02T20:04:48+09:00",
+  "checked_at": "2026-12-03T13:18:27+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "55a73a835a551865"
+      "hash": "9ca6b1651eb4b3fc"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "ab0b1ad1ca36ea84"
+      "hash": "9ce738849395db7d"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
       "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://docomo-rugby.jp/game/member.html?id=355",
+      "title": "試合情報 2026年12月3日 【プレシーズンマッチ】 コベルコ神戸スティーラーズ メンバー発表",
+      "date": "2026-12-03"
     },
     {
       "url": "https://docomo-rugby.jp/csr/detail.html?id=9016",
@@ -220,11 +225,6 @@
     {
       "url": "https://docomo-rugby.jp/kids/academy/report/detail.html?id=8894",
       "title": "アカデミー 2026年10月1日 【U12エントリークラス】９月活動レポート",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://docomo-rugby.jp/csr/detail.html?id=8886",
-      "title": "SUSTAINABILITY 2026年10月1日 【2026年9月】サステナNEWS",
       "date": "2026-10-01"
     }
   ]

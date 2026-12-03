@@ -3,28 +3,33 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス東京",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-02T20:04:48+09:00",
+  "checked_at": "2026-12-03T13:18:27+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "22027395abf98e9e"
+      "hash": "c04838d35a913e9b"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "fc0e806e2763df30"
+      "hash": "9afb46cf3fa743f9"
     }
   ],
   "items": [
     {
-      "url": "https://www.bravelupus.com/news/all_story/",
-      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.211更新）",
-      "date": "2026-12-01"
+      "url": "https://www.bravelupus.com/news/261202/",
+      "title": "2026沖縄キャンプがスタートしました",
+      "date": "2026-12-02"
     },
     {
       "url": "https://www.bravelupus.com/news/",
       "title": "記事一覧",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/all_story/",
+      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.211更新）",
       "date": "2026-12-01"
     },
     {
@@ -221,11 +226,6 @@
       "url": "https://www.bravelupus.com/news/260917/",
       "title": "アサヒスーパードライパシフィックネーションズカップ2026 決勝日本代表対フィジー代表試合登録メンバーのお知らせ",
       "date": "2026-09-17"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/260915/",
-      "title": "男子セブンズ日本代表・男子セブンズ・デベロップメント・スコッド（SDS）別府合宿スケジュールと参加メンバーのお知らせ",
-      "date": "2026-09-15"
     }
   ]
 }
