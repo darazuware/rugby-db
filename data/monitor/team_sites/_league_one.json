@@ -1,12 +1,17 @@
 {
-  "checked_at": "2026-12-03T15:13:52+09:00",
+  "checked_at": "2026-12-03T17:10:37+09:00",
   "url": "https://league-one.jp/news/",
   "items": [
     {
       "url": "https://league-one.jp/news/6301",
       "title": "クラブ 九州電力キューデンヴォルテクス、2026-27シーズン新加入選手（追加）のお知らせ 2026.12.03",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://league-one.jp/news/6300",
+      "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 D1 第4-10節／D2 第3-8節／D3 第3-7節 放送予定のお知らせ 2026.12.03",
       "date": "2026-12-03",
-      "category": "roster"
+      "category": null
     },
     {
       "url": "https://league-one.jp/news/6299",
@@ -46,11 +51,6 @@
     {
       "url": "https://league-one.jp/news/6292",
       "title": "クラブ トヨタヴェルブリッツ、2026-27シーズン パートナー決定のお知らせ 2026.12.01",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://league-one.jp/news/6291",
-      "title": "クラブ トヨタヴェルブリッツ・豊田自動織機シャトルズ愛知 合同、「愛知県知事表敬訪問」実施のお知らせ 2026.12.01",
       "date": "2026-12-01"
     }
   ]
