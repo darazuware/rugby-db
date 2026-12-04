@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T19:07:43+09:00",
+  "checked_at": "2026-12-04T11:09:42+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6303",
+          "title": "クラブ 浦安D-Rocks、2026-27シーズン 共同キャプテンおよびチームスローガン決定のお知らせ 2026.12.04",
+          "date": "2026-12-04",
+          "category": "roster"
+        },
+        {
+          "url": "https://league-one.jp/news/6302",
+          "title": "クラブ 九州電力キューデンヴォルテクス、負傷にともなう長期欠場選手のお知らせ 2026.12.04",
+          "date": "2026-12-04",
+          "category": "injury"
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -19,7 +32,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54371",
+          "title": "アジア・オセアニアラグビー交流フェスタ2026 開催のお知らせ 2026.12.04 （金） 中学 普及育成",
+          "date": "2026-12-04",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -33,7 +53,22 @@
       "rename_signals": []
     }
   ],
-  "highlights": [],
+  "highlights": [
+    {
+      "source": "リーグワン公式",
+      "url": "https://league-one.jp/news/6303",
+      "title": "クラブ 浦安D-Rocks、2026-27シーズン 共同キャプテンおよびチームスローガン決定のお知らせ 2026.12.04",
+      "date": "2026-12-04",
+      "category": "roster"
+    },
+    {
+      "source": "リーグワン公式",
+      "url": "https://league-one.jp/news/6302",
+      "title": "クラブ 九州電力キューデンヴォルテクス、負傷にともなう長期欠場選手のお知らせ 2026.12.04",
+      "date": "2026-12-04",
+      "category": "injury"
+    }
+  ],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
