@@ -3,23 +3,33 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-04T13:12:58+09:00",
+  "checked_at": "2026-12-04T20:03:20+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "492eed376b348107"
+      "hash": "3a92919d608f5ddf"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "18f0946b80af5440"
+      "hash": "cfcecfd4cf5faeff"
     }
   ],
   "items": [
     {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/tm2026-3",
+      "title": "2026-12-04 トレーニングマッチ vs日野レッドドルフィンズ,12/4(金)｜試合情報更新",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/schedule#3",
+      "title": "2026-12-04 日程更新｜NTTリーグワン公式戦 第14節までのキックオフ時間が決定！",
+      "date": "2026-12-04"
+    },
+    {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261201.html-0",
-      "title": "2026-12-01 選手と行く！全緑応援バスツアー 第2弾 1/9（土）埼玉WK戦 参加者募集",
+      "title": "EVENT 12.13 （日） リーグワン開幕戦 vs 横浜キヤノンイーグルス 13:40キックオフ／相模原ギオンスタジアム。チケット発売中 詳しく見る › EVENT 12.18 （金）まで 全緑応援バスツアー 第2弾 参加者募集 1/9（土）埼玉WK戦。相模大野駅・橋本駅から熊谷へ直行 詳しく見る ›",
       "date": "2026-12-01"
     },
     {
@@ -49,12 +59,12 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261120.html",
-      "title": "2026-11-20 チケット本日発売｜12/27（日）NIGITAで年越しマッチデー（vsB武蔵）試合後に花火 ※一般販売11/25（水）",
+      "title": "2026-11-20 [ イベント ] チケット本日発売｜12/27（日）NIGITAで年越しマッチデー（vsB武蔵）試合後に花火 ※一般販売11/25（水）",
       "date": "2026-11-20"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261119.html",
-      "title": "2026-11-19 日本代表｜チャーリー・ローレンス選手がネーションズチャンピオンシップ2026 スコットランド代表戦の試合メンバーに選出",
+      "title": "2026-11-19 [ チーム ] [ メディア ] 日本代表｜チャーリー・ローレンス選手がネーションズチャンピオンシップ2026 スコットランド代表戦の試合メンバーに選出",
       "date": "2026-11-19"
     },
     {
@@ -83,11 +93,6 @@
       "date": "2026-11-13"
     },
     {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/tm2026-3",
-      "title": "2026-11-12 [ チーム ] トレーニングマッチ vs日野レッドドルフィンズ,12/4(金)｜試合情報掲載 ※非公開となります",
-      "date": "2026-11-12"
-    },
-    {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/tm2026-1",
       "title": "2026-11-12 [ チーム ] トレーニングマッチ 三菱重工相模原ダイナボアーズ 対 東芝ブレイブルーパス武蔵｜試合メンバー・アクセス情報更新",
       "date": "2026-11-12"
@@ -106,11 +111,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261109.html",
       "title": "2026-11-09 [ イベント ] 選手と行く！全緑応援バスツアー 第1弾 12/20（日）静岡戦 参加者募集※今季は3回開催します！",
       "date": "2026-11-09"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/schedule#3",
-      "title": "2026-11-06 [ イベント ] 日程更新｜NTTリーグワン公式戦 第9節までのキックオフ時間が決定！",
-      "date": "2026-11-06"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261106.html-0",

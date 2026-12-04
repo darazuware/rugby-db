@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-04T13:12:58+09:00",
+  "checked_at": "2026-12-04T20:03:20+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "c924ebb203fd7de3"
+      "hash": "434ad81a09822de9"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "decfa57f1f56d17e"
+      "hash": "83ca0af883e0cb55"
     }
   ],
   "items": [
@@ -25,6 +25,11 @@
     {
       "url": "https://urayasu-d-rocks.com/news/team/index_2114.html",
       "title": "チーム 2026.12.04 2026-27シーズン 共同キャプテンおよびチームスローガン決定のお知らせ",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://urayasu-d-rocks.com/news/partner/index_2116.html",
+      "title": "パートナー 2026.12.04 2026-27シーズン 第6節（コベルコ神戸スティーラーズ戦） 冠マッチパートナー決定のお知らせ",
       "date": "2026-12-04"
     },
     {
@@ -64,7 +69,7 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/game/index_2103.html",
-      "title": "ゲーム 2026.11.25 2026-27シーズン 第16節 日程および会場決定のお知らせ",
+      "title": "2026.11.25 ニュース 2026-27シーズン 第16節 日程および会場決定のお知らせ",
       "date": "2026-11-25"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://urayasu-d-rocks.com/news/index_2073.html",
       "title": "2026.10.29 ニュース お客様アンケートを踏まえた観戦環境改善の取り組みについて",
       "date": "2026-10-29"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/team/index_2069.html",
-      "title": "2026.10.28 ニュース 2026.11 トレーニング公開日のお知らせ",
-      "date": "2026-10-28"
     }
   ]
 }

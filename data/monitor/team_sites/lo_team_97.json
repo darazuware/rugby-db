@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "クボタスピアーズ船橋・東京ベイ",
   "official_url": "http://www.kubota-spears.com/",
-  "checked_at": "2026-12-04T13:12:58+09:00",
+  "checked_at": "2026-12-04T20:03:20+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kubota-spears.com/",
-      "hash": "904936baca6becf1"
+      "hash": "ed6b1a0958fe253c"
     },
     {
       "url": "https://www.kubota-spears.com/news/",
-      "hash": "0ffc2d8251307624"
+      "hash": "c8c307a87d579fb5"
     }
   ],
   "items": [
@@ -23,8 +23,13 @@
       "date": "2026-12-04"
     },
     {
+      "url": "https://www.kubota-spears.com/news/2026/12/04/170000.html",
+      "title": "2026.12.04 ニュース・トピックス",
+      "date": "2026-12-04"
+    },
+    {
       "url": "https://www.kubota-spears.com/schedule/index.php",
-      "title": "2026.12.01 イベント情報",
+      "title": "2026.12.01 ニュース・トピックス",
       "date": "2026-12-01"
     },
     {
@@ -53,11 +58,6 @@
       "date": "2026-11-25"
     },
     {
-      "url": "https://www.kubota-spears.com/goods/2026/11/24/150000.html",
-      "title": "2026.11.24 グッズ",
-      "date": "2026-11-24"
-    },
-    {
       "url": "https://www.kubota-spears.com/calendar/006/2026/1121/1300_00.html",
       "title": "2026.11.24 ニュース・トピックス",
       "date": "2026-11-24"
@@ -84,8 +84,8 @@
     },
     {
       "url": "https://www.kubota-spears.com/news/2026/11/11/120000.html",
-      "title": "2026.11.06 ニュース・トピックス",
-      "date": "2026-11-06"
+      "title": "2026.11.11 ニュース・トピックス",
+      "date": "2026-11-11"
     },
     {
       "url": "https://www.kubota-spears.com/news/2026/11/06/170000.html",
@@ -116,6 +116,11 @@
       "url": "https://www.kubota-spears.com/news/2026/10/30/140000.html",
       "title": "2026.10.30 ニュース・トピックス",
       "date": "2026-10-30"
+    },
+    {
+      "url": "https://www.kubota-spears.com/goods/2026/11/24/150000.html",
+      "title": "2026.10.28 グッズ",
+      "date": "2026-10-28"
     },
     {
       "url": "https://www.kubota-spears.com/goods/2026/10/28/120000.html",
@@ -296,11 +301,6 @@
       "url": "https://www.kubota-spears.com/news/2026/08/05/120000.html",
       "title": "2026.08.05 ニュース・トピックス",
       "date": "2026-08-05"
-    },
-    {
-      "url": "https://www.kubota-spears.com/news/2026/08/03/140000.html",
-      "title": "2026.08.03 ニュース・トピックス",
-      "date": "2026-08-03"
     },
     {
       "url": "https://www.kubota-spears.com/academy_news/2026/07/14/120000.html",

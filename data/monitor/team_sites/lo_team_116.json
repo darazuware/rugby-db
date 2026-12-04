@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-04T13:12:58+09:00",
+  "checked_at": "2026-12-04T20:03:20+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "107f036108b61e40"
+      "hash": "5af71ced49573ec7"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "9ce738849395db7d"
+      "hash": "d53ec05291dd7d49"
     }
   ],
   "items": [
@@ -21,6 +21,16 @@
       "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
       "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9024",
+      "title": "お知らせ 2026年12月4日 レッドハリケーンズ大阪 観戦マナー・ルールについてのご案内",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9021",
+      "title": "お知らせ 2026年12月4日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 DIVISION 2 第8-11節キックオフ時間決定のお知らせ",
+      "date": "2026-12-04"
     },
     {
       "url": "https://docomo-rugby.jp/game/member.html?id=355",
@@ -215,16 +225,6 @@
     {
       "url": "https://docomo-rugby.jp/kids/academy/report/detail.html?id=8897",
       "title": "アカデミー 2026年10月1日 【U15クラス】9月活動レポート",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://docomo-rugby.jp/kids/academy/report/detail.html?id=8896",
-      "title": "アカデミー 2026年10月1日 【U12アドバンスクラス】9月活動レポート",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://docomo-rugby.jp/kids/academy/report/detail.html?id=8894",
-      "title": "アカデミー 2026年10月1日 【U12エントリークラス】９月活動レポート",
       "date": "2026-10-01"
     }
   ]

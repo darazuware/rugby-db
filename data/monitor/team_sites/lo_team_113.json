@@ -3,24 +3,39 @@
   "league": "league-one-d2",
   "name": "日本製鉄釜石シーウェイブス",
   "official_url": "https://kamaishi-seawaves.com/",
-  "checked_at": "2026-12-04T13:12:58+09:00",
+  "checked_at": "2026-12-04T20:03:20+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://kamaishi-seawaves.com/",
-      "hash": "6c9dd07217e6005d"
+      "hash": "c5cd241b554eadf0"
     },
     {
       "url": "https://kamaishi-seawaves.com/news/",
-      "hash": "a051077a5b8a7b86"
+      "hash": "9525268ac73200e0"
     },
     {
       "url": "https://kamaishi-seawaves.com/news/info/",
-      "hash": "bd3cfdd6a0189c02"
+      "hash": "28ee89f7bbea8444"
     }
   ],
   "items": [
+    {
+      "url": "https://kamaishi-seawaves.com/news/info/33728/",
+      "title": "お知らせ 2026.12.4 2026-27シーズン スポンサー・パートナー決定のお知らせ",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://kamaishi-seawaves.com/news/info/33375/",
+      "title": "お知らせ 2026.12.4 2026-27シーズン 新規スポンサー契約締結のお知らせ",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://kamaishi-seawaves.com/news/info/32026/",
+      "title": "お知らせ 2026.12.4 NTTジャパンラグビー リーグワン2026-27 ディビジョン3 試合日程・会場決定のお知らせ",
+      "date": "2026-12-04"
+    },
     {
       "url": "https://kamaishi-seawaves.com/news/info/33649/",
       "title": "お知らせ 2026.12.3 【NTTリーグワン2026-27 開幕戦】マッチデースポンサー・マッチデータイトル・マッチデープログラム決定のお知らせ",
@@ -79,21 +94,6 @@
     {
       "url": "https://kamaishi-seawaves.com/news/info/33221/",
       "title": "お知らせ 2026.11.6 【NTTリーグワン2026-27】ホストゲーム チケット販売スケジュールのお知らせ",
-      "date": "2026-11-06"
-    },
-    {
-      "url": "https://kamaishi-seawaves.com/news/info/33203/",
-      "title": "お知らせ 2026.11.6 【ファンクラブ】ファミリー・クリスタル会員特典「ホストゲーム無料観戦チケット」のご利用方法について",
-      "date": "2026-11-06"
-    },
-    {
-      "url": "https://kamaishi-seawaves.com/news/info/33112/",
-      "title": "お知らせ 2026.11.6 2026-27シーズン 新ジャージー決定のお知らせ",
-      "date": "2026-11-06"
-    },
-    {
-      "url": "https://kamaishi-seawaves.com/news/info/32026/",
-      "title": "お知らせ 2026.11.6 NTTジャパンラグビー リーグワン2026-27 ディビジョン3 試合日程・会場決定のお知らせ",
       "date": "2026-11-06"
     }
   ]

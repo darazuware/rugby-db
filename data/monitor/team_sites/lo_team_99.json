@@ -3,23 +3,28 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-04T13:12:58+09:00",
+  "checked_at": "2026-12-04T20:03:20+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "4e05efb9f7883501"
+      "hash": "cb30958f6ce1defb"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "12cac8ba40992c5b"
+      "hash": "77e1291d95a7ed20"
     }
   ],
   "items": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2612-1045.html",
       "title": "2026年 12月 4日 #1045 沢木 敬介 『アグレッシブ・アタッキング・ラグビーをもっと進化させる』",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026.html",
+      "title": "2026年 12月 4日 第10節～第14節のキックオフ時間が決定しました！",
       "date": "2026-12-04"
     },
     {
@@ -61,11 +66,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r3yhgfs.html",
       "title": "2026年 11月19日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 東京サントリーサンゴリアスvsコベルコ神戸スティーラーズ戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 ※山梨開催ホストゲーム ■試…",
       "date": "2026-11-19"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/smilecafe/2026c/823.html",
-      "title": "2026年 11月18日 Day823 『CHIEFS WEEK』",
-      "date": "2026-11-18"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/hgkcba.html",

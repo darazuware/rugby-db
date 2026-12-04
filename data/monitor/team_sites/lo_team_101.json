@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-04T13:12:58+09:00",
+  "checked_at": "2026-12-04T20:03:20+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "79f1f5463bff5c27"
+      "hash": "fc0837c2ded6b28e"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "1e9249c1932eb8c4"
+      "hash": "fcbda0b9102bbc52"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -25,6 +25,11 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37249/",
+      "title": "2026/12/4 イベント・地域連携 NTTリーグワン2026-27の開幕に向け、兵庫県・神戸市・神戸新聞社を表敬訪問しました",
+      "date": "2026-12-04"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37196/",
       "title": "2026/12/4 チケット 謹賀新年！「おみくじシート」販売のお知らせ",
@@ -218,11 +223,6 @@
     {
       "url": "https://www.kobesteelers.com/news/post36869/",
       "title": "2026/11/20 社会貢献 【レポート】山下 裕史選手が兵庫県東灘警察署の一日署長として「年末事件事故防止」の啓発活動を行いました",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36834/",
-      "title": "2026/11/20 ファンクラブ ファンクラブ会員限定 サポートステーション紹介キャンペーンのお知らせ",
       "date": "2026-11-20"
     },
     {
