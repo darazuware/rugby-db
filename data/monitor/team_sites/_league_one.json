@@ -1,7 +1,13 @@
 {
-  "checked_at": "2026-12-04T15:10:10+09:00",
+  "checked_at": "2026-12-04T17:07:52+09:00",
   "url": "https://league-one.jp/news/",
   "items": [
+    {
+      "url": "https://league-one.jp/news/6305",
+      "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 D1 第10-14節／D2 第8-11節／D3 第7-11節 キックオフ時間決定のお知らせ 2026.12.04",
+      "date": "2026-12-04",
+      "category": null
+    },
     {
       "url": "https://league-one.jp/news/6304",
       "title": "クラブ 浦安D-Rocks、2026-27シーズン 3rdジャージーデザイン決定のお知らせ 2026.12.04",
@@ -45,11 +51,6 @@
     {
       "url": "https://league-one.jp/news/6296",
       "title": "お知らせ ジャパンラグビーリーグワン×大和ハウス工業「One Fan, One Future ～みんなの応援が未来の森に～」 2026.12.02",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://league-one.jp/news/6295",
-      "title": "お知らせ 「MUFG ONE PARK」開催のお知らせ～子どもたちにラグビーの楽しさを伝える～ 2026.12.02",
       "date": "2026-12-02"
     }
   ]
