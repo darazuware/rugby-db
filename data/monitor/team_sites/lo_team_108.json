@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-03T20:04:41+09:00",
+  "checked_at": "2026-12-04T13:12:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "9c8e476787d3652f"
+      "hash": "f3508dd35b626d1f"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261204a.html",
+      "title": "2026-27シーズン出陣式「ラムズdeショッピングキャンペーン」のお知らせ",
+      "date": "2026-12-04"
+    },
     {
       "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261203a.html",
       "title": "昭和女子大学×BlackRamsTokyo 昭和女子大学と連携し「かわいいから始まるカフェ企画」を開催",
@@ -20,7 +25,7 @@
     },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261202a.html",
-      "title": "(12/3更新) 12月5日(土) 「2026-27シーズン出陣式」詳細情報",
+      "title": "(12/4更新) 12月5日(土) 「2026-27シーズン出陣式」詳細情報",
       "date": "2026-12-02"
     },
     {
@@ -31,11 +36,6 @@
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261201c.html",
       "title": "2026-27シーズン出陣式 新グッズ販売のお知らせ",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261201b.html",
-      "title": "12月1日から世田谷区を黒く染める「ブラックラムズウィーク」初開催のお知らせ",
       "date": "2026-12-01"
     }
   ]

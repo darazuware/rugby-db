@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-03T20:04:41+09:00",
+  "checked_at": "2026-12-04T13:12:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "8ab761ebd9c53696"
+      "hash": "4e05efb9f7883501"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "972bb6600ef7d38a"
+      "hash": "12cac8ba40992c5b"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2612-1045.html",
+      "title": "2026年 12月 4日 #1045 沢木 敬介 『アグレッシブ・アタッキング・ラグビーをもっと進化させる』",
+      "date": "2026-12-04"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r1fs.html",
       "title": "2026年 12月 3日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節 東京サントリーサンゴリアスvsリコーブラックラムズ東京戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節 ※ホストゲーム開幕戦 ■試合…",
@@ -210,11 +215,6 @@
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/rpksrnr.html",
       "title": "2026年 5月10日 垣永真之介選手 現役引退のお知らせ いつも東京サンゴリアスへの温かいご声援ありがとうございます。 この度、垣永真之介選手が2025－26シーズンを…",
-      "date": "2026-05-10"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/poqfta.html",
-      "title": "2026年 5月10日 プレーオフトーナメントのチケット販売について（決定報） （※第18節終了時点でのご案内となります） いつも東京サンゴリアスへの温かいご声援ありがとうございます。 5月…",
       "date": "2026-05-10"
     }
   ]

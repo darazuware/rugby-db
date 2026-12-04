@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "狭山セコムラガッツ",
   "official_url": "https://www.rugguts.secom.co.jp/",
-  "checked_at": "2026-12-03T20:04:41+09:00",
+  "checked_at": "2026-12-04T13:12:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.rugguts.secom.co.jp/",
-      "hash": "d1d9f7f06b9b0627"
+      "hash": "ece8f997ae7202d5"
     },
     {
       "url": "https://www.rugguts.secom.co.jp/news/",
-      "hash": "2277c419e9ea5af4"
+      "hash": "4d1cddb0191ab396"
     }
   ],
   "items": [
@@ -31,6 +31,16 @@
       "url": "https://www.rugguts.secom.co.jp/results/20261212.html",
       "title": "試合の詳細",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.rugguts.secom.co.jp/2026/12/post-33.html",
+      "title": "公式グッズページオープンのおしらせ 2026.12.04 グッズ",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.rugguts.secom.co.jp/2026/12/1st.html",
+      "title": "新商品のお知らせ（レプリカ1stジャージ／リバーシブルホッケーシャツ） 2026.12.04 グッズ",
+      "date": "2026-12-04"
     },
     {
       "url": "https://www.rugguts.secom.co.jp/2026/08/ntt-2026-27-d2202686.html",
@@ -206,16 +216,6 @@
       "url": "https://www.rugguts.secom.co.jp/2026/04/post-20.html",
       "title": "新プラン【アドバン解消会員】の募集を開始しました！",
       "date": "2026-04-13"
-    },
-    {
-      "url": "https://www.rugguts.secom.co.jp/results/20260411.html",
-      "title": "NTTジャパンラグビー リーグワン 2025-26 D3 第12節 の試合結果を掲載しました。",
-      "date": "2026-04-11"
-    },
-    {
-      "url": "https://www.rugguts.secom.co.jp/2026/04/fun-festival20260613.html",
-      "title": "ファン感謝祭のお知らせ",
-      "date": "2026-04-08"
     }
   ]
 }

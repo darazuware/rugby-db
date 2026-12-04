@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "クリタウォーターガッシュ昭島",
   "official_url": "https://www.kurita-watergush.jp/",
-  "checked_at": "2026-12-03T20:04:41+09:00",
+  "checked_at": "2026-12-04T13:12:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kurita-watergush.jp/",
-      "hash": "69125e397876a10b"
+      "hash": "0670fb248f9257a5"
     },
     {
       "url": "https://www.kurita-watergush.jp/news/",
-      "hash": "9167c02896673e20"
+      "hash": "6e7d579e22632056"
     }
   ],
   "items": [
@@ -36,6 +36,16 @@
       "url": "https://www.kurita-watergush.jp/game/20261212-wg%e6%98%ad%e5%b3%b6-vs%e6%97%a5%e9%87%8erd/",
       "title": "このゲームの詳細情報はこちら",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/category/news/",
+      "title": "お知らせ",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/20261204-3/",
+      "title": "お知らせ 2026/12/04 2026-27シーズン チームオリジナルグッズのお知らせ",
+      "date": "2026-12-04"
     },
     {
       "url": "https://www.kurita-watergush.jp/category/with-watergush/",
@@ -66,11 +76,6 @@
       "url": "https://www.kurita-watergush.jp/20261128-2/",
       "title": "私とWATER GUSH #43 松島聡 CTB 虫取り少年がプロに挑む 2026/11/28",
       "date": "2026-11-28"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/category/news/",
-      "title": "お知らせ",
-      "date": "2026-11-27"
     },
     {
       "url": "https://www.kurita-watergush.jp/20261127-3/",
@@ -188,11 +193,6 @@
       "date": "2026-11-06"
     },
     {
-      "url": "https://www.kurita-watergush.jp/20260806-2-2/",
-      "title": "お知らせ 2026/11/06 NTT ジャパンラグビー リーグワン 2026-27 大会日程決定のお知らせ（※11月6日更新）",
-      "date": "2026-11-06"
-    },
-    {
       "url": "https://www.kurita-watergush.jp/20261105-2/",
       "title": "私とウォーターガッシュ 公開日：2026/11/05 私とWATER GUSH #22 渋谷圭 PR 仕事も、家族も、ラグビーも全力で駆け抜ける 今回の”私とWATER GUSH”はPRとして活躍する渋谷圭選手。加入から7年目を迎えるベテランの彼は、仕事・ラグ… 続きを読む",
       "date": "2026-11-05"
@@ -241,11 +241,6 @@
       "url": "https://www.kurita-watergush.jp/20261027-2/",
       "title": "地域貢献 2026/10/27 【イベント報告】昭島市内小学生ラグビー体験",
       "date": "2026-10-27"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/20261026-2/",
-      "title": "私とウォーターガッシュ 公開日：2026/10/26 私とWATER GUSH #14 湯浅大心 PR 7歳からラグビー一筋、クリタで描く夢とこれから 選手のラグビーとの出会い、クリタでラグビーをする想いにせまる”私とWATER GUSH”。今回ご紹介するのは、… 続きを読む",
-      "date": "2026-10-26"
     }
   ]
 }

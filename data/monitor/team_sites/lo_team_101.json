@@ -3,28 +3,38 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-03T20:04:41+09:00",
+  "checked_at": "2026-12-04T13:12:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "ae550ee6b949ebbf"
+      "hash": "79f1f5463bff5c27"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "6e89fbb44cec11e2"
+      "hash": "1e9249c1932eb8c4"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
-      "hash": "53df091f2c7d3d5a"
+      "hash": "18f3b1995de1f48a"
     },
     {
       "url": "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/",
-      "hash": "822a32b156931039"
+      "hash": "ca5f5fffafefa9bf"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37196/",
+      "title": "2026/12/4 チケット 謹賀新年！「おみくじシート」販売のお知らせ",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37182/",
+      "title": "2026/12/4 イベント・地域連携 【レポート】11月28日(土)「新長田1番街商店街50周年イベント」に参加しました",
+      "date": "2026-12-04"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37236/",
       "title": "2026/12/3 メディア 12月4日(金)Kiss FM KOBE「トライ！コベルコ神戸スティーラーズ」コーナー再開のお知らせ",
@@ -214,16 +224,6 @@
       "url": "https://www.kobesteelers.com/news/post36834/",
       "title": "2026/11/20 ファンクラブ ファンクラブ会員限定 サポートステーション紹介キャンペーンのお知らせ",
       "date": "2026-11-20"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36812/",
-      "title": "2026/11/20 社会貢献 【レポート】日和佐 篤選手、田中 大治郎チームメディアマネージャーがKOBELCOグループ「情報システム交流会」で講演しました",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36849/",
-      "title": "2026/11/19 メディア 11月19日(木)「NEWS×情報 キャッチ＋」出演のお知らせ",
-      "date": "2026-11-19"
     },
     {
       "url": "https://www.kobesteelers.com/news/post36334/",

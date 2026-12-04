@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "清水建設江東ブルーシャークス",
   "official_url": "https://blue-sharks.jp/",
-  "checked_at": "2026-12-03T20:04:41+09:00",
+  "checked_at": "2026-12-04T13:12:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blue-sharks.jp/",
-      "hash": "db265c89645ec093"
+      "hash": "f688b6a899522017"
     },
     {
       "url": "https://blue-sharks.jp/topics/",
-      "hash": "34d23685bc404e57"
+      "hash": "237bb7a1670fb6e7"
     },
     {
       "url": "https://blue-sharks.jp/category/news/",
@@ -21,6 +21,11 @@
     }
   ],
   "items": [
+    {
+      "url": "https://blue-sharks.jp/activity/2026/12/27197/",
+      "title": "12月2日「タグラグビー教室」開催のご報告",
+      "date": "2026-12-27"
+    },
     {
       "url": "https://blue-sharks.jp/tickets/",
       "title": "チケット情報",
@@ -114,11 +119,6 @@
     {
       "url": "https://blue-sharks.jp/activity/2026/10/25692/",
       "title": "10月17日 「ラグビー体験教室」開催のご報告",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/activity/2026/10/25617/",
-      "title": "10月15日 「タグラグビー教室」開催のご報告",
       "date": "2026-10-25"
     },
     {

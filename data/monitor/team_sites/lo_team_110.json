@@ -3,20 +3,30 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-03T20:04:41+09:00",
+  "checked_at": "2026-12-04T13:12:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "dbd8079827f4ce76"
+      "hash": "9209781aa387b466"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "6fa9c37504ca03e3"
+      "hash": "b974a353fbc7a346"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kyudenvoltex.com/news/1028",
+      "title": "チケット・ 試合情報",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1032",
+      "title": "チーム 2026年12月04日 NEW 負傷にともなう長期欠場選手のお知らせ",
+      "date": "2026-12-04"
+    },
     {
       "url": "https://www.kyudenvoltex.com/news/1031",
       "title": "チーム 2026年12月03日 NEW 2026-27シーズン新加入選手(追加)のお知らせ",
@@ -24,17 +34,12 @@
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1029",
-      "title": "地域・社会貢献 2026年12月01日 NEW 九州電力香椎競技場でラグビークリニックを開催しました",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/1028",
-      "title": "試合情報 2026年12月01日 NEW 【リーグワン | ビジター】12/13(日)JR東日本グリーンウォリアーズ東葛戦のお知らせ",
+      "title": "地域・社会貢献 2026年12月01日 九州電力香椎競技場でラグビークリニックを開催しました",
       "date": "2026-12-01"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1022",
-      "title": "お知らせ 2026年12月01日 NEW 【リーグワン 1/17開催】北九州市民無料招待&ホスト2試合連続来場者優待",
+      "title": "お知らせ 2026年12月01日 【リーグワン 1/17開催】北九州市民無料招待&ホスト2試合連続来場者優待",
       "date": "2026-12-01"
     },
     {
@@ -166,11 +171,6 @@
       "url": "https://www.kyudenvoltex.com/news/984",
       "title": "チーム 2026年05月18日 九州電力キューデンヴォルテクス 2025年度納会のご報告",
       "date": "2026-05-18"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/983",
-      "title": "チーム 2026年05月15日 2025-26シーズン 退団選手および退任スタッフのお知らせ",
-      "date": "2026-05-15"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/981",

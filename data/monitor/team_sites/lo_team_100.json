@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-03T20:04:41+09:00",
+  "checked_at": "2026-12-04T13:12:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "754789c62d43c766"
+      "hash": "c924ebb203fd7de3"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "ff4e71fde878a8f9"
+      "hash": "decfa57f1f56d17e"
     }
   ],
   "items": [
+    {
+      "url": "https://urayasu-d-rocks.com/news/team/index_2115.html",
+      "title": "チーム 2026.12.04 2026-27シーズン 3rdジャージーデザイン決定のお知らせ",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://urayasu-d-rocks.com/news/team/index_2114.html",
+      "title": "チーム 2026.12.04 2026-27シーズン 共同キャプテンおよびチームスローガン決定のお知らせ",
+      "date": "2026-12-04"
+    },
     {
       "url": "https://urayasu-d-rocks.com/news/partner/index_2113.html",
       "title": "パートナー 2026.12.03 2026-27シーズン 第2節（栃木ホンダヒート戦） 冠マッチパートナー決定のお知らせ",
@@ -58,13 +68,8 @@
       "date": "2026-11-25"
     },
     {
-      "url": "https://urayasu-d-rocks.com/news/partner/index_2097.html",
-      "title": "パートナー 2026.11.24 東亜道路工業株式会社との ネイビーパートナーシップ契約締結のお知らせ",
-      "date": "2026-11-24"
-    },
-    {
       "url": "https://urayasu-d-rocks.com/news/event/index_2102.html",
-      "title": "イベント 2026.11.24 2026.11.11「浦安まちづくりネット衣服回収」に参加しました",
+      "title": "2026.11.24 ニュース 2026.11.11「浦安まちづくりネット衣服回収」に参加しました",
       "date": "2026-11-24"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://urayasu-d-rocks.com/news/team/index_2069.html",
       "title": "2026.10.28 ニュース 2026.11 トレーニング公開日のお知らせ",
       "date": "2026-10-28"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/goods/index_2067.html",
-      "title": "2026.10.27 ニュース 浦安D-Rocks公式オンラインショップ リニューアルに伴う移行期間とサイト閉鎖のお知らせ",
-      "date": "2026-10-27"
     }
   ]
 }
