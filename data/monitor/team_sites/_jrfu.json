@@ -1,7 +1,13 @@
 {
-  "checked_at": "2026-12-04T13:12:58+09:00",
+  "checked_at": "2026-12-04T15:10:10+09:00",
   "url": "https://www.rugby-japan.jp/news/",
   "items": [
+    {
+      "url": "https://www.rugby-japan.jp/news/54374",
+      "title": "日本ラグビー殿堂創設および掲額者決定のお知らせ 2026.12.04 （金）",
+      "date": "2026-12-04",
+      "category": null
+    },
     {
       "url": "https://www.rugby-japan.jp/news/54371",
       "title": "アジア・オセアニアラグビー交流フェスタ2026 開催のお知らせ 2026.12.04 （金） 中学 普及育成",
@@ -46,11 +52,6 @@
       "url": "https://www.rugby-japan.jp/news/54354",
       "title": "（11/30更新）レポート：女子セブンズ日本代表（サクラセブンズ）UAE遠征 2026.11.30 （月） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
       "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.rugby-japan.jp/news/54283",
-      "title": "（11/29更新）第63回全国大学ラグビーフットボール選手権大会 大会概要及び試合日程について 2026.11.29 （日） 大学",
-      "date": "2026-11-29"
     }
   ]
 }
