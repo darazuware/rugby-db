@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-05T13:13:28+09:00",
+  "checked_at": "2026-12-05T20:03:08+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "4115a440da9b9471"
+      "hash": "e872722f3aa0fe5c"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "84f8a35d5f6f059d"
+      "hash": "eb94dca336072fd0"
     }
   ],
   "items": [
@@ -23,18 +23,8 @@
       "date": "2026-12-12"
     },
     {
-      "url": "https://panasonic.co.jp/sports/wildknights/match/games/other/",
-      "title": "試合日程一覧",
-      "date": "2026-12-05"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261205/#ticket",
-      "title": "チケット情報",
-      "date": "2026-12-05"
-    },
-    {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261205/",
-      "title": "試合詳細",
+      "title": "結果詳細",
       "date": "2026-12-05"
     },
     {
@@ -83,6 +73,11 @@
       "date": "2026-11-14"
     },
     {
+      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261205/#ticket",
+      "title": "チケット 2026年11月13日 12月5日(土) 強化試合 8戦目 栃木ホンダヒート戦 一般チケット販売開始 ニュースを見る",
+      "date": "2026-11-13"
+    },
+    {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261114/#event",
       "title": "イベント 2026年11月10日 11月14日(土) グローバルラグビーフェスタ 2026 クイーンズランドレッズ... ニュースを見る",
       "date": "2026-11-10"
@@ -91,11 +86,6 @@
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261109_01/",
       "title": "チーム 2026年11月09日 2026年度 新加入選手のお知らせ ニュースを見る",
       "date": "2026-11-09"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261107/",
-      "title": "結果詳細",
-      "date": "2026-11-07"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261102_01/",

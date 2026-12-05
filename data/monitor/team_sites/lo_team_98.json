@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-05T13:13:28+09:00",
+  "checked_at": "2026-12-05T20:03:08+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "100147f5f9532b94"
+      "hash": "3654516ac4a56e28"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "12f4b890135f7c53"
+      "hash": "0f466e49d1986270"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3301",
+      "title": "2026.12.5[SAT] EVENT 1/16(土)はピッチで楽しもう！＜レヴズスポーツパーク＞を開催",
+      "date": "2026-12-05"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3267",
       "title": "EVENT 2026/12/4 10,000名にONE SHIZUOKAシャツをプレゼント",
@@ -111,11 +116,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3285",
       "title": "2026.11.24[TUE] TEAM 2026-27シーズンのキャプテンとリーダーが決定",
       "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3284",
-      "title": "2026.11.23[MON] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（11/16～11/20）",
-      "date": "2026-11-23"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3265",
