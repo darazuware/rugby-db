@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-04T20:03:20+09:00",
+  "checked_at": "2026-12-05T13:13:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "cfa96d6f07d06dda"
+      "hash": "100147f5f9532b94"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "5d9eb7cef344c0b2"
+      "hash": "12f4b890135f7c53"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3267",
+      "title": "EVENT 2026/12/4 10,000名にONE SHIZUOKAシャツをプレゼント",
+      "date": "2026-12-04"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3263",
       "title": "2026.12.4[FRI] FAN CLUB CLUB REVS限定キッズガチャは12月20日(日)から！",
@@ -24,7 +29,7 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3299",
-      "title": "2026.12.2[WED] GOODS オフィシャルファンブック2026-27は12/5(土)に発売",
+      "title": "GOODS 2026/12/2 オフィシャルファンブック2026-27が発売",
       "date": "2026-12-02"
     },
     {
@@ -39,7 +44,7 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3287",
-      "title": "SCHOOL 2026/12/1 12月スクール体験で開幕戦に親子ご招待",
+      "title": "SCHOOL 2026/12/1 スクール体験で開幕戦に親子ご招待",
       "date": "2026-12-01"
     },
     {

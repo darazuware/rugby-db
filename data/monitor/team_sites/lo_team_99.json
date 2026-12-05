@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-04T20:03:20+09:00",
+  "checked_at": "2026-12-05T13:13:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "cb30958f6ce1defb"
+      "hash": "8d79bbe29af20c8c"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "77e1291d95a7ed20"
+      "hash": "88178023f6a97d7a"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r1fs.html",
+      "title": "2026年 12月 5日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節 東京サントリーサンゴリアスvsリコーブラックラムズ東京戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節 ※ホストゲーム開幕戦 ■試合…",
+      "date": "2026-12-05"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2612-1045.html",
       "title": "2026年 12月 4日 #1045 沢木 敬介 『アグレッシブ・アタッキング・ラグビーをもっと進化させる』",
@@ -26,11 +31,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026.html",
       "title": "2026年 12月 4日 第10節～第14節のキックオフ時間が決定しました！",
       "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r1fs.html",
-      "title": "2026年 12月 3日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節 東京サントリーサンゴリアスvsリコーブラックラムズ東京戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節 ※ホストゲーム開幕戦 ■試合…",
-      "date": "2026-12-03"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/26TMSBRV.html",

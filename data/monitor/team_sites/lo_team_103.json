@@ -3,28 +3,33 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス東京",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-04T20:03:20+09:00",
+  "checked_at": "2026-12-05T13:13:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "5081cff6700b0cfd"
+      "hash": "0615ea197495c4a3"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "a88b4063020f9a91"
+      "hash": "f34f145196ab82aa"
     }
   ],
   "items": [
     {
-      "url": "https://www.bravelupus.com/news/261202/",
-      "title": "2026沖縄キャンプがスタートしました",
-      "date": "2026-12-02"
+      "url": "https://www.bravelupus.com/news/261205/",
+      "title": "東芝ブレイブルーパス武蔵のホストゲームに川崎市民を招待します！（1/9：東京SG戦）",
+      "date": "2026-12-05"
     },
     {
       "url": "https://www.bravelupus.com/news/",
       "title": "記事一覧",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/261202/",
+      "title": "2026沖縄キャンプがスタートしました",
       "date": "2026-12-02"
     },
     {
@@ -221,11 +226,6 @@
       "url": "https://www.bravelupus.com/news/260918/",
       "title": "オフィシャルパートナー決定およびラッピングカー提供のお知らせ",
       "date": "2026-09-18"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/260917/",
-      "title": "アサヒスーパードライパシフィックネーションズカップ2026 決勝日本代表対フィジー代表試合登録メンバーのお知らせ",
-      "date": "2026-09-17"
     }
   ]
 }

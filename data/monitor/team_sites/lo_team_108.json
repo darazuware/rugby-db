@@ -3,13 +3,13 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-04T20:03:20+09:00",
+  "checked_at": "2026-12-05T13:13:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "16d422ded7496ac6"
+      "hash": "065b0fecf398e0fb"
     }
   ],
   "items": [
@@ -34,9 +34,9 @@
       "date": "2026-12-01"
     },
     {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261201c.html",
-      "title": "2026-27シーズン出陣式 新グッズ販売のお知らせ",
-      "date": "2026-12-01"
+      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20260909a.html",
+      "title": "(12/4更新) NTT JAPAN RUGBY LEAGUE ONE 2026-27 試合日程のお知らせ",
+      "date": "2026-09-09"
     }
   ]
 }
