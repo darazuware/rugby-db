@@ -3,23 +3,33 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス東京",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-05T20:03:08+09:00",
+  "checked_at": "2026-12-06T13:13:33+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "0615ea197495c4a3"
+      "hash": "ec50bd2fe5563374"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "f34f145196ab82aa"
+      "hash": "f9005c01caebfe1c"
     }
   ],
   "items": [
     {
       "url": "https://www.bravelupus.com/news/261205/",
       "title": "東芝ブレイブルーパス武蔵のホストゲームに川崎市民を招待します！（1/9：東京SG戦）",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/261205-2/",
+      "title": "まもなく50％ 新クラブハウス建設へご支援をよろしくお願いします。",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/260909/",
+      "title": "NTTジャパンラグビー リーグワン2026-27 ディビジョン1 試合日程・会場決定のお知らせ ※10-14節キックオフが発表されました",
       "date": "2026-12-05"
     },
     {
@@ -61,11 +71,6 @@
       "url": "https://www.bravelupus.com/news/261024/",
       "title": "(11/26更新) 【プレシーズンマッチ】11/28（土）vs クボタスピアーズ船橋・東京ベイ 観戦について",
       "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/260909/",
-      "title": "NTTジャパンラグビー リーグワン2026-27 ディビジョン1 試合日程・会場決定のお知らせ ※14節の会場が発表されました",
-      "date": "2026-11-25"
     },
     {
       "url": "https://www.bravelupus.com/news/261124/",
@@ -221,11 +226,6 @@
       "url": "https://www.bravelupus.com/news/260924-2/",
       "title": "「ルーパス塾 夏期集中トレーニング2026」を実施しました",
       "date": "2026-09-24"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/260918/",
-      "title": "オフィシャルパートナー決定およびラッピングカー提供のお知らせ",
-      "date": "2026-09-18"
     }
   ]
 }
