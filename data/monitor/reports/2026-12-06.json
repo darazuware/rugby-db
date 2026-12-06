@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T13:13:33+09:00",
+  "checked_at": "2026-12-06T20:03:11+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -34,9 +34,7 @@
       "first_run": false,
       "item_count": 37,
       "new_items": [],
-      "changed_pages": [
-        "https://panasonic.co.jp/sports/wildknights/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -47,18 +45,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 42,
-      "new_items": [
-        {
-          "url": "https://www.bravelupus.com/news/261205-2/",
-          "title": "まもなく50％ 新クラブハウス建設へご支援をよろしくお願いします。",
-          "date": "2026-12-05",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.bravelupus.com/",
-        "https://www.bravelupus.com/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -82,9 +70,7 @@
       "first_run": false,
       "item_count": 29,
       "new_items": [],
-      "changed_pages": [
-        "https://www.honda-heat.jp/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -186,10 +172,7 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [
-        "https://www.kyudenvoltex.com/",
-        "https://www.kyudenvoltex.com/news/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -244,8 +227,7 @@
       "item_count": 26,
       "new_items": [],
       "changed_pages": [
-        "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/"
+        "https://hanazono-liners.jp/"
       ],
       "rename_signals": []
     },
@@ -323,9 +305,7 @@
       "first_run": false,
       "item_count": 45,
       "new_items": [],
-      "changed_pages": [
-        "https://www.skyactivs.com/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -373,10 +353,10 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://www.rugby-japan.jp/news/54376",
-          "title": "女子セブンズ日本代表（サクラセブンズ） HSBC SVNS 2027 ケープタウン大会 1日目試合結果と2日目試合スケジュールのお知らせ 2026.12.06 （日） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
+          "url": "https://www.rugby-japan.jp/news/54283",
+          "title": "（12/6更新）第63回全国大学ラグビーフットボール選手権大会 大会概要及び試合日程について 2026.12.06 （日） 大学",
           "date": "2026-12-06",
-          "category": "squad"
+          "category": null
         }
       ],
       "rename_signals": []
@@ -392,15 +372,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
-      "url": "https://www.rugby-japan.jp/news/54376",
-      "title": "女子セブンズ日本代表（サクラセブンズ） HSBC SVNS 2027 ケープタウン大会 1日目試合結果と2日目試合スケジュールのお知らせ 2026.12.06 （日） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
-      "date": "2026-12-06",
-      "category": "squad"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "ヤクルトレビンズ戸田: 記事リンクを抽出できない（JS描画の可能性）: https://www.yakult.co.jp/sports/rugby/",

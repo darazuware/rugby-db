@@ -1,17 +1,22 @@
 {
-  "checked_at": "2026-12-06T13:13:33+09:00",
+  "checked_at": "2026-12-06T20:03:11+09:00",
   "url": "https://www.rugby-japan.jp/news/",
   "items": [
     {
       "url": "https://www.rugby-japan.jp/news/54376",
       "title": "女子セブンズ日本代表（サクラセブンズ） HSBC SVNS 2027 ケープタウン大会 1日目試合結果と2日目試合スケジュールのお知らせ 2026.12.06 （日） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
-      "date": "2026-12-06",
-      "category": "squad"
+      "date": "2026-12-06"
     },
     {
       "url": "https://www.rugby-japan.jp/news/54372",
       "title": "（12/6更新）レポート：女子セブンズ日本代表（サクラセブンズ）南アフリカ遠征 2026.12.06 （日） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
       "date": "2026-12-06"
+    },
+    {
+      "url": "https://www.rugby-japan.jp/news/54283",
+      "title": "（12/6更新）第63回全国大学ラグビーフットボール選手権大会 大会概要及び試合日程について 2026.12.06 （日） 大学",
+      "date": "2026-12-06",
+      "category": null
     },
     {
       "url": "https://www.rugby-japan.jp/news/54375",
@@ -47,11 +52,6 @@
       "url": "https://www.rugby-japan.jp/news/54369",
       "title": "第57回全国高等専門学校ラグビーフットボール大会 組み合わせ決定のお知らせ 2026.12.02 （水） 高校",
       "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.rugby-japan.jp/news/54343",
-      "title": "女子セブンズ日本代表（サクラセブンズ） UAE・南アフリカ遠征参加メンバーのお知らせ 2026.12.01 （火） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
-      "date": "2026-12-01"
     }
   ]
 }
