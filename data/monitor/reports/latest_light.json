@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T13:07:53+09:00",
+  "checked_at": "2026-12-07T15:14:42+09:00",
   "teams": [],
   "sources": [
     {
@@ -11,16 +11,16 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://league-one.jp/news/6308",
-          "title": "クラブ 栃木ホンダヒート、カーボンオフセットの取り組みとサステナビリティパートナー決定のお知らせ 2026.12.07",
+          "url": "https://league-one.jp/news/6310",
+          "title": "クラブ コベルコ神戸スティーラーズ、「第106回全国高校ラグビー大会」へのKOBELCOグループ特別協賛のお知らせ 2026.12.07",
           "date": "2026-12-07",
           "category": null
         },
         {
-          "url": "https://league-one.jp/news/6307",
-          "title": "クラブ 清水建設江東ブルーシャークス、”海幕戦”マッチデーパートナーのお知らせ 2026.12.07",
+          "url": "https://league-one.jp/news/6309",
+          "title": "クラブ 横浜キヤノンイーグルス、2026-27シーズン キャプテンおよびリーダー陣決定のお知らせ 2026.12.07",
           "date": "2026-12-07",
-          "category": null
+          "category": "roster"
         }
       ],
       "rename_signals": []
@@ -32,7 +32,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54379",
+          "title": "X-エリア ユースラグビー in 三重 開催のお知らせ 2026.12.07 （月） 高校 普及育成 ユース",
+          "date": "2026-12-07",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -46,7 +53,15 @@
       "rename_signals": []
     }
   ],
-  "highlights": [],
+  "highlights": [
+    {
+      "source": "リーグワン公式",
+      "url": "https://league-one.jp/news/6309",
+      "title": "クラブ 横浜キヤノンイーグルス、2026-27シーズン キャプテンおよびリーダー陣決定のお知らせ 2026.12.07",
+      "date": "2026-12-07",
+      "category": "roster"
+    }
+  ],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
