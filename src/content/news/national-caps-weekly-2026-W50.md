@@ -1,0 +1,125 @@
+---
+title: "代表キャップ週間更新まとめ（2026-W50）"
+pubDate: 2026-12-08
+category: "NEWS"
+tags: ["代表", "キャップ更新"]
+source_diff: "2026-12-08_national.json"
+draft: true
+---
+
+2026-W50に代表キャップ数の更新が確認された選手は114名（代表の選手データに基づく）。
+
+- [Aaron GRANDIDIER](/national-teams/france/#p-aaron-grandidier): フランス代表 3→4キャップ
+- [Alessandro FUSCO](/national-teams/italy/#p-alessandro-fusco): イタリア代表 23→24キャップ
+- [Alessandro GARBISI](/national-teams/italy/#p-alessandro-garbisi): イタリア代表 22→24キャップ
+- [Alessandro ORTOMBINA](/national-teams/italy/#p-alessandro-ortombina): イタリア代表 3→4キャップ
+- [Alex POST](/national-teams/hong-kong/#p-alexander-post): 香港代表 8→10キャップ
+- [Alfonso VIDAL](/national-teams/uruguay/#p-alfonso-vidal): ウルグアイ代表 3→4キャップ
+- [Allan ALAALATOA](/national-teams/australia/#p-allan-alaalatoa): オーストラリア代表 79→80キャップ
+- [Anton SEGNER](/national-teams/new-zealand/#p-anton-segner): ニュージーランド代表 4→6キャップ
+- [Anzelo TU'ITAVUKI](/national-teams/tonga/#p-anzelo-tuitavuki): トンガ代表 9→11キャップ
+- [Archie GRIFFIN](/national-teams/wales/#p-archie-griffin): ウェールズ代表 16→17キャップ
+- [Boris WENGER](/national-teams/argentina/#p-boris-wenger): アルゼンチン代表 12→13キャップ
+- [Brendon NELL](/national-teams/hong-kong/#p-brendon-nell-1995): 香港代表 4→5キャップ
+- [Bruno SÁEZ](/national-teams/chile/#p-bruno-saez): チリ代表 9→11キャップ
+- [Bryan CHIANG](/national-teams/zimbabwe/#p-bryan-chiang): ジンバブエ代表 2→4キャップ
+- [Cameron HANEKOM](/national-teams/south-africa/#p-cameron-hanekom): 南アフリカ代表 8→9キャップ
+- [Cassh MALUIA](/national-teams/usa/#p-cassh-maluia): アメリカ代表 1→3キャップ
+- [Clemente ARMSTRONG](/national-teams/chile/#p-clemente-armstrong): チリ代表 3→4キャップ
+- [Connor TUPAI](/national-teams/samoa/#p-connor-tupai): サモア代表 8→10キャップ
+- [Damian BONAPARTE](/national-teams/romania/#p-damian-bonaparte): ルーマニア代表 3→4キャップ
+- [Declan MEREDITH](/national-teams/australia/#p-declan-meredith): オーストラリア代表 3→5キャップ
+- [Dewald KOTZE](/national-teams/canada/#p-dewald-kotze): カナダ代表 15→17キャップ
+- [Dion KHUMALO](/national-teams/zimbabwe/#p-dion-khumalo): ジンバブエ代表 4→5キャップ
+- [Dylan MCCANN](/national-teams/hong-kong/#p-dylan-mccann): 香港代表 3→4キャップ
+- [Edward SIGAUKE](/national-teams/zimbabwe/#p-edward-sigauke): ジンバブエ代表 4→6キャップ
+- [Manny IYOGUN](/national-teams/england/#p-emmanuel-iyogun): イングランド代表 1→2キャップ
+- [Étienne TERBLANCHE](/national-teams/romania/#p-etienne-terblanche): ルーマニア代表 1→2キャップ
+- [Farai MUDARIKI](/national-teams/zimbabwe/#p-farai-mudariki): ジンバブエ代表 1→2キャップ
+- [Fin SMITH](/national-teams/england/#p-fin-smith): イングランド代表 19→20キャップ
+- [Florian VERHAEGHE](/national-teams/france/#p-florian-verhaeghe): フランス代表 6→7キャップ
+- [Francisco MORENO](/national-teams/argentina/#p-francisco-moreno): アルゼンチン代表 4→5キャップ
+- [Gabe HAMER-WEBB](/national-teams/wales/#p-gabriel-hamer-webb): ウェールズ代表 1→2キャップ
+- [Gabriel VÉLEZ](/national-teams/spain/#p-gabriel-velez): スペイン代表 2→4キャップ
+- [George BELL](/national-teams/new-zealand/#p-george-bell): ニュージーランド代表 4→5キャップ
+- [George HORNE](/national-teams/scotland/#p-george-horne): スコットランド代表 47→48キャップ
+- [George MARTIN](/national-teams/england/#p-george-martin): イングランド代表 22→23キャップ
+- [Germán KESSLER](/national-teams/uruguay/#p-german-kessler): ウルグアイ代表 27→28キャップ
+- [Harry BARON](/national-teams/hong-kong/#p-harry-baron): 香港代表 2→4キャップ
+- [Iacopo BIANCHI](/national-teams/romania/#p-iacopo-bianchi): ルーマニア代表 1→3キャップ
+- [Ian PRIOR](/national-teams/zimbabwe/#p-ian-prior): ジンバブエ代表 2→3キャップ
+- [Ignacio RODRIGUEZ](/national-teams/uruguay/#p-ignacio-rodriguez): ウルグアイ代表 3→5キャップ
+- [Iñaki GURRUCHAGA](/national-teams/chile/#p-inaki-gurruchaga): チリ代表 19→20キャップ
+- [Ion NECULAI](/players/ion-neculai/): イタリア代表 4→5キャップ
+- [Isaac CAMPBELL-WU](/national-teams/hong-kong/#p-isaac-campbell-wu): 香港代表 4→6キャップ
+- [Isikeli RABITU](/national-teams/fiji/#p-isikeli-rabitu): フィジー代表 3→5キャップ
+- [James RIVERS](/national-teams/hong-kong/#p-james-rivers): 香港代表 4→6キャップ
+- [Jamie HANNAH](/national-teams/new-zealand/#p-jamie-hannah): ニュージーランド代表 1→2キャップ
+- [Jan-Hendrik WESSELS](/national-teams/south-africa/#p-jan-hendrik-wessels): 南アフリカ代表 15→17キャップ
+- [Jesse KILGOUR](/national-teams/canada/#p-jesse-kilgour): カナダ代表 4→5キャップ
+- [Joaquin MILESI](/national-teams/chile/#p-joaquin-milesi): チリ代表 8→9キャップ
+- [Joaquín SUÁREZ](/national-teams/uruguay/#p-joaquin-suarez): ウルグアイ代表 12→14キャップ
+- [Joe HAWKINS](/national-teams/wales/#p-joe-hawkins): ウェールズ代表 13→14キャップ
+- [JW BELL](/national-teams/spain/#p-john-wessel-bell): スペイン代表 33→35キャップ
+- [José MONTEIRO](/national-teams/portugal/#p-jose-monteiro): ポルトガル代表 7→8キャップ
+- [Joseva TAMANI](/national-teams/fiji/#p-joseva-tamani): フィジー代表 3→5キャップ
+- [Josh CANHAM](/national-teams/australia/#p-josh-canham): オーストラリア代表 8→10キャップ
+- [Joshua HRSTICH](/national-teams/hong-kong/#p-joshua-hrstich): 香港代表 11→13キャップ
+- [Juan Cruz REYES](/national-teams/chile/#p-juan-cruz-reyes): チリ代表 9→10キャップ
+- [Kalvin GOURGUES](/national-teams/france/#p-kalvin-gourgues): フランス代表 5→7キャップ
+- [Keanan MURRAY](/national-teams/romania/#p-keanan-murray): ルーマニア代表 2→4キャップ
+- [Keelan CHAPMAN](/national-teams/hong-kong/#p-keelan-chapman): 香港代表 7→9キャップ
+- [Lachlan DOHENY](/national-teams/hong-kong/#p-lachlan-doheny): 香港代表 3→5キャップ
+- [Latrell SMILER AH-KIONG](/national-teams/samoa/#p-latrell-smiler-ah-kiong): サモア代表 9→11キャップ
+- [Liam MCCONNELL](/national-teams/scotland/#p-liam-mcconnell): スコットランド代表 2→3キャップ
+- [Logan WEIDNER](/national-teams/romania/#p-logan-weidner): ルーマニア代表 5→6キャップ
+- [Luka IVANISHVILI](/national-teams/georgia/#p-luka-ivanishvili): ジョージア代表 29→31キャップ
+- [Manuel BUSTAMANTE](/national-teams/chile/#p-manuel-bustamante): チリ代表 3→5キャップ
+- [Marco ALVANO](/national-teams/chile/#p-marco-alvano): チリ代表 1→3キャップ
+- [Marcus RAMAGE](/national-teams/hong-kong/#p-marcus-ramage): 香港代表 7→9キャップ
+- [Martiniano CIAN](/national-teams/spain/#p-martiniano-cian): スペイン代表 24→26キャップ
+- [Mason PEDERSEN](/national-teams/usa/#p-mason-pedersen): アメリカ代表 2→3キャップ
+- [Mateo SOSA](/national-teams/uruguay/#p-mateo-sosa): ウルグアイ代表 1→2キャップ
+- [Matias DITTUS](/national-teams/chile/#p-matias-dittus): チリ代表 23→24キャップ
+- [Matías GARAFULIC](/national-teams/chile/#p-matias-garafulic): チリ代表 23→24キャップ
+- [Matthew MANDIOMA](/national-teams/zimbabwe/#p-matthew-mandioma): ジンバブエ代表 3→4キャップ
+- [Max JORGENSEN](/national-teams/australia/#p-max-jorgensen): オーストラリア代表 31→32キャップ
+- [Max MURPHY](/national-teams/hong-kong/#p-max-murphy): 香港代表 6→8キャップ
+- [Max OJOMOH](/national-teams/england/#p-max-ojomoh): イングランド代表 1→2キャップ
+- [Max WILLIAMSON](/national-teams/scotland/#p-max-williamson): スコットランド代表 14→16キャップ
+- [Maxime LAMOTHE](/national-teams/france/#p-maxime-lamothe): フランス代表 7→8キャップ
+- [Mike STOLBERG](/players/mike-stolberg/): 日本代表 8→9キャップ
+- [Miracle FAI'ILAGI](/national-teams/samoa/#p-miracle-fai-ilagi): サモア代表 7→8キャップ
+- [Nathan MCBETH](/national-teams/scotland/#p-nathan-mcbeth): スコットランド代表 9→11キャップ
+- [Niccolò CANNONE](/national-teams/italy/#p-niccolo-cannone): イタリア代表 56→57キャップ
+- [Nicky SMITH](/national-teams/wales/#p-nicky-smith): ウェールズ代表 56→57キャップ
+- [Niko JONES](/national-teams/samoa/#p-niko-jones): サモア代表 4→5キャップ
+- [Noah BROWN](/national-teams/usa/#p-noah-brown): アメリカ代表 3→5キャップ
+- [Norman AGUAYO](/national-teams/chile/#p-norman-aguayo): チリ代表 7→8キャップ
+- [Oriol MARSINYAC](/national-teams/spain/#p-oriol-marsinyac): スペイン代表 1→3キャップ
+- [Otunuku PAUTA](/national-teams/tonga/#p-otunuku-pauta): トンガ代表 4→5キャップ
+- [Pasilio TOSI](/national-teams/new-zealand/#p-pasilio-tosi): ニュージーランド代表 17→18キャップ
+- [Paul ALTIER](/national-teams/hong-kong/#p-paul-altier): 香港代表 5→6キャップ
+- [Paul DE VILLIERS](/national-teams/south-africa/#p-paul-de-villiers): 南アフリカ代表 7→8キャップ
+- [Peter UMAGA-JENSEN](/national-teams/samoa/#p-peter-umaga-jensen): サモア代表 2→3キャップ
+- [Pierce MACKINLAY-WEST](/national-teams/hong-kong/#p-pierce-mackinlay-west): 香港代表 9→10キャップ
+- [Richie ASIATA](/national-teams/samoa/#p-richie-asiata): サモア代表 3→4キャップ
+- [Sam GOLLA](/national-teams/usa/#p-sam-golla): アメリカ代表 12→14キャップ
+- [Sam TUITUPOU](/national-teams/tonga/#p-sam-tuitupou-2005): トンガ代表 4→5キャップ
+- [Sama MALOLO](/national-teams/samoa/#p-sama-malolo): サモア代表 14→16キャップ
+- [Samisoni TUA](/national-teams/japan/#p-samisoni-tua): 日本代表 8→10キャップ
+- [Scott BARRETT](/national-teams/new-zealand/#p-scott-barrett): ニュージーランド代表 72→73キャップ
+- [Seb BRIEN](/national-teams/hong-kong/#p-seb-brien): 香港代表 6→7キャップ
+- [Seb STEPHEN](/national-teams/scotland/#p-seb-stephen): スコットランド代表 1→2キャップ
+- [Sebastián PÉREZ](/national-teams/uruguay/#p-sebastian-perez): ウルグアイ代表 1→2キャップ
+- [Semisi PAEA](/national-teams/tonga/#p-semisi-paea): トンガ代表 10→12キャップ
+- [Shilo KLEIN](/national-teams/usa/#p-shilo-klein): アメリカ代表 12→14キャップ
+- [Stephen WEBB](/national-teams/canada/#p-stephen-webb): カナダ代表 6→7キャップ
+- [Tadiwa GWASHU](/national-teams/zimbabwe/#p-tadiwanashe-gwashu): ジンバブエ代表 4→5キャップ
+- [Takoda MCMULLIN](/national-teams/canada/#p-takoda-mcmullin): カナダ代表 10→11キャップ
+- [Tietie TUIMAUGA](/national-teams/samoa/#p-tietie-tuimauga): サモア代表 8→9キャップ
+- [Tom CLARKSON](/national-teams/ireland/#p-tom-clarkson): アイルランド代表 15→16キャップ
+- [Tom STEWART](/national-teams/ireland/#p-tom-stewart): アイルランド代表 6→7キャップ
+- [Tudor BUTNARIU](/national-teams/romania/#p-tudor-butnariu): ルーマニア代表 28→29キャップ
+- [Victor MUPUNGA](/national-teams/zimbabwe/#p-victor-mupunga): ジンバブエ代表 5→7キャップ
+- [Vilikesa NAIRAU](/national-teams/fiji/#p-vilikesa-nairau): フィジー代表 1→3キャップ

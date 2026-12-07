@@ -1,7 +1,1744 @@
 {
-  "league-one-d1": {},
-  "league-one-d2": {},
-  "league-one-d3": {},
+  "league-one-d1": {
+    "lo_483287": {
+      "id": "lo_483287",
+      "name_en": "Gideon Koegelenberg",
+      "name_ja": "ギディオン ・コーヘレンバーグ",
+      "team_id": "lo_team_106"
+    },
+    "lo_483289": {
+      "id": "lo_483289",
+      "name_en": "Charlie Titcombe",
+      "name_ja": "チャーリー ・ティトコム",
+      "team_id": "lo_team_106"
+    },
+    "lo_483479": {
+      "id": "lo_483479",
+      "name_en": "Halaholo Tokolahi",
+      "name_ja": "ハラホロ ・トコラヒ",
+      "team_id": "lo_team_100"
+    },
+    "lo_483485": {
+      "id": "lo_483485",
+      "name_en": "Norifumi Hashimoto",
+      "name_ja": "橋本 法史",
+      "team_id": "lo_team_100"
+    },
+    "lo_483488": {
+      "id": "lo_483488",
+      "name_en": "Uwe Helu",
+      "name_ja": "ヘル ウヴェ",
+      "team_id": "lo_team_100"
+    },
+    "lo_483489": {
+      "id": "lo_483489",
+      "name_en": "Tana Tuhakaraina",
+      "name_ja": "タナ ・トゥハカライナ",
+      "team_id": "lo_team_100"
+    },
+    "lo_483491": {
+      "id": "lo_483491",
+      "name_en": "Hendrik Tui",
+      "name_ja": "ツイ ヘンドリック",
+      "team_id": "lo_team_100"
+    },
+    "lo_483496": {
+      "id": "lo_483496",
+      "name_en": "Siosifa Lisala",
+      "name_ja": "リサラ シオシファ",
+      "team_id": "lo_team_100"
+    },
+    "lo_483498": {
+      "id": "lo_483498",
+      "name_en": "Tetta Shigematsu",
+      "name_ja": "繁松 哲大",
+      "team_id": "lo_team_100"
+    },
+    "lo_483500": {
+      "id": "lo_483500",
+      "name_en": "Samisoni Asaeli",
+      "name_ja": "サミソニ ・アサエリ",
+      "team_id": "lo_team_100"
+    },
+    "lo_483507": {
+      "id": "lo_483507",
+      "name_en": "Israel Folau",
+      "name_ja": "イズラエル ・フォラウ",
+      "team_id": "lo_team_100"
+    },
+    "lo_483511": {
+      "id": "lo_483511",
+      "name_en": "Shokei Kin",
+      "name_ja": "金 正奎",
+      "team_id": "lo_team_100"
+    },
+    "lo_483513": {
+      "id": "lo_483513",
+      "name_en": "Ryong Ji Kim",
+      "name_ja": "金 嶺志",
+      "team_id": "lo_team_100"
+    },
+    "lo_483514": {
+      "id": "lo_483514",
+      "name_en": "Shotaro Hirai",
+      "name_ja": "平井 将太郎",
+      "team_id": "lo_team_100"
+    },
+    "lo_483739": {
+      "id": "lo_483739",
+      "name_en": "Bryn Hall",
+      "name_ja": "ブリン ・ホール",
+      "team_id": "lo_team_97"
+    },
+    "lo_483755": {
+      "id": "lo_483755",
+      "name_en": "Opeti Helu",
+      "name_ja": "オペティ ・ヘル",
+      "team_id": "lo_team_97"
+    },
+    "lo_483756": {
+      "id": "lo_483756",
+      "name_en": "David Bulbring",
+      "name_ja": "デーヴィッド ・ブルブリング",
+      "team_id": "lo_team_97"
+    },
+    "lo_483759": {
+      "id": "lo_483759",
+      "name_en": "Gerhard van den Heever",
+      "name_ja": "ゲラード ・ファンデンヒーファー",
+      "team_id": "lo_team_97"
+    },
+    "lo_483761": {
+      "id": "lo_483761",
+      "name_en": "Bernard Foley",
+      "name_ja": "バーナード ・フォーリー",
+      "team_id": "lo_team_97"
+    },
+    "lo_483763": {
+      "id": "lo_483763",
+      "name_en": "PieterLappiesLabuschagne",
+      "name_ja": "ピーター ・ラピース・ラブスカフニ",
+      "team_id": "lo_team_97"
+    },
+    "lo_483929": {
+      "id": "lo_483929",
+      "name_en": "Ash Dixon",
+      "name_ja": "アッシュ ・ディクソン",
+      "team_id": "lo_team_101"
+    },
+    "lo_483941": {
+      "id": "lo_483941",
+      "name_en": "Sosefo Fakatava",
+      "name_ja": "ソセフォ ・ファカタヴァ",
+      "team_id": "lo_team_101"
+    },
+    "lo_483943": {
+      "id": "lo_483943",
+      "name_en": "Soma Sugimoto",
+      "name_ja": "杉本 崇馬",
+      "team_id": "lo_team_101"
+    },
+    "lo_483950": {
+      "id": "lo_483950",
+      "name_en": "Ataata Moeakiola",
+      "name_ja": "アタアタ ・モエアキオラ",
+      "team_id": "lo_team_101"
+    },
+    "lo_483957": {
+      "id": "lo_483957",
+      "name_en": "Go Maeda",
+      "name_ja": "前田 剛",
+      "team_id": "lo_team_101"
+    },
+    "lo_483966": {
+      "id": "lo_483966",
+      "name_en": "Isileli Nakajima",
+      "name_ja": "中島 イシレリ",
+      "team_id": "lo_team_101"
+    },
+    "lo_484037": {
+      "id": "lo_484037",
+      "name_en": "Joshua Nohra",
+      "name_ja": "ジョシュア ・ノーラ",
+      "team_id": "lo_team_102"
+    },
+    "lo_484046": {
+      "id": "lo_484046",
+      "name_en": "Goro Hashimoto",
+      "name_ja": "橋本 吾郎",
+      "team_id": "lo_team_102"
+    },
+    "lo_484047": {
+      "id": "lo_484047",
+      "name_en": "Marika Koroibete",
+      "name_ja": "マリカ ・コロインベテ",
+      "team_id": "lo_team_102"
+    },
+    "lo_484068": {
+      "id": "lo_484068",
+      "name_en": "Shunsuke Nunomaki",
+      "name_ja": "布巻 峻介",
+      "team_id": "lo_team_102"
+    },
+    "lo_484069": {
+      "id": "lo_484069",
+      "name_en": "Yuji Shimogama",
+      "name_ja": "下釜 優次",
+      "team_id": "lo_team_102"
+    },
+    "lo_484149": {
+      "id": "lo_484149",
+      "name_en": "SANELE NOHAMBA",
+      "name_ja": "サネレ ・ノハンバ",
+      "team_id": "lo_team_98"
+    },
+    "lo_484173": {
+      "id": "lo_484173",
+      "name_en": "Sam Greene",
+      "name_ja": "サム ・グリーン",
+      "team_id": "lo_team_98"
+    },
+    "lo_484175": {
+      "id": "lo_484175",
+      "name_en": "Ryosuke Funahashi",
+      "name_ja": "舟橋 諒将",
+      "team_id": "lo_team_98"
+    },
+    "lo_484176": {
+      "id": "lo_484176",
+      "name_en": "Malgene Ilaua",
+      "name_ja": "マルジーン ・イラウア",
+      "team_id": "lo_team_98"
+    },
+    "lo_484177": {
+      "id": "lo_484177",
+      "name_en": "Kwagga Smith",
+      "name_ja": "クワッガ ・スミス",
+      "team_id": "lo_team_98"
+    },
+    "lo_484179": {
+      "id": "lo_484179",
+      "name_en": "Shumpei Miura",
+      "name_ja": "三浦 駿平",
+      "team_id": "lo_team_98"
+    },
+    "lo_484181": {
+      "id": "lo_484181",
+      "name_en": "Yuya Odo",
+      "name_ja": "大戸 裕矢",
+      "team_id": "lo_team_98"
+    },
+    "lo_484183": {
+      "id": "lo_484183",
+      "name_en": "Toshiya Hirakawa",
+      "name_ja": "平川 隼也",
+      "team_id": "lo_team_98"
+    },
+    "lo_484187": {
+      "id": "lo_484187",
+      "name_en": "Bunkei Kaku",
+      "name_ja": "郭 玟慶",
+      "team_id": "lo_team_98"
+    },
+    "lo_484189": {
+      "id": "lo_484189",
+      "name_en": "Charles Piutau",
+      "name_ja": "チャールズ ・ピウタウ",
+      "team_id": "lo_team_98"
+    },
+    "lo_484190": {
+      "id": "lo_484190",
+      "name_en": "Jack Wright",
+      "name_ja": "ジャック ・ライト",
+      "team_id": "lo_team_98"
+    },
+    "lo_484191": {
+      "id": "lo_484191",
+      "name_en": "Sione Vuna",
+      "name_ja": "シオネ ・ブナ",
+      "team_id": "lo_team_98"
+    },
+    "lo_484297": {
+      "id": "lo_484297",
+      "name_en": "Tevita Tatafu",
+      "name_ja": "テビタ ・タタフ",
+      "team_id": "lo_team_99"
+    },
+    "lo_484300": {
+      "id": "lo_484300",
+      "name_en": "Sam Kieron Jeffries",
+      "name_ja": "サム ・K・ジェフリーズ",
+      "team_id": "lo_team_99"
+    },
+    "lo_484309": {
+      "id": "lo_484309",
+      "name_en": "Alex Mafi",
+      "name_ja": "アレックス ・マフィ",
+      "team_id": "lo_team_99"
+    },
+    "lo_484310": {
+      "id": "lo_484310",
+      "name_en": "Saimoni Vunilagi",
+      "name_ja": "サイモニ ・ヴニランギ",
+      "team_id": "lo_team_99"
+    },
+    "lo_484313": {
+      "id": "lo_484313",
+      "name_en": "Soshi Oga",
+      "name_ja": "大賀 宗志",
+      "team_id": "lo_team_99"
+    },
+    "lo_484324": {
+      "id": "lo_484324",
+      "name_en": "Ryoto Nakamura",
+      "name_ja": "中村 亮土",
+      "team_id": "lo_team_99"
+    },
+    "lo_484327": {
+      "id": "lo_484327",
+      "name_en": "Yutaka Nagare",
+      "name_ja": "流 大",
+      "team_id": "lo_team_99"
+    },
+    "lo_484328": {
+      "id": "lo_484328",
+      "name_en": "Sota Oketani",
+      "name_ja": "桶谷 宗汰",
+      "team_id": "lo_team_99"
+    },
+    "lo_484332": {
+      "id": "lo_484332",
+      "name_en": "Wataru Kobayashi",
+      "name_ja": "小林 航",
+      "team_id": "lo_team_99"
+    },
+    "lo_484336": {
+      "id": "lo_484336",
+      "name_en": "Shinnosuke Kakinaga",
+      "name_ja": "垣永 真之介",
+      "team_id": "lo_team_99"
+    },
+    "lo_484342": {
+      "id": "lo_484342",
+      "name_en": "Netani Vakayalia",
+      "name_ja": "ネタニ ・ヴァカヤリア",
+      "team_id": "lo_team_103"
+    },
+    "lo_484354": {
+      "id": "lo_484354",
+      "name_en": "Rikyu Yamakawa",
+      "name_ja": "山川 力優",
+      "team_id": "lo_team_103"
+    },
+    "lo_484357": {
+      "id": "lo_484357",
+      "name_en": "Seta Tamanivalu",
+      "name_ja": "セタ ・タマニバル",
+      "team_id": "lo_team_103"
+    },
+    "lo_484361": {
+      "id": "lo_484361",
+      "name_en": "Shohei Toyoshima",
+      "name_ja": "豊島 翔平",
+      "team_id": "lo_team_103"
+    },
+    "lo_484374": {
+      "id": "lo_484374",
+      "name_en": "Futoshi Mori",
+      "name_ja": "森 太志",
+      "team_id": "lo_team_103"
+    },
+    "lo_484380": {
+      "id": "lo_484380",
+      "name_en": "Makoto Iwafuchi",
+      "name_ja": "岩渕 誠",
+      "team_id": "lo_team_103"
+    },
+    "lo_484382": {
+      "id": "lo_484382",
+      "name_en": "Richie Mounga",
+      "name_ja": "リッチー ・モウンガ",
+      "team_id": "lo_team_103"
+    },
+    "lo_484383": {
+      "id": "lo_484383",
+      "name_en": "Shannon Frizell",
+      "name_ja": "シャノン ・フリゼル",
+      "team_id": "lo_team_103"
+    },
+    "lo_484391": {
+      "id": "lo_484391",
+      "name_en": "Stephanus Du Toit",
+      "name_ja": "ステファーナス ・ドゥトイ",
+      "team_id": "lo_team_103"
+    },
+    "lo_484456": {
+      "id": "lo_484456",
+      "name_en": "Dick Wilson",
+      "name_ja": "ディック ・ウィルソン",
+      "team_id": "lo_team_104"
+    },
+    "lo_484472": {
+      "id": "lo_484472",
+      "name_en": "Josh Dickson",
+      "name_ja": "ジョシュ ・ディクソン",
+      "team_id": "lo_team_104"
+    },
+    "lo_484474": {
+      "id": "lo_484474",
+      "name_en": "Takuma Nishino",
+      "name_ja": "西野 拓真",
+      "team_id": "lo_team_104"
+    },
+    "lo_484660": {
+      "id": "lo_484660",
+      "name_en": "Ben Paltridge",
+      "name_ja": "ベン ・ポルトリッジ",
+      "team_id": "lo_team_105"
+    },
+    "lo_484663": {
+      "id": "lo_484663",
+      "name_en": "Manu Akauora",
+      "name_ja": "マヌ ・アカウオラ",
+      "team_id": "lo_team_105"
+    },
+    "lo_484666": {
+      "id": "lo_484666",
+      "name_en": "Trevor Hosea",
+      "name_ja": "トレヴァ ・ホゼア",
+      "team_id": "lo_team_105"
+    },
+    "lo_484667": {
+      "id": "lo_484667",
+      "name_en": "Haruto Takahashi",
+      "name_ja": "高橋 陽大",
+      "team_id": "lo_team_105"
+    },
+    "lo_484672": {
+      "id": "lo_484672",
+      "name_en": "Sam Sheperd",
+      "name_ja": "サム ・シェパード",
+      "team_id": "lo_team_105"
+    },
+    "lo_484674": {
+      "id": "lo_484674",
+      "name_en": "Larry Sulunga",
+      "name_ja": "ラリー ・スルンガ",
+      "team_id": "lo_team_105"
+    },
+    "lo_484675": {
+      "id": "lo_484675",
+      "name_en": "Johnny Faauli",
+      "name_ja": "ジョニー ・ファアウリ",
+      "team_id": "lo_team_105"
+    },
+    "lo_484676": {
+      "id": "lo_484676",
+      "name_en": "Manu Vunipola",
+      "name_ja": "マヌ ・ヴニポラ",
+      "team_id": "lo_team_105"
+    },
+    "lo_484678": {
+      "id": "lo_484678",
+      "name_en": "Talifolofola Tangipa",
+      "name_ja": "タリフォロフォラ ・タンギパ",
+      "team_id": "lo_team_105"
+    },
+    "lo_484679": {
+      "id": "lo_484679",
+      "name_en": "Tevita Tupou",
+      "name_ja": "ツポウ テビタ",
+      "team_id": "lo_team_105"
+    },
+    "lo_484680": {
+      "id": "lo_484680",
+      "name_en": "Tony Hunt",
+      "name_ja": "トニー ・ハント",
+      "team_id": "lo_team_105"
+    },
+    "lo_484686": {
+      "id": "lo_484686",
+      "name_en": "Kazuhiro Koike",
+      "name_ja": "小池 一宏",
+      "team_id": "lo_team_105"
+    },
+    "lo_484694": {
+      "id": "lo_484694",
+      "name_en": "Yuta Matsuura",
+      "name_ja": "松浦 祐太",
+      "team_id": "lo_team_105"
+    },
+    "lo_484707": {
+      "id": "lo_484707",
+      "name_en": "Wihongi Connor",
+      "name_ja": "コナー ・ウィホンギ",
+      "team_id": "lo_team_105"
+    },
+    "lo_484711": {
+      "id": "lo_484711",
+      "name_en": "Kenta Hirai",
+      "name_ja": "平井 建多",
+      "team_id": "lo_team_105"
+    },
+    "lo_484716": {
+      "id": "lo_484716",
+      "name_en": "Hiyu Sasaki",
+      "name_ja": "佐々木 陽有",
+      "team_id": "lo_team_106"
+    },
+    "lo_484731": {
+      "id": "lo_484731",
+      "name_en": "Rento Tsukayama",
+      "name_ja": "津嘉山 廉人",
+      "team_id": "lo_team_106"
+    },
+    "lo_484747": {
+      "id": "lo_484747",
+      "name_en": "Takumi Sugiura",
+      "name_ja": "杉浦 拓実",
+      "team_id": "lo_team_106"
+    },
+    "lo_484748": {
+      "id": "lo_484748",
+      "name_en": "Honeti Taumohaapai",
+      "name_ja": "タウモハパイ ホネティ",
+      "team_id": "lo_team_106"
+    },
+    "lo_484749": {
+      "id": "lo_484749",
+      "name_en": "Shunsuke Sakamoto",
+      "name_ja": "坂本 駿介",
+      "team_id": "lo_team_106"
+    },
+    "lo_484754": {
+      "id": "lo_484754",
+      "name_en": "Tonishio Vaiahu",
+      "name_ja": "トニシオ バイフ",
+      "team_id": "lo_team_106"
+    },
+    "lo_484806": {
+      "id": "lo_484806",
+      "name_en": "Nesta Mahina",
+      "name_ja": "ネスタ ・マヒナ",
+      "team_id": "lo_team_107"
+    },
+    "lo_484808": {
+      "id": "lo_484808",
+      "name_en": "Yu Chinen",
+      "name_ja": "知念 雄",
+      "team_id": "lo_team_107"
+    },
+    "lo_484809": {
+      "id": "lo_484809",
+      "name_en": "Sam Caird",
+      "name_ja": "サム ・ケアード",
+      "team_id": "lo_team_107"
+    },
+    "lo_484818": {
+      "id": "lo_484818",
+      "name_en": "Aminiasi Shaw",
+      "name_ja": "アミニアシ ・ショー",
+      "team_id": "lo_team_107"
+    },
+    "lo_484823": {
+      "id": "lo_484823",
+      "name_en": "Cormac Daly",
+      "name_ja": "コルマック ・ダリー",
+      "team_id": "lo_team_107"
+    },
+    "lo_484824": {
+      "id": "lo_484824",
+      "name_en": "Faf De Klerk",
+      "name_ja": "ファフ ・デクラーク",
+      "team_id": "lo_team_107"
+    },
+    "lo_484839": {
+      "id": "lo_484839",
+      "name_en": "Ryuta Yasui",
+      "name_ja": "安井 龍太",
+      "team_id": "lo_team_107"
+    },
+    "lo_484840": {
+      "id": "lo_484840",
+      "name_en": "Kazunari Takagi",
+      "name_ja": "高木 一成",
+      "team_id": "lo_team_107"
+    },
+    "lo_484873": {
+      "id": "lo_484873",
+      "name_en": "Siope Tavo",
+      "name_ja": "シオペ ・タヴォ",
+      "team_id": "lo_team_108"
+    },
+    "lo_484893": {
+      "id": "lo_484893",
+      "name_en": "Pohiva Yamato Lotoahea",
+      "name_ja": "ロトアヘア ポヒヴァ大和",
+      "team_id": "lo_team_108"
+    },
+    "lo_484895": {
+      "id": "lo_484895",
+      "name_en": "Ryohei Isoda",
+      "name_ja": "礒田 凌平",
+      "team_id": "lo_team_108"
+    },
+    "lo_484902": {
+      "id": "lo_484902",
+      "name_en": "Larzlo Sword",
+      "name_ja": "ラズロー ・ソード",
+      "team_id": "lo_team_108"
+    },
+    "lo_485057": {
+      "id": "lo_485057",
+      "name_en": "Simon Miller",
+      "name_ja": "シモン ・ミラー",
+      "team_id": "lo_team_98"
+    },
+    "lo_485067": {
+      "id": "lo_485067",
+      "name_en": "JAMES GRAYSON",
+      "name_ja": "ジェームス ・グレイソン",
+      "team_id": "lo_team_106"
+    },
+    "lo_485068": {
+      "id": "lo_485068",
+      "name_en": "Jackson Hemopo",
+      "name_ja": "ジャクソン ・ヘモポ",
+      "team_id": "lo_team_106"
+    },
+    "lo_485147": {
+      "id": "lo_485147",
+      "name_en": "Nic Souchon",
+      "name_ja": "ニック ・スーチョン",
+      "team_id": "lo_team_108"
+    },
+    "lo_485367": {
+      "id": "lo_485367",
+      "name_en": "Tai Dowling",
+      "name_ja": "ダウリング タイ",
+      "team_id": "lo_team_106"
+    },
+    "lo_485369": {
+      "id": "lo_485369",
+      "name_en": "Jone Nabetelevu",
+      "name_ja": "ジョネ ・ナベテレヴ",
+      "team_id": "lo_team_104"
+    },
+    "lo_485511": {
+      "id": "lo_485511",
+      "name_en": "Chihiro Matsuyama",
+      "name_ja": "松山 千大",
+      "team_id": "lo_team_104"
+    },
+    "lo_485517": {
+      "id": "lo_485517",
+      "name_en": "Vatiliai Tuidraki",
+      "name_ja": "バティリアイ ・ツイドラキ",
+      "team_id": "lo_team_104"
+    },
+    "lo_485710": {
+      "id": "lo_485710",
+      "name_en": "Steven Cummins",
+      "name_ja": "スティーブン ・カミンズ",
+      "team_id": "lo_team_100"
+    },
+    "lo_485729": {
+      "id": "lo_485729",
+      "name_en": "Kavaia Tagivetaua",
+      "name_ja": "カヴァイア ・タギヴェタウア",
+      "team_id": "lo_team_101"
+    },
+    "lo_486282": {
+      "id": "lo_486282",
+      "name_en": "Cheslin Kolbe",
+      "name_ja": "チェスリン ・コルビ",
+      "team_id": "lo_team_99"
+    },
+    "lo_488117": {
+      "id": "lo_488117",
+      "name_en": "Ardie Savea",
+      "name_ja": "アーディ ・サベア",
+      "team_id": "lo_team_101"
+    },
+    "lo_488118": {
+      "id": "lo_488118",
+      "name_en": "Anton Lienert-Brown",
+      "name_ja": "アントン ・レイナートブラウン",
+      "team_id": "lo_team_101"
+    },
+    "lo_492757": {
+      "id": "lo_492757",
+      "name_en": "Liam Coltman",
+      "name_ja": "リアム ・コルトマン",
+      "team_id": "lo_team_107"
+    },
+    "lo_announced_aki-tuivailala": {
+      "id": "lo_announced_aki-tuivailala",
+      "name_en": "Aki Tuivailala",
+      "name_ja": "アキ・トゥイバイララ",
+      "team_id": "lo_team_98"
+    },
+    "lo_announced_antonio-shalfoon": {
+      "id": "lo_announced_antonio-shalfoon",
+      "name_en": "Antonio Shalfoon",
+      "name_ja": "アントニオ・シャルフーン",
+      "team_id": "lo_team_98"
+    },
+    "lo_announced_aphelele-fassi": {
+      "id": "lo_announced_aphelele-fassi",
+      "name_en": "Aphelele Fassi",
+      "name_ja": "アフェレレ・ファッシ",
+      "team_id": "lo_team_103"
+    },
+    "lo_announced_bailey-trew": {
+      "id": "lo_announced_bailey-trew",
+      "name_en": "Bailey Trew",
+      "name_ja": "ベイリー・トゥルー",
+      "team_id": "lo_team_97"
+    },
+    "lo_announced_bailyn-sullivan": {
+      "id": "lo_announced_bailyn-sullivan",
+      "name_en": "Bailyn Sullivan",
+      "name_ja": "ベイリン・サリヴァン",
+      "team_id": "lo_team_97"
+    },
+    "lo_announced_ed-kasprowicz": {
+      "id": "lo_announced_ed-kasprowicz",
+      "name_en": "Ed Kasprowicz",
+      "name_ja": "エド・カスプロウィッツ",
+      "team_id": "lo_team_99"
+    },
+    "lo_announced_eiji-tsuchiya": {
+      "id": "lo_announced_eiji-tsuchiya",
+      "name_en": "Eiji Tsuchiya",
+      "name_ja": "土屋 英慈",
+      "team_id": "lo_team_98"
+    },
+    "lo_announced_gage-jackson": {
+      "id": "lo_announced_gage-jackson",
+      "name_en": "Gage Jackson",
+      "name_ja": "ゲージ・ジャクソン",
+      "team_id": "lo_team_107"
+    },
+    "lo_announced_george-bridge": {
+      "id": "lo_announced_george-bridge",
+      "name_en": "George Bridge",
+      "name_ja": "ジョージ・ブリッジ",
+      "team_id": "lo_team_101"
+    },
+    "lo_announced_grant-williams": {
+      "id": "lo_announced_grant-williams",
+      "name_en": "Grant Williams",
+      "name_ja": "グラント・ウィリアムズ",
+      "team_id": "lo_team_101"
+    },
+    "lo_announced_hunter-paisami": {
+      "id": "lo_announced_hunter-paisami",
+      "name_en": "Hunter Paisami",
+      "name_ja": "ハンター・パイサミ",
+      "team_id": "lo_team_98"
+    },
+    "lo_announced_james-lowe": {
+      "id": "lo_announced_james-lowe",
+      "name_en": "James Lowe",
+      "name_ja": "ジェームス・ロウ",
+      "team_id": "lo_team_99"
+    },
+    "lo_announced_jonah-lowe": {
+      "id": "lo_announced_jonah-lowe",
+      "name_en": "Jonah Lowe",
+      "name_ja": "ジョナ・ロウ",
+      "team_id": "lo_team_103"
+    },
+    "lo_announced_joseph-gavigan": {
+      "id": "lo_announced_joseph-gavigan",
+      "name_en": "Joseph Gavigan",
+      "name_ja": "ジョセフ・ギャビガン",
+      "team_id": "lo_team_103"
+    },
+    "lo_announced_jumpei-ogura": {
+      "id": "lo_announced_jumpei-ogura",
+      "name_en": "Jumpei Ogura",
+      "name_ja": "小倉 順平",
+      "team_id": "lo_team_105"
+    },
+    "lo_announced_keita-ando": {
+      "id": "lo_announced_keita-ando",
+      "name_en": "Keita Ando",
+      "name_ja": "安藤 啓太",
+      "team_id": "lo_team_106"
+    },
+    "lo_announced_keito-tawara": {
+      "id": "lo_announced_keito-tawara",
+      "name_en": "Keito Tawara",
+      "name_ja": "俵 啓斗",
+      "team_id": "lo_team_107"
+    },
+    "lo_announced_keran-van-staden": {
+      "id": "lo_announced_keran-van-staden",
+      "name_en": "Keran van Staden",
+      "name_ja": "キーラン・ヴァンスターダン",
+      "team_id": "lo_team_97"
+    },
+    "lo_announced_kurt-lee-arendse": {
+      "id": "lo_announced_kurt-lee-arendse",
+      "name_en": "Kurt-Lee Arendse",
+      "name_ja": "カート＝リー・アレンゼ",
+      "team_id": "lo_team_106"
+    },
+    "lo_announced_laghlan-mcwhannell": {
+      "id": "lo_announced_laghlan-mcwhannell",
+      "name_en": "Laghlan McWhannell",
+      "name_ja": "ラクラン・マックワンネル",
+      "team_id": "lo_team_107"
+    },
+    "lo_announced_malakye-enasio": {
+      "id": "lo_announced_malakye-enasio",
+      "name_en": "Malakye Enasio",
+      "name_ja": "マラカイ エナシオ",
+      "team_id": "lo_team_102"
+    },
+    "lo_announced_mamoru-harada": {
+      "id": "lo_announced_mamoru-harada",
+      "name_en": "Mamoru Harada",
+      "name_ja": "原田 衛",
+      "team_id": "lo_team_103"
+    },
+    "lo_announced_mark-nawaqanitawase": {
+      "id": "lo_announced_mark-nawaqanitawase",
+      "name_en": "Mark Nawaqanitawase",
+      "name_ja": "マーク ナワンガニタワシ",
+      "team_id": "lo_team_102"
+    },
+    "lo_announced_matthew-dalton": {
+      "id": "lo_announced_matthew-dalton",
+      "name_en": "Matthew Dalton",
+      "name_ja": "マシュー・ダルトン",
+      "team_id": "lo_team_101"
+    },
+    "lo_announced_max-douglas": {
+      "id": "lo_announced_max-douglas",
+      "name_en": "Max Douglas",
+      "name_ja": "マックス・ダグラス",
+      "team_id": "lo_team_98"
+    },
+    "lo_announced_naoto-saito": {
+      "id": "lo_announced_naoto-saito",
+      "name_en": "Naoto Saito",
+      "name_ja": "齋藤 直人",
+      "team_id": "lo_team_99"
+    },
+    "lo_announced_pari-pari-parkinson": {
+      "id": "lo_announced_pari-pari-parkinson",
+      "name_en": "Pari Pari Parkinson",
+      "name_ja": "パリパリ・パーキンソン",
+      "team_id": "lo_team_107"
+    },
+    "lo_announced_rintaro-maruyama": {
+      "id": "lo_announced_rintaro-maruyama",
+      "name_en": "Rintaro Maruyama",
+      "name_ja": "丸山 凜太朗",
+      "team_id": "lo_team_105"
+    },
+    "lo_announced_ruan-nortje": {
+      "id": "lo_announced_ruan-nortje",
+      "name_en": "Ruan Nortje",
+      "name_ja": "ルアン・ノルキエ",
+      "team_id": "lo_team_97"
+    },
+    "lo_announced_ryoi-kamei": {
+      "id": "lo_announced_ryoi-kamei",
+      "name_en": "Ryoi Kamei",
+      "name_ja": "亀井 亮依",
+      "team_id": "lo_team_105"
+    },
+    "lo_announced_samipeni-finau": {
+      "id": "lo_announced_samipeni-finau",
+      "name_en": "Samipeni Finau",
+      "name_ja": "サミペニ・フィナウ",
+      "team_id": "lo_team_107"
+    },
+    "lo_announced_shinichi-tanaka": {
+      "id": "lo_announced_shinichi-tanaka",
+      "name_en": "Shinichi Tanaka",
+      "name_ja": "田中 真一",
+      "team_id": "lo_team_107"
+    },
+    "lo_announced_stephen-perofeta": {
+      "id": "lo_announced_stephen-perofeta",
+      "name_en": "Stephen Perofeta",
+      "name_ja": "スティーブン・ペロフェタ",
+      "team_id": "lo_team_107"
+    },
+    "lo_announced_tamati-tua": {
+      "id": "lo_announced_tamati-tua",
+      "name_en": "Tamati Tua",
+      "name_ja": "タマティ・トゥア",
+      "team_id": "lo_team_108"
+    },
+    "lo_announced_toshi-kurita-butlin": {
+      "id": "lo_announced_toshi-kurita-butlin",
+      "name_en": "Toshi Kurita Butlin",
+      "name_ja": "栗田バットリン 瞳志",
+      "team_id": "lo_team_102"
+    }
+  },
+  "league-one-d2": {
+    "lo_483531": {
+      "id": "lo_483531",
+      "name_en": "Riley Hohepa",
+      "name_ja": "ライリー ・ホヘパ",
+      "team_id": "lo_team_109"
+    },
+    "lo_483539": {
+      "id": "lo_483539",
+      "name_en": "Taiga Yamaguchi",
+      "name_ja": "山口 泰雅",
+      "team_id": "lo_team_109"
+    },
+    "lo_483540": {
+      "id": "lo_483540",
+      "name_en": "Phransis Sula-Siaosi",
+      "name_ja": "フランシス ・スラ・シアオシ",
+      "team_id": "lo_team_109"
+    },
+    "lo_483550": {
+      "id": "lo_483550",
+      "name_en": "Pari Pari Parkinson",
+      "name_ja": "パリパリ ・パーキンソン",
+      "team_id": "lo_team_109"
+    },
+    "lo_483551": {
+      "id": "lo_483551",
+      "name_en": "Yusuke Maruo",
+      "name_ja": "丸尾 祐資",
+      "team_id": "lo_team_109"
+    },
+    "lo_483553": {
+      "id": "lo_483553",
+      "name_en": "Sunao Takizawa",
+      "name_ja": "瀧澤 直",
+      "team_id": "lo_team_109"
+    },
+    "lo_483557": {
+      "id": "lo_483557",
+      "name_en": "Ryoi Kamei",
+      "name_ja": "亀井 亮依",
+      "team_id": "lo_team_109"
+    },
+    "lo_483560": {
+      "id": "lo_483560",
+      "name_en": "Koichi Matsuura",
+      "name_ja": "松浦 康一",
+      "team_id": "lo_team_109"
+    },
+    "lo_483567": {
+      "id": "lo_483567",
+      "name_en": "Christian Laui",
+      "name_ja": "クリスチャン ・ラウイ",
+      "team_id": "lo_team_109"
+    },
+    "lo_483569": {
+      "id": "lo_483569",
+      "name_en": "Nick Phipps",
+      "name_ja": "ニック ・フィップス",
+      "team_id": "lo_team_109"
+    },
+    "lo_483678": {
+      "id": "lo_483678",
+      "name_en": "Shinichi Tanaka",
+      "name_ja": "田中 真一",
+      "team_id": "lo_team_110"
+    },
+    "lo_483687": {
+      "id": "lo_483687",
+      "name_en": "Sione Likuata Teaupa",
+      "name_ja": "シオネ ・リクアタテアウパ",
+      "team_id": "lo_team_110"
+    },
+    "lo_483693": {
+      "id": "lo_483693",
+      "name_en": "Akihito Yamada",
+      "name_ja": "山田 章仁",
+      "team_id": "lo_team_110"
+    },
+    "lo_483703": {
+      "id": "lo_483703",
+      "name_en": "Ren Hagiwara",
+      "name_ja": "萩原 蓮",
+      "team_id": "lo_team_110"
+    },
+    "lo_483709": {
+      "id": "lo_483709",
+      "name_en": "Michiro Takai",
+      "name_ja": "高井 迪郎",
+      "team_id": "lo_team_110"
+    },
+    "lo_483710": {
+      "id": "lo_483710",
+      "name_en": "Yoshihiro Sononaka",
+      "name_ja": "園中 良寛",
+      "team_id": "lo_team_110"
+    },
+    "lo_483713": {
+      "id": "lo_483713",
+      "name_en": "Takehiro Kitsuki",
+      "name_ja": "木付 丈博",
+      "team_id": "lo_team_110"
+    },
+    "lo_483717": {
+      "id": "lo_483717",
+      "name_en": "Makoto Kato",
+      "name_ja": "加藤 誠央",
+      "team_id": "lo_team_110"
+    },
+    "lo_483721": {
+      "id": "lo_483721",
+      "name_en": "Yasunari Isoda",
+      "name_ja": "磯田 泰成",
+      "team_id": "lo_team_110"
+    },
+    "lo_484200": {
+      "id": "lo_484200",
+      "name_en": "Harrison Goddard",
+      "name_ja": "ハリソン ・ゴダード",
+      "team_id": "lo_team_111"
+    },
+    "lo_484212": {
+      "id": "lo_484212",
+      "name_en": "Essendon Tuitupou",
+      "name_ja": "エッセンドン ・トゥイトゥポウ",
+      "team_id": "lo_team_111"
+    },
+    "lo_484213": {
+      "id": "lo_484213",
+      "name_en": "Terrence Hepetema",
+      "name_ja": "テレンス ・へプテマ",
+      "team_id": "lo_team_111"
+    },
+    "lo_484214": {
+      "id": "lo_484214",
+      "name_en": "Noah Foster",
+      "name_ja": "ノア ・フォスター",
+      "team_id": "lo_team_111"
+    },
+    "lo_484215": {
+      "id": "lo_484215",
+      "name_en": "Hayden Cripps",
+      "name_ja": "クリップス ヘイデン",
+      "team_id": "lo_team_111"
+    },
+    "lo_484216": {
+      "id": "lo_484216",
+      "name_en": "Sosiceni Tokoqio",
+      "name_ja": "トコキオ ソシセニ",
+      "team_id": "lo_team_111"
+    },
+    "lo_484217": {
+      "id": "lo_484217",
+      "name_en": "Ed Holmes",
+      "name_ja": "エド ・ホームズ",
+      "team_id": "lo_team_111"
+    },
+    "lo_484230": {
+      "id": "lo_484230",
+      "name_en": "Usa Baleilautoka",
+      "name_ja": "ウサ ・バレイラウトカ",
+      "team_id": "lo_team_111"
+    },
+    "lo_484231": {
+      "id": "lo_484231",
+      "name_en": "Coenraad VanWyk",
+      "name_ja": "コンラッド ・バンワイク",
+      "team_id": "lo_team_111"
+    },
+    "lo_484233": {
+      "id": "lo_484233",
+      "name_en": "Eiya Miyazaki",
+      "name_ja": "宮ザキ（山に奇） 永也",
+      "team_id": "lo_team_111"
+    },
+    "lo_484234": {
+      "id": "lo_484234",
+      "name_en": "Ryota Noda",
+      "name_ja": "野田 涼太",
+      "team_id": "lo_team_111"
+    },
+    "lo_484244": {
+      "id": "lo_484244",
+      "name_en": "Riki Tanaka",
+      "name_ja": "田中 利輝",
+      "team_id": "lo_team_111"
+    },
+    "lo_484411": {
+      "id": "lo_484411",
+      "name_en": "Tiaan Thomaswheeler",
+      "name_ja": "ティアン ・トーマスウィーラー",
+      "team_id": "lo_team_112"
+    },
+    "lo_484414": {
+      "id": "lo_484414",
+      "name_en": "Seta Naivaluwaqa",
+      "name_ja": "ナイバルワガ セタ",
+      "team_id": "lo_team_112"
+    },
+    "lo_484417": {
+      "id": "lo_484417",
+      "name_en": "James Gaskell",
+      "name_ja": "ジェームズ ・ガスケル",
+      "team_id": "lo_team_112"
+    },
+    "lo_484423": {
+      "id": "lo_484423",
+      "name_en": "Harutomo Kodera",
+      "name_ja": "小寺 晴大",
+      "team_id": "lo_team_112"
+    },
+    "lo_484425": {
+      "id": "lo_484425",
+      "name_en": "Naoya Ishibashi",
+      "name_ja": "石橋 尚也",
+      "team_id": "lo_team_112"
+    },
+    "lo_484426": {
+      "id": "lo_484426",
+      "name_en": "Yamato Matsuoka",
+      "name_ja": "松岡 大和",
+      "team_id": "lo_team_112"
+    },
+    "lo_484438": {
+      "id": "lo_484438",
+      "name_en": "Viliame Suwawa",
+      "name_ja": "ヴィリアミ ・スワワ",
+      "team_id": "lo_team_115"
+    },
+    "lo_484478": {
+      "id": "lo_484478",
+      "name_en": "Liekina Kaufusi",
+      "name_ja": "リエキナ ・カウフシ",
+      "team_id": "lo_team_113"
+    },
+    "lo_484479": {
+      "id": "lo_484479",
+      "name_en": "Troy Hallett",
+      "name_ja": "トロイ ・ハレット",
+      "team_id": "lo_team_113"
+    },
+    "lo_484480": {
+      "id": "lo_484480",
+      "name_en": "Lulu Paea",
+      "name_ja": "ルル ・パエア",
+      "team_id": "lo_team_113"
+    },
+    "lo_484489": {
+      "id": "lo_484489",
+      "name_en": "Satoshi Ueda",
+      "name_ja": "上田 聖",
+      "team_id": "lo_team_113"
+    },
+    "lo_484493": {
+      "id": "lo_484493",
+      "name_en": "Kohei Ishigaki",
+      "name_ja": "石垣 航平",
+      "team_id": "lo_team_113"
+    },
+    "lo_484494": {
+      "id": "lo_484494",
+      "name_en": "Dallas Tatana",
+      "name_ja": "タタナ ダラス",
+      "team_id": "lo_team_113"
+    },
+    "lo_484495": {
+      "id": "lo_484495",
+      "name_en": "Daisuke Musha",
+      "name_ja": "武者 大輔",
+      "team_id": "lo_team_113"
+    },
+    "lo_484501": {
+      "id": "lo_484501",
+      "name_en": "Katsuto Hatanaka",
+      "name_ja": "畠中 豪士",
+      "team_id": "lo_team_113"
+    },
+    "lo_484505": {
+      "id": "lo_484505",
+      "name_en": "Naoki Ouno",
+      "name_ja": "王野 尚希",
+      "team_id": "lo_team_113"
+    },
+    "lo_484508": {
+      "id": "lo_484508",
+      "name_en": "Ryunosuke Yamada",
+      "name_ja": "山田 龍之介",
+      "team_id": "lo_team_113"
+    },
+    "lo_484510": {
+      "id": "lo_484510",
+      "name_en": "Shodai Osada",
+      "name_ja": "長田 将大",
+      "team_id": "lo_team_113"
+    },
+    "lo_484512": {
+      "id": "lo_484512",
+      "name_en": "Suguru Aoyagi",
+      "name_ja": "青柳 魁",
+      "team_id": "lo_team_113"
+    },
+    "lo_484515": {
+      "id": "lo_484515",
+      "name_en": "Ryo Kikkawa",
+      "name_ja": "吉川 遼",
+      "team_id": "lo_team_113"
+    },
+    "lo_484535": {
+      "id": "lo_484535",
+      "name_en": "Timo Sufia",
+      "name_ja": "ティモ ・スフィア",
+      "team_id": "lo_team_114"
+    },
+    "lo_484536": {
+      "id": "lo_484536",
+      "name_en": "Rintaro Maruyama",
+      "name_ja": "丸山 凜太朗",
+      "team_id": "lo_team_114"
+    },
+    "lo_484537": {
+      "id": "lo_484537",
+      "name_en": "Will Harrison",
+      "name_ja": "ウィル ・ハリソン",
+      "team_id": "lo_team_114"
+    },
+    "lo_484542": {
+      "id": "lo_484542",
+      "name_en": "Ryo Iwakami",
+      "name_ja": "岩上 龍",
+      "team_id": "lo_team_114"
+    },
+    "lo_484552": {
+      "id": "lo_484552",
+      "name_en": "Yoshizumi Takeda",
+      "name_ja": "竹田 宜純",
+      "team_id": "lo_team_114"
+    },
+    "lo_484557": {
+      "id": "lo_484557",
+      "name_en": "Akihide Onogi",
+      "name_ja": "小野木 晃英",
+      "team_id": "lo_team_114"
+    },
+    "lo_484560": {
+      "id": "lo_484560",
+      "name_en": "Daisuke Noguchi",
+      "name_ja": "野口 大輔",
+      "team_id": "lo_team_114"
+    },
+    "lo_484564": {
+      "id": "lo_484564",
+      "name_en": "Jed Brown",
+      "name_ja": "ジェド ・ブラウン",
+      "team_id": "lo_team_114"
+    },
+    "lo_484575": {
+      "id": "lo_484575",
+      "name_en": "Tony Alofipo",
+      "name_ja": "トニー ・アロフィポ",
+      "team_id": "lo_team_115"
+    },
+    "lo_484595": {
+      "id": "lo_484595",
+      "name_en": "Takehiro Nishimura",
+      "name_ja": "西村 雄大",
+      "team_id": "lo_team_115"
+    },
+    "lo_484597": {
+      "id": "lo_484597",
+      "name_en": "Ken Osanai",
+      "name_ja": "小山内 健",
+      "team_id": "lo_team_115"
+    },
+    "lo_484975": {
+      "id": "lo_484975",
+      "name_en": "Sapoi Viliami",
+      "name_ja": "サポイ ・ビリアミ",
+      "team_id": "lo_team_116"
+    },
+    "lo_484986": {
+      "id": "lo_484986",
+      "name_en": "Elliott Stooke",
+      "name_ja": "エリオット ・ストーク",
+      "team_id": "lo_team_116"
+    },
+    "lo_484987": {
+      "id": "lo_484987",
+      "name_en": "Yuma Fujino",
+      "name_ja": "藤野 佑磨",
+      "team_id": "lo_team_116"
+    },
+    "lo_484989": {
+      "id": "lo_484989",
+      "name_en": "Fumiya Dobashi",
+      "name_ja": "土橋 郁矢",
+      "team_id": "lo_team_116"
+    },
+    "lo_484990": {
+      "id": "lo_484990",
+      "name_en": "Shota Takai",
+      "name_ja": "高井 翔太",
+      "team_id": "lo_team_116"
+    },
+    "lo_484993": {
+      "id": "lo_484993",
+      "name_en": "Hiroki Hanada",
+      "name_ja": "花田 広樹",
+      "team_id": "lo_team_116"
+    },
+    "lo_484997": {
+      "id": "lo_484997",
+      "name_en": "YUICHIRO HOSONO",
+      "name_ja": "細野 裕一朗",
+      "team_id": "lo_team_116"
+    },
+    "lo_485002": {
+      "id": "lo_485002",
+      "name_en": "MIFIPOSETI PAEA",
+      "name_ja": "パエア ミフィポセチ",
+      "team_id": "lo_team_116"
+    },
+    "lo_485004": {
+      "id": "lo_485004",
+      "name_en": "YONHI KIM",
+      "name_ja": "金 勇輝",
+      "team_id": "lo_team_116"
+    },
+    "lo_485010": {
+      "id": "lo_485010",
+      "name_en": "TATSUNARI FUJITA",
+      "name_ja": "藤田 達成",
+      "team_id": "lo_team_116"
+    },
+    "lo_485013": {
+      "id": "lo_485013",
+      "name_en": "YOSUKE NISHIURA",
+      "name_ja": "西浦 洋祐",
+      "team_id": "lo_team_116"
+    },
+    "lo_485019": {
+      "id": "lo_485019",
+      "name_en": "Shinnosuke Toyonaga",
+      "name_ja": "豊永 慎之佑",
+      "team_id": "lo_team_116"
+    },
+    "lo_485037": {
+      "id": "lo_485037",
+      "name_en": "Kaipono Kayoshi",
+      "name_ja": "カイポノ ・カヨシ",
+      "team_id": "lo_team_109"
+    },
+    "lo_485134": {
+      "id": "lo_485134",
+      "name_en": "JP Du Preez",
+      "name_ja": "ジェーピー ・デュプレア",
+      "team_id": "lo_team_116"
+    },
+    "lo_485372": {
+      "id": "lo_485372",
+      "name_en": "Timma Fainga anuku",
+      "name_ja": "ティマ ・ファインガヌク",
+      "team_id": "lo_team_115"
+    },
+    "lo_485375": {
+      "id": "lo_485375",
+      "name_en": "Josh Fenner",
+      "name_ja": "ジョシュ ・フェナー",
+      "team_id": "lo_team_115"
+    },
+    "lo_485376": {
+      "id": "lo_485376",
+      "name_en": "Murray Koster",
+      "name_ja": "マリー ・コスター",
+      "team_id": "lo_team_115"
+    },
+    "lo_485377": {
+      "id": "lo_485377",
+      "name_en": "Simon Hickey",
+      "name_ja": "サイモン ・ヒッキー",
+      "team_id": "lo_team_115"
+    },
+    "lo_488119": {
+      "id": "lo_488119",
+      "name_en": "Ieremia Mataena",
+      "name_ja": "イエレミア ・マタエナ",
+      "team_id": "lo_team_112"
+    }
+  },
+  "league-one-d3": {
+    "lo_483812": {
+      "id": "lo_483812",
+      "name_en": "Hiroki Kawase",
+      "name_ja": "川瀬 大輝",
+      "team_id": "lo_team_117"
+    },
+    "lo_483814": {
+      "id": "lo_483814",
+      "name_en": "Kota Nakamura",
+      "name_ja": "中村 匡汰",
+      "team_id": "lo_team_117"
+    },
+    "lo_483816": {
+      "id": "lo_483816",
+      "name_en": "Ryota Kuribara",
+      "name_ja": "栗原 良多",
+      "team_id": "lo_team_117"
+    },
+    "lo_483819": {
+      "id": "lo_483819",
+      "name_en": "Shoya Koyama",
+      "name_ja": "小山 翔也",
+      "team_id": "lo_team_117"
+    },
+    "lo_483820": {
+      "id": "lo_483820",
+      "name_en": "Aki Kajihara",
+      "name_ja": "梶原 瑛",
+      "team_id": "lo_team_117"
+    },
+    "lo_484096": {
+      "id": "lo_484096",
+      "name_en": "Kazuki Ikemura",
+      "name_ja": "池村 冬紀",
+      "team_id": "lo_team_118"
+    },
+    "lo_484099": {
+      "id": "lo_484099",
+      "name_en": "Keito Tahara",
+      "name_ja": "田原 慶人",
+      "team_id": "lo_team_118"
+    },
+    "lo_484104": {
+      "id": "lo_484104",
+      "name_en": "Ash Paker",
+      "name_ja": "パーカー アッシュ",
+      "team_id": "lo_team_118"
+    },
+    "lo_484111": {
+      "id": "lo_484111",
+      "name_en": "Rikuya Takashima",
+      "name_ja": "高（中が目）島 理久也",
+      "team_id": "lo_team_118"
+    },
+    "lo_484112": {
+      "id": "lo_484112",
+      "name_en": "Eito Tsutsumi",
+      "name_ja": "堤 英登",
+      "team_id": "lo_team_118"
+    },
+    "lo_484123": {
+      "id": "lo_484123",
+      "name_en": "Yuto Takano",
+      "name_ja": "高（中が目）野 悠斗",
+      "team_id": "lo_team_118"
+    },
+    "lo_484127": {
+      "id": "lo_484127",
+      "name_en": "Tatsuya Hayashi",
+      "name_ja": "林 辰哉",
+      "team_id": "lo_team_118"
+    },
+    "lo_484137": {
+      "id": "lo_484137",
+      "name_en": "Musashi Matsuda",
+      "name_ja": "松田 武蔵",
+      "team_id": "lo_team_118"
+    },
+    "lo_484259": {
+      "id": "lo_484259",
+      "name_en": "Sebasstian Sialau",
+      "name_ja": "セバスチャン ・シアラウ",
+      "team_id": "lo_team_119"
+    },
+    "lo_484260": {
+      "id": "lo_484260",
+      "name_en": "Connor Anderson",
+      "name_ja": "コナー ・アンダーソン",
+      "team_id": "lo_team_119"
+    },
+    "lo_484277": {
+      "id": "lo_484277",
+      "name_en": "Keisuke Maeda",
+      "name_ja": "前田 恵輔",
+      "team_id": "lo_team_119"
+    },
+    "lo_484282": {
+      "id": "lo_484282",
+      "name_en": "Shohei Tsukamoto",
+      "name_ja": "塚本 奨平",
+      "team_id": "lo_team_119"
+    },
+    "lo_484287": {
+      "id": "lo_484287",
+      "name_en": "Edward Quirk",
+      "name_ja": "エドワード ・カーク",
+      "team_id": "lo_team_119"
+    },
+    "lo_484290": {
+      "id": "lo_484290",
+      "name_en": "Yuki Asai",
+      "name_ja": "浅井 佑輝",
+      "team_id": "lo_team_119"
+    },
+    "lo_484617": {
+      "id": "lo_484617",
+      "name_en": "Sam Chongkit",
+      "name_ja": "サム ・チョンキット",
+      "team_id": "lo_team_120"
+    },
+    "lo_484627": {
+      "id": "lo_484627",
+      "name_en": "Tadatsugu Kanayama",
+      "name_ja": "金山 忠次",
+      "team_id": "lo_team_120"
+    },
+    "lo_484642": {
+      "id": "lo_484642",
+      "name_en": "Ryotaro Saito",
+      "name_ja": "齊藤 遼太郎",
+      "team_id": "lo_team_120"
+    },
+    "lo_484643": {
+      "id": "lo_484643",
+      "name_en": "Tsubasa Kono",
+      "name_ja": "河野 翼",
+      "team_id": "lo_team_120"
+    },
+    "lo_484644": {
+      "id": "lo_484644",
+      "name_en": "Dai Goto",
+      "name_ja": "後藤 大",
+      "team_id": "lo_team_120"
+    },
+    "lo_484646": {
+      "id": "lo_484646",
+      "name_en": "Iori Suzuki",
+      "name_ja": "鈴木 伊織",
+      "team_id": "lo_team_120"
+    },
+    "lo_484758": {
+      "id": "lo_484758",
+      "name_en": "Zane Marolt",
+      "name_ja": "ゼイン ・マロルト",
+      "team_id": "lo_team_121"
+    },
+    "lo_484760": {
+      "id": "lo_484760",
+      "name_en": "Apisalome Bogidrau",
+      "name_ja": "アピサロメ ・ボギドラウ",
+      "team_id": "lo_team_121"
+    },
+    "lo_484761": {
+      "id": "lo_484761",
+      "name_en": "Ryotaro Asami",
+      "name_ja": "浅見 亮太郎",
+      "team_id": "lo_team_121"
+    },
+    "lo_484771": {
+      "id": "lo_484771",
+      "name_en": "Moses Jones",
+      "name_ja": "モーゼス ・ジョーンズ",
+      "team_id": "lo_team_121"
+    },
+    "lo_484795": {
+      "id": "lo_484795",
+      "name_en": "Genki Tokushige",
+      "name_ja": "徳重 元気",
+      "team_id": "lo_team_121"
+    },
+    "lo_484913": {
+      "id": "lo_484913",
+      "name_en": "Yusuke Aramaki",
+      "name_ja": "荒牧 佑輔",
+      "team_id": "lo_team_122"
+    },
+    "lo_484915": {
+      "id": "lo_484915",
+      "name_en": "SITALEKITAUFA MAKISI",
+      "name_ja": "シタレキタウファ ・マキシ",
+      "team_id": "lo_team_122"
+    },
+    "lo_484917": {
+      "id": "lo_484917",
+      "name_en": "KAITO SHIGE",
+      "name_ja": "重 海人",
+      "team_id": "lo_team_122"
+    },
+    "lo_484918": {
+      "id": "lo_484918",
+      "name_en": "SHO MORITA",
+      "name_ja": "盛田 生",
+      "team_id": "lo_team_122"
+    },
+    "lo_484920": {
+      "id": "lo_484920",
+      "name_en": "Haru Tomoda",
+      "name_ja": "友田 晴",
+      "team_id": "lo_team_122"
+    },
+    "lo_484922": {
+      "id": "lo_484922",
+      "name_en": "Elijah Uitime",
+      "name_ja": "エライジャ ・ウィチメ",
+      "team_id": "lo_team_122"
+    },
+    "lo_484925": {
+      "id": "lo_484925",
+      "name_en": "Yoshiteru Hino",
+      "name_ja": "日野 芳輝",
+      "team_id": "lo_team_122"
+    },
+    "lo_484926": {
+      "id": "lo_484926",
+      "name_en": "Kennto Yamamoto",
+      "name_ja": "山本 健人",
+      "team_id": "lo_team_122"
+    },
+    "lo_484932": {
+      "id": "lo_484932",
+      "name_en": "Wataru Furuya",
+      "name_ja": "古谷 亘",
+      "team_id": "lo_team_122"
+    },
+    "lo_484933": {
+      "id": "lo_484933",
+      "name_en": "KOYO MITSUNAGA",
+      "name_ja": "光長 浩悠",
+      "team_id": "lo_team_122"
+    },
+    "lo_484935": {
+      "id": "lo_484935",
+      "name_en": "MASAKAZU YATSUMONJI",
+      "name_ja": "八文字 雅和",
+      "team_id": "lo_team_122"
+    },
+    "lo_484940": {
+      "id": "lo_484940",
+      "name_en": "TSUYOSHI HASEGAWA",
+      "name_ja": "長谷川 毅",
+      "team_id": "lo_team_122"
+    },
+    "lo_484943": {
+      "id": "lo_484943",
+      "name_en": "RAFI KUROKAWA",
+      "name_ja": "黒川 ラフィ",
+      "team_id": "lo_team_122"
+    },
+    "lo_484944": {
+      "id": "lo_484944",
+      "name_en": "TAKUTO KAJIWARA",
+      "name_ja": "梶原 拓人",
+      "team_id": "lo_team_122"
+    },
+    "lo_484946": {
+      "id": "lo_484946",
+      "name_en": "TAROU IDE",
+      "name_ja": "井手 太朗",
+      "team_id": "lo_team_122"
+    },
+    "lo_484947": {
+      "id": "lo_484947",
+      "name_en": "DOGA MAEDA",
+      "name_ja": "前田 土芽",
+      "team_id": "lo_team_122"
+    },
+    "lo_484948": {
+      "id": "lo_484948",
+      "name_en": "REI SHIBATA",
+      "name_ja": "柴田 玲",
+      "team_id": "lo_team_122"
+    },
+    "lo_484952": {
+      "id": "lo_484952",
+      "name_en": "DAISUKE HIJII",
+      "name_ja": "肘井 大輔",
+      "team_id": "lo_team_122"
+    },
+    "lo_484955": {
+      "id": "lo_484955",
+      "name_en": "TAIGA MIHARA",
+      "name_ja": "三原 大河",
+      "team_id": "lo_team_122"
+    },
+    "lo_484968": {
+      "id": "lo_484968",
+      "name_en": "YOSHIAKI TAKEUCHI",
+      "name_ja": "竹内 嘉章",
+      "team_id": "lo_team_122"
+    },
+    "lo_484969": {
+      "id": "lo_484969",
+      "name_en": "YUUKI UCHIYAMA",
+      "name_ja": "内山 友貴",
+      "team_id": "lo_team_122"
+    },
+    "lo_484970": {
+      "id": "lo_484970",
+      "name_en": "RYUUJU MURATA",
+      "name_ja": "村田 龍寿",
+      "team_id": "lo_team_122"
+    },
+    "lo_484971": {
+      "id": "lo_484971",
+      "name_en": "KANTA HASEGAWA",
+      "name_ja": "長谷川 寛太",
+      "team_id": "lo_team_122"
+    },
+    "lo_484972": {
+      "id": "lo_484972",
+      "name_en": "TOMOKI NOBETA",
+      "name_ja": "延田 朋樹",
+      "team_id": "lo_team_122"
+    },
+    "lo_485137": {
+      "id": "lo_485137",
+      "name_en": "AMANAKI LISALA",
+      "name_ja": "アマナキ ・リサラ",
+      "team_id": "lo_team_122"
+    },
+    "lo_485709": {
+      "id": "lo_485709",
+      "name_en": "Manase Havili",
+      "name_ja": "マナセ ・ハビリ",
+      "team_id": "lo_team_122"
+    },
+    "lo_485711": {
+      "id": "lo_485711",
+      "name_en": "Soopyung Lee",
+      "name_ja": "李 修平",
+      "team_id": "lo_team_120"
+    },
+    "lo_485717": {
+      "id": "lo_485717",
+      "name_en": "Quinton Nicols",
+      "name_ja": "クイントン ・ニコラス",
+      "team_id": "lo_team_117"
+    },
+    "lo_485718": {
+      "id": "lo_485718",
+      "name_en": "Junior Ahokovi",
+      "name_ja": "ジュニア ・アフォコビ",
+      "team_id": "lo_team_117"
+    },
+    "lo_488120": {
+      "id": "lo_488120",
+      "name_en": "Sione Afemui",
+      "name_ja": "シオネ ・アフェムイ",
+      "team_id": "lo_team_117"
+    },
+    "lo_493607": {
+      "id": "lo_493607",
+      "name_en": "GINGA ISHII",
+      "name_ja": "石井 銀河",
+      "team_id": "lo_team_122"
+    }
+  },
   "top14": {
     "ar_adam-agosta": {
       "id": "ar_adam-agosta",
@@ -321,12 +2058,6 @@
       "name_ja": null,
       "team_id": "bordeaux"
     },
-    "ar_joseph-laharrague": {
-      "id": "ar_joseph-laharrague",
-      "name_en": "Joseph LAHARRAGUE",
-      "name_ja": null,
-      "team_id": "bordeaux"
-    },
     "ar_jules-ducros": {
       "id": "ar_jules-ducros",
       "name_en": "Jules DUCROS",
@@ -468,12 +2199,6 @@
     "ar_lucien-richardis": {
       "id": "ar_lucien-richardis",
       "name_en": "Lucien RICHARDIS",
-      "name_ja": null,
-      "team_id": "toulouse"
-    },
-    "ar_luka-ludwig": {
-      "id": "ar_luka-ludwig",
-      "name_en": "Luka LUDWIG",
       "name_ja": null,
       "team_id": "toulouse"
     },
@@ -1395,12 +3120,6 @@
       "name_ja": null,
       "team_id": "vannes"
     },
-    "ar_martin-desechalliers": {
-      "id": "ar_martin-desechalliers",
-      "name_en": "Martin DESECHALLIERS",
-      "name_ja": null,
-      "team_id": "racing-92"
-    },
     "ar_mateo-lavasele": {
       "id": "ar_mateo-lavasele",
       "name_en": "Matéo LAVASELÉ",
@@ -1526,12 +3245,6 @@
       "name_en": "Paul ROCHER",
       "name_ja": null,
       "team_id": "racing-92"
-    },
-    "ar_pierre-berthelot": {
-      "id": "ar_pierre-berthelot",
-      "name_en": "Pierre BERTHELOT",
-      "name_ja": null,
-      "team_id": "la-rochelle"
     },
     "ar_pierre-jouvin": {
       "id": "ar_pierre-jouvin",
@@ -1893,12 +3606,6 @@
       "name_ja": null,
       "team_id": "perpignan"
     },
-    "ar_lasha-tsikhistavi": {
-      "id": "ar_lasha-tsikhistavi",
-      "name_en": "Lasha TSIKHISTAVI",
-      "name_ja": null,
-      "team_id": "toulouse"
-    },
     "ar_leandre-sellier": {
       "id": "ar_leandre-sellier",
       "name_en": "Léandre SELLIER",
@@ -2144,6 +3851,324 @@
       "name_en": "Noa ZINZEN",
       "name_ja": null,
       "team_id": "racing-92"
+    },
+    "ar_aiden-stait": {
+      "id": "ar_aiden-stait",
+      "name_en": "Aiden STAIT",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_alexandre-ricard": {
+      "id": "ar_alexandre-ricard",
+      "name_en": "Alexandre RICARD",
+      "name_ja": null,
+      "team_id": "bordeaux"
+    },
+    "ar_arthur-iturria": {
+      "id": "ar_arthur-iturria",
+      "name_en": "Arthur ITURRIA",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_aymeric-rousere": {
+      "id": "ar_aymeric-rousere",
+      "name_en": "Aymeric ROUSERÉ",
+      "name_ja": null,
+      "team_id": "toulouse"
+    },
+    "ar_baptiste-heguy": {
+      "id": "ar_baptiste-heguy",
+      "name_en": "Baptiste HÉGUY",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_bastien-rasal": {
+      "id": "ar_bastien-rasal",
+      "name_en": "Bastien RASAL",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_benjamin-lahet": {
+      "id": "ar_benjamin-lahet",
+      "name_en": "Benjamin LAHET",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_benjamin-urdapilleta": {
+      "id": "ar_benjamin-urdapilleta",
+      "name_en": "Benjamin URDAPILLETA",
+      "name_ja": null,
+      "team_id": "perpignan"
+    },
+    "ar_bixente-lahitete": {
+      "id": "ar_bixente-lahitete",
+      "name_en": "Bixente LAHITÈTE",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_christophe-loustalot": {
+      "id": "ar_christophe-loustalot",
+      "name_en": "Christophe LOUSTALOT",
+      "name_ja": null,
+      "team_id": "la-rochelle"
+    },
+    "ar_denis-marchois": {
+      "id": "ar_denis-marchois",
+      "name_en": "Denis MARCHOIS",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_esteban-capilla": {
+      "id": "ar_esteban-capilla",
+      "name_en": "Esteban CAPILLA",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_facundo-bosch": {
+      "id": "ar_facundo-bosch",
+      "name_en": "Facundo BOSCH",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_florian-baquey": {
+      "id": "ar_florian-baquey",
+      "name_en": "Florian BAQUEY",
+      "name_ja": null,
+      "team_id": "bordeaux"
+    },
+    "ar_gabin-garault": {
+      "id": "ar_gabin-garault",
+      "name_en": "Gabin GARAULT",
+      "name_ja": null,
+      "team_id": "la-rochelle"
+    },
+    "ar_gaetan-barlot": {
+      "id": "ar_gaetan-barlot",
+      "name_en": "Gaëtan BARLOT",
+      "name_ja": null,
+      "team_id": "bordeaux"
+    },
+    "ar_gauthier-doubrere": {
+      "id": "ar_gauthier-doubrere",
+      "name_en": "Gauthier DOUBRÈRE",
+      "name_ja": null,
+      "team_id": "castres"
+    },
+    "ar_hugo-leclerq": {
+      "id": "ar_hugo-leclerq",
+      "name_en": "Hugo LECLERQ",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_ignacio-valdes-leiva": {
+      "id": "ar_ignacio-valdes-leiva",
+      "name_en": "Ignacio VALDES-LEIVA",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_jokin-duhalt": {
+      "id": "ar_jokin-duhalt",
+      "name_en": "Jokin DUHALT",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_juan-harinordoquy": {
+      "id": "ar_juan-harinordoquy",
+      "name_en": "Juan HARINORDOQUY",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_jules-derre": {
+      "id": "ar_jules-derre",
+      "name_en": "Jules DERRE",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_jules-martin-bonnard": {
+      "id": "ar_jules-martin-bonnard",
+      "name_en": "Jules MARTIN-BONNARD",
+      "name_ja": null,
+      "team_id": "toulouse"
+    },
+    "ar_karl-martin": {
+      "id": "ar_karl-martin",
+      "name_en": "Karl MARTIN",
+      "name_ja": null,
+      "team_id": "montpellier"
+    },
+    "ar_kirill-fraindt": {
+      "id": "ar_kirill-fraindt",
+      "name_en": "Kirill FRAINDT",
+      "name_ja": null,
+      "team_id": "la-rochelle"
+    },
+    "ar_lekso-kaulashvili": {
+      "id": "ar_lekso-kaulashvili",
+      "name_en": "Lekso KAULASHVILI",
+      "name_ja": null,
+      "team_id": "pau"
+    },
+    "ar_leo-chauvin": {
+      "id": "ar_leo-chauvin",
+      "name_en": "Léo CHAUVIN",
+      "name_ja": null,
+      "team_id": "bordeaux"
+    },
+    "ar_lucas-andjisseramatchi": {
+      "id": "ar_lucas-andjisseramatchi",
+      "name_en": "Lucas ANDJISSERAMATCHI",
+      "name_ja": null,
+      "team_id": "la-rochelle"
+    },
+    "ar_lucas-official": {
+      "id": "ar_lucas-official",
+      "name_en": "Lucas OFFICIAL",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_lucas-paulos": {
+      "id": "ar_lucas-paulos",
+      "name_en": "Lucas PAULOS",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_lukas-mitu": {
+      "id": "ar_lukas-mitu",
+      "name_en": "Lukas MITU",
+      "name_ja": null,
+      "team_id": "castres"
+    },
+    "ar_luke-tagi": {
+      "id": "ar_luke-tagi",
+      "name_en": "Luke TAGI",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_martin-villar": {
+      "id": "ar_martin-villar",
+      "name_en": "Martin VILLAR",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_matheo-futhazar": {
+      "id": "ar_matheo-futhazar",
+      "name_en": "Mathéo FUTHAZAR",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_mikehil-alania": {
+      "id": "ar_mikehil-alania",
+      "name_en": "Mikheil ALANIA",
+      "name_ja": null,
+      "team_id": "vannes"
+    },
+    "ar_miracle-tangata": {
+      "id": "ar_miracle-tangata",
+      "name_en": "Miracle TANGATA",
+      "name_ja": null,
+      "team_id": "montpellier"
+    },
+    "ar_morgan-mignot": {
+      "id": "ar_morgan-mignot",
+      "name_en": "Morgan MIGNOT",
+      "name_ja": null,
+      "team_id": "bordeaux"
+    },
+    "ar_nathan-thibeau": {
+      "id": "ar_nathan-thibeau",
+      "name_en": "Nathan THIBEAU",
+      "name_ja": null,
+      "team_id": "bordeaux"
+    },
+    "ar_nika-sutidze": {
+      "id": "ar_nika-sutidze",
+      "name_en": "Nika SUTIDZE",
+      "name_ja": null,
+      "team_id": "la-rochelle"
+    },
+    "ar_pascal-cotet": {
+      "id": "ar_pascal-cotet",
+      "name_en": "Pascal COTET",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_peio-dospital": {
+      "id": "ar_peio-dospital",
+      "name_en": "Peïo DOSPITAL",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_pierre-castillon": {
+      "id": "ar_pierre-castillon",
+      "name_en": "Pierre CASTILLON",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_pieter-scholtz": {
+      "id": "ar_pieter-scholtz",
+      "name_en": "Pieter SCHOLTZ",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_romain-latterrade": {
+      "id": "ar_romain-latterrade",
+      "name_en": "Romain LATTERRADE",
+      "name_ja": null,
+      "team_id": "bordeaux"
+    },
+    "ar_swan-cormenier": {
+      "id": "ar_swan-cormenier",
+      "name_en": "Swan CORMENIER",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_tevita-tatafu": {
+      "id": "ar_tevita-tatafu",
+      "name_en": "Tevita TATAFU",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_thomas-geffre": {
+      "id": "ar_thomas-geffre",
+      "name_en": "Thomas GEFFRÉ",
+      "name_ja": null,
+      "team_id": "vannes"
+    },
+    "ar_tom-nogueira": {
+      "id": "ar_tom-nogueira",
+      "name_en": "Tom NOGUEIRA",
+      "name_ja": null,
+      "team_id": "bordeaux"
+    },
+    "ar_ugo-pacome": {
+      "id": "ar_ugo-pacome",
+      "name_en": "Ugo PACOME",
+      "name_ja": null,
+      "team_id": "la-rochelle"
+    },
+    "ar_vincent-giudicelli": {
+      "id": "ar_vincent-giudicelli",
+      "name_en": "Vincent GIUDICELLI",
+      "name_ja": null,
+      "team_id": "bayonne"
+    },
+    "ar_vuetimaiwai-peni-torau": {
+      "id": "ar_vuetimaiwai-peni-torau",
+      "name_en": "Peni Torau VUETIMAIWAI",
+      "name_ja": null,
+      "team_id": "la-rochelle"
+    },
+    "ar_yon-caperaa": {
+      "id": "ar_yon-caperaa",
+      "name_en": "Yon CAPÉRAÀ",
+      "name_ja": null,
+      "team_id": "pau"
+    },
+    "ar_yonn-ramond": {
+      "id": "ar_yonn-ramond",
+      "name_en": "Yonn RAMOND",
+      "name_ja": null,
+      "team_id": "bayonne"
     }
   },
   "super-rugby": {
@@ -2177,18 +4202,6 @@
       "name_ja": null,
       "team_id": "moana-pasifika"
     },
-    "ar_aisake-vakasiuola": {
-      "id": "ar_aisake-vakasiuola",
-      "name_en": "Aisake VAKASIUOLA",
-      "name_ja": null,
-      "team_id": "chiefs"
-    },
-    "ar_isaac-hutchinson": {
-      "id": "ar_isaac-hutchinson",
-      "name_en": "Isaac HUTCHINSON",
-      "name_ja": null,
-      "team_id": "chiefs"
-    },
     "ar_jake-frost": {
       "id": "ar_jake-frost",
       "name_en": "Jake FROST",
@@ -2201,41 +4214,809 @@
       "name_ja": null,
       "team_id": "blues"
     },
-    "ar_tepaea-cook-savage": {
-      "id": "ar_tepaea-cook-savage",
-      "name_en": "Tepaea COOK-SAVAGE",
-      "name_ja": null,
-      "team_id": "chiefs"
-    },
     "ar_caleb-woodley": {
       "id": "ar_caleb-woodley",
       "name_en": "Caleb WOODLEY",
       "name_ja": null,
       "team_id": "blues"
     },
-    "ar_james-cameron": {
-      "id": "ar_james-cameron",
-      "name_en": "James CAMERON",
-      "name_ja": null,
-      "team_id": "blues"
-    },
-    "ar_tj-talaileva": {
-      "id": "ar_tj-talaileva",
-      "name_en": "TJ TALAILEVA",
-      "name_ja": null,
-      "team_id": "waratahs"
-    },
-    "ar_james-white": {
-      "id": "ar_james-white",
-      "name_en": "James WHITE",
-      "name_ja": null,
-      "team_id": "crusaders"
-    },
     "ar_patrick-mauga": {
       "id": "ar_patrick-mauga",
       "name_en": "Patrick MAUGA",
       "name_ja": null,
       "team_id": "hurricanes"
+    },
+    "ar_abraham-pole": {
+      "id": "ar_abraham-pole",
+      "name_en": "Abraham POLE",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_aisea-nawai": {
+      "id": "ar_aisea-nawai",
+      "name_en": "Aisea NAWAI",
+      "name_ja": null,
+      "team_id": "fijian-drua"
+    },
+    "ar_aki-tuivailala": {
+      "id": "ar_aki-tuivailala",
+      "name_en": "Aki TUIVAILALA",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_albert-alcock": {
+      "id": "ar_albert-alcock",
+      "name_en": "Albert ALCOCK",
+      "name_ja": null,
+      "team_id": "western-force"
+    },
+    "ar_alex-arnold": {
+      "id": "ar_alex-arnold",
+      "name_en": "Alex ARNOLD",
+      "name_ja": null,
+      "team_id": "highlanders"
+    },
+    "ar_alex-hodgman": {
+      "id": "ar_alex-hodgman",
+      "name_en": "Alex HODGMAN",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_andrew-kellaway": {
+      "id": "ar_andrew-kellaway",
+      "name_en": "Andrew KELLAWAY",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_angelo-smith": {
+      "id": "ar_angelo-smith",
+      "name_en": "Angelo SMITH",
+      "name_ja": null,
+      "team_id": "fijian-drua"
+    },
+    "ar_angus-blyth": {
+      "id": "ar_angus-blyth",
+      "name_en": "Angus BLYTH",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_angus-revell": {
+      "id": "ar_angus-revell",
+      "name_en": "Angus REVELL",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_antonio-shalfoon": {
+      "id": "ar_antonio-shalfoon",
+      "name_en": "Antonio SHALFOON",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_archie-saunders": {
+      "id": "ar_archie-saunders",
+      "name_en": "Archie SAUNDERS",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_augustine-pulu": {
+      "id": "ar_augustine-pulu",
+      "name_en": "Augustine PULU",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_austin-durbidge": {
+      "id": "ar_austin-durbidge",
+      "name_en": "Austin DURBIDGE",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_bailey-trew": {
+      "id": "ar_bailey-trew",
+      "name_en": "Bailey TREW",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_ben-grant": {
+      "id": "ar_ben-grant",
+      "name_en": "Ben GRANT",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_boston-krone": {
+      "id": "ar_boston-krone",
+      "name_en": "Boston KRONE",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_cadeyrn-neville": {
+      "id": "ar_cadeyrn-neville",
+      "name_en": "Cadeyrn NEVILLE",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_charlie-bird": {
+      "id": "ar_charlie-bird",
+      "name_en": "Charlie BIRD",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_charlie-gamble": {
+      "id": "ar_charlie-gamble",
+      "name_en": "Charlie GAMBLE",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_charlie-hollyman": {
+      "id": "ar_charlie-hollyman",
+      "name_en": "Charlie HOLLYMAN",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_charlie-wallis": {
+      "id": "ar_charlie-wallis",
+      "name_en": "Charlie WALLIS",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_chayse-geros": {
+      "id": "ar_chayse-geros",
+      "name_en": "Chayse GEROS",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_chris-apoua": {
+      "id": "ar_chris-apoua",
+      "name_en": "Chris APOUA",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_chris-mickelson": {
+      "id": "ar_chris-mickelson",
+      "name_en": "Chris MICKELSON",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_cole-forbes": {
+      "id": "ar_cole-forbes",
+      "name_en": "Cole FORBES",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_cooper-eagle": {
+      "id": "ar_cooper-eagle",
+      "name_en": "Cooper EAGLE",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_cooper-watters": {
+      "id": "ar_cooper-watters",
+      "name_en": "Cooper WATTERS",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_dallas-mcleod": {
+      "id": "ar_dallas-mcleod",
+      "name_en": "Dallas MCLEOD",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_dane-johnston": {
+      "id": "ar_dane-johnston",
+      "name_en": "Dane JOHNSTON",
+      "name_ja": null,
+      "team_id": "chiefs"
+    },
+    "ar_david-havili": {
+      "id": "ar_david-havili",
+      "name_en": "David HAVILI",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_denzel-samoa": {
+      "id": "ar_denzel-samoa",
+      "name_en": "Denzel SAMOA",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_devan-flanders": {
+      "id": "ar_devan-flanders",
+      "name_en": "Devan FLANDERS",
+      "name_ja": null,
+      "team_id": "hurricanes"
+    },
+    "ar_ed-baxter": {
+      "id": "ar_ed-baxter",
+      "name_en": "Ed BAXTER",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_ed-kasprowicz": {
+      "id": "ar_ed-kasprowicz",
+      "name_en": "Ed KASPROWICZ",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_ethan-webber": {
+      "id": "ar_ethan-webber",
+      "name_en": "Ethan WEBBER",
+      "name_ja": null,
+      "team_id": "highlanders"
+    },
+    "ar_etonia-waqa": {
+      "id": "ar_etonia-waqa",
+      "name_en": "Etonia WAQA",
+      "name_ja": null,
+      "team_id": "fijian-drua"
+    },
+    "ar_ewald-kruger": {
+      "id": "ar_ewald-kruger",
+      "name_en": "Ewald KRUGER",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_faletoi-peni": {
+      "id": "ar_faletoi-peni",
+      "name_en": "Faletoi PENI",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_feao-fotuaika": {
+      "id": "ar_feao-fotuaika",
+      "name_en": "Feao FOTUAIKA",
+      "name_ja": null,
+      "team_id": "western-force"
+    },
+    "ar_frankie-goldsbrough": {
+      "id": "ar_frankie-goldsbrough",
+      "name_en": "Frankie GOLDSBROUGH",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_george-bridge": {
+      "id": "ar_george-bridge",
+      "name_en": "George BRIDGE",
+      "name_ja": null,
+      "team_id": "western-force"
+    },
+    "ar_hamish-muller": {
+      "id": "ar_hamish-muller",
+      "name_en": "Hamish MULLER",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_harper-strachan": {
+      "id": "ar_harper-strachan",
+      "name_en": "Harper STRACHAN",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_henry-stuart": {
+      "id": "ar_henry-stuart",
+      "name_en": "Henry STUART",
+      "name_ja": null,
+      "team_id": "highlanders"
+    },
+    "ar_hunter-paisami": {
+      "id": "ar_hunter-paisami",
+      "name_en": "Hunter PAISAMI",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_ilaisa-droasese": {
+      "id": "ar_ilaisa-droasese",
+      "name_en": "Ilaisa DROASESE",
+      "name_ja": null,
+      "team_id": "fijian-drua"
+    },
+    "ar_isoa-nasilasila": {
+      "id": "ar_isoa-nasilasila",
+      "name_en": "Isoa NASILASILA",
+      "name_ja": null,
+      "team_id": "fijian-drua"
+    },
+    "ar_jack-bowen": {
+      "id": "ar_jack-bowen",
+      "name_en": "Jack BOWEN",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_jack-debreczeni": {
+      "id": "ar_jack-debreczeni",
+      "name_en": "Jack DEBRECZENI",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_jackson-garden-bachop": {
+      "id": "ar_jackson-garden-bachop",
+      "name_en": "Jackson GARDEN-BACHOP",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_jacob-job": {
+      "id": "ar_jacob-job",
+      "name_en": "Jacob JOB",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_jake-hutchings": {
+      "id": "ar_jake-hutchings",
+      "name_en": "Jake HUTCHINGS",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_james-lay": {
+      "id": "ar_james-lay",
+      "name_en": "James LAY",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_james-moore-": {
+      "id": "ar_james-moore-",
+      "name_en": "James MOORE",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_jamie-adamson": {
+      "id": "ar_jamie-adamson",
+      "name_en": "Jamie ADAMSON",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_janeiro-wakeham": {
+      "id": "ar_janeiro-wakeham",
+      "name_en": "Janeiro WAKEHAM",
+      "name_ja": null,
+      "team_id": "fijian-drua"
+    },
+    "ar_jasper-asi": {
+      "id": "ar_jasper-asi",
+      "name_en": "Jasper ASI",
+      "name_ja": null,
+      "team_id": "western-force"
+    },
+    "ar_jd-van-der-westhuizen": {
+      "id": "ar_jd-van-der-westhuizen",
+      "name_en": "JD VAN DER WESTHUIZEN",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_jeffery-toomaga-allen": {
+      "id": "ar_jeffery-toomaga-allen",
+      "name_en": "Jeffery TOOMAGA-ALLEN",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_jericho-wharehinga": {
+      "id": "ar_jericho-wharehinga",
+      "name_en": "Jericho WHAREHINGA",
+      "name_ja": null,
+      "team_id": "hurricanes"
+    },
+    "ar_jock-campbell": {
+      "id": "ar_jock-campbell",
+      "name_en": "Jock CAMPBELL",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_joe-dillon": {
+      "id": "ar_joe-dillon",
+      "name_en": "Joe DILLON",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_joey-walton": {
+      "id": "ar_joey-walton",
+      "name_en": "Joey WALTON",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_john-grenfell": {
+      "id": "ar_john-grenfell",
+      "name_en": "John GRENFELL",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_john-ulugia": {
+      "id": "ar_john-ulugia",
+      "name_en": "John ULUGIA",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_jonah-lowe": {
+      "id": "ar_jonah-lowe",
+      "name_en": "Jonah LOWE",
+      "name_ja": null,
+      "team_id": "highlanders"
+    },
+    "ar_jonah-rangiwai": {
+      "id": "ar_jonah-rangiwai",
+      "name_en": "Jonah RANGIWAI",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_jordan-lay": {
+      "id": "ar_jordan-lay",
+      "name_en": "Jordan LAY",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_josh-findlay": {
+      "id": "ar_josh-findlay",
+      "name_en": "Josh FINDLAY",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_josh-flook": {
+      "id": "ar_josh-flook",
+      "name_en": "Josh FLOOK",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_judah-qoro-saumaisue": {
+      "id": "ar_judah-qoro-saumaisue",
+      "name_en": "Judah Qoro SAUMAISUE",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_julian-savea": {
+      "id": "ar_julian-savea",
+      "name_en": "Julian SAVEA",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_kane-koteka": {
+      "id": "ar_kane-koteka",
+      "name_en": "Kane KOTEKA",
+      "name_ja": null,
+      "team_id": "western-force"
+    },
+    "ar_kele-lasaqa": {
+      "id": "ar_kele-lasaqa",
+      "name_en": "Kele LASAQA",
+      "name_ja": null,
+      "team_id": "chiefs"
+    },
+    "ar_kenneth-harris": {
+      "id": "ar_kenneth-harris",
+      "name_en": "Kenneth HARRIS",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_keran-van-staden": {
+      "id": "ar_keran-van-staden",
+      "name_en": "Keran VAN STADEN",
+      "name_ja": null,
+      "team_id": "chiefs"
+    },
+    "ar_kobe-brownlee": {
+      "id": "ar_kobe-brownlee",
+      "name_en": "Kobe BROWNLEE",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_kurt-eklund": {
+      "id": "ar_kurt-eklund",
+      "name_en": "Kurt EKLUND",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_kurtley-beale": {
+      "id": "ar_kurtley-beale",
+      "name_en": "Kurtley BEALE",
+      "name_ja": null,
+      "team_id": "western-force"
+    },
+    "ar_laghlan-mcwhannell": {
+      "id": "ar_laghlan-mcwhannell",
+      "name_en": "Laghlan MCWHANNELL",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_lalomilo-lalomilo": {
+      "id": "ar_lalomilo-lalomilo",
+      "name_en": "Lalomilo LALOMILO",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_lautasi-etuale": {
+      "id": "ar_lautasi-etuale",
+      "name_en": "Lautasi ETUALE",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_leo-jaques": {
+      "id": "ar_leo-jaques",
+      "name_en": "Leo JAQUES",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_liam-coombes-fabling": {
+      "id": "ar_liam-coombes-fabling",
+      "name_en": "Liam COOMBES-FABLING",
+      "name_ja": null,
+      "team_id": "chiefs"
+    },
+    "ar_logan-williams": {
+      "id": "ar_logan-williams",
+      "name_en": "Logan WILLIAMS",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_louie-chapman": {
+      "id": "ar_louie-chapman",
+      "name_en": "Louie CHAPMAN",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_louis-fenwicke": {
+      "id": "ar_louis-fenwicke",
+      "name_en": "Louis FENWICKE",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_louis-werchon": {
+      "id": "ar_louis-werchon",
+      "name_en": "Louis WERCHON",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_luca-cleverley": {
+      "id": "ar_luca-cleverley",
+      "name_en": "Luca CLEVERLEY",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_luka-makata": {
+      "id": "ar_luka-makata",
+      "name_en": "Luka MAKATA",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_luke-reimer": {
+      "id": "ar_luke-reimer",
+      "name_en": "Luke REIMER",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_mamoru-harada": {
+      "id": "ar_mamoru-harada",
+      "name_en": "Mamoru HARADA",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_matthew-sauao": {
+      "id": "ar_matthew-sauao",
+      "name_en": "Matthew SAUAO",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_max-fale": {
+      "id": "ar_max-fale",
+      "name_en": "Max FALE",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_micah-fale": {
+      "id": "ar_micah-fale",
+      "name_en": "Micah FALE",
+      "name_ja": null,
+      "team_id": "chiefs"
+    },
+    "ar_michael-mcdonald": {
+      "id": "ar_michael-mcdonald",
+      "name_en": "Michael MCDONALD",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_miracle-fai-ilagi": {
+      "id": "ar_miracle-fai-ilagi",
+      "name_en": "Miracle FAI'ILAGI",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_nicholas-hill": {
+      "id": "ar_nicholas-hill",
+      "name_en": "Nick HILL",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_nick-lynagh": {
+      "id": "ar_nick-lynagh",
+      "name_en": "Nic LYNAGH",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_niko-jones": {
+      "id": "ar_niko-jones",
+      "name_en": "Niko JONES",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_ofa-tauatevalu": {
+      "id": "ar_ofa-tauatevalu",
+      "name_en": "Ofa TAUATEVALU",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_ollie-guerin": {
+      "id": "ar_ollie-guerin",
+      "name_en": "Ollie GUERIN",
+      "name_ja": null,
+      "team_id": "chiefs"
+    },
+    "ar_oniti-finau": {
+      "id": "ar_oniti-finau",
+      "name_en": "Oniti FINAU",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_paula-tuvalo": {
+      "id": "ar_paula-tuvalo",
+      "name_en": "Paula TUVALO",
+      "name_ja": null,
+      "team_id": "fijian-drua"
+    },
+    "ar_riley-whitefeld": {
+      "id": "ar_riley-whitefeld",
+      "name_en": "Riley WHITEFELD",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_ronan-leahy": {
+      "id": "ar_ronan-leahy",
+      "name_en": "Ronan LEAHY",
+      "name_ja": null,
+      "team_id": "western-force"
+    },
+    "ar_sam-blank": {
+      "id": "ar_sam-blank",
+      "name_en": "Sam BLANK",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_sam-matenga": {
+      "id": "ar_sam-matenga",
+      "name_en": "Sam MATENGA",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_samipeni-finau": {
+      "id": "ar_samipeni-finau",
+      "name_en": "Samipeni FINAU",
+      "name_ja": null,
+      "team_id": "chiefs"
+    },
+    "ar_samu-tawake": {
+      "id": "ar_samu-tawake",
+      "name_en": "Samu TAWAKE",
+      "name_ja": null,
+      "team_id": "fijian-drua"
+    },
+    "ar_shane-wilcox": {
+      "id": "ar_shane-wilcox",
+      "name_en": "Shane WILCOX",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_sifa-amone": {
+      "id": "ar_sifa-amone",
+      "name_en": "Sifa AMONE",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_solomona-alaimalo": {
+      "id": "ar_solomona-alaimalo",
+      "name_en": "Solomon ALAIMALO",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_sosefo-kautai": {
+      "id": "ar_sosefo-kautai",
+      "name_en": "Sefo KAUTAI",
+      "name_ja": null,
+      "team_id": "highlanders"
+    },
+    "ar_stephen-perofeta": {
+      "id": "ar_stephen-perofeta",
+      "name_en": "Stephen PEROFETA",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_tanielu-tele-a": {
+      "id": "ar_tanielu-tele-a",
+      "name_en": "Tanielu TELE'A",
+      "name_ja": null,
+      "team_id": "highlanders"
+    },
+    "ar_terrell-peita": {
+      "id": "ar_terrell-peita",
+      "name_en": "Terrell PEITA",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_tom-allen": {
+      "id": "ar_tom-allen",
+      "name_en": "Tom ALLEN",
+      "name_ja": null,
+      "team_id": "hurricanes"
+    },
+    "ar_tom-farr-jones": {
+      "id": "ar_tom-farr-jones",
+      "name_en": "Tom FARR-JONES",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_tom-savage": {
+      "id": "ar_tom-savage",
+      "name_en": "Tom SAVAGE",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_triumph-voice": {
+      "id": "ar_triumph-voice",
+      "name_en": "Triumph VOICE",
+      "name_ja": null,
+      "team_id": "hurricanes"
+    },
+    "ar_tuaina-taii-tualima": {
+      "id": "ar_tuaina-taii-tualima",
+      "name_en": "Tuaina Taii TUALIMA",
+      "name_ja": null,
+      "team_id": "brumbies"
+    },
+    "ar_tupou-ma-afu-afungia": {
+      "id": "ar_tupou-ma-afu-afungia",
+      "name_en": "Tupou MA'AFU-AFUNGIA",
+      "name_ja": null,
+      "team_id": "moana-pasifika"
+    },
+    "ar_tyler-maybery": {
+      "id": "ar_tyler-maybery",
+      "name_en": "Tyler MAYBERY",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_vaiolini-ekuasi": {
+      "id": "ar_vaiolini-ekuasi",
+      "name_en": "Vaiolini EKUASI",
+      "name_ja": null,
+      "team_id": "western-force"
+    },
+    "ar_warner-dearns": {
+      "id": "ar_warner-dearns",
+      "name_en": "Warner DEARNS",
+      "name_ja": null,
+      "team_id": "hurricanes"
+    },
+    "ar_will-goddard": {
+      "id": "ar_will-goddard",
+      "name_en": "Will GODDARD",
+      "name_ja": null,
+      "team_id": "waratahs"
+    },
+    "ar_will-mcculloch": {
+      "id": "ar_will-mcculloch",
+      "name_en": "Will MCCULLOCH",
+      "name_ja": null,
+      "team_id": "reds"
+    },
+    "ar_will-tucker": {
+      "id": "ar_will-tucker",
+      "name_en": "Will TUCKER",
+      "name_ja": null,
+      "team_id": "crusaders"
+    },
+    "ar_xavier-leota": {
+      "id": "ar_xavier-leota",
+      "name_en": "Xavier LEOTA",
+      "name_ja": null,
+      "team_id": "blues"
+    },
+    "ar_xavier-roe": {
+      "id": "ar_xavier-roe",
+      "name_en": "Xavier ROE",
+      "name_ja": null,
+      "team_id": "chiefs"
     }
   },
   "mlr": {
@@ -2244,6 +5025,18 @@
       "name_en": "Rory VAN VUGT",
       "name_ja": null,
       "team_id": "ca-legion"
+    },
+    "ar_dan-hanson": {
+      "id": "ar_dan-hanson",
+      "name_en": "Dan HANSON",
+      "name_ja": null,
+      "team_id": "anthem-rc"
+    },
+    "ar_sam-golla": {
+      "id": "ar_sam-golla",
+      "name_en": "Sam GOLLA",
+      "name_ja": null,
+      "team_id": "anthem-rc"
     }
   },
   "urc": {
@@ -2832,12 +5625,6 @@
     "ar_luke-daniel": {
       "id": "ar_luke-daniel",
       "name_en": "Luke DANIEL",
-      "name_ja": null,
-      "team_id": "dragons"
-    },
-    "ar_mackenzie-martin": {
-      "id": "ar_mackenzie-martin",
-      "name_en": "Mackenzie MARTIN",
       "name_ja": null,
       "team_id": "dragons"
     },
@@ -3561,12 +6348,6 @@
       "name_ja": null,
       "team_id": "ulster"
     },
-    "ar_leon-lyons": {
-      "id": "ar_leon-lyons",
-      "name_en": "Leon LYONS",
-      "name_ja": null,
-      "team_id": "lions"
-    },
     "ar_lewis-wells": {
       "id": "ar_lewis-wells",
       "name_en": "Lewis WELLS",
@@ -3740,6 +6521,72 @@
       "name_en": "WJ STEENKAMP",
       "name_ja": null,
       "team_id": "edinburgh"
+    },
+    "ar_hyron-andrews": {
+      "id": "ar_hyron-andrews",
+      "name_en": "Hyron ANDREWS",
+      "name_ja": null,
+      "team_id": "lions"
+    },
+    "ar_jannes-kirsten": {
+      "id": "ar_jannes-kirsten",
+      "name_en": "Jannes KIRSTEN",
+      "name_ja": null,
+      "team_id": "bulls"
+    },
+    "ar_johan-momsen": {
+      "id": "ar_johan-momsen",
+      "name_en": "Johan MOMSEN",
+      "name_ja": null,
+      "team_id": "sharks"
+    },
+    "ar_marcel-theunissen": {
+      "id": "ar_marcel-theunissen",
+      "name_en": "Marcel THEUNISSEN",
+      "name_ja": null,
+      "team_id": "stormers"
+    },
+    "ar_muller-uys": {
+      "id": "ar_muller-uys",
+      "name_en": "Muller UYS",
+      "name_ja": null,
+      "team_id": "edinburgh"
+    },
+    "ar_rhys-litterick": {
+      "id": "ar_rhys-litterick",
+      "name_en": "Rhys LITTERICK",
+      "name_ja": null,
+      "team_id": "edinburgh"
+    },
+    "ar_rob-carmichael": {
+      "id": "ar_rob-carmichael",
+      "name_en": "Rob CARMICHAEL",
+      "name_ja": null,
+      "team_id": "edinburgh"
+    },
+    "ar_ruan-nortje": {
+      "id": "ar_ruan-nortje",
+      "name_en": "Ruan NORTJÉ",
+      "name_ja": null,
+      "team_id": "bulls"
+    },
+    "ar_so-otala-fa-aso-o": {
+      "id": "ar_so-otala-fa-aso-o",
+      "name_en": "So'otala FA'ASO'O",
+      "name_ja": null,
+      "team_id": "benetton"
+    },
+    "ar_tielman-nieuwoudt": {
+      "id": "ar_tielman-nieuwoudt",
+      "name_en": "Tielman NIEUWOUDT",
+      "name_ja": null,
+      "team_id": "bulls"
+    },
+    "ar_tom-manz": {
+      "id": "ar_tom-manz",
+      "name_en": "Tom MANZ",
+      "name_ja": null,
+      "team_id": "cardiff"
     }
   },
   "premiership": {
@@ -3820,12 +6667,6 @@
       "name_en": "Ben TAMEIFUNA",
       "name_ja": null,
       "team_id": "bath"
-    },
-    "ar_billy-pasco": {
-      "id": "ar_billy-pasco",
-      "name_en": "Billy PASCO",
-      "name_ja": null,
-      "team_id": "northampton"
     },
     "ar_boeta-chamberlain": {
       "id": "ar_boeta-chamberlain",
@@ -3983,12 +6824,6 @@
       "name_ja": null,
       "team_id": "harlequins"
     },
-    "ar_fergus-lee-warner": {
-      "id": "ar_fergus-lee-warner",
-      "name_en": "Fergus LEE-WARNER",
-      "name_ja": null,
-      "team_id": "newcastle"
-    },
     "ar_francois-van-wyk": {
       "id": "ar_francois-van-wyk",
       "name_en": "François VAN WYK",
@@ -4090,12 +6925,6 @@
       "name_en": "Hyron ANDREWS",
       "name_ja": null,
       "team_id": "sale"
-    },
-    "ar_isaac-godfrey": {
-      "id": "ar_isaac-godfrey",
-      "name_en": "Isaac GODFREY",
-      "name_ja": null,
-      "team_id": "exeter"
     },
     "ar_ivan-van-zyl": {
       "id": "ar_ivan-van-zyl",
@@ -4216,12 +7045,6 @@
       "name_en": "Joe BEDLOW",
       "name_ja": null,
       "team_id": "sale"
-    },
-    "ar_joe-cowell": {
-      "id": "ar_joe-cowell",
-      "name_en": "Joe COWELL",
-      "name_ja": null,
-      "team_id": "northampton"
     },
     "ar_joe-jones": {
       "id": "ar_joe-jones",
@@ -4463,12 +7286,6 @@
       "name_ja": null,
       "team_id": "bath"
     },
-    "ar_nepo-laulala": {
-      "id": "ar_nepo-laulala",
-      "name_en": "Nepo LAULALA",
-      "name_ja": null,
-      "team_id": "gloucester"
-    },
     "ar_nicky-little": {
       "id": "ar_nicky-little",
       "name_en": "Nicky LITTLE",
@@ -4709,12 +7526,6 @@
       "name_ja": null,
       "team_id": "harlequins"
     },
-    "ar_tom-manz": {
-      "id": "ar_tom-manz",
-      "name_en": "Tom MANZ",
-      "name_ja": null,
-      "team_id": "leicester"
-    },
     "ar_tom-nogueira": {
       "id": "ar_tom-nogueira",
       "name_en": "Tom NOGUEIRA",
@@ -4769,12 +7580,6 @@
       "name_ja": null,
       "team_id": "exeter"
     },
-    "ar_will-bennett": {
-      "id": "ar_will-bennett",
-      "name_en": "Will BENNETT",
-      "name_ja": null,
-      "team_id": "sale"
-    },
     "ar_will-butler": {
       "id": "ar_will-butler",
       "name_en": "Will BUTLER",
@@ -4823,12 +7628,6 @@
       "name_ja": null,
       "team_id": "sale"
     },
-    "ar_wills-austin": {
-      "id": "ar_wills-austin",
-      "name_en": "Will AUSTIN",
-      "name_ja": null,
-      "team_id": "sale"
-    },
     "ar_yahnis-el-maslouhi": {
       "id": "ar_yahnis-el-maslouhi",
       "name_en": "Yahnis EL MASLOUHI",
@@ -4864,6 +7663,186 @@
       "name_en": "Will MAY",
       "name_ja": null,
       "team_id": "gloucester"
+    },
+    "ar_aleki-lutui": {
+      "id": "ar_aleki-lutui",
+      "name_en": "Aleki LUTUI",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_alex-wardell": {
+      "id": "ar_alex-wardell",
+      "name_en": "Alex WARDELL",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_beck-cutting": {
+      "id": "ar_beck-cutting",
+      "name_en": "Beck CUTTING",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_ben-chapman": {
+      "id": "ar_ben-chapman",
+      "name_en": "Ben CHAPMAN",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_ben-pogson": {
+      "id": "ar_ben-pogson",
+      "name_en": "Ben POGSON",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_cai-devine": {
+      "id": "ar_cai-devine",
+      "name_en": "Cai DEVINE",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_corbin-thunder": {
+      "id": "ar_corbin-thunder",
+      "name_en": "Corbin THUNDER",
+      "name_ja": null,
+      "team_id": "leicester"
+    },
+    "ar_dom-hardman": {
+      "id": "ar_dom-hardman",
+      "name_en": "Dom HARDMAN",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_elia-canakaivata": {
+      "id": "ar_elia-canakaivata",
+      "name_en": "Elia CANAKAIVATA",
+      "name_ja": null,
+      "team_id": "sale"
+    },
+    "ar_finn-theobald-thomas": {
+      "id": "ar_finn-theobald-thomas",
+      "name_en": "Finn THEOBALD-THOMAS",
+      "name_ja": null,
+      "team_id": "leicester"
+    },
+    "ar_gareth-parry": {
+      "id": "ar_gareth-parry",
+      "name_en": "Gareth PARRY",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_griff-evans": {
+      "id": "ar_griff-evans",
+      "name_en": "Griff EVANS",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_hame-faiva": {
+      "id": "ar_hame-faiva",
+      "name_en": "Hame FAIVA",
+      "name_ja": null,
+      "team_id": "newcastle"
+    },
+    "ar_james-chisholm": {
+      "id": "ar_james-chisholm",
+      "name_en": "James CHISHOLM",
+      "name_ja": null,
+      "team_id": "harlequins"
+    },
+    "ar_james-flynn": {
+      "id": "ar_james-flynn",
+      "name_en": "James FLYNN",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_james-johnston": {
+      "id": "ar_james-johnston",
+      "name_en": "James JOHNSTON",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_jasper-mcguire": {
+      "id": "ar_jasper-mcguire",
+      "name_en": "Jasper MCGUIRE",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_jevaughn-warren": {
+      "id": "ar_jevaughn-warren",
+      "name_en": "Jevaughn WARREN",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_joe-peard": {
+      "id": "ar_joe-peard",
+      "name_en": "Joe PEARD",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_jonny-green": {
+      "id": "ar_jonny-green",
+      "name_en": "Jonny GREEN",
+      "name_ja": null,
+      "team_id": "harlequins"
+    },
+    "ar_kaden-pearce-paul": {
+      "id": "ar_kaden-pearce-paul",
+      "name_en": "Kaden PEARCE-PAUL",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_kapeli-pifeleti-jr": {
+      "id": "ar_kapeli-pifeleti-jr",
+      "name_en": "Kapeli PIFELETI JR",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_louie-trevett": {
+      "id": "ar_louie-trevett",
+      "name_en": "Louie TREVETT",
+      "name_ja": null,
+      "team_id": "bristol"
+    },
+    "ar_luke-yendle": {
+      "id": "ar_luke-yendle",
+      "name_en": "Luke YENDLE",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_mikey-summerfield": {
+      "id": "ar_mikey-summerfield",
+      "name_en": "Mikey SUMMERFIELD",
+      "name_ja": null,
+      "team_id": "bath"
+    },
+    "ar_osman-dimen": {
+      "id": "ar_osman-dimen",
+      "name_en": "Osman DIMEN",
+      "name_ja": null,
+      "team_id": "harlequins"
+    },
+    "ar_ponipate-loganimasi": {
+      "id": "ar_ponipate-loganimasi",
+      "name_en": "Ponipate LOGANIMASI",
+      "name_ja": null,
+      "team_id": "sale"
+    },
+    "ar_syd-blackmore": {
+      "id": "ar_syd-blackmore",
+      "name_en": "Syd BLACKMORE",
+      "name_ja": null,
+      "team_id": "northampton"
+    },
+    "ar_tietie-tuimauga": {
+      "id": "ar_tietie-tuimauga",
+      "name_en": "Tietie TUIMAUGA",
+      "name_ja": null,
+      "team_id": "saracens"
+    },
+    "ar_zac-nearchou": {
+      "id": "ar_zac-nearchou",
+      "name_en": "Zac NEARCHOU",
+      "name_ja": null,
+      "team_id": "northampton"
     }
   },
   "national": {
@@ -4979,6 +7958,48 @@
       "id": "jrfu_national_511558",
       "name_en": "Kanato HIRANO",
       "name_ja": "平野叶翔",
+      "team_id": "japan"
+    },
+    "jrfu_callup_haruto-watanabe": {
+      "id": "jrfu_callup_haruto-watanabe",
+      "name_en": "Haruto WATANABE",
+      "name_ja": "渡邊 晴斗",
+      "team_id": "japan"
+    },
+    "jrfu_callup_shogo-nakano": {
+      "id": "jrfu_callup_shogo-nakano",
+      "name_en": "Shogo NAKANO",
+      "name_ja": "中野 将伍",
+      "team_id": "japan"
+    },
+    "jrfu_callup_takuro-hojo": {
+      "id": "jrfu_callup_takuro-hojo",
+      "name_en": "Takuro HOJO",
+      "name_ja": "北條 拓郎",
+      "team_id": "japan"
+    },
+    "jrfu_callup_waisake-raratubua": {
+      "id": "jrfu_callup_waisake-raratubua",
+      "name_en": "Waisake RARATUBUA",
+      "name_ja": "ワイサケ・ララトゥブア",
+      "team_id": "japan"
+    },
+    "jrfu_callup_yota-kamimori": {
+      "id": "jrfu_callup_yota-kamimori",
+      "name_en": "Yota KAMIMORI",
+      "name_ja": "紙森 陽太",
+      "team_id": "japan"
+    },
+    "jrfu_national_511552": {
+      "id": "jrfu_national_511552",
+      "name_en": "Shin TAKEUCHI",
+      "name_ja": "武内慎",
+      "team_id": "japan"
+    },
+    "jrfu_national_511566": {
+      "id": "jrfu_national_511566",
+      "name_en": "Ruan BOTHA",
+      "name_ja": "ルアン・ボタ",
       "team_id": "japan"
     }
   },
@@ -5149,6 +8170,108 @@
       "id": "jrfu_sevens_w_496067",
       "name_en": "Shiori OKYUDO",
       "name_ja": "尾久土栞",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510767": {
+      "id": "jrfu_sevens_m_510767",
+      "name_en": "Naoya OGITA",
+      "name_ja": "荻田直弥",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510768": {
+      "id": "jrfu_sevens_m_510768",
+      "name_en": "Josua KEREVI",
+      "name_ja": "ケレビジョシュア",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510769": {
+      "id": "jrfu_sevens_m_510769",
+      "name_en": "Yoshiyuki KOGA",
+      "name_ja": "古賀由教",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510770": {
+      "id": "jrfu_sevens_m_510770",
+      "name_en": "Ryodai SHIRAKUNI",
+      "name_ja": "白國亮大",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510771": {
+      "id": "jrfu_sevens_m_510771",
+      "name_en": "Toma SHIWACHI",
+      "name_ja": "志和池豊馬",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510772": {
+      "id": "jrfu_sevens_m_510772",
+      "name_en": "Tomu TAKAMOTO",
+      "name_ja": "高本とむ",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510773": {
+      "id": "jrfu_sevens_m_510773",
+      "name_en": "Shotaro TSUOKA",
+      "name_ja": "津岡翔太郎",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510774": {
+      "id": "jrfu_sevens_m_510774",
+      "name_en": "Riku TOKITO",
+      "name_ja": "時任凜空",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510775": {
+      "id": "jrfu_sevens_m_510775",
+      "name_en": "Takemichi NAKANO",
+      "name_ja": "中野剛通",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510776": {
+      "id": "jrfu_sevens_m_510776",
+      "name_en": "Daisuke NISHIKAWA",
+      "name_ja": "西川大輔",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510777": {
+      "id": "jrfu_sevens_m_510777",
+      "name_en": "Kouki HATTORI",
+      "name_ja": "服部航大",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510778": {
+      "id": "jrfu_sevens_m_510778",
+      "name_en": "Koki MIYASAKA",
+      "name_ja": "宮坂航生",
+      "team_id": null
+    },
+    "jrfu_sevens_m_510779": {
+      "id": "jrfu_sevens_m_510779",
+      "name_en": "Taiki YAMAGUCHI",
+      "name_ja": "山口泰輝",
+      "team_id": null
+    },
+    "jrfu_sevens_w_510787": {
+      "id": "jrfu_sevens_w_510787",
+      "name_en": "Wakana AKITA",
+      "name_ja": "秋田若菜",
+      "team_id": null
+    },
+    "jrfu_sevens_w_510790": {
+      "id": "jrfu_sevens_w_510790",
+      "name_en": "Seika OHASHI",
+      "name_ja": "大橋聖香",
+      "team_id": null
+    },
+    "jrfu_sevens_w_510791": {
+      "id": "jrfu_sevens_w_510791",
+      "name_en": "Shiori OKYUDO",
+      "name_ja": "尾久土栞",
+      "team_id": null
+    },
+    "jrfu_sevens_w_510793": {
+      "id": "jrfu_sevens_w_510793",
+      "name_en": "Miori KURODA",
+      "name_ja": "黒田美織",
       "team_id": null
     }
   },
@@ -6876,12 +9999,6 @@
       "name_ja": "虫明 穣二",
       "team_id": null
     },
-    "univ_同志社大学__南悠介": {
-      "id": "univ_同志社大学__南悠介",
-      "name_en": "YUSUKE MINAMI",
-      "name_ja": "南 悠介",
-      "team_id": null
-    },
     "univ_専修大学__小瀬村凜": {
       "id": "univ_専修大学__小瀬村凜",
       "name_en": null,
@@ -6988,6 +10105,60 @@
       "id": "univ_東京大学__上瑛人",
       "name_en": null,
       "name_ja": "上 瑛人",
+      "team_id": null
+    },
+    "univ_同志社大学__土手野蒼空": {
+      "id": "univ_同志社大学__土手野蒼空",
+      "name_en": "SORA DOTENO",
+      "name_ja": "土手野 蒼空",
+      "team_id": null
+    },
+    "univ_同志社大学__浅田登生": {
+      "id": "univ_同志社大学__浅田登生",
+      "name_en": "TOUI ASADA",
+      "name_ja": "浅田 登生",
+      "team_id": null
+    },
+    "univ_國學院大學__三浦涼哉": {
+      "id": "univ_國學院大學__三浦涼哉",
+      "name_en": null,
+      "name_ja": "三浦　涼哉",
+      "team_id": null
+    },
+    "univ_國學院大學__大矢青空": {
+      "id": "univ_國學院大學__大矢青空",
+      "name_en": null,
+      "name_ja": "大矢　青空",
+      "team_id": null
+    },
+    "univ_國學院大學__石原悠汰": {
+      "id": "univ_國學院大學__石原悠汰",
+      "name_en": null,
+      "name_ja": "石原　悠汰",
+      "team_id": null
+    },
+    "univ_國學院大學__経済学部経済学科": {
+      "id": "univ_國學院大學__経済学部経済学科",
+      "name_en": null,
+      "name_ja": "経済学部　経済学科",
+      "team_id": null
+    },
+    "univ_専修大学__松本朝陽": {
+      "id": "univ_専修大学__松本朝陽",
+      "name_en": null,
+      "name_ja": "松本 朝陽",
+      "team_id": null
+    },
+    "univ_日本体育大学__本多彩乃": {
+      "id": "univ_日本体育大学__本多彩乃",
+      "name_en": null,
+      "name_ja": "本多 彩乃",
+      "team_id": null
+    },
+    "univ_甲南大学__峯新太郎": {
+      "id": "univ_甲南大学__峯新太郎",
+      "name_en": "Shintaro Mine",
+      "name_ja": "峯 新太郎",
       "team_id": null
     }
   },

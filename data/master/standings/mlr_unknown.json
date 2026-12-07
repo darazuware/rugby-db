@@ -1,58 +1,86 @@
 {
   "league": "mlr",
   "season": "unknown",
-  "scraped_at": "2026-09-28T09:28:09+09:00",
+  "scraped_at": "2026-12-08T06:32:16+09:00",
   "source_url": "https://all.rugby/tournament/mlr/table",
   "rows": [
     {
+      "rank": 1,
+      "team_id": "chicago",
+      "played": 8,
+      "won": 8,
+      "drawn": 0,
+      "lost": 0,
+      "points": 43,
+      "bonus": null,
+      "points_for": null,
+      "points_against": null,
+      "diff": null
+    },
+    {
       "rank": 2,
-      "team_id": "ca-legion",
-      "played": 8,
-      "won": 4,
-      "drawn": 0,
-      "lost": 4,
-      "points": 24,
-      "bonus": null
-    },
-    {
-      "rank": 3,
-      "team_id": "seattle-seawolves",
-      "played": 8,
-      "won": 4,
-      "drawn": 0,
-      "lost": 4,
-      "points": 21,
-      "bonus": null
-    },
-    {
-      "rank": 4,
       "team_id": "new-england-free-jacks",
       "played": 8,
       "won": 3,
       "drawn": 0,
       "lost": 5,
-      "points": 16,
-      "bonus": null
+      "points": 28,
+      "bonus": null,
+      "points_for": null,
+      "points_against": null,
+      "diff": null
+    },
+    {
+      "rank": 3,
+      "team_id": "ca-legion",
+      "played": 8,
+      "won": 4,
+      "drawn": 0,
+      "lost": 4,
+      "points": 25,
+      "bonus": null,
+      "points_for": null,
+      "points_against": null,
+      "diff": null
+    },
+    {
+      "rank": 4,
+      "team_id": "seattle-seawolves",
+      "played": 8,
+      "won": 4,
+      "drawn": 0,
+      "lost": 4,
+      "points": 24,
+      "bonus": null,
+      "points_for": null,
+      "points_against": null,
+      "diff": null
     },
     {
       "rank": 5,
-      "team_id": "old-glory",
-      "played": 8,
-      "won": 3,
-      "drawn": 0,
-      "lost": 5,
-      "points": 15,
-      "bonus": null
-    },
-    {
-      "rank": 6,
       "team_id": "anthem-rc",
       "played": 8,
       "won": 2,
       "drawn": 0,
       "lost": 6,
-      "points": 12,
-      "bonus": null
+      "points": 22,
+      "bonus": null,
+      "points_for": null,
+      "points_against": null,
+      "diff": null
+    },
+    {
+      "rank": 6,
+      "team_id": "old-glory",
+      "played": 8,
+      "won": 3,
+      "drawn": 0,
+      "lost": 5,
+      "points": 20,
+      "bonus": null,
+      "points_for": null,
+      "points_against": null,
+      "diff": null
     }
   ]
 }

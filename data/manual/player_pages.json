@@ -1,6 +1,6 @@
 {
  "_note": "scripts/build_player_pages.py が生成。force_include/force_exclude のみ手編集可",
- "generated_at": "2026-12-07T12:49:03+00:00",
+ "generated_at": "2026-12-07T23:56:28+00:00",
  "criteria": "K1|K2|K3(mention>=2)",
  "force_include": [
   "lo_484310"
@@ -30,10 +30,38 @@
    ]
   },
   {
+   "id": "ar_halatoa-vailea",
+   "slug": "halatoa-vailea",
+   "reasons": [
+    "K1"
+   ]
+  },
+  {
+   "id": "ar_hunter-paisami",
+   "slug": "hunter-paisami",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
    "id": "ar_ion-neculai",
    "slug": "ion-neculai",
    "reasons": [
     "K2"
+   ]
+  },
+  {
+   "id": "ar_james-lowe",
+   "slug": "james-lowe",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "ar_jisu-lee",
+   "slug": "jisu-lee",
+   "reasons": [
+    "K1"
    ]
   },
   {
@@ -45,11 +73,33 @@
    ]
   },
   {
+   "id": "ar_jone-naikabula",
+   "slug": "jone-naikabula",
+   "reasons": [
+    "K1"
+   ]
+  },
+  {
+   "id": "ar_koga-nezuka",
+   "slug": "koga-nezuka",
+   "reasons": [
+    "K1"
+   ]
+  },
+  {
    "id": "ar_lua-makisi",
    "slug": "lua-makisi",
    "reasons": [
     "K1",
     "K2"
+   ]
+  },
+  {
+   "id": "ar_mamoru-harada",
+   "slug": "mamoru-harada",
+   "reasons": [
+    "K1",
+    "K3"
    ]
   },
   {
@@ -75,6 +125,43 @@
    ]
   },
   {
+   "id": "ar_naoto-saito",
+   "slug": "naoto-saito",
+   "reasons": [
+    "K1",
+    "K2",
+    "K3"
+   ]
+  },
+  {
+   "id": "ar_opeti-helu",
+   "slug": "opeti-helu",
+   "reasons": [
+    "K1"
+   ]
+  },
+  {
+   "id": "ar_riku-kitahara",
+   "slug": "riku-kitahara",
+   "reasons": [
+    "K1"
+   ]
+  },
+  {
+   "id": "ar_riku-tokito",
+   "slug": "riku-tokito",
+   "reasons": [
+    "K1"
+   ]
+  },
+  {
+   "id": "ar_ruan-botha",
+   "slug": "ruan-botha",
+   "reasons": [
+    "K1"
+   ]
+  },
+  {
    "id": "ar_samuel-ezeala",
    "slug": "samuel-ezeala",
    "reasons": [
@@ -89,11 +176,25 @@
    ]
   },
   {
+   "id": "ar_shunsuke-asaoka",
+   "slug": "shunsuke-asaoka",
+   "reasons": [
+    "K1"
+   ]
+  },
+  {
    "id": "ar_sojiro-otsuka",
    "slug": "sojiro-otsuka",
    "reasons": [
     "K1",
     "K2"
+   ]
+  },
+  {
+   "id": "ar_taufa-latu",
+   "slug": "taufa-latu",
+   "reasons": [
+    "K1"
    ]
   },
   {
@@ -106,53 +207,24 @@
    ]
   },
   {
-   "id": "jrfu_callup_haruto-watanabe",
-   "slug": "jrfu_callup_haruto-watanabe",
+   "id": "ar_yota-kamimori",
+   "slug": "yota-kamimori",
    "reasons": [
     "K1"
    ]
   },
   {
-   "id": "jrfu_callup_shogo-nakano",
-   "slug": "jrfu_callup_shogo-nakano",
+   "id": "jrfu_national_513731",
+   "slug": "miu-austin-moriyama-513731",
    "reasons": [
     "K1"
    ]
   },
   {
-   "id": "jrfu_callup_takuro-hojo",
-   "slug": "jrfu_callup_takuro-hojo",
+   "id": "jrfu_national_515290",
+   "slug": "nicholas-mccurran-515290",
    "reasons": [
     "K1"
-   ]
-  },
-  {
-   "id": "jrfu_callup_waisake-raratubua",
-   "slug": "jrfu_callup_waisake-raratubua",
-   "reasons": [
-    "K1"
-   ]
-  },
-  {
-   "id": "jrfu_callup_yota-kamimori",
-   "slug": "jrfu_callup_yota-kamimori",
-   "reasons": [
-    "K1"
-   ]
-  },
-  {
-   "id": "jrfu_national_511552",
-   "slug": "shin-takeuchi-511552",
-   "reasons": [
-    "K1"
-   ]
-  },
-  {
-   "id": "jrfu_national_511566",
-   "slug": "ruan-botha-511566",
-   "reasons": [
-    "K1",
-    "K3"
    ]
   },
   {
@@ -182,8 +254,8 @@
    ]
   },
   {
-   "id": "lo_483755",
-   "slug": "opeti-helu-483755",
+   "id": "lo_483754",
+   "slug": "yota-kamimori-483754",
    "reasons": [
     "K3"
    ]
@@ -191,6 +263,13 @@
   {
    "id": "lo_483760",
    "slug": "koga-nezuka-483760",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_483765",
+   "slug": "ruan-botha-483765",
    "reasons": [
     "K3"
    ]
@@ -207,7 +286,8 @@
    "slug": "izi-sword-483782",
    "reasons": [
     "K1",
-    "K2"
+    "K2",
+    "K3"
    ]
   },
   {
@@ -359,15 +439,15 @@
    ]
   },
   {
-   "id": "lo_484310",
-   "slug": "saimoni-vunilagi-484310",
+   "id": "lo_484319",
+   "slug": "kotaro-matsushima-484319",
    "reasons": [
-    "force"
+    "K3"
    ]
   },
   {
-   "id": "lo_484319",
-   "slug": "kotaro-matsushima-484319",
+   "id": "lo_484322",
+   "slug": "shogo-nakano-484322",
    "reasons": [
     "K3"
    ]
@@ -412,13 +492,6 @@
    ]
   },
   {
-   "id": "lo_484383",
-   "slug": "shannon-frizell-484383",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
    "id": "lo_484466",
    "slug": "kazuki-himeno-484466",
    "reasons": [
@@ -440,10 +513,24 @@
    ]
   },
   {
+   "id": "lo_484712",
+   "slug": "takuro-hojo-484712",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
    "id": "lo_484728",
    "slug": "charlie-lawrence-484728",
    "reasons": [
     "K2",
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_484838",
+   "slug": "junpei-ogura-484838",
+   "reasons": [
     "K3"
    ]
   },
@@ -582,13 +669,6 @@
    ]
   },
   {
-   "id": "lo_485729",
-   "slug": "kavaia-tagivetaua-485729",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
    "id": "lo_485912",
    "slug": "sanshiro-kihara-485912",
    "reasons": [
@@ -627,13 +707,6 @@
    ]
   },
   {
-   "id": "lo_493178",
-   "slug": "miuaustin-moriyama-493178",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
    "id": "lo_493618",
    "slug": "shunsuke-uenobo-493618",
    "reasons": [
@@ -642,43 +715,113 @@
    ]
   },
   {
-   "id": "lo_announced_antonio-shalfoon",
-   "slug": "antonio-shalfoon",
+   "id": "lo_517150",
+   "slug": "hunter-paisami-517150",
    "reasons": [
     "K3"
    ]
   },
   {
-   "id": "lo_announced_aphelele-fassi",
-   "slug": "aphelele-fassi",
+   "id": "lo_517152",
+   "slug": "antonio-shalfoon-517152",
    "reasons": [
     "K3"
    ]
   },
   {
-   "id": "lo_announced_ed-kasprowicz",
-   "slug": "ed-kasprowicz",
+   "id": "lo_517153",
+   "slug": "keita-ando-517153",
    "reasons": [
     "K3"
    ]
   },
   {
-   "id": "lo_announced_george-bridge",
-   "slug": "george-bridge",
+   "id": "lo_517164",
+   "slug": "samipeni-finau-517164",
    "reasons": [
     "K3"
    ]
   },
   {
-   "id": "lo_announced_grant-williams",
-   "slug": "grant-williams",
+   "id": "lo_517166",
+   "slug": "stephen-perofeta-517166",
    "reasons": [
     "K3"
    ]
   },
   {
-   "id": "lo_announced_hunter-paisami",
-   "slug": "hunter-paisami",
+   "id": "lo_517170",
+   "slug": "isoa-nasilasila-517170",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_517182",
+   "slug": "grant-williams-517182",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_517183",
+   "slug": "george-bridge-517183",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_517319",
+   "slug": "ruan-nortje-517319",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_517321",
+   "slug": "james-lowe-517321",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_517323",
+   "slug": "ed-kasprowicz-517323",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_517325",
+   "slug": "naoto-saito-517325",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_517372",
+   "slug": "toshi-kurita-butlin-517372",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_517399",
+   "slug": "aphelele-fassi-517399",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_517647",
+   "slug": "jonah-lowe-517647",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_518857",
+   "slug": "warner-dearns-518857",
    "reasons": [
     "K3"
    ]
@@ -691,88 +834,8 @@
    ]
   },
   {
-   "id": "lo_announced_james-lowe",
-   "slug": "james-lowe",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
-   "id": "lo_announced_jonah-lowe",
-   "slug": "jonah-lowe",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
-   "id": "lo_announced_jumpei-ogura",
-   "slug": "jumpei-ogura",
-   "reasons": [
-    "K1"
-   ]
-  },
-  {
-   "id": "lo_announced_keita-ando",
-   "slug": "keita-ando",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
-   "id": "lo_announced_kurt-lee-arendse",
-   "slug": "kurt-lee-arendse",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
-   "id": "lo_announced_mamoru-harada",
-   "slug": "mamoru-harada",
-   "reasons": [
-    "K1",
-    "K3"
-   ]
-  },
-  {
-   "id": "lo_announced_naoto-saito",
-   "slug": "naoto-saito",
-   "reasons": [
-    "K1",
-    "K2",
-    "K3"
-   ]
-  },
-  {
-   "id": "lo_announced_ruan-nortje",
-   "slug": "ruan-nortje",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
-   "id": "lo_announced_samipeni-finau",
-   "slug": "samipeni-finau",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
-   "id": "lo_announced_stephen-perofeta",
-   "slug": "stephen-perofeta",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
    "id": "lo_announced_tanielu-terea",
    "slug": "tanielu-terea",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
-   "id": "lo_announced_toshi-kurita-butlin",
-   "slug": "toshi-kurita-butlin",
    "reasons": [
     "K3"
    ]

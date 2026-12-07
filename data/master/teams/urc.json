@@ -5,7 +5,7 @@
     "name_ja": "ベネットン・ラグビー・トレヴィーゾ",
     "name_en": null,
     "source_url": "https://all.rugby/club/benetton/squad",
-    "scraped_at": "2026-09-28T09:50:36+09:00",
+    "scraped_at": "2026-12-08T06:59:33+09:00",
     "home_area": "Treviso, Italy",
     "home_stadiums": [
       {
@@ -44,7 +44,6 @@
       "ar_manuel-zuliani",
       "ar_michele-lamaro",
       "ar_seb-negri",
-      "ar_so-otala-fa-aso-o",
       "ar_alessandro-garbisi",
       "ar_andy-uren",
       "ar_cristiano-tizzano",
@@ -55,12 +54,14 @@
       "ar_federico-zanandrea",
       "ar_filippo-drago",
       "ar_josh-flook",
+      "ar_matt-proctor",
       "ar_tomas-medina",
       "ar_ignacio-mendy",
       "ar_louis-lynagh",
       "ar_onisi-ratave",
       "ar_paulo-odogwu",
       "ar_francois-carlo-mey",
+      "ar_lorenzo-pani",
       "ar_matt-gallagher",
       "ar_rhyno-smith",
       "ar_giacomo-falchetto"
@@ -119,7 +120,6 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Benetton_Rugby&oldid=1376149960",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Benetton_Rugby&oldid=1376149960",
       "titles": "https://en.wikipedia.org/w/index.php?title=Benetton_Rugby&oldid=1376149960"
     }
   },
@@ -129,7 +129,7 @@
     "name_ja": "ヴォーダコム・ブルズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/bulls/squad",
-    "scraped_at": "2026-09-28T09:31:03+09:00",
+    "scraped_at": "2026-12-08T06:44:54+09:00",
     "home_area": "Pretoria, South Africa",
     "home_stadiums": [
       {
@@ -170,6 +170,7 @@
       "ar_jaco-grobbelaar",
       "ar_jeandre-rudolph",
       "ar_jj-theron",
+      "ar_kwagga-smith",
       "ar_marcell-coetzee",
       "ar_marco-van-staden",
       "ar_celimpilo-gumede",
@@ -184,9 +185,10 @@
       "ar_handre-pollard",
       "ar_demitre-erasmus",
       "ar_harold-vorster",
-      "ar_katlego-letebele",
-      "ar_sango-xamlashe",
       "ar_ellis-jenkins",
+      "ar_katlego-letebele",
+      "ar_zwelendaba-mnombo",
+      "ar_sango-xamlashe",
       "ar_stedman-gans",
       "ar_canan-moodie",
       "ar_cheswill-jooste",
@@ -196,18 +198,16 @@
       "ar_sergeal-petersen",
       "ar_stravino-jacobs",
       "ar_thaakir-abrahams",
+      "ar_mackenzie-martin",
       "ar_devon-williams",
       "ar_hakeem-kunene",
+      "ar_luan-giliomee",
       "ar_willie-le-roux",
-      "ar_gwilym-bradley",
-      "ar_jannes-kirsten",
-      "ar_ruan-nortje",
-      "ar_tielman-nieuwoudt"
+      "ar_gwilym-bradley"
     ],
     "titles": [],
     "field_sources": {
-      "founded": "https://en.wikipedia.org/w/index.php?title=Bulls_%28rugby_union%29&oldid=1376205275",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Bulls_%28rugby_union%29&oldid=1376205275"
+      "founded": "https://en.wikipedia.org/w/index.php?title=Bulls_%28rugby_union%29&oldid=1376205275"
     }
   },
   {
@@ -216,7 +216,7 @@
     "name_ja": "カーディフ・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/cardiff/squad",
-    "scraped_at": "2026-09-28T09:43:48+09:00",
+    "scraped_at": "2026-12-08T07:01:50+09:00",
     "home_area": "Cardiff, Wales",
     "home_stadiums": [
       {
@@ -230,13 +230,26 @@
     "roster_mode": "full",
     "roster_ids": [
       "ar_danny-southworth",
+      "ar_ioan-emanuel",
       "ar_javan-sebastian",
       "ar_joe-cowell",
+      "ar_kieron-assiratti",
+      "ar_rhys-barratt",
       "ar_sam-wainwright",
       "ar_scott-sio",
+      "ar_dafydd-hughes",
+      "ar_evan-lloyd-",
+      "ar_liam-belcher",
+      "ar_tom-howe-22206",
       "ar_george-nott",
-      "ar_tom-manz",
+      "ar_jonny-green",
+      "ar_josh-mcnally",
+      "ar_rory-thornton",
+      "ar_alex-mann",
+      "ar_alun-lawrence",
       "ar_daniel-thomas",
+      "ar_james-botham",
+      "ar_lucas-de-la-rua",
       "ar_semisi-paea",
       "ar_taine-basham",
       "ar_teddy-williams",
@@ -244,6 +257,7 @@
       "ar_aled-davies",
       "ar_ellis-bevan",
       "ar_johan-mulder",
+      "ar_sion-davies",
       "ar_callum-sheedy",
       "ar_ioan-lloyd",
       "ar_jarrod-evans",
@@ -251,47 +265,33 @@
       "ar_harri-millard",
       "ar_le-roux-malan",
       "ar_mason-grady",
+      "ar_osian-darwin-lewis",
       "ar_steffan-emanuel",
       "ar_iwan-stephens",
       "ar_josh--adams-",
       "ar_theo-cabango",
       "ar_cam-winnett",
       "ar_jacob-beetham",
+      "ar_matty-young",
       "ar_tom-bowen",
       "ar_brayan-kamanga",
       "ar_cameron-tyler-grocott",
       "ar_isaac-jones",
       "ar_vinnay-cleak",
-      "ar_tom-howe-22206",
       "ar_gabe-williams",
       "ar_harri-lewis",
       "ar_sonny-mccabe",
       "ar_tom-cottle",
       "ar_alfie-prygodzicz",
       "ar_evan-rees",
-      "ar_sion-davies",
       "ar_ben-coomer",
       "ar_lloyd-lucas",
       "ar_elijah-evans",
       "ar_ioan-leyshon",
-      "ar_osian-darwin-lewis",
       "ar_calen-edwards",
       "ar_harry-turner",
       "ar_harvey-bryant",
-      "ar_matty-young",
-      "ar_rhys-cummings",
-      "ar_alex-mann",
-      "ar_alun-lawrence",
-      "ar_dafydd-hughes",
-      "ar_evan-lloyd-",
-      "ar_ioan-emanuel",
-      "ar_james-botham",
-      "ar_josh-mcnally",
-      "ar_kieron-assiratti",
-      "ar_liam-belcher",
-      "ar_lucas-de-la-rua",
-      "ar_rhys-barratt",
-      "ar_rory-thornton"
+      "ar_rhys-cummings"
     ],
     "titles": [
       {
@@ -323,7 +323,6 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Cardiff_Rugby&oldid=1378360930",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Cardiff_Rugby&oldid=1378360930",
       "titles": "https://en.wikipedia.org/w/index.php?title=Cardiff_Rugby&oldid=1378360930"
     }
   },
@@ -333,7 +332,7 @@
     "name_ja": "コナート・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/connacht/squad",
-    "scraped_at": "2026-09-28T10:03:47+09:00",
+    "scraped_at": "2026-12-08T06:55:21+09:00",
     "home_area": "Galway, Ireland",
     "home_stadiums": [
       {
@@ -380,6 +379,7 @@
       "ar_hugh-gavin",
       "ar_john-devine",
       "ar_byron-ralston",
+      "ar_daniel-ryan",
       "ar_finn-treacy",
       "ar_sam-gilbert",
       "ar_shane-jennings-",
@@ -400,7 +400,6 @@
       "ar_albert-lindner",
       "ar_rourke-o-sullivan",
       "ar_sean-walsh",
-      "ar_daniel-ryan",
       "ar_cian-brady",
       "ar_james-nicholson"
     ],
@@ -420,7 +419,6 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Connacht_Rugby&oldid=1378358972",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Connacht_Rugby&oldid=1378358972",
       "titles": "https://en.wikipedia.org/w/index.php?title=Connacht_Rugby&oldid=1378358972"
     }
   },
@@ -430,7 +428,7 @@
     "name_ja": "ドラゴンズ・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/dragons/squad",
-    "scraped_at": "2026-09-28T09:48:51+09:00",
+    "scraped_at": "2026-12-08T07:06:11+09:00",
     "home_area": "Newport, Wales",
     "home_stadiums": [
       {
@@ -447,7 +445,9 @@
       "ar_dillon-lewis",
       "ar_dylan-kelleher-griffiths",
       "ar_jordan-morris",
+      "ar_owain-james-18238",
       "ar_rhodri-jones",
+      "ar_robert-hunt",
       "ar_rodrigo-martinez",
       "ar_wyn-jones",
       "ar_brodie-coghlan",
@@ -459,6 +459,7 @@
       "ar_levi-douglas",
       "ar_matthew-screech",
       "ar_nick-thomas",
+      "ar_seb-davies",
       "ar_evan-minto",
       "ar_harrison-keddie",
       "ar_harry-beddall",
@@ -475,6 +476,7 @@
       "ar_jac-lloyd",
       "ar_tinus-de-beer",
       "ar_aneurin-owen",
+      "ar_brogan-leary",
       "ar_fetuli-moe-ata-paea",
       "ar_harri-ackerman",
       "ar_joe-westwood",
@@ -495,20 +497,15 @@
       "ar_tiehi-chatham",
       "ar_carter-pritchard",
       "ar_harri-ford",
-      "ar_brogan-leary",
       "ar_morgan-carter",
       "ar_caio-parry",
       "ar_noah-morgan",
       "ar_rhys-cole",
-      "ar_oli-woodman",
-      "ar_owain-james-18238",
-      "ar_robert-hunt",
-      "ar_seb-davies"
+      "ar_oli-woodman"
     ],
     "titles": [],
     "field_sources": {
-      "founded": "https://en.wikipedia.org/w/index.php?title=Dragons_RFC&oldid=1377516497",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Dragons_RFC&oldid=1377516497"
+      "founded": "https://en.wikipedia.org/w/index.php?title=Dragons_RFC&oldid=1377516497"
     }
   },
   {
@@ -517,7 +514,7 @@
     "name_ja": "エディンバラ・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/edinburgh/squad",
-    "scraped_at": "2026-09-28T09:41:55+09:00",
+    "scraped_at": "2026-12-08T06:42:37+09:00",
     "home_area": "Edinburgh, Scotland",
     "home_stadiums": [
       {
@@ -533,6 +530,7 @@
       "ar_alec-hepburn",
       "ar_d-arcy-rae",
       "ar_james-whitcombe",
+      "ar_jamie-stewart",
       "ar_ollie-blyth-lafferty",
       "ar_paul-hill",
       "ar_pierre-schoeman",
@@ -544,7 +542,6 @@
       "ar_glen-young",
       "ar_grant-gilchrist",
       "ar_marshall-sykes",
-      "ar_rob-carmichael",
       "ar_ben-muncaster",
       "ar_connor-boyle",
       "ar_dylan-richardson",
@@ -574,13 +571,11 @@
       "ar_darcy-graham",
       "ar_duhan-van-der-merwe",
       "ar_malelili-satala",
-      "ar_muller-uys",
       "ar_harry-paterson",
       "ar_jack-brown",
       "ar_phumzile-maqondwana",
       "ar_rory-mchaffie",
       "ar_ben-white-",
-      "ar_jamie-stewart",
       "ar_oli-anderson",
       "ar_jack-utterson",
       "ar_archie-appleby",
@@ -600,8 +595,7 @@
       "ar_dan-kelly-",
       "ar_nairn-moncrieff",
       "ar_finlay-doyle",
-      "ar_henry-widdowson",
-      "ar_rhys-litterick"
+      "ar_henry-widdowson"
     ],
     "titles": [
       {
@@ -631,7 +625,6 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Edinburgh_Rugby&oldid=1376327487",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Edinburgh_Rugby&oldid=1376327487",
       "titles": "https://en.wikipedia.org/w/index.php?title=Edinburgh_Rugby&oldid=1376327487"
     }
   },
@@ -641,7 +634,7 @@
     "name_ja": "グラスゴー・ウォリアーズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/glasgow/squad",
-    "scraped_at": "2026-09-28T09:39:20+09:00",
+    "scraped_at": "2026-12-08T06:40:09+09:00",
     "home_area": "Glasgow, Scotland",
     "home_stadiums": [
       {
@@ -655,6 +648,8 @@
     "roster_mode": "full",
     "roster_ids": [
       "ar_finlay-richardson",
+      "ar_jake-shearer",
+      "ar_leon-lyons",
       "ar_murphy-walker",
       "ar_nathan-mcbeth",
       "ar_patrick-schickerling",
@@ -663,10 +658,12 @@
       "ar_zander-fagerson",
       "ar_angus-fraser",
       "ar_gregor-hiddleston",
+      "ar_jack-singleton",
       "ar_seb-stephen",
       "ar_ottavio-tuipulotu",
       "ar_alex-craig",
       "ar_alex-samuel",
+      "ar_dylan-cockburn",
       "ar_euan-ferrie",
       "ar_gregor-brown",
       "ar_max-williamson",
@@ -695,18 +692,17 @@
       "ar_kyle-steyn",
       "ar_sione-tuipulotu",
       "ar_stafford-mcdowall",
+      "ar_cameron-van-wyk",
       "ar_kerr-johnston",
       "ar_fergus-watson",
       "ar_josh-mckay",
       "ar_kyle-rowe",
       "ar_ollie-smith",
       "ar_jackson-rennie",
-      "ar_jake-shearer",
       "ar_max-morrison",
       "ar_ollie-mckenna",
       "ar_joe-roberts-",
       "ar_dan-halkon",
-      "ar_dylan-cockburn",
       "ar_harvey-preston",
       "ar_josh-mackenzie",
       "ar_lloyd-moncrieff",
@@ -716,7 +712,6 @@
       "ar_alex-bryden",
       "ar_campbell-waugh",
       "ar_james-mackenzie",
-      "ar_cameron-van-wyk",
       "ar_guy-rogers",
       "ar_harry-provan"
     ],
@@ -770,7 +765,6 @@
       }
     ],
     "field_sources": {
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Glasgow_Warriors&oldid=1377069988",
       "titles": "https://en.wikipedia.org/w/index.php?title=Glasgow_Warriors&oldid=1377069988"
     }
   },
@@ -780,7 +774,7 @@
     "name_ja": "レンスター・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/leinster/squad",
-    "scraped_at": "2026-09-28T09:53:02+09:00",
+    "scraped_at": "2026-12-08T06:57:45+09:00",
     "home_area": "Dublin, Ireland",
     "home_stadiums": [
       {
@@ -797,6 +791,7 @@
     "official_url": null,
     "roster_mode": "full",
     "roster_ids": [
+      "ar_alex-mullan",
       "ar_alex-usanov",
       "ar_andrew-porter",
       "ar_jack-boyle",
@@ -809,6 +804,7 @@
       "ar_gus-mccarthy",
       "ar_ronan-kelleher",
       "ar_stephen-smyth",
+      "ar_alan-spicer",
       "ar_brian-deeny",
       "ar_conor-o-tighearnaigh",
       "ar_diarmuid-mangan",
@@ -835,32 +831,30 @@
       "ar_sam-prendergast",
       "ar_charlie-tector",
       "ar_ciaran-mangan",
+      "ar_connor-fahy",
       "ar_garry-ringrose",
       "ar_hugh-cooney",
       "ar_jamie-osborne",
       "ar_robbie-henshaw",
       "ar_andrew-osborne",
+      "ar_hugo-mclaughlin",
       "ar_jordan-larmour",
       "ar_joshua-kenny",
       "ar_todd-lawlor",
       "ar_tommy-o-brien",
       "ar_hugo-keenan",
       "ar_jimmy-o-brien",
-      "ar_alex-mullan",
       "ar_andrew-sparrow",
       "ar_harry-goslin",
       "ar_max-doyle",
       "ar_sami-bishti",
       "ar_lee-fitzpatrick",
-      "ar_alan-spicer",
       "ar_artur-smykovskiy",
       "ar_ben-blaney",
       "ar_josh-neill",
       "ar_tadhg-brophy",
-      "ar_connor-fahy",
       "ar_jack-deegan",
       "ar_charlie-molony",
-      "ar_hugo-mclaughlin",
       "ar_ruben-moloney"
     ],
     "titles": [
@@ -962,17 +956,16 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Leinster_Rugby&oldid=1373331551",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Leinster_Rugby&oldid=1373331551",
       "titles": "https://en.wikipedia.org/w/index.php?title=Leinster_Rugby&oldid=1373331551"
     }
   },
   {
     "id": "lions",
     "league": "urc",
-    "name_ja": "エミレーツ・ライオンズ",
+    "name_ja": "10ベット・ライオンズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/lions/squad",
-    "scraped_at": "2026-09-28T09:45:48+09:00",
+    "scraped_at": "2026-12-08T06:51:07+09:00",
     "home_area": "Johannesburg, South Africa",
     "home_stadiums": [
       {
@@ -988,17 +981,19 @@
       "ar_boan-venter",
       "ar_conraad-van-vuuren",
       "ar_eddie-davids",
+      "ar_juan-schoeman",
       "ar_morgan-naude",
       "ar_rf-schoeman",
       "ar_ruan-swart",
+      "ar_seb-lombard",
       "ar_mahle-sithole",
       "ar_marno-grobbelaar",
       "ar_morne-brandon",
       "ar_pj-botha",
       "ar_sj-kotze",
+      "ar_tiaan-lange",
       "ar_dylan-sjoblom",
       "ar_etienne-oosthuizen",
-      "ar_hyron-andrews",
       "ar_jp-du-preez",
       "ar_morne-venter",
       "ar_reinhard-nothnagel",
@@ -1041,10 +1036,7 @@
       "ar_james-schnetler",
       "ar_jd-hattingh",
       "ar_luke-cannon",
-      "ar_alzeadon-felix",
-      "ar_juan-schoeman",
-      "ar_seb-lombard",
-      "ar_tiaan-lange"
+      "ar_alzeadon-felix"
     ],
     "titles": [
       {
@@ -1080,7 +1072,6 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Lions_%28United_Rugby_Championship%29&oldid=1376821547",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Lions_%28United_Rugby_Championship%29&oldid=1376821547",
       "titles": "https://en.wikipedia.org/w/index.php?title=Lions_%28United_Rugby_Championship%29&oldid=1376821547"
     }
   },
@@ -1090,7 +1081,7 @@
     "name_ja": "マンスター・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/munster/squad",
-    "scraped_at": "2026-09-28T09:57:27+09:00",
+    "scraped_at": "2026-12-08T06:53:20+09:00",
     "home_area": "Limerick and Cork, Ireland",
     "home_stadiums": [
       {
@@ -1124,6 +1115,7 @@
       "ar_edwin-edogbo",
       "ar_evan-o-connell",
       "ar_fineen-wycherley",
+      "ar_michael-foy",
       "ar_tadhg-beirne",
       "ar_thomas-ahern",
       "ar_alex-kendellen",
@@ -1143,11 +1135,13 @@
       "ar_will-harrison",
       "ar_alex-nankivell",
       "ar_dan-kelly",
+      "ar_gordon-wood",
       "ar_sean-o-brien-1998",
       "ar_shane-daly",
       "ar_tom-farrell",
       "ar_calvin-nash",
       "ar_diarmuid-kilgallen",
+      "ar_rob-russell",
       "ar_shay-mccarthy",
       "ar_ben-o-connor",
       "ar_mike-haley",
@@ -1157,14 +1151,12 @@
       "ar_danny-sheahan",
       "ar_conor-kennelly",
       "ar_joe-finn",
-      "ar_michael-foy",
       "ar_alex-lautsou",
       "ar_luke-murphy",
       "ar_oisin-minogue",
       "ar_christopher-barrett",
       "ar_tom-wood-",
       "ar_eoghan-smyth",
-      "ar_gordon-wood",
       "ar_james-o-leary",
       "ar_robert-carney"
     ],
@@ -1247,7 +1239,6 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Munster_Rugby&oldid=1377727157",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Munster_Rugby&oldid=1377727157",
       "titles": "https://en.wikipedia.org/w/index.php?title=Munster_Rugby&oldid=1377727157"
     }
   },
@@ -1257,7 +1248,7 @@
     "name_ja": "オスプリーズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/ospreys/squad",
-    "scraped_at": "2026-09-28T10:01:43+09:00",
+    "scraped_at": "2026-12-08T06:49:07+09:00",
     "home_area": "Swansea, Wales",
     "home_stadiums": [],
     "founded": 2003,
@@ -1269,10 +1260,12 @@
       "ar_cameron-jones",
       "ar_gareth-thomas-1993",
       "ar_garyn-phillips",
+      "ar_kian-hire",
       "ar_matholwch-iorwerth-scott",
       "ar_rhys-henry",
       "ar_steff-thomas",
       "ar_tom-botha",
+      "ar_efan-daniel",
       "ar_ethan-lewis",
       "ar_lewis-lloyd",
       "ar_sam-parry",
@@ -1282,6 +1275,7 @@
       "ar_lewis-jones-",
       "ar_rhys-davies",
       "ar_ryan-smith-10493",
+      "ar_gwilym-evans",
       "ar_harri-deaves-small",
       "ar_liam-wright",
       "ar_morgan-morris",
@@ -1294,10 +1288,12 @@
       "ar_dan-edwards",
       "ar_harri-wilde",
       "ar_lawson-creighton",
+      "ar_steff-jac-jones",
       "ar_dan-john",
       "ar_evardi-boshoff",
       "ar_keiran-williams",
       "ar_lalakai-foketi",
+      "ar_lewis-edwards",
       "ar_owen-watkin",
       "ar_harri-houston",
       "ar_keelan-giles",
@@ -1306,19 +1302,15 @@
       "ar_tom-rogers",
       "ar_iestyn-hopkins",
       "ar_dylan-james-",
+      "ar_louie-trevett",
       "ar_cody-rae-david",
-      "ar_kian-hire",
-      "ar_gwilym-evans",
       "ar_sam-morgan",
       "ar_will-hepher",
       "ar_caelan-carson-jones",
       "ar_nick-fisk-jones",
-      "ar_steff-jac-jones",
       "ar_ethan-bolche",
       "ar_jack-hoskins",
-      "ar_lewis-edwards",
-      "ar_ben-evans-",
-      "ar_efan-daniel"
+      "ar_ben-evans-"
     ],
     "titles": [
       {
@@ -1353,7 +1345,6 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Ospreys_%28rugby_union%29&oldid=1378208295",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Ospreys_%28rugby_union%29&oldid=1378208295",
       "titles": "https://en.wikipedia.org/w/index.php?title=Ospreys_%28rugby_union%29&oldid=1378208295"
     }
   },
@@ -1363,7 +1354,7 @@
     "name_ja": "スカーレッツ",
     "name_en": null,
     "source_url": "https://all.rugby/club/scarlets/squad",
-    "scraped_at": "2026-09-28T09:59:45+09:00",
+    "scraped_at": "2026-12-08T07:08:30+09:00",
     "home_area": "Llanelli, Wales",
     "home_stadiums": [
       {
@@ -1377,6 +1368,7 @@
     "roster_mode": "full",
     "roster_ids": [
       "ar_archer-holz",
+      "ar_corey-domachowski",
       "ar_gabe-hawley",
       "ar_harri-o-connor",
       "ar_henry-thomas",
@@ -1389,6 +1381,7 @@
       "ar_ryan-elias",
       "ar_alex-groves",
       "ar_cullen-grace",
+      "ar_harvey-cuckson",
       "ar_jac-price-2000",
       "ar_sam-lousi",
       "ar_taine-plumtree",
@@ -1402,9 +1395,11 @@
       "ar_archie-hughes",
       "ar_dane-blacker",
       "ar_gareth-davies-1990",
+      "ar_carwyn-leggatt-jones",
       "ar_gareth-anscombe",
       "ar_sam-costelow",
       "ar_eddie-james",
+      "ar_gabe-mcdonald",
       "ar_ioan-nicholas",
       "ar_joe-hawkins",
       "ar_joe-roberts",
@@ -1427,20 +1422,17 @@
       "ar_dom-kossuth",
       "ar_joe-denman",
       "ar_keanu-evans",
+      "ar_mostyn-bowen",
       "ar_tiaan-sparrow",
       "ar_alfie-luger",
       "ar_george-macdonald",
-      "ar_carwyn-leggatt-jones",
       "ar_elis-price",
-      "ar_gabe-mcdonald",
       "ar_gryff-watkins",
       "ar_jayden-brown",
       "ar_callum-woolley",
       "ar_thomas-williams",
       "ar_iori-badham",
-      "ar_sion-jones",
-      "ar_corey-domachowski",
-      "ar_harvey-cuckson"
+      "ar_sion-jones"
     ],
     "titles": [
       {
@@ -1455,7 +1447,6 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Scarlets&oldid=1377217251",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Scarlets&oldid=1377217251",
       "titles": "https://en.wikipedia.org/w/index.php?title=Scarlets&oldid=1377217251"
     }
   },
@@ -1465,7 +1456,7 @@
     "name_ja": "ハリウッドベッツ・シャークス",
     "name_en": null,
     "source_url": "https://all.rugby/club/sharks/squad",
-    "scraped_at": "2026-09-28T09:33:51+09:00",
+    "scraped_at": "2026-12-08T06:37:43+09:00",
     "home_area": "Durban, KwaZulu-Natal, South Africa",
     "home_stadiums": [
       {
@@ -1490,20 +1481,17 @@
       "ar_simphiwe-ngobese",
       "ar_trevor-nyakane",
       "ar_vincent-koch",
-      "ar_bongi-mbonambi",
       "ar_eduan-swart",
       "ar_siphosethu-mnebelele",
       "ar_ethan-bester",
       "ar_fezokuhle-mbatha",
       "ar_liam-van-wyk",
       "ar_coetzee-le-roux",
-      "ar_corne-rahl",
       "ar_darrien-lane-landsberg",
       "ar_deon-slabbert",
       "ar_eben-etzebeth",
       "ar_emile-van-heerden",
       "ar_jason-jenkins",
-      "ar_johan-momsen",
       "ar_stephan-lewies",
       "ar_thomas-dyer",
       "ar_hendre-stassen",
@@ -1526,6 +1514,7 @@
       "ar_albie-bester",
       "ar_andre-esterhuizen",
       "ar_ethan-hooker",
+      "ar_janco-purchase",
       "ar_jurenzo-julius",
       "ar_litelihle-bester",
       "ar_lyle-matthews",
@@ -1540,7 +1529,6 @@
       "ar_matthew-fortuin",
       "ar_phiko-sobahle",
       "ar_yaw-penxe",
-      "ar_luan-giliomee",
       "ar_zekethelo-siyaya"
     ],
     "titles": [
@@ -1571,7 +1559,6 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Sharks_%28rugby_union%29&oldid=1376811491",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Sharks_%28rugby_union%29&oldid=1376811491",
       "titles": "https://en.wikipedia.org/w/index.php?title=Sharks_%28rugby_union%29&oldid=1376811491"
     }
   },
@@ -1581,7 +1568,7 @@
     "name_ja": "DHLストーマーズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/stormers/squad",
-    "scraped_at": "2026-09-28T09:35:56+09:00",
+    "scraped_at": "2026-12-08T06:47:10+09:00",
     "home_area": "Cape Town, South Africa",
     "home_stadiums": [
       {
@@ -1606,8 +1593,11 @@
       "ar_oliver-reid",
       "ar_sazi-sandi",
       "ar_vernon-matongo",
+      "ar_wilco-louw",
       "ar_zachary-porthen",
+      "ar_altus-rabe",
       "ar_andre-hugo-venter",
+      "ar_bongi-mbonambi",
       "ar_jj-kotze",
       "ar_luca-bakkes",
       "ar_lukhanyo-vokozela",
@@ -1615,6 +1605,7 @@
       "ar_adre-smith",
       "ar_ben-jason-dixon",
       "ar_connor-evans",
+      "ar_corne-rahl",
       "ar_gary-porter",
       "ar_jd-schickerling",
       "ar_riley-norton",
@@ -1624,7 +1615,6 @@
       "ar_hacjivah-dayimani",
       "ar_keke-morabe",
       "ar_louw-nel",
-      "ar_marcel-theunissen",
       "ar_paul-de-villiers",
       "ar_ruan-ackermann",
       "ar_siya-kolisi",
@@ -1642,6 +1632,7 @@
       "ar_yaqeen-ahmed",
       "ar_jonathan-roche",
       "ar_joshua-boulle",
+      "ar_markus-muller",
       "ar_ruhan-nel",
       "ar_wandisile-simelane",
       "ar_cheslin-kolbe",
@@ -1651,11 +1642,13 @@
       "ar_seabelo-senatla",
       "ar_damian-willemse",
       "ar_warrick-gelant",
+      "ar_danie-kruger",
+      "ar_tom-barnard",
       "ar_jayden-brits",
       "ar_gino-cupido",
-      "ar_markus-muller",
-      "ar_jc-mars",
-      "ar_wilco-louw"
+      "ar_samuel-badenhorst",
+      "ar_dylan-miller",
+      "ar_jc-mars"
     ],
     "titles": [
       {
@@ -1690,7 +1683,6 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Stormers&oldid=1377879362",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Stormers&oldid=1377879362",
       "titles": "https://en.wikipedia.org/w/index.php?title=Stormers&oldid=1377879362"
     }
   },
@@ -1700,7 +1692,7 @@
     "name_ja": "アルスター・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/ulster/squad",
-    "scraped_at": "2026-09-28T09:55:14+09:00",
+    "scraped_at": "2026-12-08T07:04:02+09:00",
     "home_area": "Belfast, Northern Ireland",
     "home_stadiums": [
       {
@@ -1725,6 +1717,7 @@
       "ar_james-mccormick",
       "ar_rob-herring",
       "ar_tom-stewart",
+      "ar_ben-donnell",
       "ar_charlie-irvine",
       "ar_cormac-izuchukwu",
       "ar_eli-snyman",
@@ -1738,6 +1731,7 @@
       "ar_juarno-augustus",
       "ar_martin-moloney",
       "ar_nick-timoney",
+      "ar_tom-brigg",
       "ar_conor-mckee",
       "ar_matt-devine",
       "ar_nathan-doak",
@@ -1764,7 +1758,6 @@
       "ar_connor-magee",
       "ar_mahon-ronan",
       "ar_paddy-woods",
-      "ar_tom-brigg",
       "ar_clark-logan",
       "ar_connor-mcvicker",
       "ar_charlie-o-connor",
@@ -1773,8 +1766,7 @@
       "ar_tom-bell",
       "ar_josh-gibson",
       "ar_daniel-green",
-      "ar_jed-findlay",
-      "ar_ben-donnell"
+      "ar_jed-findlay"
     ],
     "titles": [
       {
@@ -1837,7 +1829,6 @@
     ],
     "field_sources": {
       "founded": "https://en.wikipedia.org/w/index.php?title=Ulster_Rugby&oldid=1378626376",
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Ulster_Rugby&oldid=1378626376",
       "titles": "https://en.wikipedia.org/w/index.php?title=Ulster_Rugby&oldid=1378626376"
     }
   },
@@ -1847,7 +1838,7 @@
     "name_ja": "ゼブレ・パルマ",
     "name_en": null,
     "source_url": "https://all.rugby/club/zebre/squad",
-    "scraped_at": "2026-09-28T10:05:23+09:00",
+    "scraped_at": "2026-12-08T07:10:05+09:00",
     "home_area": "Parma, Italy",
     "home_stadiums": [
       {
@@ -1868,6 +1859,7 @@
       "ar_luca-franceschetto",
       "ar_luca-rizzoli",
       "ar_muhamed-hasa",
+      "ar_octavio-barbatti",
       "ar_paolo-buonfiglio",
       "ar_sergio-pelliccioli",
       "ar_francisco-minervino",
@@ -1898,16 +1890,15 @@
       "ar_damiano-mazza",
       "ar_giulio-bertaccini",
       "ar_marco-zanon",
+      "ar_riccardo-casarin",
       "ar_zane-bester",
       "ar_jacopo-trulla",
       "ar_leonardo-sodo-migliori",
       "ar_mirko-belloni",
       "ar_simone-gesi",
-      "ar_lorenzo-pani"
+      "ar_tobias-wade"
     ],
     "titles": [],
-    "field_sources": {
-      "home_area": "https://en.wikipedia.org/w/index.php?title=Zebre_Parma&oldid=1378187940"
-    }
+    "field_sources": {}
   }
 ]
