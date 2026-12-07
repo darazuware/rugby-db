@@ -575,6 +575,12 @@
 .hc-item { flex: 0 0 var(--w); scroll-snap-align: center; }
 .hc-item .pc-card { transform: scale(0.88); opacity: 0.75; transition: transform 0.25s ease, opacity 0.25s ease; }
 .hc-item.is-center .pc-card { transform: scale(1); opacity: 1; }
+.hc-pager { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.hc-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.hc-dot { width: 7px; height: 7px; border-radius: 999px; background: var(--border-color); transition: width 0.2s ease; }
+.hc-dot.is-on { width: 20px; background: var(--accent); }
+.hc-count { font-size: 0.8rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.hc-count b { font-size: 1.1rem; font-weight: 900; }
 .hc-arrow { display: none; position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border-radius: 999px; cursor: pointer; background: var(--accent); color: var(--on-accent); font-size: 1.6rem; font-weight: 900; line-height: 1; box-shadow: 0 4px 14px rgb(0 0 0 / 0.35); }
 .hc-prev { left: 20px; }
 .hc-next { right: 20px; }

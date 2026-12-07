@@ -15,10 +15,7 @@ const decks = SECTIONS.map((s) => {
             hook: s.label, headline: p.title, sub: "", meta: s.latin,
         })),
     ];
-    // 最新の記事を2枚目に置き、最初の表示で両隣が見えるようにする
-    const start = items.length >= 3 ? 1 : 0;
-    if (start === 1) [items[0], items[1]] = [items[1], items[0]];
-    return { ...s, items, start };
+    return { ...s, items };
 });
 const first = decks[0];
 ---
@@ -32,18 +29,26 @@ const first = decks[0];
     </div>
 
     {decks.map((d, i) => (
-        <div class="hc-deck" role="tabpanel" id={`hc-deck-${d.id}`} aria-labelledby={`hc-tab-${d.id}`} data-deck={d.id} data-start={d.start} hidden={i !== 0}>
+        <div class="hc-deck" role="tabpanel" id={`hc-deck-${d.id}`} aria-labelledby={`hc-tab-${d.id}`} data-deck={d.id} hidden={i !== 0}>
             <h2 class="hc-heading"><span aria-hidden="true"></span>{d.latin}</h2>
             <div class="hc-view">
                 <ul class="hc-track">
                     {d.items.map((item, n) => (
-                        <li class:list={["hc-item", n === d.start && "is-center"]}>
+                        <li class:list={["hc-item", n === 0 && "is-center"]}>
                             <ArticleCard {...item} large eager={i === 0 && n <= 2} />
                         </li>
                     ))}
                 </ul>
                 <button type="button" class="hc-arrow hc-prev" data-step="-1" aria-label="前のカード">‹</button>
                 <button type="button" class="hc-arrow hc-next" data-step="1" aria-label="次のカード">›</button>
+            </div>
+            <div class="hc-pager">
+                {d.items.length > 1 && (
+                    <div class="hc-dots" aria-hidden="true">
+                        {d.items.map((_, n) => <span class:list={["hc-dot", n === 0 && "is-on"]} />)}
+                    </div>
+                )}
+                <p class="hc-count"><b data-current>1</b> / {d.items.length}</p>
             </div>
         </div>
     ))}
@@ -53,35 +58,76 @@ const first = decks[0];
     document.querySelectorAll<HTMLElement>("[data-hc]").forEach((root) => {
         const decks = Array.from(root.querySelectorAll<HTMLElement>("[data-deck]"));
         const chips = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-target]"));
-        const parts = (deck: HTMLElement) => ({
-            track: deck.querySelector<HTMLElement>(".hc-track")!,
-            items: Array.from(deck.querySelectorAll<HTMLElement>(".hc-item")),
+        // 前後に全カードの複製を置き、止まった位置が複製側なら中央の本体へ瞬時に戻す
+        decks.forEach((deck) => {
+            const track = deck.querySelector<HTMLElement>(".hc-track")!;
+            const originals = Array.from(track.children) as HTMLElement[];
+            const count = originals.length;
+            if (count < 2) return;
+            const copy = () => originals.map((item) => {
+                const clone = item.cloneNode(true) as HTMLElement;
+                clone.classList.remove("is-center");
+                clone.setAttribute("aria-hidden", "true");
+                clone.querySelectorAll("a").forEach((a) => a.setAttribute("tabindex", "-1"));
+                return clone;
+            });
+            track.prepend(...copy());
+            track.append(...copy());
         });
+
+        const parts = (deck: HTMLElement) => {
+            const items = Array.from(deck.querySelectorAll<HTMLElement>(".hc-item"));
+            return {
+                track: deck.querySelector<HTMLElement>(".hc-track")!,
+                items,
+                count: items.length > 1 ? items.length / 3 : 1,
+            };
+        };
         const leftOf = (track: HTMLElement, item: HTMLElement) =>
             item.offsetLeft - (track.clientWidth - item.offsetWidth) / 2;
         const nearest = (track: HTMLElement, items: HTMLElement[]) =>
             items.reduce((best, item, i) =>
                 Math.abs(leftOf(track, item) - track.scrollLeft) < Math.abs(leftOf(track, items[best]) - track.scrollLeft) ? i : best, 0);
-        const mark = (items: HTMLElement[], index: number) =>
-            items.forEach((item, i) => item.classList.toggle("is-center", i === index));
+        const mark = (deck: HTMLElement, index: number) => {
+            const { items, count } = parts(deck);
+            const current = index % count;
+            items.forEach((item, i) => item.classList.toggle("is-center", i % count === current));
+            deck.querySelectorAll(".hc-dot").forEach((dot, i) => dot.classList.toggle("is-on", i === current));
+            deck.querySelector("[data-current]")!.textContent = String(current + 1);
+        };
+        const jump = (track: HTMLElement, item: HTMLElement) =>
+            track.scrollTo({ left: leftOf(track, item), behavior: "instant" });
+        const rewind = (deck: HTMLElement) => {
+            const { track, items, count } = parts(deck);
+            if (count < 2) return;
+            const index = nearest(track, items);
+            if (index < count || index >= count * 2) jump(track, items[count + (index % count)]);
+        };
         const center = (deck: HTMLElement) => {
-            const { track, items } = parts(deck);
-            const start = Number(deck.dataset.start) || 0;
-            track.scrollTo({ left: leftOf(track, items[start]), behavior: "instant" });
-            mark(items, start);
+            const { track, items, count } = parts(deck);
+            jump(track, items[count > 1 ? count : 0]);
+            mark(deck, 0);
         };
 
         decks.forEach((deck) => {
-            const { track, items } = parts(deck);
+            const { track } = parts(deck);
             let frame = 0;
+            let settle = 0;
             track.addEventListener("scroll", () => {
                 cancelAnimationFrame(frame);
-                frame = requestAnimationFrame(() => mark(items, nearest(track, items)));
+                frame = requestAnimationFrame(() => {
+                    const { items } = parts(deck);
+                    mark(deck, nearest(track, items));
+                });
+                clearTimeout(settle);
+                settle = window.setTimeout(() => rewind(deck), 120);
             }, { passive: true });
             deck.querySelectorAll<HTMLButtonElement>("[data-step]").forEach((button) => {
                 button.addEventListener("click", () => {
-                    const next = Math.max(0, Math.min(items.length - 1, nearest(track, items) + Number(button.dataset.step)));
-                    track.scrollTo({ left: leftOf(track, items[next]), behavior: "smooth" });
+                    rewind(deck);
+                    const { items } = parts(deck);
+                    const next = nearest(track, items) + Number(button.dataset.step);
+                    if (items[next]) track.scrollTo({ left: leftOf(track, items[next]), behavior: "smooth" });
                 });
             });
         });
