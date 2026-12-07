@@ -526,7 +526,7 @@
 
 /* ---- ヘッダー（黄地＋黒） ---- */
 .site-header { background: var(--brand); color: var(--on-brand); }
-.site-logo { font-family: var(--font-display); font-weight: 900; font-style: italic; letter-spacing: -0.04em; text-transform: uppercase; line-height: 1; white-space: nowrap; font-size: 1.5rem; }
+.site-logo { display: inline-block; flex-shrink: 0; height: 1.3rem; aspect-ratio: 1168 / 176; font-size: 0; background: var(--on-brand); -webkit-mask: url("./logo-wordmark.png") center / contain no-repeat; mask: url("./logo-wordmark.png") center / contain no-repeat; }
 .site-header .site-link { color: var(--on-brand); border-bottom: 3px solid transparent; }
 .site-header .site-link:hover,
 .site-header .site-link[aria-current="page"] { border-bottom-color: var(--on-brand); }
