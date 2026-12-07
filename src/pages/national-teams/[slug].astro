@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import thinPages from "../../../data/manual/thin_pages.json";
 import nationalTeamsConfig from "../../../data/national_teams_config.json";
 import nationalPlayersMap from "../../../data/national_players_map.json";
 import NationalPlayerList from "../../components/NationalPlayerList";
@@ -49,7 +50,7 @@ const teamArticles = allNews
 const bgGradient = `linear-gradient(135deg, ${team.color} 0%, #111 100%)`;
 ---
 
-<Layout title={`${team.name} | RUGBY PICKS`} description={`${team.name}の所属選手、キャップ数、プロフィール一覧。2027年ラグビーワールドカップに向けた各国の戦力をチェック。`}>
+<Layout noindex={thinPages.noindexNationalTeams} title={`${team.name} | RUGBY PICKS`} description={`${team.name}の所属選手、キャップ数、プロフィール一覧。2027年ラグビーワールドカップに向けた各国の戦力をチェック。`}>
   <div class="min-h-screen bg-background">
     {/* ヒーローセクション */}
     <div 

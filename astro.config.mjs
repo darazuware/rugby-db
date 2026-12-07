@@ -42,6 +42,8 @@ export default defineConfig({
       filter: (page) => {
         if (page.includes('/api/')) return false;
         const p = decodeURI(new URL(page).pathname);
+        // 国別ページ（ハブ /national-teams/ は対象外）。解除は thin_pages.json の noindexNationalTeams を false に
+        if (thinPages.noindexNationalTeams && /^\/national-teams\/[^/]+/.test(p)) return false;
         return !thinPaths.has(p.endsWith('/') ? p : p + '/');
       },
     }),
