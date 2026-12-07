@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-07T13:15:54+09:00",
+  "checked_at": "2026-12-07T20:03:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "5f1c8567d600311b"
+      "hash": "eb9c37a8e51fd989"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "b4b116f343e2c375"
+      "hash": "be9f11e0953f7415"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/07/itemae-12/",
+      "title": "2026.12.07 活動報告書 その他 【番組 いてまえ！花園近鉄ライナーズ（12/1放送）】",
+      "date": "2026-12-07"
+    },
     {
       "url": "https://hanazono-liners.jp/2026/12/04/kikaku/",
       "title": "2026.12.04 その他 【企画チケット】選手解説シート",

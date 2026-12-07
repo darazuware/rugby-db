@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "NECグリーンロケッツ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-07T13:15:54+09:00",
+  "checked_at": "2026-12-07T20:03:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "053bc80e1fca1779"
+      "hash": "4ac289865948a985"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "8ca8b6e287eb3277"
+      "hash": "3ee4998f9729bf49"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/",
-      "hash": "b19c753538f494d7"
+      "hash": "1237755abeab835f"
     }
   ],
   "items": [
@@ -30,6 +30,11 @@
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-13/",
       "title": "試合情報",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1207-01/",
+      "title": "TICKET 2026-27シーズン ホストゲーム来場ラリーのお知らせ 2026.12.07",
+      "date": "2026-12-07"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-04/",

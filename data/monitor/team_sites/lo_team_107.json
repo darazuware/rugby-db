@@ -3,24 +3,29 @@
   "league": "league-one-d1",
   "name": "横浜キヤノンイーグルス",
   "official_url": "https://www.canon-eagles.jp/",
-  "checked_at": "2026-12-07T13:15:54+09:00",
+  "checked_at": "2026-12-07T20:03:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.canon-eagles.jp/",
-      "hash": "72db7208c2a0ab2c"
+      "hash": "4a6142d1cdf4ad40"
     },
     {
       "url": "https://www.canon-eagles.jp/news/",
-      "hash": "6eaa909c6a440d36"
+      "hash": "c5cd1af18e8d0a7f"
     },
     {
       "url": "https://www.canon-eagles.jp/news/info/2026.html",
-      "hash": "8e32debc492579d7"
+      "hash": "c8aedcf4ca3cafa7"
     }
   ],
   "items": [
+    {
+      "url": "https://www.canon-eagles.jp/news/info/20261207.html",
+      "title": "2026.12.07 TEAM 2026-27シーズン キャプテンおよびリーダー陣決定のお知らせ",
+      "date": "2026-12-07"
+    },
     {
       "url": "https://www.canon-eagles.jp/news/info/20261205.html",
       "title": "2026.12.05 TEAM 1月9日（土）第4節 ももいろクローバーZ 高城れにさんの来場が決定！",
@@ -80,11 +85,6 @@
       "url": "https://www.canon-eagles.jp/news/info/20261124-2.html",
       "title": "2026.11.24 TEAM 11/28（土）練習試合をYouTubeで配信します",
       "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.canon-eagles.jp/news/info/20261123.html",
-      "title": "2026.11.23 TEAM 横浜キヤノンイーグルスの選手が南アフリカ代表としてフランス代表戦に出場します",
-      "date": "2026-11-23"
     }
   ]
 }

@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-07T13:15:54+09:00",
+  "checked_at": "2026-12-07T20:03:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "1bf1df2d5cc9ea9f"
+      "hash": "5cf58d5854bf6de6"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "766b6578d352c63a"
+      "hash": "62717c2b52da0504"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
       "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9032",
+      "title": "お知らせ 2026年12月7日 2026-27シーズン プロモーションビデオ公開のお知らせ",
+      "date": "2026-12-07"
     },
     {
       "url": "https://docomo-rugby.jp/game/report.html?id=355",
@@ -221,11 +226,6 @@
       "url": "https://docomo-rugby.jp/news/detail.html?id=8900",
       "title": "お知らせ 2026年10月5日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 DIVISION 2 第1節・2節キックオフ時間決定のお知らせ",
       "date": "2026-10-05"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8898",
-      "title": "お知らせ 2026年10月2日 ホストタウン活動スケジュール更新のお知らせ（10月）",
-      "date": "2026-10-02"
     }
   ]
 }

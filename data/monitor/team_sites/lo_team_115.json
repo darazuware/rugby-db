@@ -3,7 +3,7 @@
   "league": "league-one-d2",
   "name": "日野レッドドルフィンズ",
   "official_url": "https://hino-reddolphins.com/",
-  "checked_at": "2026-12-07T13:15:54+09:00",
+  "checked_at": "2026-12-07T20:03:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
@@ -13,10 +13,15 @@
     },
     {
       "url": "https://hino-reddolphins.com/api/wp/v2/posts?per_page=20",
-      "hash": "4bdbb241990bd726"
+      "hash": "d3e8e4c7c4b57ab5"
     }
   ],
   "items": [
+    {
+      "url": "https://hino-reddolphins.com/2026-12-07/",
+      "title": "11月28日（土）おおたオータムフェス2026に参加しました",
+      "date": "2026-12-07"
+    },
     {
       "url": "https://hino-reddolphins.com/2026-12-04/",
       "title": "12/26 第３節 丸和MOMOTARO’S成田戦 イベント情報について",

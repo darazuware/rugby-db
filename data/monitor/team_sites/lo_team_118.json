@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "狭山セコムラガッツ",
   "official_url": "https://www.rugguts.secom.co.jp/",
-  "checked_at": "2026-12-07T13:15:54+09:00",
+  "checked_at": "2026-12-07T20:03:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.rugguts.secom.co.jp/",
-      "hash": "7057c45c64045dda"
+      "hash": "04b6d05f0764d3d6"
     },
     {
       "url": "https://www.rugguts.secom.co.jp/news/",
-      "hash": "21a33751ee1bc033"
+      "hash": "3201c666c71ff190"
     }
   ],
   "items": [

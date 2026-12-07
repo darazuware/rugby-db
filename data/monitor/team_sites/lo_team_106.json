@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-07T13:15:54+09:00",
+  "checked_at": "2026-12-07T20:03:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "ae5de15aeb63293a"
+      "hash": "104805d29b4e4976"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "992a6f33a40edd05"
+      "hash": "d001db0fa8e3970f"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261207.html",
+      "title": "2026-12-07 2026-27シーズン公式戦ジャージー 掲載パートナー追加のお知らせ",
+      "date": "2026-12-07"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/tm2026-3",
       "title": "2026-12-04 トレーニングマッチ vs日野レッドドルフィンズ,12/4(金)｜試合情報更新",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261124.html",
-      "title": "2026-11-24 南アフリカ代表｜アレンゼ選手、スプリングボクスの一員として決勝へ 背番号14で4試合連続先発",
+      "title": "2026-11-24 [ チーム ] [ メディア ] 南アフリカ代表｜アレンゼ選手、スプリングボクスの一員として決勝へ 背番号14で4試合連続先発",
       "date": "2026-11-24"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20260922.html",
       "title": "2026-09-22 [ チーム ] ティム・カーダル選手加入のお知らせ",
       "date": "2026-09-22"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20260908.html-0#2",
-      "title": "2026-09-19 [ イベント ] 9/22（火）相模原での一般公開練習は中止とさせていただきます",
-      "date": "2026-09-19"
     }
   ]
 }
