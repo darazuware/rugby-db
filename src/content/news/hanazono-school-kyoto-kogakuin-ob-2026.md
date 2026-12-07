@@ -4,7 +4,7 @@ description: "京都工学院と伏見工業の出身選手の進路を調査。
 pubDate: 2026-12-07
 category: "NEWS"
 tags: ["高校ラグビー", "京都工学院", "伏見工業", "京都工学院 進路", "ラグビー部OB", "進学先大学", "リーグワン", "ラグビー"]
-draft: true
+draft: false
 noindex: true
 ---
 
