@@ -123,6 +123,23 @@ def build_league_diff(league: str, new_players: list[dict], prev_players: list[d
     return diff, updated_pending
 
 
+def _drop_division_moves(diffs: dict, pending: dict, new: dict, prev: dict) -> None:
+    """チームごと昇格・降格した選手を「加入」「退団」にしない（in-place）。"""
+    def team_map(by_league: dict) -> dict:
+        return {p["id"]: p.get("team_id") for lg, ps in by_league.items()
+                if lg.startswith("league-one-") for p in ps}
+
+    before, after = team_map(prev), team_map(new)
+    for league, diff in diffs.items():
+        if not league.startswith("league-one-"):
+            continue
+        diff["signings"] = [e for e in diff["signings"] if before.get(e["id"]) != e.get("team_id")]
+        for key in ("departures", "pending_departures"):
+            diff[key] = [e for e in diff[key] if after.get(e["id"]) != e.get("team_id")]
+        pending[league] = {pid: e for pid, e in pending[league].items()
+                           if after.get(pid) != e.get("team_id")}
+
+
 def run_all(players_by_league: dict[str, list[dict]],
            prev_players_by_league: dict[str, list[dict]],
            pending_departures: Optional[dict[str, dict]] = None,
@@ -147,4 +164,5 @@ def run_all(players_by_league: dict[str, list[dict]],
         )
         diffs_by_league[league] = diff
         updated_pending[league] = new_league_pending
+    _drop_division_moves(diffs_by_league, updated_pending, players_by_league, prev_players_by_league)
     return diffs_by_league, updated_pending

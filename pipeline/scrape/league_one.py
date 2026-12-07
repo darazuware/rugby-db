@@ -19,7 +19,7 @@ import requests
 from bs4 import BeautifulSoup
 
 from pipeline import llm_fallback, school_types
-from pipeline.transform import normalize
+from pipeline.transform import lo_ids, normalize
 
 BASE = "https://league-one.jp"
 STANDINGS_URL = f"{BASE}/standings/"
@@ -244,8 +244,12 @@ def collect(division: str, *, light: bool = False) -> dict:
     if _MAX_TEAMS:
         team_list = team_list[:_MAX_TEAMS]
 
+    resolver = lo_ids.Resolver.from_master()
+
     if light:
-        valid_tids = {f"lo_team_{tid}" for tid, _ in team_list}
+        canon = {tid: resolver.team(tid, name) for tid, name in team_list}
+        standing_rows_raw = [{**r, "team_id": canon.get(r["team_id"], r["team_id"])} for r in standing_rows_raw]
+        valid_tids = {f"lo_team_{tid}" for tid in canon.values()}
         rows = [r for r in standing_rows_raw if f"lo_team_{r['team_id']}" in valid_tids]
         standing, sw = normalize.standing(rows, league=league, season=season)
         warnings.extend(sw)
@@ -254,7 +258,9 @@ def collect(division: str, *, light: bool = False) -> dict:
 
     teams_out: list[dict] = []
     players_out: list[dict] = []
-    roster_by_team: dict[str, list[str]] = {}
+    canon_tids: dict[str, str] = {}
+    slugs: dict[str, str] = {}  # pid -> 前回の slug
+    site_urls: dict[str, str] = {}  # pid -> 現シーズンの選手ページ
     team_meta: list[tuple[str, str, list[str]]] = []  # (tid, team_name, pids)
     raws_by_pid: dict[str, dict] = {}
 
@@ -266,6 +272,7 @@ def collect(division: str, *, light: bool = False) -> dict:
             continue
         team_name, pids = parse_team_page(html, tid)
         team_name = team_name or std_name
+        canon_tids[tid] = resolver.team(tid, team_name)
         if _MAX_PLAYERS:
             pids = pids[:_MAX_PLAYERS]
 
@@ -276,8 +283,15 @@ def collect(division: str, *, light: bool = False) -> dict:
             if phtml is None:
                 warnings.append(f"{league}: player/{pid} 取得失敗、スキップ")
                 continue
-            raws_by_pid[pid] = parse_player_page(phtml, pid)
-            kept_pids.append(pid)
+            raw = parse_player_page(phtml, pid)
+            prev = resolver.player(raw)
+            key = prev[0] if prev else pid
+            raw["player_id"] = key
+            if prev and prev[1]:
+                slugs[key] = prev[1]
+            site_urls[key] = f"{BASE}/player/{pid}"
+            raws_by_pid[key] = raw
+            kept_pids.append(key)
         team_meta.append((tid, team_name, kept_pids))
 
     # 出身校の正規表現分類→未判定分のみまとめてSonnetフォールバック（jrfu.py と同方針）。
@@ -309,7 +323,8 @@ def collect(division: str, *, light: bool = False) -> dict:
                 education.append({"name_raw": seg, "type": t})
         raw["_education"] = education
 
-    for tid, team_name, kept_pids in team_meta:
+    for site_tid, team_name, kept_pids in team_meta:
+        tid = canon_tids[site_tid]
         roster_ids: list[str] = []
         for pid in kept_pids:
             raw = raws_by_pid[pid]
@@ -317,9 +332,10 @@ def collect(division: str, *, light: bool = False) -> dict:
             warnings.extend(pw)
             if player is None:
                 continue
+            player["slug"] = slugs.get(pid, player["slug"])
+            player["source_url"] = site_urls[pid]
             players_out.append(player)
             roster_ids.append(player["id"])
-        roster_by_team[tid] = roster_ids
 
         team, tw = normalize.team(
             {"team_id": tid, "name_ja": team_name, "roster_ids": roster_ids},
@@ -332,6 +348,7 @@ def collect(division: str, *, light: bool = False) -> dict:
     standings_out: list[dict] = []
     # 実際に取得できたチームのみ順位表に残す（roster対称性と team_ref を壊さない）
     valid_tids = {t["id"] for t in teams_out}
+    standing_rows_raw = [{**r, "team_id": canon_tids.get(r["team_id"], r["team_id"])} for r in standing_rows_raw]
     rows = [r for r in standing_rows_raw if f"lo_team_{r['team_id']}" in valid_tids]
     standing, sw = normalize.standing(rows, league=league, season=season)
     warnings.extend(sw)

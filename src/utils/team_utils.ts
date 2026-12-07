@@ -1,5 +1,6 @@
 export const TEAM_SLUG_MAP: Record<string, string> = {
     静岡ブルーレヴズ: "shizuoka-blue-revs",
+    ヤマハ静岡ブルーレヴズ: "shizuoka-blue-revs",
     東京サントリーサンゴリアス: "tokyo-suntory-sungoliath",
     "浦安D-Rocks": "urayasu-d-rocks",
     コベルコ神戸スティーラーズ: "kobelco-kobe-steelers",
@@ -26,12 +27,14 @@ export const TEAM_SLUG_MAP: Record<string, string> = {
     "Red Hurricanes": "hurricanes",
     クリタウォーターガッシュ昭島: "kurita-water-gush-akishima",
     狭山セコムラガッツ: "secom-rugguts",
+    川越狭山セコムラガッツ: "secom-rugguts",
     中国電力レッドレグリオンズ: "chugoku-electric-red-regulions",
     マツダスカイアクティブズ広島: "mazda-skyactivs-hiroshima",
     ヤクルトレビンズ戸田: "yakult-levins",
     "クボタスピアーズ船橋・東京ベイ": "kubota-spears-funabashi-tokyo-bay",
     ルリーロ福岡: "ruriro-fukuoka",
     "AZ-COM丸和MOMOTARO'S": "azcom-maruwa-momotaros",
+    "丸和MOMOTARO’S成田": "azcom-maruwa-momotaros",
 
     // Top 14
     "トゥールーズ": "toulouse",

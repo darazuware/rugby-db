@@ -647,6 +647,19 @@ RWC2027_SLUGS = [
 ]
 
 
+def _carry_over_national(prev: list[dict], new: list[dict], full_squads: set[str]) -> list[dict]:
+    """前回あって今回の名簿に無い代表選手を、前回の値のまま残す。
+
+    all.rugby の代表名簿は今季分しか無く、シーズン切替で一覧がいったん小さくなる
+    （2026-12 に 1233→802）。名簿が23人未満の国は取得失敗とみなして引き継がない
+    （shrink 検証で止まる）。
+    """
+    seen = {p["id"] for p in new}
+    return [p for p in prev
+            if p.get("source") == "all.rugby" and p.get("team_id") in full_squads
+            and p["id"] not in seen]
+
+
 def collect_national() -> dict:
     """代表（national.json、02: 日本代表＋直近1年で日本と対戦する国のみ）を収集する。
 
@@ -724,6 +737,9 @@ def collect_national() -> dict:
     seen_players: set[str] = set()
     japan_name_keys: set[str] = set()  # all.rugby由来のJapan選手の氏名突合キー
 
+    prev_national = io.read_records(io.players_path("national"))
+    full_squads: set[str] = set()  # 今回まともに名簿が取れた国
+
     for slug in slugs:
         shtml = _get(f"{BASE}/club/{slug}/squad")
         time.sleep(_SLEEP)
@@ -734,6 +750,8 @@ def collect_national() -> dict:
         if _MAX_PLAYERS:
             squad = squad[:_MAX_PLAYERS]
         country_display = slug.replace("-", " ").title()
+        if len(squad) >= 23:
+            full_squads.add(slug)
 
         for raw in squad:
             if raw["slug"] in seen_players:
@@ -759,6 +777,12 @@ def collect_national() -> dict:
             if slug == "japan" and player.get("name_en"):
                 japan_name_keys.update(_name_keys(player["name_en"]))
             players_out.append(player)
+
+    carried = _carry_over_national(prev_national, players_out, full_squads)
+    for p in carried:
+        if p["team_id"] == "japan" and p.get("name_en"):
+            japan_name_keys.update(_name_keys(p["name_en"]))
+    players_out.extend(carried)
 
     # JRFU公式スコッド（/japan/member/）のうち、all.rugbyのJapan選手と氏名突合できなかった
     # 代表候補（＝国際キャップ無しでall.rugbyに載らない国内選手）を national.json に追加。
