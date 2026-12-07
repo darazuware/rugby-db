@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "クリタウォーターガッシュ昭島",
   "official_url": "https://www.kurita-watergush.jp/",
-  "checked_at": "2026-12-06T20:03:11+09:00",
+  "checked_at": "2026-12-07T13:15:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kurita-watergush.jp/",
-      "hash": "1211f25287bed34f"
+      "hash": "63bae42181ed0ba7"
     },
     {
       "url": "https://www.kurita-watergush.jp/news/",
-      "hash": "880a3f31012917fe"
+      "hash": "d856201ec725d4cb"
     }
   ],
   "items": [
@@ -38,6 +38,16 @@
       "date": "2026-12-12"
     },
     {
+      "url": "https://www.kurita-watergush.jp/category/with-watergush/",
+      "title": "私とウォーターガッシュ",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/20261207-2/",
+      "title": "私とWATER GUSH #45 柳田翔吾 CTB レスリングからラグビーへ 2026/12/07",
+      "date": "2026-12-07"
+    },
+    {
       "url": "https://www.kurita-watergush.jp/category/news/",
       "title": "お知らせ",
       "date": "2026-12-04"
@@ -56,11 +66,6 @@
       "url": "https://www.kurita-watergush.jp/20260806-2-2/",
       "title": "お知らせ 2026/12/04 NTT ジャパンラグビー リーグワン 2026-27 大会日程決定のお知らせ（※12月4日更新）",
       "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/category/with-watergush/",
-      "title": "私とウォーターガッシュ",
-      "date": "2026-11-30"
     },
     {
       "url": "https://www.kurita-watergush.jp/20261130-2/",
@@ -114,7 +119,7 @@
     },
     {
       "url": "https://www.kurita-watergush.jp/20261123-2/",
-      "title": "私とWATER GUSH #38 江本洸志 FB ゲームがきっかけにラグビーへ 2026/11/23",
+      "title": "私とウォーターガッシュ 公開日：2026/11/23 私とWATER GUSH #38 江本洸志 FB ゲームがきっかけにラグビーへ 今回の”私とWATER GUSH”は今シーズンで加入5年目を迎えたFBを務める江本洸志選手。チームの中でもベテラン… 続きを読む",
       "date": "2026-11-23"
     },
     {
@@ -236,11 +241,6 @@
       "url": "https://www.kurita-watergush.jp/20261029-2/",
       "title": "私とウォーターガッシュ 公開日：2026/10/29 私とWATER GUSH #16 テアレキ・ベン-ニコラス No.8 クック諸島のルーツ、ニュージーランドの魂、そして昭島への愛着 今回の”私とWATER GUSH”はNo.8としてチームを力強く牽引するテアレキ・ベン・ニコラス選手。名前はクック… 続きを読む",
       "date": "2026-10-29"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/20261028-2/",
-      "title": "私とウォーターガッシュ 公開日：2026/10/28 私とWATER GUSH #15 八尾太介 HO 「かっこいい」が原点。ラグビーへの想いとクリタでの挑戦 今回の”私とWATER GUSH”は2026年よりクリタウォーターガッシュ昭島に加入したフッカー（HO）の八尾太介選… 続きを読む",
-      "date": "2026-10-28"
     }
   ]
 }

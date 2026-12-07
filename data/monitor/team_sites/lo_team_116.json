@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-06T20:03:11+09:00",
+  "checked_at": "2026-12-07T13:15:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "07d5cb09fcc6647d"
+      "hash": "1bf1df2d5cc9ea9f"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "d53ec05291dd7d49"
+      "hash": "766b6578d352c63a"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
       "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://docomo-rugby.jp/game/report.html?id=355",
+      "title": "試合情報 2026年12月7日 【プレシーズンマッチ】 コベルコ神戸スティーラーズ",
+      "date": "2026-12-07"
     },
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=9024",
@@ -221,11 +226,6 @@
       "url": "https://docomo-rugby.jp/news/detail.html?id=8898",
       "title": "お知らせ 2026年10月2日 ホストタウン活動スケジュール更新のお知らせ（10月）",
       "date": "2026-10-02"
-    },
-    {
-      "url": "https://docomo-rugby.jp/kids/academy/report/detail.html?id=8897",
-      "title": "アカデミー 2026年10月1日 【U15クラス】9月活動レポート",
-      "date": "2026-10-01"
     }
   ]
 }

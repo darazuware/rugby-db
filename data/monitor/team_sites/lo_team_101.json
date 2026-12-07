@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-06T20:03:11+09:00",
+  "checked_at": "2026-12-07T13:15:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "d0f9fa5ed96fbb9f"
+      "hash": "4d8bf1e421a9743f"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "78e907b30bd352dc"
+      "hash": "5a7d920d32e1728b"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -25,6 +25,36 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37366/",
+      "title": "2026/12/7 イベント・地域連携 【レポート】神戸三宮センター街でチームPR活動を実施しました",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37260/",
+      "title": "2026/12/7 普及 【レポート】神戸市立多井畑小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37253/",
+      "title": "2026/12/7 普及 【レポート】神戸市立北山小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37238/",
+      "title": "2026/12/7 イベント・地域連携 NTTリーグワン2026-27の開幕に向け、神戸・大阪でチーム広告を展開中",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37158/",
+      "title": "2026/12/7 試合 12月12日(土) ノエビアスタジアム神戸の屋根開閉について",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.kobesteelers.com/interview/post37389/",
+      "title": "2026/12/7 チーム 【試合レポート】12月4日(金) プレシーズンマッチ レッドハリケーンズ大阪戦",
+      "date": "2026-12-07"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37107/",
       "title": "2026/12/5 お知らせ 2026-27シーズン開幕前にチェック！スティールメイツに聞いたラグビー観戦の持ち物",
@@ -196,33 +226,8 @@
       "date": "2026-11-24"
     },
     {
-      "url": "https://www.kobesteelers.com/news/post36937/",
-      "title": "2026/11/24 メディア 11月27日(金)・12月4日(金) FM COCOLO「M’s Groove Friday」大畑 大介アンバサダーのコーナー「Tide&Try」に上ノ坊 駿介選手が出演します！",
-      "date": "2026-11-24"
-    },
-    {
       "url": "https://www.kobesteelers.com/news/post36881/",
       "title": "2026/11/24 お知らせ サーバーメンテナンスのお知らせ",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36876/",
-      "title": "2026/11/24 イベント・地域連携 【選手イベント参加情報】神戸三宮センター街でチームPR活動を実施します",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36862/",
-      "title": "2026/11/24 普及 【レポート】神戸市立小部東小学校でタグラグビー教室を実施しました",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36858/",
-      "title": "2026/11/24 グッズ 2026-27シーズン 会場受取サービス実施のお知らせ",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36854/",
-      "title": "2026/11/24 イベント・地域連携 NTTリーグワン2026-27 ホストゲームでの「お楽しみLINE抽選会」実施のお知らせ",
       "date": "2026-11-24"
     },
     {
@@ -319,11 +324,6 @@
       "url": "https://www.kobesteelers.com/news/post32452/",
       "title": "2026/3/14 お知らせ 2025-26オフィシャルチームガイドブックVol.2の誤表記に関するお詫びとお知らせ",
       "date": "2026-03-14"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post32450/",
-      "title": "2026/3/13 お知らせ 神戸市営地下鉄総合運動公園駅のエスカレーター改修工事について",
-      "date": "2026-03-13"
     }
   ]
 }

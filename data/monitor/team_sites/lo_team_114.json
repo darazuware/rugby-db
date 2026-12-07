@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-06T20:03:11+09:00",
+  "checked_at": "2026-12-07T13:15:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "ef8a8f0ea83e77f9"
+      "hash": "5f1c8567d600311b"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "ea76347ca6d1085a"
+      "hash": "b4b116f343e2c375"
     }
   ],
   "items": [
@@ -39,7 +39,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/04/1-9game/",
-      "title": "2026.12.04 試合関連 1月9日(土) スマイルデー 試合情報",
+      "title": "2026.12.04 試合関連 1月9日(土) スマイルデー vs川越狭山セコムラガッツ 試合情報",
       "date": "2026-12-04"
     },
     {

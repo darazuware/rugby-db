@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-06T20:03:11+09:00",
+  "checked_at": "2026-12-07T13:15:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "434ad81a09822de9"
+      "hash": "8eedb8272b8a935a"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "83ca0af883e0cb55"
+      "hash": "a6b3e07dd9d8f99a"
     }
   ],
   "items": [
+    {
+      "url": "https://urayasu-d-rocks.com/news/partner/index_2118.html",
+      "title": "パートナー 2026.12.07 2026-27シーズン 第7節（東京サントリーサンゴリアス戦） 冠マッチパートナー決定のお知らせ",
+      "date": "2026-12-07"
+    },
+    {
+      "url": "https://urayasu-d-rocks.com/news/game/index_2119.html",
+      "title": "ゲーム 2026.12.07 2026-27シーズン 第10節〜第14節 キックオフ時間決定のお知らせ",
+      "date": "2026-12-07"
+    },
     {
       "url": "https://urayasu-d-rocks.com/news/team/index_2115.html",
       "title": "チーム 2026.12.04 2026-27シーズン 3rdジャージーデザイン決定のお知らせ",
@@ -59,12 +69,12 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/game/index_2107.html",
-      "title": "ゲーム 2026.11.26 【メンバー発表】2026-27シーズン プレシーズンマッチ⑥ vs リコーブラックラムズ東京（11月28日）",
+      "title": "2026.11.26 ニュース 【メンバー発表】2026-27シーズン プレシーズンマッチ⑥ vs リコーブラックラムズ東京（11月28日）",
       "date": "2026-11-26"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/event/index_2104.html",
-      "title": "イベント 2026.11.26 浦安D-Rocks × URAYASU Diner コラボバーガー販売のお知らせ",
+      "title": "2026.11.26 ニュース 浦安D-Rocks × URAYASU Diner コラボバーガー販売のお知らせ",
       "date": "2026-11-26"
     },
     {
@@ -206,16 +216,6 @@
       "url": "https://urayasu-d-rocks.com/news/event/index_2076.html",
       "title": "2026.10.30 ニュース 2026.10.18 浦安青年会議所×浦安D-Rocks 「すすめ！うらやす ONE TEAM ～みんなで創る防災フェス！～」を開催しました",
       "date": "2026-10-30"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/partner/index_2072.html",
-      "title": "2026.10.29 ニュース アサヒグループ食品株式会社とのオフィシャルサプライヤー契約締結のお知らせ",
-      "date": "2026-10-29"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/index_2073.html",
-      "title": "2026.10.29 ニュース お客様アンケートを踏まえた観戦環境改善の取り組みについて",
-      "date": "2026-10-29"
     }
   ]
 }

@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "マツダスカイアクティブズ広島",
   "official_url": "https://www.skyactivs.com/",
-  "checked_at": "2026-12-06T20:03:11+09:00",
+  "checked_at": "2026-12-07T13:15:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.skyactivs.com/",
-      "hash": "39b778f2a0e89e19"
+      "hash": "79f21b4f8f34bcc1"
     },
     {
       "url": "https://www.skyactivs.com/news",
-      "hash": "7d106ee9aacedabf"
+      "hash": "b4919a11f950801f"
     },
     {
       "url": "https://www.skyactivs.com/news/2091",
@@ -29,6 +29,11 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.skyactivs.com/news/5114",
+      "title": "2026.12.07[MON] GAME 【当日情報】リーグワンホストゲーム#1 川越狭山セコムラガッツ戦（12.7更新）",
+      "date": "2026-12-07"
+    },
     {
       "url": "https://www.skyactivs.com/news/5194",
       "title": "2026.11.29[SUN] ACTIVITY 「インクルーシブスポーツフェスタ広島2026_ハンザヨット体験会」に参加しました",
@@ -223,11 +228,6 @@
       "url": "https://www.skyactivs.com/news/4499",
       "title": "2026.08.04[TUE] ACTIVITY 折り鶴プロジェクト 折り鶴を献納しました",
       "date": "2026-08-04"
-    },
-    {
-      "url": "https://www.skyactivs.com/news/4490",
-      "title": "2026.07.31[FRI] ACTIVITY 西区トップアスリートとわくわくうんどうかいに参加しました",
-      "date": "2026-07-31"
     },
     {
       "url": "https://www.skyactivs.com/20250308STARTINGMEMBERS.pdf",

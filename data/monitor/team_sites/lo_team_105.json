@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "三重ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-06T20:03:11+09:00",
+  "checked_at": "2026-12-07T13:15:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "9004c88afd560185"
+      "hash": "7c0ea55bb6417e24"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "bb69fafc904a4e79"
+      "hash": "47bf67afc2849203"
     }
   ],
   "items": [
@@ -26,6 +26,11 @@
       "url": "https://www.honda-heat.jp/hostgame/2026_27/20261212.html",
       "title": "スライダー再生 スライダー停止",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2509/",
+      "title": "トピックス 2026.12.7 ホストゲームならびにクラブハウスでの活動におけるカーボンオフセット実施と サステナビリティパートナー決定のお知らせ",
+      "date": "2026-12-07"
     },
     {
       "url": "https://www.honda-heat.jp/news/2510/",
@@ -141,11 +146,6 @@
       "url": "https://www.honda-heat.jp/news/2479/",
       "title": "トピックス 2026.11.12 2026-27シーズン KV公開のお知らせ",
       "date": "2026-11-12"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2482/",
-      "title": "チケット 2026.11.11 【チケット】2026-27シーズン企画チケット④HEATERS SUITE",
-      "date": "2026-11-11"
     },
     {
       "url": "https://www.honda-heat.jp/news/2474/",

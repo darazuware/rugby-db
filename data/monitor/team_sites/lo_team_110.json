@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-06T20:03:11+09:00",
+  "checked_at": "2026-12-07T13:15:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "f70604749f1b3607"
+      "hash": "f226e97536941b8e"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "9c982d5cea68708a"
+      "hash": "ccb992662bae15ca"
     }
   ],
   "items": [
@@ -24,12 +24,12 @@
     },
     {
       "url": "https://www.kyudenvoltex.com/news/998",
-      "title": "お知らせ 2026年12月04日 NEW NTT ジャパンラグビー リーグワン 2026-27 大会日程決定のお知らせ(12/4更新)",
+      "title": "お知らせ 2026年12月04日 NTT ジャパンラグビー リーグワン 2026-27 大会日程決定のお知らせ(12/4更新)",
       "date": "2026-12-04"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1032",
-      "title": "チーム 2026年12月04日 NEW 負傷にともなう長期欠場選手のお知らせ",
+      "title": "チーム 2026年12月04日 負傷にともなう長期欠場選手のお知らせ",
       "date": "2026-12-04"
     },
     {

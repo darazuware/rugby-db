@@ -3,24 +3,34 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-06T20:03:11+09:00",
+  "checked_at": "2026-12-07T13:15:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "039064d5ea4e2266"
+      "hash": "ffd3f9be0c8a5f48"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "eb94dca336072fd0"
+      "hash": "99263c856939a356"
     }
   ],
   "items": [
     {
+      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261212/",
+      "title": "試合詳細",
+      "date": "2026-12-12"
+    },
+    {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/",
       "title": "試合日程一覧",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261212/#event",
+      "title": "イベント 2026年12月07日 12月12日(土) 第1節 浦安D-Rocks戦 イベント情報 ニュースを見る",
+      "date": "2026-12-07"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261205/",
@@ -161,11 +171,6 @@
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20260406_01/",
       "title": "イベント 2026年04月07日 5月9日（土）ホストゲーム最終戦2万人プロジェクト、始動。 ニュースを見る",
       "date": "2026-04-07"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20260324_01/",
-      "title": "イベント 2026年04月03日 4月3日更新【4月25日相模原DB戦】学生（小中高）2,000名無料招待申込開始... ニュースを見る",
-      "date": "2026-04-03"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20260101_01/",

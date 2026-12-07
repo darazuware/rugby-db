@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-06T20:03:11+09:00",
+  "checked_at": "2026-12-07T13:15:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "5c20c40c4acb38e2"
+      "hash": "113678ddc0f3dbd9"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "b4c9c9d49afc8211"
+      "hash": "92d92040b3a215c3"
     }
   ],
   "items": [
@@ -134,7 +134,7 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3257",
-      "title": "TICKET 2026/11/17 10名以上で10%お得 団体観戦チケット",
+      "title": "TICKET 2026/11/17 10名以上で最大15%お得 団体観戦チケット",
       "date": "2026-11-17"
     },
     {
