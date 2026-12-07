@@ -418,11 +418,12 @@
       ]
     },
     "Shizuoka Blue Revs": {
-      "jp": "静岡ブルーレヴズ",
+      "jp": "ヤマハ静岡ブルーレヴズ",
       "country": "日本",
       "flag": "🇯🇵",
       "aliases": [
-        "ブルーレヴズ"
+        "ブルーレヴズ",
+        "静岡ブルーレヴズ"
       ]
     },
     "Toyota Verblitz": {
@@ -470,11 +471,12 @@
       ]
     },
     "Mie Honda Heat": {
-      "jp": "三重ホンダヒート",
+      "jp": "栃木ホンダヒート",
       "country": "日本",
       "flag": "🇯🇵",
       "aliases": [
-        "Honda Heat"
+        "Honda Heat",
+        "三重ホンダヒート"
       ]
     },
     "Urayasu D-Rocks": {

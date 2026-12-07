@@ -276,7 +276,7 @@ def build_join_articles(diff: dict, *, players_by_id: dict[str, dict], teams_by_
         body = f"{who}が{team_md(team_name)}（{label}）に加入した。"
         slug = f"{league}-join-{pid}-{pub_date}"
         articles.append(Article(slug=slug, title=title, body=body, tags=[label, "加入"],
-                                pub_date=pub_date, source_diff=source_diff))
+                                pub_date=pub_date, source_diff=source_diff, draft=True))
     return articles, weekly_entries
 
 
@@ -304,7 +304,7 @@ def build_departure_articles(diff: dict, *, players_by_id: dict[str, dict], team
         body = f"{who}が{team_md(team_name)}（{label}）を退団した。"
         slug = f"{league}-departure-{pid}-{pub_date}"
         articles.append(Article(slug=slug, title=title, body=body, tags=[label, "退団"],
-                                pub_date=pub_date, source_diff=source_diff))
+                                pub_date=pub_date, source_diff=source_diff, draft=True))
     return articles, weekly_entries
 
 
@@ -645,6 +645,19 @@ def _call_up_member_line(m: dict, players_by_id: dict[str, dict]) -> str:
     return f"- {who}{suffix}"
 
 
+# 1回の差分で移籍系がこれを超えたら、シーズン切替などの名簿一括入れ替えとみなし記事にしない。
+BULK_ROSTER_LIMIT = 10
+
+
+def drop_bulk_roster_events(diff: dict) -> dict:
+    keys = ("signings", "transfers", "departures")
+    n = sum(len(diff.get(k, [])) for k in keys)
+    if n <= BULK_ROSTER_LIMIT:
+        return diff
+    print(f"[news] {diff.get('league')}: 加入・退団 {n} 件は名簿の一括入れ替えとみなし記事化しない")
+    return {**diff, **{k: [] for k in keys}}
+
+
 def build_articles_for_diff(diff: dict, *, players_by_id: dict[str, dict], teams_by_id: dict[str, dict],
                             matches_by_id: dict[str, dict], pub_date: str,
                             source_diff: str) -> tuple[list[Article], list[dict], list[dict]]:
@@ -891,6 +904,7 @@ def main(argv: Optional[list[str]] = None) -> int:
         diff = io.read_json(path, default=None)
         if not diff:
             continue
+        diff = drop_bulk_roster_events(diff)
         league = diff["league"]
         source_diff = path.name
 

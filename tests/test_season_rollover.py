@@ -35,3 +35,11 @@ def test_promotion_is_not_signing_or_departure():
     )
     assert diffs["league-one-d3"]["signings"] == []
     assert diffs["league-one-d2"]["pending_departures"] == [] and pending["league-one-d2"] == {}
+
+
+def test_bulk_roster_change_makes_no_join_articles():
+    from pipeline import news_gen
+    diff = {"league": "league-one-d1", "signings": [{"id": str(i)} for i in range(11)],
+            "transfers": [], "departures": [], "first_caps": [{"id": "x"}]}
+    out = news_gen.drop_bulk_roster_events(diff)
+    assert out["signings"] == [] and out["first_caps"] == [{"id": "x"}]

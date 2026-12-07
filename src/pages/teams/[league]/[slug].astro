@@ -67,6 +67,8 @@ const TEAM_EN_NAME_MAP: Record<string, string> = {
     レッドハリケーンズ大阪: "RED HURRICANES OSAKA",
     クリタウォーターガッシュ昭島: "KURITA WATERGUSH AKISHIMA",
     狭山セコムラガッツ: "SECOM RUGGUTS",
+    JR東日本グリーンウォリアーズ東葛: "JR EAST GREEN WARRIORS TOKATSU",
+    "AZ-COM丸和MOMOTARO'S": "AZ-COM MARUWA MOMOTARO'S",
     中国電力レッドレグリオンズ: "CHUGOKU ELECTRIC RED REGULIONS",
     マツダスカイアクティブズ広島: "MAZDA SKYACTIVS HIROSHIMA",
     ヤクルトレビンズ戸田: "YAKULT LEVINS TODA",
@@ -74,8 +76,9 @@ const TEAM_EN_NAME_MAP: Record<string, string> = {
     ルリーロ福岡: "LERIRO FUKUOKA",
 };
 
+// teams.json の一部は英語名欄に日本語名＋年度が入っているので使わない
 const teamEnName =
-    team.team_en_name ||
+    (/（20\d\d-\d\d）/.test(team.team_en_name || "") ? "" : team.team_en_name) ||
     TEAM_EN_NAME_MAP[team.team_name] ||
     team.team_name.toUpperCase();
 
