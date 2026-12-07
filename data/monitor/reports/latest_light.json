@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T19:05:53+09:00",
+  "checked_at": "2026-12-07T11:09:09+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6306",
+          "title": "クラブ 浦安D-Rocks、2026-27シーズン第2節（栃木ホンダヒート戦）冠マッチパートナー決定のお知らせ 2026.12.07",
+          "date": "2026-12-07",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -21,10 +28,16 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://www.rugby-japan.jp/news/54368",
-          "title": "【今週末開催】HSBC SVNS 2027 ケープタウン大会 2026.12.04 （金） 女子セブンズ日本代表 HSBC SVNS セブンズ 女子",
-          "date": "2026-12-04",
+          "url": "https://www.rugby-japan.jp/news/54378",
+          "title": "女子セブンズ日本代表（サクラセブンズ） HSBC SVNS 2027 ケープタウン大会 2日目（最終日）試合結果のお知らせ 2026.12.07 （月） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
+          "date": "2026-12-07",
           "category": "squad"
+        },
+        {
+          "url": "https://www.rugby-japan.jp/news/54370",
+          "title": "（通達） ルーリング2026-3「競技規則18条 タッチ、クイックスロー、および、ラインアウト」【競技運営】 2026.12.07 （月） 通達",
+          "date": "2026-12-07",
+          "category": null
         }
       ],
       "rename_signals": []
@@ -43,9 +56,9 @@
   "highlights": [
     {
       "source": "日本ラグビー協会（ブレイブブロッサムズ）",
-      "url": "https://www.rugby-japan.jp/news/54368",
-      "title": "【今週末開催】HSBC SVNS 2027 ケープタウン大会 2026.12.04 （金） 女子セブンズ日本代表 HSBC SVNS セブンズ 女子",
-      "date": "2026-12-04",
+      "url": "https://www.rugby-japan.jp/news/54378",
+      "title": "女子セブンズ日本代表（サクラセブンズ） HSBC SVNS 2027 ケープタウン大会 2日目（最終日）試合結果のお知らせ 2026.12.07 （月） 女子セブンズ日本代表 女子 セブンズ HSBC SVNS",
+      "date": "2026-12-07",
       "category": "squad"
     }
   ],
