@@ -1,12 +1,17 @@
 {
-  "checked_at": "2026-12-07T17:09:17+09:00",
+  "checked_at": "2026-12-07T19:06:34+09:00",
   "url": "https://league-one.jp/news/",
   "items": [
     {
-      "url": "https://league-one.jp/news/6311",
-      "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 海外放送のお知らせ 2026.12.07",
+      "url": "https://league-one.jp/news/6312",
+      "title": "クラブ 浦安D-Rocks、【1月22日(金)・2月5日(金) MUFGスタジアム（国立競技場）】来場者プレゼント決定のお知らせ 2026.12.07",
       "date": "2026-12-07",
       "category": null
+    },
+    {
+      "url": "https://league-one.jp/news/6311",
+      "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 海外放送のお知らせ 2026.12.07",
+      "date": "2026-12-07"
     },
     {
       "url": "https://league-one.jp/news/6310",
@@ -46,11 +51,6 @@
     {
       "url": "https://league-one.jp/news/6303",
       "title": "クラブ 浦安D-Rocks、2026-27シーズン 共同キャプテンおよびチームスローガン決定のお知らせ 2026.12.04",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://league-one.jp/news/6302",
-      "title": "クラブ 九州電力キューデンヴォルテクス、負傷にともなう長期欠場選手のお知らせ 2026.12.04",
       "date": "2026-12-04"
     }
   ]
