@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T19:06:34+09:00",
+  "checked_at": "2026-12-08T11:14:31+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,14 +9,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://league-one.jp/news/6312",
-          "title": "クラブ 浦安D-Rocks、【1月22日(金)・2月5日(金) MUFGスタジアム（国立競技場）】来場者プレゼント決定のお知らせ 2026.12.07",
-          "date": "2026-12-07",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
@@ -26,7 +19,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54329",
+          "title": "（12/8更新）第63回全国大学ラグビーフットボール選手権大会 放送・配信予定のお知らせ 2026.12.08 （火） 大学 大学選手権",
+          "date": "2026-12-08",
+          "category": null
+        },
+        {
+          "url": "https://www.rugby-japan.jp/news/53943",
+          "title": "（12/8更新）女子U17TIDキャンプ 参加者募集のお知らせ 2026.12.08 （火） 高校 TID アカデミー・強化育成 女子ラグビーワールドカップ",
+          "date": "2026-12-08",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
