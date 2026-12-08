@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T13:07:06+09:00",
+  "checked_at": "2026-12-08T15:09:58+09:00",
   "teams": [],
   "sources": [
     {
@@ -11,8 +11,8 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://league-one.jp/news/6313",
-          "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 第10節の2試合と全国女子選手権大会準決勝 併催のお知らせ 2026.12.08",
+          "url": "https://league-one.jp/news/6314",
+          "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 一部試合日程および会場追加決定のお知らせ 2026.12.08",
           "date": "2026-12-08",
           "category": null
         }
@@ -26,14 +26,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://www.rugby-japan.jp/news/54338",
-          "title": "（12/8更新）第13回全国女子ラグビーフットボール選手権大会実施概要 および決勝の冠スポンサー決定のお知らせ 2026.12.08 （火） 15人制女子日本代表 女子",
-          "date": "2026-12-08",
-          "category": "squad"
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
@@ -47,15 +40,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
-      "url": "https://www.rugby-japan.jp/news/54338",
-      "title": "（12/8更新）第13回全国女子ラグビーフットボール選手権大会実施概要 および決勝の冠スポンサー決定のお知らせ 2026.12.08 （火） 15人制女子日本代表 女子",
-      "date": "2026-12-08",
-      "category": "squad"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
