@@ -35,7 +35,7 @@ JRFU創立100周年記念試合。[日本代表](/national-teams/japan/)は[フ�
 
 収穫もありました。モールが好調だったことです。
 
-- 前6分、[齋藤直人](/players/naoto-saito/)の先制 <span class="sc sc-t">T</span> はモールから
+- 前6分、[齋藤直人](/players/naoto-saito-517325/)の先制 <span class="sc sc-t">T</span> はモールから
 - セットプレーから前に出られる、日本の武器として手応えを残しました
 
 ---

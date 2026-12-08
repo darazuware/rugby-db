@@ -45,7 +45,7 @@ tags: ["スーパーラグビー", "チーム紹介", "2025-26", "モアナパ�
 | Feleti SAE-TA'UFO'OU | フェレティ・サエタウフォオウ | プロップ |
 | Chris APOUA | クリス・アポウア | プロップ |
 | Tito TUIPULOTU | ティト・トゥイプロトゥ | プロップ |
-| Mamoru HARADA | [原田衛](/players/mamoru-harada/) | フッカー |
+| Mamoru HARADA | [原田衛](/players/mamoru-harada-518827/) | フッカー |
 | Mills SANERIVI | ミルズ・サネリビ | フッカー |
 | Allan CRAIG | アラン・クレイグ | ロック |
 | Ofa TAUATEVALU | オファ・タウアテバル | ロック |

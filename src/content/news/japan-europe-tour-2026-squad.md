@@ -54,7 +54,7 @@ SOの本職は[トヨタヴェルブリッツ](/teams/league-one/toyota-verblitz
 
 ### コア選手は継続
 
-フィジー戦で共同キャプテンを務めたSH[齋藤直人](/players/naoto-saito/)、LOワーナー・ディアンズをはじめ、HO[原田衛](/players/mamoru-harada/)、LO/FL[ジャック・コーネルセン](/players/jack-cornelsen-485708/)、FL[下川甲嗣](/players/kanji-shimokawa-485716/)、FB/SO松永拓朗らは引き続き選ばれました。
+フィジー戦で共同キャプテンを務めたSH[齋藤直人](/players/naoto-saito-517325/)、LOワーナー・ディアンズをはじめ、HO[原田衛](/players/mamoru-harada-518827/)、LO/FL[ジャック・コーネルセン](/players/jack-cornelsen-485708/)、FL[下川甲嗣](/players/kanji-shimokawa-485716/)、FB/SO松永拓朗らは引き続き選ばれました。
 
 ---
 

@@ -33,7 +33,7 @@ tags: ["スーパーラグビー", "チーム紹介", "2025-26", "クイーン�
 | Tate MCDERMOTT | テイト・マクダーモット | スクラムハーフ | オーストラリア代表 | 56 |
 | Carter GORDON | カーター・ゴードン | スタンドオフ | オーストラリア代表 | 12 |
 | Ben VOLAVOLA | ベン・ヴォラヴォラ | スタンドオフ | [フィジー代表](/national-teams/fiji/) | — |
-| Hunter PAISAMI | [ハンター・パイサミ](/players/hunter-paisami/) | センター | [オーストラリア代表](/national-teams/australia/) | — |
+| Hunter PAISAMI | [ハンター・パイサミ](/players/hunter-paisami-517150/) | センター | [オーストラリア代表](/national-teams/australia/) | — |
 | Filipo DAUGUNU | フィリポ・ダウグヌ | ウィング | [オーストラリア代表](/national-teams/australia/) | — |
 
 ## その他在籍選手（2025-26シーズン）

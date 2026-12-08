@@ -1,6 +1,6 @@
 {
  "_note": "scripts/build_player_pages.py が生成。force_include/force_exclude のみ手編集可",
- "generated_at": "2026-12-08T12:46:59+00:00",
+ "generated_at": "2026-12-08T13:43:46+00:00",
  "criteria": "K1|K2|K3(mention>=2)",
  "force_include": [
   "lo_484310"
@@ -37,24 +37,10 @@
    ]
   },
   {
-   "id": "ar_hunter-paisami",
-   "slug": "hunter-paisami",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
    "id": "ar_ion-neculai",
    "slug": "ion-neculai",
    "reasons": [
     "K2"
-   ]
-  },
-  {
-   "id": "ar_james-lowe",
-   "slug": "james-lowe",
-   "reasons": [
-    "K3"
    ]
   },
   {
@@ -95,14 +81,6 @@
    ]
   },
   {
-   "id": "ar_mamoru-harada",
-   "slug": "mamoru-harada",
-   "reasons": [
-    "K1",
-    "K3"
-   ]
-  },
-  {
    "id": "ar_manex-ariceta",
    "slug": "manex-ariceta",
    "reasons": [
@@ -121,15 +99,6 @@
    "id": "ar_motikiai-murray",
    "slug": "motikiai-murray",
    "reasons": [
-    "K3"
-   ]
-  },
-  {
-   "id": "ar_naoto-saito",
-   "slug": "naoto-saito",
-   "reasons": [
-    "K1",
-    "K2",
     "K3"
    ]
   },
@@ -795,6 +764,8 @@
    "id": "lo_517325",
    "slug": "naoto-saito-517325",
    "reasons": [
+    "K1",
+    "K2",
     "K3"
    ]
   },
@@ -816,6 +787,14 @@
    "id": "lo_517647",
    "slug": "jonah-lowe-517647",
    "reasons": [
+    "K3"
+   ]
+  },
+  {
+   "id": "lo_518827",
+   "slug": "mamoru-harada-518827",
+   "reasons": [
+    "K1",
     "K3"
    ]
   },

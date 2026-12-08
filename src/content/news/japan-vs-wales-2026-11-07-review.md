@@ -56,7 +56,7 @@ draft: false
 
 先に動いたのはウェールズでした。開始4分、[アーチー・グリフィン](/teams/premiership/bath-rugby/#p-archie-griffin)（バース）がトライを奪い、[サム・コステロウ](/teams/urc/scarlets/#p-sam-costelow)（スカーレッツ）のゴールで0-7とリードします。
 
-日本代表は11分、[ベン・ガンター](/players/ben-gunter-484055/)のトライを[齋藤直人](/players/naoto-saito/)のゴールで7-7の同点に。28分に[ジョシュ・アダムス](/teams/urc/cardiff-rugby/#p-josh--adams-)（カーディフ）のトライで再びリードを許しましたが、32分には[ワーナー・ディアンズ](/players/warner-dearns/)がトライを返し、齋藤のゴールで14-14と追いつきました。
+日本代表は11分、[ベン・ガンター](/players/ben-gunter-484055/)のトライを[齋藤直人](/players/naoto-saito-517325/)のゴールで7-7の同点に。28分に[ジョシュ・アダムス](/teams/urc/cardiff-rugby/#p-josh--adams-)（カーディフ）のトライで再びリードを許しましたが、32分には[ワーナー・ディアンズ](/players/warner-dearns/)がトライを返し、齋藤のゴールで14-14と追いつきました。
 
 しかし前半38分、[ルイス・リースザミット](/teams/premiership/bristol-bears/#p-louis-rees-zammit)（ブリストル）にトライを許し、14-21でハーフタイムを迎えます。前半は両チームとも3本ずつトライを挙げる互角の展開で、日本代表は2度同点に追いつきましたが、勝ち越されたのは前半終了間際でした。
 

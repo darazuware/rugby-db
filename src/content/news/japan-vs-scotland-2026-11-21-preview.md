@@ -29,7 +29,7 @@ draft: true
 
 前回のイングランド代表戦（11月14日）から先発を 9人入れ替えました。新たに先発に入ったのは大塚壮二郎、[佐藤健次](/players/kenji-sato-484033/)、[祝原涼介](/players/ryosuke-iwaihara-484849/)、[マキシファウルア](/players/faulua-makisi-483767/)、[小村真也](/players/shinya-komura-486439/)、[ジョネ・ナイカブラ](/teams/league-one/toshiba-brave-lupus-tokyo/#p-jone-naikabula-484356)、[チャーリー・ローレンス](/players/charlie-lawrence-484728/)、李智寿、[松永拓朗](/players/takuro-matsunaga-484365/)。
 
-共同キャプテン: [ワーナー・ディアンズ](/players/warner-dearns/)、[齋藤直人](/players/naoto-saito/)
+共同キャプテン: [ワーナー・ディアンズ](/players/warner-dearns/)、[齋藤直人](/players/naoto-saito-517325/)
 
 ### 先発
 
@@ -55,7 +55,7 @@ draft: true
 
 | 番号 | 選手 | 所属 | 出身校 | 身長/体重 | キャップ |
 |:--:|:---|:---|:---|:---|:--:|
-| 16 | [原田衛](/players/mamoru-harada/) | 東芝ブレイブルーパス武蔵 | 慶應義塾大学 | 175cm/101kg | 22 |
+| 16 | [原田衛](/players/mamoru-harada-518827/) | 東芝ブレイブルーパス武蔵 | 慶應義塾大学 | 175cm/101kg | 22 |
 | 17 | 紙森陽太 | クボタスピアーズ船橋・東京ベイ | 近畿大学 | 172cm/105kg | 5 |
 | 18 | [タウファ・ラトゥ](/teams/league-one/toyota-verblitz/#p-taufa-latu-485505) | トヨタヴェルブリッツ | 白鴎大学 | 183cm/120kg | 0 |
 | 19 | [マイケル・ストーバーグ](/players/michael-stolberg-484344/) | 東芝ブレイブルーパス武蔵 | アングリカン・チャーチ・グラマースクール | 202cm/116kg | 9 |

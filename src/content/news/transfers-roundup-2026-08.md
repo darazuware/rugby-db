@@ -23,9 +23,9 @@ draft: false
 - [ゲージ・ジャクソン](/teams/league-one/yokohama-canon-eagles/#p-gage-jackson)が[横浜キヤノンイーグルス](/teams/league-one/yokohama-canon-eagles/)（リーグワン）に加入した。
 - [ジョージ・ブリッジ](/players/george-bridge/)が[コベルコ神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)（リーグワン）に加入した。
 - [グラント・ウィリアムズ](/teams/league-one/kobelco-kobe-steelers/#p-grant-williams)が[コベルコ神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)（リーグワン）に加入した。
-- [ハンター・パイサミ](/players/hunter-paisami/)が[静岡ブルーレヴズ](/teams/league-one/shizuoka-blue-revs/)（リーグワン）に加入した。
+- [ハンター・パイサミ](/players/hunter-paisami-517150/)が[静岡ブルーレヴズ](/teams/league-one/shizuoka-blue-revs/)（リーグワン）に加入した。
 - [ジャック・デンプシー](/teams/league-one/toshiba-brave-lupus-tokyo/#p-jack-dempsey)が[東芝ブレイブルーパス武蔵](/teams/league-one/toshiba-brave-lupus-tokyo/)（リーグワン）に加入した。
-- [ジェームス・ロウ](/players/james-lowe/)が[東京サントリーサンゴリアス](/teams/league-one/tokyo-suntory-sungoliath/)（リーグワン）に加入した。
+- [ジェームス・ロウ](/players/james-lowe-517321/)が[東京サントリーサンゴリアス](/teams/league-one/tokyo-suntory-sungoliath/)（リーグワン）に加入した。
 - [ジョナ・ロウ](/players/jonah-lowe/)が[東芝ブレイブルーパス武蔵](/teams/league-one/toshiba-brave-lupus-tokyo/)（リーグワン）に加入した。
 - [ジョセフ・ギャビガン](/teams/league-one/toshiba-brave-lupus-tokyo/#p-joseph-gavigan)が[東芝ブレイブルーパス武蔵](/teams/league-one/toshiba-brave-lupus-tokyo/)（リーグワン）に加入した。
 - [小倉 順平](/players/jumpei-ogura/)が[栃木ホンダヒート](/teams/league-one/tochigi-honda-heat/)（リーグワン）に加入した。
@@ -35,12 +35,12 @@ draft: false
 - [カート＝リー・アレンゼ](/teams/league-one/mitsubishi-sagamihara-dynaboars/#p-kurt-lee-arendse)が[三菱重工相模原ダイナボアーズ](/teams/league-one/mitsubishi-sagamihara-dynaboars/)（リーグワン）に加入した。
 - [ラクラン・マックワンネル](/teams/league-one/yokohama-canon-eagles/#p-laghlan-mcwhannell)が[横浜キヤノンイーグルス](/teams/league-one/yokohama-canon-eagles/)（リーグワン）に加入した。
 - [マラカイ エナシオ](/teams/league-one/saitama-panasonic-wild-knights/#p-malakye-enasio)が[埼玉パナソニックワイルドナイツ](/teams/league-one/saitama-panasonic-wild-knights/)（リーグワン）に加入した。
-- [原田 衛](/players/mamoru-harada/)が[東芝ブレイブルーパス武蔵](/teams/league-one/toshiba-brave-lupus-tokyo/)（リーグワン）に加入した。
+- [原田 衛](/players/mamoru-harada-518827/)が[東芝ブレイブルーパス武蔵](/teams/league-one/toshiba-brave-lupus-tokyo/)（リーグワン）に加入した。
 - [マーク ナワンガニタワシ](/teams/league-one/saitama-panasonic-wild-knights/#p-mark-nawaqanitawase)が[埼玉パナソニックワイルドナイツ](/teams/league-one/saitama-panasonic-wild-knights/)（リーグワン）に加入した。
 - [マシュー・ダルトン](/teams/league-one/kobelco-kobe-steelers/#p-matthew-dalton)が[コベルコ神戸スティーラーズ](/teams/league-one/kobelco-kobe-steelers/)（リーグワン）に加入した。
 - [マックス・ダグラス](/teams/league-one/shizuoka-blue-revs/#p-max-douglas)が[静岡ブルーレヴズ](/teams/league-one/shizuoka-blue-revs/)（リーグワン）に加入した。
 - [舛尾 緑](/teams/league-one/saitama-panasonic-wild-knights/#p-midori-masuo)が[埼玉パナソニックワイルドナイツ](/teams/league-one/saitama-panasonic-wild-knights/)（リーグワン）に加入した。
-- [齋藤 直人](/players/naoto-saito/)が[東京サントリーサンゴリアス](/teams/league-one/tokyo-suntory-sungoliath/)（リーグワン）に加入した。
+- [齋藤 直人](/players/naoto-saito-517325/)が[東京サントリーサンゴリアス](/teams/league-one/tokyo-suntory-sungoliath/)（リーグワン）に加入した。
 - [パリパリ・パーキンソン](/teams/league-one/yokohama-canon-eagles/#p-pari-pari-parkinson)が[横浜キヤノンイーグルス](/teams/league-one/yokohama-canon-eagles/)（リーグワン）に加入した。
 - 丸山 凜太朗が栃木ホンダヒート（リーグワン）に加入した。
 - [ルアン・ノルキエ](/teams/league-one/kubota-spears-funabashi-tokyo-bay/#p-ruan-nortje)が[クボタスピアーズ船橋・東京ベイ](/teams/league-one/kubota-spears-funabashi-tokyo-bay/)（リーグワン）に加入した。
@@ -75,11 +75,11 @@ WTB/CTBの[濱野隼大](/players/junta-hamano-483951/)（2001年5月2日生、1
 
 移籍後の詳しい戦力構想は[三菱重工相模原ダイナボアーズの新加入選手発表記事](/news/league-one-2026-27-new-signings/)で紹介している。
 
-### [齋藤直人](/players/naoto-saito/)、スタッド・トゥールーザンを離れ日本へ。2026-27シーズンはサンゴリアス復帰
+### [齋藤直人](/players/naoto-saito-517325/)、スタッド・トゥールーザンを離れ日本へ。2026-27シーズンはサンゴリアス復帰
 
-### [齋藤直人](/players/naoto-saito/)、[トゥールーズ](/teams/top14/toulouse/)での2年間を終え日本へ
+### [齋藤直人](/players/naoto-saito-517325/)、[トゥールーズ](/teams/top14/toulouse/)での2年間を終え日本へ
 
-[日本代表](/national-teams/japan/)スクラムハーフの[齋藤直人](/players/naoto-saito/)が、フランス・トップ14の名門スタッド・トゥールーザンを離れ、2026-27シーズンから[東京サントリーサンゴリアス](/teams/league-one/tokyo-suntory-sungoliath/)に復帰することが発表された。
+[日本代表](/national-teams/japan/)スクラムハーフの[齋藤直人](/players/naoto-saito-517325/)が、フランス・トップ14の名門スタッド・トゥールーザンを離れ、2026-27シーズンから[東京サントリーサンゴリアス](/teams/league-one/tokyo-suntory-sungoliath/)に復帰することが発表された。
 
 齋藤はサンゴリアス在籍時にリーグワンでのプレーを経て海外挑戦の道を選び、フランスの最高峰リーグであるトップ14でスタッド・トゥールーザンの一員としてプレーしてきた。
 

@@ -25,7 +25,7 @@ FW（フォワード）
 - [大塚 壮二郎](/players/sojiro-otsuka/)（関西学院大学 / 5キャップ）
 - [岡部 崇人](/players/takato-okabe-484847/)（[横浜キヤノンイーグルス](/teams/league-one/yokohama-canon-eagles/) / 13キャップ）
 - [佐藤 健次](/players/kenji-sato-484033/)（[埼玉パナソニックワイルドナイツ](/teams/league-one/saitama-panasonic-wild-knights/) / 10キャップ）
-- [原田 衛](/players/mamoru-harada/)（[東芝ブレイブルーパス武蔵](/teams/league-one/toshiba-brave-lupus-tokyo/) / 16キャップ）
+- [原田 衛](/players/mamoru-harada-518827/)（[東芝ブレイブルーパス武蔵](/teams/league-one/toshiba-brave-lupus-tokyo/) / 16キャップ）
 - [平野 叶翔](/players/kanato-hirano-510683/)（[栃木ホンダヒート](/teams/league-one/tochigi-honda-heat/) / 0キャップ）
 - [イジー・ソード](/players/izi-sword-483782/)（[クボタスピアーズ船橋・東京ベイ](/teams/league-one/kubota-spears-funabashi-tokyo-bay/) / 2キャップ）
 - [稲場 巧](/players/takumi-inaba-510660/)（静岡ブルーレブズ / 0キャップ）
@@ -42,7 +42,7 @@ FW（フォワード）
 - [マキシ ファウルア](/players/lua-makisi/)（[クボタスピアーズ船橋・東京ベイ](/teams/league-one/kubota-spears-funabashi-tokyo-bay/) / 25キャップ）
 
 BK（バックス）
-- [齋藤 直人](/players/naoto-saito/)（[東京サントリーサンゴリアス](/teams/league-one/tokyo-suntory-sungoliath/) / 33キャップ）
+- [齋藤 直人](/players/naoto-saito-517325/)（[東京サントリーサンゴリアス](/teams/league-one/tokyo-suntory-sungoliath/) / 33キャップ）
 - [福田 健太](/players/kenta-fukuda-485714/)（[栃木ホンダヒート](/teams/league-one/tochigi-honda-heat/) / 8キャップ）
 - [藤原 忍](/players/shinobu-fujiwara-485500/)（[クボタスピアーズ船橋・東京ベイ](/teams/league-one/kubota-spears-funabashi-tokyo-bay/) / 19キャップ）
 - [伊藤 龍之介](/players/ryunosuke-ito-497504/)（[明治大学](/teams/university/meiji-university/) / 5キャップ）
@@ -73,7 +73,7 @@ BK（バックス）
 - [下川 甲嗣](/players/kanji-shimokawa-485716/)：[@_knj_simo_ のInstagram投稿を見る](https://www.instagram.com/_knj_simo_/p/DZj_FfLkluD/)
 - [エセイ・ハアンガナ](/players/esei-ha-angana/)：[@eseihaangana のInstagram投稿を見る](https://www.instagram.com/eseihaangana/p/DbDZhhBASdg/)
 - [マキシ ファウルア](/players/lua-makisi/)：[@lmaki27 のInstagram投稿を見る](https://www.instagram.com/p/DSFFEdgkSyw/)
-- [齋藤 直人](/players/naoto-saito/)：[@naotu_09 のInstagram投稿を見る](https://www.instagram.com/p/DN1U8CCRIAy/)
+- [齋藤 直人](/players/naoto-saito-517325/)：[@naotu_09 のInstagram投稿を見る](https://www.instagram.com/p/DN1U8CCRIAy/)
 - [福田 健太](/players/kenta-fukuda-485714/)：[@k____ta9 のInstagram投稿を見る](https://www.instagram.com/p/DOA5ZT3EUxf/)
 - [藤原 忍](/players/shinobu-fujiwara-485500/)：[@fujiwara_9 のInstagram投稿を見る](https://www.instagram.com/p/DTbfv6tEwtl/)
 - [池田 悠希](/players/yuki-ikeda-484880/)：[@ikeda_yu_ki のInstagram投稿を見る](https://www.instagram.com/p/DO2NNHlk-Hj/)
@@ -101,9 +101,9 @@ BK（バックス）
 - 所属クラブ・大学: 12
 - 最多キャップ: [リーチ マイケル](/players/michael-leitch-484358/)（96キャップ）
 
-FW（フォワード）: [大塚 壮二郎](/players/sojiro-otsuka/)、[岡部 崇人](/players/takato-okabe-484847/)、[平野 叶翔](/players/kanato-hirano-510431/)、[江良 颯](/players/hayate-era-483786/)、[佐藤 健次](/players/kenji-sato-484033/)、[原田 衛](/players/mamoru-harada/)、[イジー・ソード](/players/izi-sword-483782/)、[竹内 柊平](/players/shuhei-takeuchi-485712/)、[ジャック・コーネルセン](/players/jack-cornelsen-485708/)、[マイケル・ストーバーグ](/players/mike-stolberg/)、[ワーナー・ディアンズ](/players/warner-dearns/)、[ハリー・ホッキングス](/players/harry-hockings-485719/)、[ベン・ガンター](/players/ben-gunter-484055/)、[ティエナン・コストリー](/players/tiennan-costley-483942/)、[下川 甲嗣](/players/kanji-shimokawa-485716/)、[エセイ・ハアンガナ](/players/esei-ha-angana/)、[マキシ ファウルア](/players/lua-makisi/)、[リーチ マイケル](/players/michael-leitch-484358/)
+FW（フォワード）: [大塚 壮二郎](/players/sojiro-otsuka/)、[岡部 崇人](/players/takato-okabe-484847/)、[平野 叶翔](/players/kanato-hirano-510431/)、[江良 颯](/players/hayate-era-483786/)、[佐藤 健次](/players/kenji-sato-484033/)、[原田 衛](/players/mamoru-harada-518827/)、[イジー・ソード](/players/izi-sword-483782/)、[竹内 柊平](/players/shuhei-takeuchi-485712/)、[ジャック・コーネルセン](/players/jack-cornelsen-485708/)、[マイケル・ストーバーグ](/players/mike-stolberg/)、[ワーナー・ディアンズ](/players/warner-dearns/)、[ハリー・ホッキングス](/players/harry-hockings-485719/)、[ベン・ガンター](/players/ben-gunter-484055/)、[ティエナン・コストリー](/players/tiennan-costley-483942/)、[下川 甲嗣](/players/kanji-shimokawa-485716/)、[エセイ・ハアンガナ](/players/esei-ha-angana/)、[マキシ ファウルア](/players/lua-makisi/)、[リーチ マイケル](/players/michael-leitch-484358/)
 
-BK（バックス）: [上村 樹輝](/players/itsuki-kamimura-483934/)、[齋藤 直人](/players/naoto-saito/)、[伊藤 龍之介](/players/ryunosuke-ito-497504/)、[池田 悠希](/players/yuki-ikeda-484880/)、[サミソニ・トゥア](/players/samisoni-tua-483497/)、[ディラン・ライリー](/players/dylan-riley-484057/)、[植田 和磨](/players/kazuma-ueda-483933/)、[木田 晴斗](/players/haruto-kida-510441/)、[イノケ・ブルア](/players/inoke-burua-510411/)、[メイン 平](/players/taira-main-484885/)、[上ノ坊 駿介](/players/shunsuke-uenobo-493618/)、[松永 拓朗](/players/takuro-matsunaga-484365/)、[矢崎 由高](/players/univ-早稲田大学-矢崎由高/)
+BK（バックス）: [上村 樹輝](/players/itsuki-kamimura-483934/)、[齋藤 直人](/players/naoto-saito-517325/)、[伊藤 龍之介](/players/ryunosuke-ito-497504/)、[池田 悠希](/players/yuki-ikeda-484880/)、[サミソニ・トゥア](/players/samisoni-tua-483497/)、[ディラン・ライリー](/players/dylan-riley-484057/)、[植田 和磨](/players/kazuma-ueda-483933/)、[木田 晴斗](/players/haruto-kida-510441/)、[イノケ・ブルア](/players/inoke-burua-510411/)、[メイン 平](/players/taira-main-484885/)、[上ノ坊 駿介](/players/shunsuke-uenobo-493618/)、[松永 拓朗](/players/takuro-matsunaga-484365/)、[矢崎 由高](/players/univ-早稲田大学-矢崎由高/)
 
 前回招集から新たに選出
 [池田 悠希](/players/yuki-ikeda-484880/)
@@ -123,9 +123,9 @@ BK（バックス）: [上村 樹輝](/players/itsuki-kamimura-483934/)、[齋�
 - 所属クラブ・大学: 15
 - 最多キャップ: [リーチ マイケル](/players/michael-leitch-484358/)（92キャップ）
 
-FW（フォワード）: [大塚 壮二郎](/players/sojiro-otsuka/)、[岡部 崇人](/players/takato-okabe-484847/)、[紙森 陽太](/players/jrfu_callup_yota-kamimori/)、[江良 颯](/players/hayate-era-483786/)、[佐藤 健次](/players/kenji-sato-484033/)、[原田 衛](/players/mamoru-harada/)、[イジー・ソード](/players/izi-sword-483782/)、[竹内 柊平](/players/shuhei-takeuchi-485712/)、[為房 慶次朗](/players/keijiro-tamefusa-486437/)、[ジャック・コーネルセン](/players/jack-cornelsen-485708/)、[マイケル・ストーバーグ](/players/mike-stolberg/)、[ワーナー・ディアンズ](/players/warner-dearns/)、[ハリー・ホッキングス](/players/harry-hockings-485719/)、[ベン・ガンター](/players/ben-gunter-484055/)、[ティエナン・コストリー](/players/tiennan-costley-483942/)、[下川 甲嗣](/players/kanji-shimokawa-485716/)、[ワイサケ・ララトゥブア](/players/jrfu_callup_waisake-raratubua/)、[エセイ・ハアンガナ](/players/esei-ha-angana/)、[リーチ マイケル](/players/michael-leitch-484358/)
+FW（フォワード）: [大塚 壮二郎](/players/sojiro-otsuka/)、[岡部 崇人](/players/takato-okabe-484847/)、[紙森 陽太](/players/jrfu_callup_yota-kamimori/)、[江良 颯](/players/hayate-era-483786/)、[佐藤 健次](/players/kenji-sato-484033/)、[原田 衛](/players/mamoru-harada-518827/)、[イジー・ソード](/players/izi-sword-483782/)、[竹内 柊平](/players/shuhei-takeuchi-485712/)、[為房 慶次朗](/players/keijiro-tamefusa-486437/)、[ジャック・コーネルセン](/players/jack-cornelsen-485708/)、[マイケル・ストーバーグ](/players/mike-stolberg/)、[ワーナー・ディアンズ](/players/warner-dearns/)、[ハリー・ホッキングス](/players/harry-hockings-485719/)、[ベン・ガンター](/players/ben-gunter-484055/)、[ティエナン・コストリー](/players/tiennan-costley-483942/)、[下川 甲嗣](/players/kanji-shimokawa-485716/)、[ワイサケ・ララトゥブア](/players/jrfu_callup_waisake-raratubua/)、[エセイ・ハアンガナ](/players/esei-ha-angana/)、[リーチ マイケル](/players/michael-leitch-484358/)
 
-BK（バックス）: [上村 樹輝](/players/itsuki-kamimura-483934/)、[齋藤 直人](/players/naoto-saito/)、[北條 拓郎](/players/jrfu_callup_takuro-hojo/)、渡邊 晴斗、[伊藤 龍之介](/players/ryunosuke-ito-497504/)、[小村 真也](/players/shinya-komura-486439/)、[サミソニ・トゥア](/players/samisoni-tua-483497/)、[中野 将伍](/players/jrfu_callup_shogo-nakano/)、[廣瀬 雄也](/players/yuya-hirose-483785/)、[ディラン・ライリー](/players/dylan-riley-484057/)、[石田 吉平](/players/kippei-ishida-484853/)、[植田 和磨](/players/kazuma-ueda-483933/)、[木田 晴斗](/players/haruto-kida-510441/)、[イノケ・ブルア](/players/inoke-burua-510411/)、[上ノ坊 駿介](/players/shunsuke-uenobo-493618/)、[松永 拓朗](/players/takuro-matsunaga-484365/)
+BK（バックス）: [上村 樹輝](/players/itsuki-kamimura-483934/)、[齋藤 直人](/players/naoto-saito-517325/)、[北條 拓郎](/players/jrfu_callup_takuro-hojo/)、渡邊 晴斗、[伊藤 龍之介](/players/ryunosuke-ito-497504/)、[小村 真也](/players/shinya-komura-486439/)、[サミソニ・トゥア](/players/samisoni-tua-483497/)、[中野 将伍](/players/jrfu_callup_shogo-nakano/)、[廣瀬 雄也](/players/yuya-hirose-483785/)、[ディラン・ライリー](/players/dylan-riley-484057/)、[石田 吉平](/players/kippei-ishida-484853/)、[植田 和磨](/players/kazuma-ueda-483933/)、[木田 晴斗](/players/haruto-kida-510441/)、[イノケ・ブルア](/players/inoke-burua-510411/)、[上ノ坊 駿介](/players/shunsuke-uenobo-493618/)、[松永 拓朗](/players/takuro-matsunaga-484365/)
 
 <!-- callup:54087 2026-07-24 -->
 ## 男子日本代表 網走合宿参加メンバー（34名）
@@ -138,9 +138,9 @@ BK（バックス）: [上村 樹輝](/players/itsuki-kamimura-483934/)、[齋�
 - 所属クラブ・大学: 14
 - 最多キャップ: [リーチ マイケル](/players/michael-leitch-484358/)（95キャップ）
 
-FW（フォワード）: [大塚 壮二郎](/players/sojiro-otsuka/)、[岡部 崇人](/players/takato-okabe-484847/)、[平野 叶翔](/players/kanato-hirano-507122/)、[江良 颯](/players/hayate-era-483786/)、[佐藤 健次](/players/kenji-sato-484033/)、[原田 衛](/players/mamoru-harada/)、[イジー・ソード](/players/izi-sword-483782/)、[竹内 柊平](/players/shuhei-takeuchi-485712/)、[為房 慶次朗](/players/keijiro-tamefusa-486437/)、[ジャック・コーネルセン](/players/jack-cornelsen-485708/)、[マイケル・ストーバーグ](/players/mike-stolberg/)、[ワーナー・ディアンズ](/players/warner-dearns/)、[ハリー・ホッキングス](/players/harry-hockings-485719/)、[ベン・ガンター](/players/ben-gunter-484055/)、[ティエナン・コストリー](/players/tiennan-costley-483942/)、[下川 甲嗣](/players/kanji-shimokawa-485716/)、[エセイ・ハアンガナ](/players/esei-ha-angana/)、[マキシ ファウルア](/players/lua-makisi/)、[リーチ マイケル](/players/michael-leitch-484358/)
+FW（フォワード）: [大塚 壮二郎](/players/sojiro-otsuka/)、[岡部 崇人](/players/takato-okabe-484847/)、[平野 叶翔](/players/kanato-hirano-507122/)、[江良 颯](/players/hayate-era-483786/)、[佐藤 健次](/players/kenji-sato-484033/)、[原田 衛](/players/mamoru-harada-518827/)、[イジー・ソード](/players/izi-sword-483782/)、[竹内 柊平](/players/shuhei-takeuchi-485712/)、[為房 慶次朗](/players/keijiro-tamefusa-486437/)、[ジャック・コーネルセン](/players/jack-cornelsen-485708/)、[マイケル・ストーバーグ](/players/mike-stolberg/)、[ワーナー・ディアンズ](/players/warner-dearns/)、[ハリー・ホッキングス](/players/harry-hockings-485719/)、[ベン・ガンター](/players/ben-gunter-484055/)、[ティエナン・コストリー](/players/tiennan-costley-483942/)、[下川 甲嗣](/players/kanji-shimokawa-485716/)、[エセイ・ハアンガナ](/players/esei-ha-angana/)、[マキシ ファウルア](/players/lua-makisi/)、[リーチ マイケル](/players/michael-leitch-484358/)
 
-BK（バックス）: [上村 樹輝](/players/itsuki-kamimura-483934/)、[齋藤 直人](/players/naoto-saito/)、渡邊 晴斗、[伊藤 龍之介](/players/ryunosuke-ito-497504/)、[平 翔太](/players/shota-taira-506503/)、[サミソニ・トゥア](/players/samisoni-tua-483497/)、[ディラン・ライリー](/players/dylan-riley-484057/)、[石田 吉平](/players/kippei-ishida-484853/)、[植田 和磨](/players/kazuma-ueda-483933/)、[木田 晴斗](/players/jrfu_callup_haruto-kida/)、[イノケ・ブルア](/players/inoke-burua-506369/)、[メイン 平](/players/taira-main-484885/)、[上ノ坊 駿介](/players/shunsuke-uenobo-493618/)、[松永 拓朗](/players/takuro-matsunaga-484365/)、[矢崎 由高](/players/univ-早稲田大学-矢崎由高/)
+BK（バックス）: [上村 樹輝](/players/itsuki-kamimura-483934/)、[齋藤 直人](/players/naoto-saito-517325/)、渡邊 晴斗、[伊藤 龍之介](/players/ryunosuke-ito-497504/)、[平 翔太](/players/shota-taira-506503/)、[サミソニ・トゥア](/players/samisoni-tua-483497/)、[ディラン・ライリー](/players/dylan-riley-484057/)、[石田 吉平](/players/kippei-ishida-484853/)、[植田 和磨](/players/kazuma-ueda-483933/)、[木田 晴斗](/players/jrfu_callup_haruto-kida/)、[イノケ・ブルア](/players/inoke-burua-506369/)、[メイン 平](/players/taira-main-484885/)、[上ノ坊 駿介](/players/shunsuke-uenobo-493618/)、[松永 拓朗](/players/takuro-matsunaga-484365/)、[矢崎 由高](/players/univ-早稲田大学-矢崎由高/)
 
 その後の追加選出（日本ラグビーフットボール協会の更新発表分）
 - [池田 悠希](/players/yuki-ikeda-484880/)（BK / [リコーブラックラムズ東京](/teams/league-one/ricoh-black-rams-tokyo/) / 2キャップ）
