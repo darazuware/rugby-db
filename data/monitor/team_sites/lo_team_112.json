@@ -3,13 +3,13 @@
   "league": "league-one-d2",
   "name": "豊田自動織機シャトルズ愛知",
   "official_url": "https://shuttles-aichi.com/",
-  "checked_at": "2026-12-07T20:03:34+09:00",
+  "checked_at": "2026-12-08T13:14:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://shuttles-aichi.com/",
-      "hash": "e813d46d65eb9a9e"
+      "hash": "dc822d19c8be2365"
     },
     {
       "url": "https://shuttles-aichi.com/news/",
@@ -46,11 +46,6 @@
       "url": "https://shuttles-aichi.com/news/%e7%ac%ac8%e7%af%80%e3%83%bb%e7%ac%ac9%e7%af%80-%e3%83%bb%e7%ac%ac10%e7%af%80%e3%83%bb%e7%ac%ac11%e7%af%80%e3%82%ad%e3%83%83%e3%82%af%e3%82%aa%e3%83%95%e6%99%82%e9%96%93%e6%b1%ba%e5%ae%9a%e3%81%ae/",
       "title": "お知らせ 26年12月04日 第8節・第9節 ・第10節・第11節キックオフ時間決定のお知らせ",
       "date": "2026-11-21"
-    },
-    {
-      "url": "https://shuttles-aichi.com/news/2026-11-7-sat-pre-season-match-vs-ricoh-black-rams-tokyo-photo-gallery/",
-      "title": "フォトギャラリー",
-      "date": "2026-11-07"
     }
   ]
 }

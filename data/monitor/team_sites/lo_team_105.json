@@ -1,19 +1,19 @@
 {
   "team_id": "lo_team_105",
   "league": "league-one-d1",
-  "name": "三重ホンダヒート",
+  "name": "栃木ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-07T20:03:34+09:00",
+  "checked_at": "2026-12-08T13:14:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "7c0ea55bb6417e24"
+      "hash": "3088479b8ca6b1eb"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "47bf67afc2849203"
+      "hash": "9d988fc9215a9601"
     }
   ],
   "items": [
@@ -26,6 +26,11 @@
       "url": "https://www.honda-heat.jp/hostgame/2026_27/20261212.html",
       "title": "スライダー再生 スライダー停止",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2513/",
+      "title": "トピックス 2026.12.8 栃木ホンダヒート2026-27シーズン 協賛パートナー決定のお知らせ（追加）",
+      "date": "2026-12-08"
     },
     {
       "url": "https://www.honda-heat.jp/news/2509/",
@@ -140,11 +145,6 @@
     {
       "url": "https://www.honda-heat.jp/news/2487/",
       "title": "試合概要 2026.11.12 【OSAKA熱活GAMES 】11/14(土) レッドハリケーンズ大阪戦 試合案内",
-      "date": "2026-11-12"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2479/",
-      "title": "トピックス 2026.11.12 2026-27シーズン KV公開のお知らせ",
       "date": "2026-11-12"
     },
     {

@@ -1,15 +1,15 @@
 {
   "team_id": "lo_team_103",
   "league": "league-one-d1",
-  "name": "東芝ブレイブルーパス東京",
+  "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-07T20:03:34+09:00",
+  "checked_at": "2026-12-08T13:14:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "e9659b78349c3021"
+      "hash": "9de81086628550b9"
     },
     {
       "url": "https://www.bravelupus.com/news/",

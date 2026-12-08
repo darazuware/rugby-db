@@ -1,19 +1,19 @@
 {
   "team_id": "lo_team_98",
   "league": "league-one-d1",
-  "name": "静岡ブルーレヴズ",
+  "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-07T20:03:34+09:00",
+  "checked_at": "2026-12-08T13:14:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "0fa7722d6c617f5f"
+      "hash": "9d1816107cdb2477"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "fdbf5ae794dbe6bd"
+      "hash": "25b3ab78da17c92a"
     }
   ],
   "items": [

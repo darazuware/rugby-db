@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-07T20:03:34+09:00",
+  "checked_at": "2026-12-08T13:14:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "eb9c37a8e51fd989"
+      "hash": "29987b5b86c5741f"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "be9f11e0953f7415"
+      "hash": "280e2f9ef521f208"
     }
   ],
   "items": [
@@ -64,7 +64,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/11/27/11-28-member/",
-      "title": "2026.11.27 試合関連 チーム情報 【11月28日(土)コベルコ神戸スティーラーズ戦】メンバーのご案内",
+      "title": "2026-11-27 試合関連 チーム情報 【11月28日(土)コベルコ神戸スティーラーズ戦】メンバーのご案内",
       "date": "2026-11-27"
     },
     {
@@ -150,6 +150,11 @@
     {
       "url": "https://hanazono-liners.jp/2026/10/08/docomo-member/",
       "title": "2026.10.08 試合関連 チーム情報 【10月10日(土)レッドハリケーンズ大阪戦】メンバーのご案内",
+      "date": "2026-10-08"
+    },
+    {
+      "url": "https://hanazono-liners.jp/2026/10/08/2026-27jersey/",
+      "title": "2026.10.08 チーム情報 パートナー 2026-27 ジャージーデザイン決定のお知らせ",
       "date": "2026-10-08"
     }
   ]

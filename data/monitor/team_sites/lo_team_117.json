@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "クリタウォーターガッシュ昭島",
   "official_url": "https://www.kurita-watergush.jp/",
-  "checked_at": "2026-12-07T20:03:34+09:00",
+  "checked_at": "2026-12-08T13:14:34+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kurita-watergush.jp/",
-      "hash": "0216803e7c447451"
+      "hash": "a06c3aa99bf3a495"
     },
     {
       "url": "https://www.kurita-watergush.jp/news/",
-      "hash": "fe9f49e7014e802e"
+      "hash": "14a190e5b2fc19e9"
     }
   ],
   "items": [
@@ -40,7 +40,12 @@
     {
       "url": "https://www.kurita-watergush.jp/category/with-watergush/",
       "title": "私とウォーターガッシュ",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/20261208-2/",
+      "title": "私とWATER GUSH #46 ヴィリアミ・ヘル LO/FL チームの歴史の一部になりたかった 2026/12/08",
+      "date": "2026-12-08"
     },
     {
       "url": "https://www.kurita-watergush.jp/20261207-2/",
@@ -114,7 +119,7 @@
     },
     {
       "url": "https://www.kurita-watergush.jp/20261124-2/",
-      "title": "私とWATER GUSH #39 田草川恵 PR「これがクリタだ！」と言える戦いを 2026/11/24",
+      "title": "私とウォーターガッシュ 公開日：2026/11/24 私とWATER GUSH #39 田草川恵 PR「これがクリタだ！」と言える戦いを 今回の”私とWATER GUSH”はスクラムの最前線でチームを支えるPRの田草川恵選手。今シーズンで5年目を迎えた… 続きを読む",
       "date": "2026-11-24"
     },
     {
@@ -236,11 +241,6 @@
       "url": "https://www.kurita-watergush.jp/20261030-2/",
       "title": "私とウォーターガッシュ 公開日：2026/10/30 私とWATER GUSH #17 カウリ・ティペネ＝グレース FB/WTB パースから昭島へ。 今回の”私とWATER GUSH”はオーストラリア西部の都市パース出身のカウリ・ティペネ＝グレース選手。フルバ… 続きを読む",
       "date": "2026-10-30"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/20261029-2/",
-      "title": "私とウォーターガッシュ 公開日：2026/10/29 私とWATER GUSH #16 テアレキ・ベン-ニコラス No.8 クック諸島のルーツ、ニュージーランドの魂、そして昭島への愛着 今回の”私とWATER GUSH”はNo.8としてチームを力強く牽引するテアレキ・ベン・ニコラス選手。名前はクック… 続きを読む",
-      "date": "2026-10-29"
     }
   ]
 }
