@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T15:09:58+09:00",
+  "checked_at": "2026-12-08T17:07:45+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,14 +9,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://league-one.jp/news/6314",
-          "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 一部試合日程および会場追加決定のお知らせ 2026.12.08",
-          "date": "2026-12-08",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
