@@ -6587,6 +6587,12 @@
       "name_en": "Tom MANZ",
       "name_ja": null,
       "team_id": "cardiff"
+    },
+    "ar_ma-a-nonu": {
+      "id": "ar_ma-a-nonu",
+      "name_en": "Ma'a NONU",
+      "name_ja": null,
+      "team_id": "sharks"
     }
   },
   "premiership": {
@@ -10159,6 +10165,18 @@
       "id": "univ_甲南大学__峯新太郎",
       "name_en": "Shintaro Mine",
       "name_ja": "峯 新太郎",
+      "team_id": null
+    },
+    "univ_専修大学__殿川弘樹": {
+      "id": "univ_専修大学__殿川弘樹",
+      "name_en": null,
+      "name_ja": "殿川 弘樹",
+      "team_id": null
+    },
+    "univ_東京大学__片桐広貴": {
+      "id": "univ_東京大学__片桐広貴",
+      "name_en": null,
+      "name_ja": "片桐 広貴",
       "team_id": null
     }
   },

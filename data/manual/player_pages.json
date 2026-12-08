@@ -1,6 +1,6 @@
 {
  "_note": "scripts/build_player_pages.py が生成。force_include/force_exclude のみ手編集可",
- "generated_at": "2026-12-08T13:43:46+00:00",
+ "generated_at": "2026-12-08T17:12:35+00:00",
  "criteria": "K1|K2|K3(mention>=2)",
  "force_include": [
   "lo_484310"
@@ -684,6 +684,13 @@
    ]
   },
   {
+   "id": "lo_515347",
+   "slug": "tanielu-terea",
+   "reasons": [
+    "K3"
+   ]
+  },
+  {
    "id": "lo_517150",
    "slug": "hunter-paisami-517150",
    "reasons": [
@@ -808,13 +815,6 @@
   {
    "id": "lo_announced_jack-dempsey",
    "slug": "jack-dempsey",
-   "reasons": [
-    "K3"
-   ]
-  },
-  {
-   "id": "lo_announced_tanielu-terea",
-   "slug": "tanielu-terea",
    "reasons": [
     "K3"
    ]
