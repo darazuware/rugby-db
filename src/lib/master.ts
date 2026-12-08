@@ -683,6 +683,20 @@ const TEAM_RENAMES: Record<string, string> = {
   東芝ブレイブルーパス東京: "東芝ブレイブルーパス武蔵", // 2026-10-01 改称
 };
 
+/**
+ * 手動追加した加入発表済み選手（id が lo_announced_）のうち、同じチームの公式登録で
+ * 同一人物（氏名＋生年月日）を確認できない人数。
+ */
+export function countUnregisteredAnnounced(
+  roster: Pick<Player, "id" | "name_ja" | "birthdate">[],
+): number {
+  const key = (p: Pick<Player, "name_ja" | "birthdate">) =>
+    `${(p.name_ja ?? "").replace(/[\s・]/g, "")}|${p.birthdate ?? ""}`;
+  const isAnnounced = (p: { id: string }) => p.id.startsWith("lo_announced_");
+  const official = new Set(roster.filter((p) => !isAnnounced(p)).map(key));
+  return roster.filter((p) => isAnnounced(p) && !official.has(key(p))).length;
+}
+
 /** チームの表示名（name_ja優先、無ければname_en、両方無ければnull）。 */
 export function teamDisplayName(team: Team | null | undefined): string | null {
   if (!team) return null;

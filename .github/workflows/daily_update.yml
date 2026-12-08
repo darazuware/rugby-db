@@ -27,6 +27,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 # scheduled_publish / monitor_news の push と競合しないよう直列化する。
 concurrency:
@@ -63,17 +64,24 @@ jobs:
         if: steps.mode.outputs.mode == 'full'
         run: python3 -m playwright install --with-deps chromium
 
-      # 検証失敗（exit != 0）の場合、pipefail によりこのステップ自体が失敗し、
-      # 以降の commit/push・成功通知ステップは実行されない（GitHub Actions のデフォルト条件）。
+      # shell: bash は pipefail 付き。無いと tee が失敗を飲み込み「成功」表示になる。
+      # continue-on-error で後続ステップは従来どおり実行し、末尾の通知ステップで失敗にする。
       - name: Run pipeline (full)
+        id: full
         if: steps.mode.outputs.mode == 'full'
+        shell: bash
+        continue-on-error: true
         run: python3 -m pipeline.run --all 2>&1 | tee pipeline_run.log
 
       - name: "Run pipeline (light: matches/standings)"
+        id: light
         if: steps.mode.outputs.mode == 'light'
+        shell: bash
+        continue-on-error: true
         run: python3 -m pipeline.run --all --only matches,standings 2>&1 | tee pipeline_run.log
 
       - name: Generate news articles
+        shell: bash
         run: python3 -m pipeline.news_gen 2>&1 | tee pipeline_news.log
 
       # 個別ページを持つ選手リスト（K1〜K3）を再計算し、基準から外れた選手への記事内リンクをチーム名簿アンカーへ書き換える。
@@ -81,6 +89,7 @@ jobs:
       - name: Update indexable player pages
         run: |
           python3 scripts/build_player_pages.py
+          python3 scripts/build_thin_pages.py
           python3 scripts/link_news.py --fix-dead --write
 
       # 公式サイト監視は monitor_news.yml に移管（日中に高頻度で回すため）。
@@ -89,7 +98,7 @@ jobs:
         run: |
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add data/master data/manual/player_pages.json src/content/news data/monitor
+          git add data/master data/manual/player_pages.json data/manual/thin_pages.json src/content/news data/monitor
           git diff --cached --name-only -- src/content/news > news_changed.txt || true
           if git diff --cached --quiet; then
             echo "変更なし。コミットしない。"
@@ -107,3 +116,26 @@ jobs:
               sleep $((i * 10))
             done
           fi
+
+      # 失敗した時だけ Issue を作る（同じ種類が open のままなら増やさない）。成功時は何もしない。
+      - name: Open issue on failure
+        if: ${{ always() && (failure() || steps.full.outcome == 'failure' || steps.light.outcome == 'failure') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ steps.mode.outputs.mode }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="【要対応】選手データ更新が失敗しています（${MODE:-不明}）"
+          open=$(gh issue list --state open --limit 100 --json title --jq "[.[] | select(.title == \"$title\")] | length")
+          if [ "$open" = "0" ]; then
+            {
+              echo "実行ログ: $RUN_URL"
+              echo
+              echo '```'
+              grep -E '\[error\]|検証失敗|Error' pipeline_run.log | head -30 || true
+              echo '```'
+              echo "直したらこの Issue を閉じてください（閉じるまで新しい Issue は作りません）。"
+            } > issue.md
+            gh issue create --title "$title" --body-file issue.md
+          fi
+          exit 1

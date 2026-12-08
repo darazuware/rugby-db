@@ -269,7 +269,7 @@ const TeamPlayerList: React.FC<Props> = ({ players: rawPlayers, isLeagueOne = fa
                         <tr className="border-b border-border-dim text-[10px] font-black uppercase tracking-widest text-foreground/40">
                             <th className="px-4 py-3">名前</th>
                             <th className="px-4 py-3">ポジション</th>
-                            <th className="px-4 py-3">出身校</th>
+                            <th className="px-4 py-3 min-w-[12em]">出身校</th>
                             <th className="px-4 py-3 text-right">年齢</th>
                             <th className="px-2 py-3 w-10"><span className="sr-only">ドリームチーム</span></th>
                         </tr>
@@ -301,7 +301,7 @@ const TeamPlayerList: React.FC<Props> = ({ players: rawPlayers, isLeagueOne = fa
                                             )}
                                         </td>
                                         <td className="px-4 py-3 font-bold text-foreground/70 whitespace-nowrap">{d.position || '—'}</td>
-                                        <td className="px-4 py-3 font-bold text-foreground/70">{school || '—'}</td>
+                                        <td className="px-4 py-3 font-bold text-foreground/70 min-w-[12em]">{school || '—'}</td>
                                         <td className="px-4 py-3 text-right font-black text-foreground whitespace-nowrap">
                                             {d.age != null ? <>{d.age}<span className="text-[10px] ml-0.5 font-bold text-foreground/40">歳</span></> : '—'}
                                         </td>

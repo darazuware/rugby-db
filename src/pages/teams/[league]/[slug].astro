@@ -19,7 +19,7 @@ import teamNamesJp from "../../../../data/team_names_jp.json";
 import { findTeamNameMapping } from "../../../utils/team_utils";
 import Breadcrumbs from "../../../components/Breadcrumbs.astro";
 import { findMasterTeamBySlug, getTeamRosterLegacyShape } from "../../../lib/masterAdapters";
-import { isIndexablePlayerSlug } from "../../../lib/master";
+import { isIndexablePlayerSlug, countUnregisteredAnnounced, getPlayersByTeam } from "../../../lib/master";
 import AccommodationButton from "../../../components/AccommodationButton.astro";
 import PRNotice from "../../../components/PRNotice.astro";
 import { getVenueArea } from "../../../lib/venueAreas";
@@ -89,6 +89,10 @@ const isLeagueOne = league === "league-one";
 // 表記揺れによる文字列部分一致（誤爆しうる）は master 未対応チームのみのフォールバックとする。
 // 対応リーグは masterAdapters.ts の LEGACY_LEAGUE_MASTER_KEYS 参照（現時点: league-one のみ）。
 const masterTeam = await findMasterTeamBySlug(league, slug || "");
+
+const unregisteredCount = masterTeam
+    ? countUnregisteredAnnounced(await getPlayersByTeam(masterTeam.id))
+    : 0;
 
 let allPlayers: any[] = [];
 let uniqueTeamPlayers: any[];
@@ -744,6 +748,12 @@ const teamStanding = leagueStandings.find((s: any) =>
                         >{teamPlayers.length} 名</span
                     >
                 </div>
+
+                {unregisteredCount > 0 && (
+                    <p class="-mt-4 mb-6 text-xs text-foreground/60">
+                        ※一覧には、クラブから加入が発表済みで、リーグワン公式登録がまだ確認できていない選手を含みます（{unregisteredCount}名）
+                    </p>
+                )}
 
                 {
                     teamPlayers.length > 0 ? (
