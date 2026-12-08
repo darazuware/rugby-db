@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T13:14:34+09:00",
+  "checked_at": "2026-12-08T20:03:32+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -9,14 +9,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://urayasu-d-rocks.com/news/csr/index_2124.html",
-          "title": "サステナビリティ 2026.12.08 2026.11.30 Save the Ocean株式会社「洗濯講座」を実施しました",
-          "date": "2026-12-08",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://urayasu-d-rocks.com/",
         "https://urayasu-d-rocks.com/news/"
@@ -31,18 +24,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 60,
-      "new_items": [
-        {
-          "url": "https://www.kobesteelers.com/news/post37346/",
-          "title": "2026/12/8 試合 第13回全国女子ラグビーフットボール選手権大会 準決勝併催のお知らせ",
-          "date": "2026-12-08",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.kobesteelers.com/",
-        "https://www.kobesteelers.com/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -54,9 +37,7 @@
       "first_run": false,
       "item_count": 38,
       "new_items": [],
-      "changed_pages": [
-        "https://panasonic.co.jp/sports/wildknights/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -68,9 +49,7 @@
       "first_run": false,
       "item_count": 42,
       "new_items": [],
-      "changed_pages": [
-        "https://www.bravelupus.com/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -83,8 +62,8 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4425/",
-          "title": "2026.12.8 グッズ 試合情報 【グッズ】12/12(土) 神戸S戦 ヴェルガチャ出店情報",
+          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4415/",
+          "title": "2026.12.8 グッズ 試合情報 【グッズ】12/12(土) 神戸S戦 新商品情報",
           "date": "2026-12-08",
           "category": null
         }
@@ -104,8 +83,20 @@
       "item_count": 29,
       "new_items": [
         {
-          "url": "https://www.honda-heat.jp/news/2513/",
-          "title": "トピックス 2026.12.8 栃木ホンダヒート2026-27シーズン 協賛パートナー決定のお知らせ（追加）",
+          "url": "https://www.honda-heat.jp/news/2516/",
+          "title": "トピックス 2026.12.8 栃木ホンダヒートのホストゲームに熱狂の楽園「HEATPIA」が誕生！",
+          "date": "2026-12-08",
+          "category": null
+        },
+        {
+          "url": "https://www.honda-heat.jp/news/2515/",
+          "title": "トピックス 2026.12.8 JA全農とちぎ様とオフィシャルサプライヤー契約を締結し、贈呈式を開催しました",
+          "date": "2026-12-08",
+          "category": null
+        },
+        {
+          "url": "https://www.honda-heat.jp/news/2511/",
+          "title": "トピックス 2026.12.8 ホンダヒート・グリーンスタジアムに『HEATPIA』が誕生！",
           "date": "2026-12-08",
           "category": null
         }
@@ -124,7 +115,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261208.html",
+          "title": "2026-12-08 ホストゲームに来場してポイントを貯めよう！2026-27シーズン 来場ポイント特典のご案内",
+          "date": "2026-12-08",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://www.mhi.com/jp/company/sports/dynaboars/",
         "https://www.mhi.com/jp/company/sports/dynaboars/news"
@@ -138,11 +136,11 @@
       "official_url": "https://www.canon-eagles.jp/",
       "status": "ok",
       "first_run": false,
-      "item_count": 13,
+      "item_count": 12,
       "new_items": [
         {
-          "url": "https://www.canon-eagles.jp/news/info/20261208.html",
-          "title": "2026.12.08 TEAM 2026-27シーズン ジャージパートナーのお知らせ",
+          "url": "https://www.canon-eagles.jp/news/info/20261208-2.html",
+          "title": "2026.12.08 TEAM 12月20日(日)第2節「横浜キヤノンイーグルス クラフトビールフェスティバル」を開催！",
           "date": "2026-12-08",
           "category": null
         }
@@ -162,8 +160,23 @@
       "status": "ok",
       "first_run": false,
       "item_count": 5,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261208b.html",
+          "title": "第1節 東京サントリーサンゴリアス戦 グッズ販売のお知らせ",
+          "date": "2026-12-08",
+          "category": null
+        },
+        {
+          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261208a.html",
+          "title": "2026-27シーズン ビジター戦におけるグッズ売店決済方法についてのお知らせ",
+          "date": "2026-12-08",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://blackrams-tokyo.com/"
+      ],
       "rename_signals": []
     },
     {
@@ -174,23 +187,9 @@
       "status": "ok",
       "first_run": false,
       "item_count": 60,
-      "new_items": [
-        {
-          "url": "https://www.kubota-spears.com/goods/2026/12/08/150000.html",
-          "title": "2026.12.08 グッズ",
-          "date": "2026-12-08",
-          "category": null
-        },
-        {
-          "url": "https://www.kubota-spears.com/partner_news/2026/12/07/130000.html",
-          "title": "2026.12.07 パートナー",
-          "date": "2026-12-07",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
-        "https://www.kubota-spears.com/",
-        "https://www.kubota-spears.com/news/"
+        "https://www.kubota-spears.com/"
       ],
       "rename_signals": []
     },
@@ -202,7 +201,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 33,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3167",
+          "title": "TEAM 2026/12/8 【12月】トレーニングを一般公開",
+          "date": "2026-12-08",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://www.shizuoka-bluerevs.com/",
         "https://www.shizuoka-bluerevs.com/news"
@@ -217,30 +223,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/isgpa.html",
-          "title": "2026年 12月 8日 イシグロ株式会社とオフィシャルパートナー契約締結のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、2026年11月1日付で東京サ…",
-          "date": "2026-12-08",
-          "category": "roster"
-        },
-        {
-          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/dshpa.html",
-          "title": "2026年 12月 8日 第一三共ヘルスケア株式会社とオフィシャルパートナー契約締結のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、2026年11月1日付で東京サ…",
-          "date": "2026-12-08",
-          "category": "roster"
-        },
-        {
-          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/bcpca.html",
-          "title": "2026年 12月 8日 株式会社ベイカレントとオフィシャルパートナー契約締結のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、2026年11月1日付で東京サ…",
-          "date": "2026-12-08",
-          "category": "roster"
-        }
-      ],
-      "changed_pages": [
-        "https://www.suntory.co.jp/culture-sports/sungoliath/",
-        "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -263,8 +247,18 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.kyudenvoltex.com/news/1033",
+          "title": "地域・社会貢献 2026年12月08日 NEW 北九州市立高見小学校ラグビー体験授業を実施しました",
+          "date": "2026-12-08",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.kyudenvoltex.com/",
+        "https://www.kyudenvoltex.com/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -300,12 +294,36 @@
       "official_url": "https://hanazono-liners.jp/",
       "status": "ok",
       "first_run": false,
-      "item_count": 28,
+      "item_count": 27,
       "new_items": [
         {
-          "url": "https://hanazono-liners.jp/2026/10/08/2026-27jersey/",
-          "title": "2026.10.08 チーム情報 パートナー 2026-27 ジャージーデザイン決定のお知らせ",
-          "date": "2026-10-08",
+          "url": "https://hanazono-liners.jp/2026/12/08/report-10/",
+          "title": "2026.12.08 その他 【地域連携・普及活動】 2026 年 10月レポート",
+          "date": "2026-12-08",
+          "category": null
+        },
+        {
+          "url": "https://hanazono-liners.jp/2026/12/08/kids-station/",
+          "title": "2026.12.08 イベント 今季もホストゲーム全試合で、スタジアム託児所「ライナーズキッズステーション」を開設します",
+          "date": "2026-12-08",
+          "category": null
+        },
+        {
+          "url": "https://hanazono-liners.jp/2026/12/08/hanazone-event/",
+          "title": "2026.12.08 その他 熱狂を体感しよう！ホストゲーム限定HANAZONEイベント開催決定",
+          "date": "2026-12-08",
+          "category": null
+        },
+        {
+          "url": "https://hanazono-liners.jp/2026/12/08/cheerphone/",
+          "title": "2026.12.08 その他 新感覚ラグビー観戦！ 元監督×現役選手が耳元で生解説する副音声サービス実施決定！",
+          "date": "2026-12-08",
+          "category": null
+        },
+        {
+          "url": "https://hanazono-liners.jp/2026/12/08/12-12new/",
+          "title": "2026.12.08 試合関連 【12/8更新】カワモリ産業 presents 大阪ダービー 試合情報",
+          "date": "2026-12-08",
           "category": null
         }
       ],
@@ -337,14 +355,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 45,
-      "new_items": [
-        {
-          "url": "https://www.kurita-watergush.jp/20261208-2/",
-          "title": "私とWATER GUSH #46 ヴィリアミ・ヘル LO/FL チームの歴史の一部になりたかった 2026/12/08",
-          "date": "2026-12-08",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.kurita-watergush.jp/",
         "https://www.kurita-watergush.jp/news/"
@@ -383,17 +394,9 @@
       "status": "ok",
       "first_run": false,
       "item_count": 11,
-      "new_items": [
-        {
-          "url": "https://leriro-fukuoka.com/news-detail?id=287",
-          "title": "ファンの皆さまへのお願い",
-          "date": "2026-12-08",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
-        "https://leriro-fukuoka.com/",
-        "https://leriro-fukuoka.com/news"
+        "https://leriro-fukuoka.com/"
       ],
       "rename_signals": []
     }
@@ -430,29 +433,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "東京サントリーサンゴリアス",
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/isgpa.html",
-      "title": "2026年 12月 8日 イシグロ株式会社とオフィシャルパートナー契約締結のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、2026年11月1日付で東京サ…",
-      "date": "2026-12-08",
-      "category": "roster"
-    },
-    {
-      "source": "東京サントリーサンゴリアス",
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/dshpa.html",
-      "title": "2026年 12月 8日 第一三共ヘルスケア株式会社とオフィシャルパートナー契約締結のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、2026年11月1日付で東京サ…",
-      "date": "2026-12-08",
-      "category": "roster"
-    },
-    {
-      "source": "東京サントリーサンゴリアス",
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/bcpca.html",
-      "title": "2026年 12月 8日 株式会社ベイカレントとオフィシャルパートナー契約締結のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、2026年11月1日付で東京サ…",
-      "date": "2026-12-08",
-      "category": "roster"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "川越狭山セコムラガッツ: official_url 未設定（discover を先に実行）",

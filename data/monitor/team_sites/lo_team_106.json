@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-08T13:14:34+09:00",
+  "checked_at": "2026-12-08T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "21845e8be84f9474"
+      "hash": "e5c651db7186a1d3"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "54107ab40b2ea854"
+      "hash": "66f760d78391e28e"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261208.html",
+      "title": "2026-12-08 ホストゲームに来場してポイントを貯めよう！2026-27シーズン 来場ポイント特典のご案内",
+      "date": "2026-12-08"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261207.html",
       "title": "2026-12-07 2026-27シーズン公式戦ジャージー 掲載パートナー追加のお知らせ",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261126.html",
-      "title": "2026-11-26 ダイナボアーズが「LEADS TO THE OCEAN」に参画 第1回は全緑猪祭でブラッド・ウェバー選手とゴミ拾い",
+      "title": "2026-11-26 [ メディア ] ダイナボアーズが「LEADS TO THE OCEAN」に参画 第1回は全緑猪祭でブラッド・ウェバー選手とゴミ拾い",
       "date": "2026-11-26"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/jrlr2026-2",
       "title": "2026-10-02 [ イベント ] リーグワンライジング vsRH大阪 10/31（土）三菱重工相模原G｜観戦情報掲載",
       "date": "2026-10-02"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20260922.html",
-      "title": "2026-09-22 [ チーム ] ティム・カーダル選手加入のお知らせ",
-      "date": "2026-09-22"
     }
   ]
 }

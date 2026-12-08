@@ -3,19 +3,24 @@
   "league": "league-one-d1",
   "name": "トヨタヴェルブリッツ",
   "official_url": "https://verblitz.toyotatimes-sports.toyota/",
-  "checked_at": "2026-12-08T13:14:34+09:00",
+  "checked_at": "2026-12-08T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/",
-      "hash": "508b6d7cae1f2582"
+      "hash": "39c6f6bc60fb85ef"
     }
   ],
   "items": [
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4425/",
       "title": "2026.12.8 グッズ 試合情報 【グッズ】12/12(土) 神戸S戦 ヴェルガチャ出店情報",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4415/",
+      "title": "2026.12.8 グッズ 試合情報 【グッズ】12/12(土) 神戸S戦 新商品情報",
       "date": "2026-12-08"
     },
     {
@@ -46,11 +51,6 @@
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4421/",
       "title": "2026.11.30 コラム 【プレシーズンマッチレポート】 vsスカイアクティブズ広島",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4420/",
-      "title": "2026.11.30 【Preseason Match Report】 vs MAZDA SKYACTIVS HIROSHIMA",
       "date": "2026-11-30"
     },
     {

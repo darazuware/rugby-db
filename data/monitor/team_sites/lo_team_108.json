@@ -3,35 +3,35 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-08T13:14:34+09:00",
+  "checked_at": "2026-12-08T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "065b0fecf398e0fb"
+      "hash": "cbdf736e4fa727e1"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261208b.html",
+      "title": "第1節 東京サントリーサンゴリアス戦 グッズ販売のお知らせ",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261208a.html",
+      "title": "2026-27シーズン ビジター戦におけるグッズ売店決済方法についてのお知らせ",
+      "date": "2026-12-08"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261204a.html",
       "title": "2026-27シーズン出陣式「ラムズdeショッピングキャンペーン」のお知らせ",
       "date": "2026-12-04"
     },
     {
-      "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261203a.html",
-      "title": "昭和女子大学×BlackRamsTokyo 昭和女子大学と連携し「かわいいから始まるカフェ企画」を開催",
-      "date": "2026-12-03"
-    },
-    {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261202a.html",
       "title": "(12/4更新) 12月5日(土) 「2026-27シーズン出陣式」詳細情報",
       "date": "2026-12-02"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261201d.html",
-      "title": "株式会社リコー創立90周年記念企画「PENTAX Papilio III WR BlackRams Tokyo model」発売のお知らせ",
-      "date": "2026-12-01"
     },
     {
       "url": "https://blackrams-tokyo.com/news/game/2026-2027/20260909a.html",

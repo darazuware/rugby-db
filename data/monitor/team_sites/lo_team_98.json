@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-08T13:14:34+09:00",
+  "checked_at": "2026-12-08T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "9d1816107cdb2477"
+      "hash": "7a666217c7d398fe"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "25b3ab78da17c92a"
+      "hash": "6c5d0ce64cd0b892"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3167",
+      "title": "TEAM 2026/12/8 【12月】トレーニングを一般公開",
+      "date": "2026-12-08"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3301",
       "title": "2026.12.5[SAT] EVENT 1/16(土)はピッチで楽しもう！＜レヴズスポーツパーク＞を開催",
@@ -111,11 +116,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3278",
       "title": "2026.11.25[WED] SPONSOR 第7節のマッチデーパートナーに日本軽金属ホールディングス株式会社が決定",
       "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3285",
-      "title": "2026.11.24[TUE] TEAM 2026-27シーズンのキャプテンとリーダーが決定",
-      "date": "2026-11-24"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3265",

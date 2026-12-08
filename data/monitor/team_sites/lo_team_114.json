@@ -3,20 +3,45 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-08T13:14:34+09:00",
+  "checked_at": "2026-12-08T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "29987b5b86c5741f"
+      "hash": "d3ef7494f02af1c4"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "280e2f9ef521f208"
+      "hash": "d9a6521ab53e93fa"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/08/report-10/",
+      "title": "2026.12.08 その他 【地域連携・普及活動】 2026 年 10月レポート",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://hanazono-liners.jp/2026/12/08/kids-station/",
+      "title": "2026.12.08 イベント 今季もホストゲーム全試合で、スタジアム託児所「ライナーズキッズステーション」を開設します",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://hanazono-liners.jp/2026/12/08/hanazone-event/",
+      "title": "2026.12.08 その他 熱狂を体感しよう！ホストゲーム限定HANAZONEイベント開催決定",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://hanazono-liners.jp/2026/12/08/cheerphone/",
+      "title": "2026.12.08 その他 新感覚ラグビー観戦！ 元監督×現役選手が耳元で生解説する副音声サービス実施決定！",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://hanazono-liners.jp/2026/12/08/12-12new/",
+      "title": "2026.12.08 試合関連 【12/8更新】カワモリ産業 presents 大阪ダービー 試合情報",
+      "date": "2026-12-08"
+    },
     {
       "url": "https://hanazono-liners.jp/2026/12/07/itemae-12/",
       "title": "2026.12.07 活動報告書 その他 【番組 いてまえ！花園近鉄ライナーズ（12/1放送）】",
@@ -24,17 +49,17 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/04/kikaku/",
-      "title": "2026.12.04 その他 【企画チケット】選手解説シート",
+      "title": "2026-12-04 その他 【企画チケット】選手解説シート",
       "date": "2026-12-04"
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/04/8-11kickoff/",
-      "title": "2026.12.04 試合関連 NTTジャパンラグビー リーグワン2026-27 第8~11節キックオフ時間について追加決定のお知らせ",
+      "title": "2026-12-04 試合関連 NTTジャパンラグビー リーグワン2026-27 第8~11節キックオフ時間について追加決定のお知らせ",
       "date": "2026-12-04"
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/04/270109-fcgiveaway/",
-      "title": "2026.12.04 ファンクラブ 【1/9 川越狭山RG戦】ファンクラブ来場特典のお知らせ",
+      "title": "2026-12-04 ファンクラブ 【1/9 川越狭山RG戦】ファンクラブ来場特典のお知らせ",
       "date": "2026-12-04"
     },
     {
@@ -73,33 +98,8 @@
       "date": "2026-11-25"
     },
     {
-      "url": "https://hanazono-liners.jp/2026/11/20/shotai-tenrishi/",
-      "title": "2026-11-20 その他 『カワモリ産業 presents 大阪府ダービー』天理市民招待キャンペーンのお知らせ",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/11/20/shotai-osakafu/",
-      "title": "2026-11-20 その他 『カワモリ産業 presents 大阪府ダービー』大阪府民招待キャンペーンのお知らせ",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/11/20/shotai-narashi/",
-      "title": "2026-11-20 その他 『カワモリ産業 presents 大阪府ダービー』奈良市民招待キャンペーンのお知らせ",
-      "date": "2026-11-20"
-    },
-    {
       "url": "https://hanazono-liners.jp/2026/11/20/shotai-moto/",
       "title": "2026.11.20 その他 花園近鉄ライナーズご招待企画 大阪府・東大阪市・枚方市・奈良市・天理市",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/11/20/shotai-higashiosakashi/",
-      "title": "2026-11-20 その他 ジャパンラグビー リーグワン2026-27 ホストゲーム東大阪市民招待キャンペーンのお知らせ",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/11/20/new-12-12/",
-      "title": "2026.11.20 試合関連 【更新】カワモリ産業 presents 大阪ダービー 試合情報",
       "date": "2026-11-20"
     },
     {
@@ -150,11 +150,6 @@
     {
       "url": "https://hanazono-liners.jp/2026/10/08/docomo-member/",
       "title": "2026.10.08 試合関連 チーム情報 【10月10日(土)レッドハリケーンズ大阪戦】メンバーのご案内",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/10/08/2026-27jersey/",
-      "title": "2026.10.08 チーム情報 パートナー 2026-27 ジャージーデザイン決定のお知らせ",
       "date": "2026-10-08"
     }
   ]

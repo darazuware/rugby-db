@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-08T13:14:34+09:00",
+  "checked_at": "2026-12-08T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "f226e97536941b8e"
+      "hash": "f90cabeb9bc593a8"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "ccb992662bae15ca"
+      "hash": "4f1f37cd28629f4c"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://www.kyudenvoltex.com/news/1030",
       "title": "チケット・ 試合情報",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1033",
+      "title": "地域・社会貢献 2026年12月08日 NEW 北九州市立高見小学校ラグビー体験授業を実施しました",
+      "date": "2026-12-08"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/998",
@@ -126,11 +131,6 @@
       "url": "https://www.kyudenvoltex.com/news/1014",
       "title": "試合情報 2026年10月23日 【プレシーズンマッチ】10/30(金)横浜キヤノンイーグルス戦",
       "date": "2026-10-23"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/1013",
-      "title": "地域・社会貢献 2026年10月16日 第4回香椎しょうぶ祭り2026に参加しました",
-      "date": "2026-10-16"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1011",

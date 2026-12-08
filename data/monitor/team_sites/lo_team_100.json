@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-08T13:14:34+09:00",
+  "checked_at": "2026-12-08T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "9648b1835334dbea"
+      "hash": "2598ee777f20b271"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "335e219a5b227595"
+      "hash": "2e00db48f8025b8c"
     }
   ],
   "items": [
@@ -64,7 +64,7 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/game/index_2111.html",
-      "title": "ゲーム 2026.12.02 【メンバー発表】2026-27シーズン プレシーズンマッチ⑦ vs 横浜キヤノンイーグルス（12月4日）",
+      "title": "2026.12.02 ニュース 【メンバー発表】2026-27シーズン プレシーズンマッチ⑦ vs 横浜キヤノンイーグルス（12月4日）",
       "date": "2026-12-02"
     },
     {

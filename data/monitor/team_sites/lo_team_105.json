@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "栃木ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-08T13:14:34+09:00",
+  "checked_at": "2026-12-08T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "3088479b8ca6b1eb"
+      "hash": "7fea00296eb94ded"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "9d988fc9215a9601"
+      "hash": "9df5e6f8a69d75ae"
     }
   ],
   "items": [
@@ -28,8 +28,23 @@
       "date": "2026-12-12"
     },
     {
+      "url": "https://www.honda-heat.jp/news/2516/",
+      "title": "トピックス 2026.12.8 栃木ホンダヒートのホストゲームに熱狂の楽園「HEATPIA」が誕生！",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2515/",
+      "title": "トピックス 2026.12.8 JA全農とちぎ様とオフィシャルサプライヤー契約を締結し、贈呈式を開催しました",
+      "date": "2026-12-08"
+    },
+    {
       "url": "https://www.honda-heat.jp/news/2513/",
       "title": "トピックス 2026.12.8 栃木ホンダヒート2026-27シーズン 協賛パートナー決定のお知らせ（追加）",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2511/",
+      "title": "トピックス 2026.12.8 ホンダヒート・グリーンスタジアムに『HEATPIA』が誕生！",
       "date": "2026-12-08"
     },
     {
@@ -131,21 +146,6 @@
       "url": "https://www.honda-heat.jp/news/2473/",
       "title": "試合概要 2026.11.16 【11/16更新 トレーニングマッチ】11/21（土）JR東日本グリーンウォリアーズ東葛戦 試合案内",
       "date": "2026-11-16"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2489/",
-      "title": "イベント 2026.11.13 【イベント活動】『第40回宇都宮マラソン大会』 参加のお知らせ",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2488/",
-      "title": "イベント 2026.11.13 【イベント活動】『宮コレ！2026』 記念パレード参加のお知らせ",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2487/",
-      "title": "試合概要 2026.11.12 【OSAKA熱活GAMES 】11/14(土) レッドハリケーンズ大阪戦 試合案内",
-      "date": "2026-11-12"
     },
     {
       "url": "https://www.honda-heat.jp/news/2474/",
