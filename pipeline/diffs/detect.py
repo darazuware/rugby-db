@@ -28,6 +28,14 @@ def _summary(p: dict) -> dict:
     return {"id": p["id"], "name_en": p.get("name_en"), "name_ja": p.get("name_ja")}
 
 
+def person_key(p: dict) -> Optional[tuple[str, str, str]]:
+    """所属・氏名（空白と中黒を除く）・生年月日。どれか欠けたら None（同一人物と判断しない）。"""
+    name = "".join(c for c in (p.get("name_ja") or "") if c not in " 　・")
+    if not (p.get("team_id") and name and p.get("birthdate")):
+        return None
+    return (p["team_id"], name, p["birthdate"])
+
+
 def diff_players(new_players: list[dict], prev_players: list[dict],
                  pending: Optional[dict[str, dict]] = None) -> tuple[dict, dict[str, dict]]:
     """1リーグ分の選手差分。戻り値は (差分dict, 更新後pending)。"""
@@ -69,8 +77,12 @@ def diff_players(new_players: list[dict], prev_players: list[dict],
         pending.pop(pid, None)
 
     departures: list[dict] = []
+    new_people = {person_key(p) for p in new_players} - {None}
     for pid in sorted(prev_ids - new_ids):
         prev_p = prev_by_id[pid]
+        if pid.startswith("lo_announced_") and person_key(prev_p) in new_people:
+            pending.pop(pid, None)  # 手動補完分が公式登録に置き換わっただけ。退団ではない
+            continue
         entry = {**_summary(prev_p), "team_id": prev_p.get("team_id")}
         if pid in pending:
             departures.append(entry)

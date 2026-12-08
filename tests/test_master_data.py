@@ -190,12 +190,24 @@ def test_match_ids_unique():
     assert [k for k, n in c.items() if n > 1] == []
 
 
+# 順位表は当時のシーズンの記録。teams は現行の所属なので、その後に昇降格・
+# 一覧から外れたチームだけを個別に認める。
+MOVED_SINCE_STANDINGS = {
+    ("league-one-d2", "2025-26", "lo_team_113"),
+    ("league-one-d2", "2025-26", "lo_team_115"),
+    ("league-one-d3", "2025-26", "lo_team_118"),
+    ("league-one-d3", "2025-26", "lo_team_120"),
+    ("super-rugby", "unknown", "moana-pasifika"),
+}
+
+
 def test_standings_reference_existing_teams_of_same_league():
     team_league = {t["id"]: t["league"] for t in all_teams()}
     bad = [
         (st["league"], r["team_id"])
         for st in all_standings() for r in st["rows"]
         if team_league.get(r["team_id"]) != st["league"]
+        and (st["league"], st["season"], r["team_id"]) not in MOVED_SINCE_STANDINGS
     ]
     assert bad == []
 

@@ -93,6 +93,9 @@ def _merge_announced_transfers(league: str, players: list[dict]) -> tuple[list[d
     }
     existing_ids = {p.get("id") for p in players}
     merged = list(players)
+    # 公式側の英字表記が違っても、同じチームで氏名（漢字・カナ）と生年月日が一致すれば同一人物。
+    official = {diffs_detect.person_key(p): p for p in players if diffs_detect.person_key(p)}
+    used_slugs = {p.get("slug") for p in players}
     added: list[dict] = []
     for entry in announced:
         if entry.get("league") != league:
@@ -100,6 +103,11 @@ def _merge_announced_transfers(league: str, players: list[dict]) -> tuple[list[d
         name_en = (entry.get("name_en") or "").strip().lower()
         if (name_en and name_en in existing_names) or (entry.get("id") and entry["id"] in existing_ids):
             continue  # 公式ロースターに反映済み。手動分は不要。
+        same = official.get(diffs_detect.person_key(entry))
+        if same is not None:
+            if entry.get("slug") and entry["slug"] not in used_slugs:
+                same["slug"] = entry["slug"]  # 公開済みの選手ページURLを変えない
+            continue
         rec = {k: v for k, v in entry.items() if k != "note"}
         rec.setdefault("source", "manual-curated")
         rec.setdefault("scraped_at", datetime.now(io.JST).isoformat(timespec="seconds"))
@@ -189,9 +197,13 @@ def run_leagues(leagues: list[str], *, dry_run: bool, only: set[str] | None = No
             print(f"[skip] {league}: スクレイパー未実装（P1-3以降）", file=sys.stderr)
             continue
         result = scraper(light=bool(only))  # -> {players, teams, matches, standings, warnings}
-        merged_players, added_players = _merge_announced_transfers(
-            league, result.get("players", []),
-        )
+        if only:
+            # 軽量モードは選手・チームを取得も書き込みもしないので、手動補完もしない
+            merged_players, added_players = result.get("players", []), []
+        else:
+            merged_players, added_players = _merge_announced_transfers(
+                league, result.get("players", []),
+            )
         merged_players, dropped, dedupe_warnings = checks.dedupe_league_ids(merged_players, league)
         players_by_league[league] = merged_players
         all_warnings.extend(dedupe_warnings)
@@ -222,8 +234,9 @@ def run_leagues(leagues: list[str], *, dry_run: bool, only: set[str] | None = No
         return 1
 
     merges, corrections = _load_manual()
+    # 軽量モードは書き込む matches/standings だけを検証する（選手・チームは対象外）
     check = checks.run_all(
-        players_by_league, teams, matches, standings,
+        {} if only else players_by_league, [] if only else teams, matches, standings,
         prev_players_by_league=prev_by_league,
         player_merges=merges, caps_corrections=corrections,
     )
