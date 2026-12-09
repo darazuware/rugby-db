@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T19:06:12+09:00",
+  "checked_at": "2026-12-09T11:08:36+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,32 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6318",
+          "title": "クラブ 浦安D-Rocks、2026-27シーズン パートナー決定のお知らせ 2026.12.09",
+          "date": "2026-12-09",
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6317",
+          "title": "クラブ 東京サントリーサンゴリアス、IZZY Recycle 2025-26 活動報告について 2026.12.09",
+          "date": "2026-12-09",
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6316",
+          "title": "クラブ 三菱重工相模原ダイナボアーズ、2026-27シーズンオフィシャルパートナーのお知らせ 2026.12.09",
+          "date": "2026-12-09",
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6315",
+          "title": "クラブ 東京サントリーサンゴリアス、2026-27シーズンオフィシャルパートナー決定のお知らせ 2026.12.09",
+          "date": "2026-12-09",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -19,14 +44,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://www.rugby-japan.jp/news/54380",
-          "title": "第25回東西学生クラブ対抗試合 実施のお知らせ 2026.12.08 （火） クラブ 東西対抗戦",
-          "date": "2026-12-08",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
