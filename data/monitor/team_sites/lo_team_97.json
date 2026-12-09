@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "クボタスピアーズ船橋・東京ベイ",
   "official_url": "http://www.kubota-spears.com/",
-  "checked_at": "2026-12-08T20:03:32+09:00",
+  "checked_at": "2026-12-09T13:17:41+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kubota-spears.com/",
-      "hash": "b889eb6e65f231f9"
+      "hash": "60bfb0e21eeb8de3"
     },
     {
       "url": "https://www.kubota-spears.com/news/",
-      "hash": "34c2c6a13ca91309"
+      "hash": "ec7051005e555956"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kubota-spears.com/news/2026/12/09/120000.html",
+      "title": "2026.12.09 ニュース・トピックス",
+      "date": "2026-12-09"
+    },
     {
       "url": "https://www.kubota-spears.com/goods/2026/12/08/150000.html",
       "title": "2026.12.08 グッズ",
@@ -79,8 +84,8 @@
     },
     {
       "url": "https://www.kubota-spears.com/news/2026/11/16/170000.html",
-      "title": "2026.11.16 ニュース・トピックス",
-      "date": "2026-11-16"
+      "title": "2026.11.20 ニュース・トピックス",
+      "date": "2026-11-20"
     },
     {
       "url": "https://www.kubota-spears.com/academy_news/2026/11/16/170000.html",
@@ -306,11 +311,6 @@
       "url": "https://www.kubota-spears.com/academy_news/2026/08/07/120000.html",
       "title": "2026.08.07 育成活動",
       "date": "2026-08-07"
-    },
-    {
-      "url": "https://www.kubota-spears.com/news/2026/08/05/120000.html",
-      "title": "2026.08.05 ニュース・トピックス",
-      "date": "2026-08-05"
     },
     {
       "url": "https://www.kubota-spears.com/academy_news/2026/07/14/120000.html",

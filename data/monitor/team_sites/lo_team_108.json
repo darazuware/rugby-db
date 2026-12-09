@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-08T20:03:32+09:00",
+  "checked_at": "2026-12-09T13:17:41+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "cbdf736e4fa727e1"
+      "hash": "743f493324860399"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261209a.html",
+      "title": "2026-27シーズン開幕にむけて世田谷区を表敬訪問しました",
+      "date": "2026-12-09"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261208b.html",
       "title": "第1節 東京サントリーサンゴリアス戦 グッズ販売のお知らせ",
@@ -22,11 +27,6 @@
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261208a.html",
       "title": "2026-27シーズン ビジター戦におけるグッズ売店決済方法についてのお知らせ",
       "date": "2026-12-08"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261204a.html",
-      "title": "2026-27シーズン出陣式「ラムズdeショッピングキャンペーン」のお知らせ",
-      "date": "2026-12-04"
     },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261202a.html",

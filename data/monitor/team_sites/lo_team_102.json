@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-08T20:03:32+09:00",
+  "checked_at": "2026-12-09T13:17:41+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "9e677659db1dce5c"
+      "hash": "aeae8626cb3c897e"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "99263c856939a356"
+      "hash": "cb8601e1d874bd13"
     }
   ],
   "items": [
@@ -26,6 +26,11 @@
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/",
       "title": "試合日程一覧",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261127_01/",
+      "title": "チケット 2026年12月08日 【変更のご案内】2026-27シーズン ピッチシートチケットご購入の皆さまへ ニュースを見る",
+      "date": "2026-12-08"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261212/#event",
@@ -60,11 +65,6 @@
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261127_02/",
       "title": "チケット 2026年11月27日 2026-27シーズン 車いす席をご購入の皆さまへ ニュースを見る",
-      "date": "2026-11-27"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261127_01/",
-      "title": "チケット 2026年11月27日 2026-27シーズン ピッチシートチケットご購入の皆さまへ ニュースを見る",
       "date": "2026-11-27"
     },
     {

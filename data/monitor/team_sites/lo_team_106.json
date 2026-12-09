@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-08T20:03:32+09:00",
+  "checked_at": "2026-12-09T13:17:41+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "e5c651db7186a1d3"
+      "hash": "3345b6f7f958463f"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "66f760d78391e28e"
+      "hash": "0ebef3359e384d73"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261209.html",
+      "title": "2026-12-09 2026-27シーズン オフィシャルパートナーのお知らせ",
+      "date": "2026-12-09"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261208.html",
       "title": "2026-12-08 ホストゲームに来場してポイントを貯めよう！2026-27シーズン 来場ポイント特典のご案内",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/tm2026-2",
-      "title": "2026-11-26 トレーニングマッチ（2026プレシーズン）｜横浜キヤノンイーグルス 対 三菱重工相模原ダイナボアーズ｜試合メンバー更新",
+      "title": "2026-11-26 [ チーム ] トレーニングマッチ（2026プレシーズン）｜横浜キヤノンイーグルス 対 三菱重工相模原ダイナボアーズ｜試合メンバー更新",
       "date": "2026-11-26"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261008.html",
       "title": "2026-10-08 [ チーム ] [ メディア ] 15人制男子日本代表｜別府合宿参加メンバーにチャーリー・ローレンス選手が選出",
       "date": "2026-10-08"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/jrlr2026-2",
-      "title": "2026-10-02 [ イベント ] リーグワンライジング vsRH大阪 10/31（土）三菱重工相模原G｜観戦情報掲載",
-      "date": "2026-10-02"
     }
   ]
 }

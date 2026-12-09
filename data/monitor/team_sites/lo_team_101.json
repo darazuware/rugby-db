@@ -3,28 +3,33 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-08T20:03:32+09:00",
+  "checked_at": "2026-12-09T13:17:41+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "c4c0e06a225f236b"
+      "hash": "240af5ac801357af"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "e0a78f31eadf71c1"
+      "hash": "5ae93713be2c81f9"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
-      "hash": "f59bcc23f08e812a"
+      "hash": "4060fee574008fd8"
     },
     {
       "url": "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/",
-      "hash": "2043d0ee3eafb5f2"
+      "hash": "b0e00fafdf90484a"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37421/",
+      "title": "2026/12/9 普及 【レポート】神戸市立樫野台小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-09"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37346/",
       "title": "2026/12/8 試合 第13回全国女子ラグビーフットボール選手権大会 準決勝併催のお知らせ",
@@ -218,11 +223,6 @@
     {
       "url": "https://www.kobesteelers.com/news/post36966/",
       "title": "2026/11/25 メディア 【ライブ配信】11月28日(土)プレシーズンマッチ花園近鉄ライナーズ戦 ライブ配信のお知らせ",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36940/",
-      "title": "2026/11/25 チケット NTTリーグワン2026-27 第16節 三菱重工相模原ダイナボアーズ戦のチケット価格と席種決定のお知らせ",
       "date": "2026-11-25"
     },
     {

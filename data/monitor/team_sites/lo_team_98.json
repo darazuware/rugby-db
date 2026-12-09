@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-08T20:03:32+09:00",
+  "checked_at": "2026-12-09T13:17:41+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "7a666217c7d398fe"
+      "hash": "b872102b5b297d31"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "6c5d0ce64cd0b892"
+      "hash": "d9016b92260868fc"
     }
   ],
   "items": [
@@ -118,11 +118,6 @@
       "date": "2026-11-25"
     },
     {
-      "url": "https://www.shizuoka-bluerevs.com/news/3265",
-      "title": "SCHOOL 2026/11/20 12/11 女性向けタグラグビー体験 参加無料",
-      "date": "2026-11-20"
-    },
-    {
       "url": "https://www.shizuoka-bluerevs.com/news/3262",
       "title": "FAN CLUB 2026/11/20 12/20開幕戦 会員限定イベント参加者募集",
       "date": "2026-11-20"
@@ -156,11 +151,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3190",
       "title": "OTHERS 2026/9/17 スポンサーセールス担当スタッフ募集(キャリア採用)",
       "date": "2026-09-17"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3188",
-      "title": "EVENT 2026/9/16 愛車で静岡とホーム開幕戦を青く染めよう！",
-      "date": "2026-09-16"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3039",
