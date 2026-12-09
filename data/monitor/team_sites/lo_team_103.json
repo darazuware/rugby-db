@@ -3,54 +3,49 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-09T13:17:41+09:00",
+  "checked_at": "2026-12-09T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "9de81086628550b9"
+      "hash": "4dddf5af336a71d9"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "d4ec5277c37be06c"
+      "hash": "db7d237b2785eab4"
     }
   ],
   "items": [
     {
       "url": "https://www.bravelupus.com/news/261205/",
-      "title": "東芝ブレイブルーパス武蔵のホストゲームに川崎市民を招待します！（1/9：東京SG戦）",
+      "title": "東芝ブレイブルーパス武蔵のホストゲームに川崎市民を招待します！（1/9：東京SG戦） チケット 2026.12.05",
       "date": "2026-12-05"
     },
     {
       "url": "https://www.bravelupus.com/news/261205-2/",
-      "title": "まもなく50％ 新クラブハウス建設へご支援をよろしくお願いします。",
+      "title": "まもなく50％ 新クラブハウス建設へご支援をよろしくお願いします。 クラブ情報 2026.12.05",
       "date": "2026-12-05"
     },
     {
       "url": "https://www.bravelupus.com/news/260909/",
-      "title": "NTTジャパンラグビー リーグワン2026-27 ディビジョン1 試合日程・会場決定のお知らせ ※10-14節キックオフが発表されました",
-      "date": "2026-12-05"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/",
-      "title": "記事一覧",
+      "title": "NTTジャパンラグビー リーグワン2026-27 ディビジョン1 試合日程・会場決定のお知らせ ※10-14節キックオフが発表されました 試合情報 2026.12.05",
       "date": "2026-12-05"
     },
     {
       "url": "https://www.bravelupus.com/news/261202/",
-      "title": "2026沖縄キャンプがスタートしました",
+      "title": "2026沖縄キャンプがスタートしました クラブ情報 2026.12.02",
       "date": "2026-12-02"
     },
     {
       "url": "https://www.bravelupus.com/news/all_story/",
-      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.211更新）",
+      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.211更新） クラブ情報 2026.12.01",
       "date": "2026-12-01"
     },
     {
-      "url": "https://www.bravelupus.com/game/pregame_261128/",
-      "title": "結果詳細",
-      "date": "2026-11-28"
+      "url": "https://www.bravelupus.com/exclusive/story_211/",
+      "title": "物語りVol.211 2026年12月1日 【物語りVol.211】2026-27プレシーズンレポート（第５回）",
+      "date": "2026-12-01"
     },
     {
       "url": "https://www.bravelupus.com/news/261127/",
@@ -59,7 +54,7 @@
     },
     {
       "url": "https://www.bravelupus.com/news/261127-2/",
-      "title": "新商品グッズ販売のお知らせ",
+      "title": "新商品グッズ販売のお知らせ グッズ 2026.11.27",
       "date": "2026-11-27"
     },
     {
@@ -71,6 +66,11 @@
       "url": "https://www.bravelupus.com/news/261024/",
       "title": "(11/26更新) 【プレシーズンマッチ】11/28（土）vs クボタスピアーズ船橋・東京ベイ 観戦について",
       "date": "2026-11-26"
+    },
+    {
+      "url": "https://www.bravelupus.com/exclusive/story_210/",
+      "title": "物語りVol.210 2026年11月25日 【物語りVol.210】2026-27プレシーズンレポート（第４回）",
+      "date": "2026-11-25"
     },
     {
       "url": "https://www.bravelupus.com/news/261124/",
@@ -108,6 +108,11 @@
       "date": "2026-11-05"
     },
     {
+      "url": "https://www.bravelupus.com/exclusive/story_209/",
+      "title": "物語りVol.209 2026年11月5日 【物語りVol.209】クラウドファンディング第2弾が11月5日にスタート!!",
+      "date": "2026-11-05"
+    },
+    {
       "url": "https://www.bravelupus.com/news/261104/",
       "title": "男子日本代表 ネーションズチャンピオンシップ 大会登録メンバーのお知らせ",
       "date": "2026-11-04"
@@ -120,6 +125,11 @@
     {
       "url": "https://www.bravelupus.com/news/261030-2/",
       "title": "【クラウドファンディング】『One Team, One Place｜新たな拠点をみんなで』プロジェクト ご支援への御礼とご支援者様のご紹介",
+      "date": "2026-10-30"
+    },
+    {
+      "url": "https://www.bravelupus.com/exclusive/story_208/",
+      "title": "物語りVol.208 2026年10月30日 【物語りVol.208】2026-27プレシーズンレポート（第３回）",
       "date": "2026-10-30"
     },
     {
@@ -138,6 +148,11 @@
       "date": "2026-10-24"
     },
     {
+      "url": "https://www.bravelupus.com/exclusive/story_207/",
+      "title": "物語りVol.207 2026年10月20日 【物語りVol.207】2026-27プレシーズンレポート（第2回）",
+      "date": "2026-10-20"
+    },
+    {
       "url": "https://www.bravelupus.com/news/261016/",
       "title": "10/17(土) 埼玉パナソニックワイルドナイツ戦 マッチデープログラム情報",
       "date": "2026-10-16"
@@ -150,6 +165,11 @@
     {
       "url": "https://www.bravelupus.com/news/20261016_1/",
       "title": "【新設】 【ルーパス塾 川崎校 U12/U15クラス】",
+      "date": "2026-10-16"
+    },
+    {
+      "url": "https://www.bravelupus.com/exclusive/story_206/",
+      "title": "物語りVol.206 2026年10月16日 【物語りVol.206】新たなゲームモデルの構築へ",
       "date": "2026-10-16"
     },
     {
@@ -175,6 +195,11 @@
     {
       "url": "https://www.bravelupus.com/news/261009/",
       "title": "グッズ再販売のお知らせ",
+      "date": "2026-10-09"
+    },
+    {
+      "url": "https://www.bravelupus.com/exclusive/story_205/",
+      "title": "物語りVol.205 2026年10月9日 【物語りVol.205】チーム名称を変更!! 『東芝ブレイブルーパス武蔵』に!!",
       "date": "2026-10-09"
     },
     {
@@ -218,6 +243,11 @@
       "date": "2026-09-28"
     },
     {
+      "url": "https://www.bravelupus.com/exclusive/story_204/",
+      "title": "物語りVol.204 2026年9月25日 【物語りVol.204】2026-27 プレシーズンレポート（第1回）",
+      "date": "2026-09-25"
+    },
+    {
       "url": "https://www.bravelupus.com/news/260924/",
       "title": "【アジアプロジェクト】タイ代表 Pachara Polpathapee選手がチーム活動に参加しました。",
       "date": "2026-09-24"
@@ -226,6 +256,11 @@
       "url": "https://www.bravelupus.com/news/260924-2/",
       "title": "「ルーパス塾 夏期集中トレーニング2026」を実施しました",
       "date": "2026-09-24"
+    },
+    {
+      "url": "https://www.bravelupus.com/exclusive/story_203/",
+      "title": "物語りVol.203 2026年8月11日 【物語りVol.203】唯一無二のふたつの魂～豊島翔平（後編）",
+      "date": "2026-08-11"
     }
   ]
 }

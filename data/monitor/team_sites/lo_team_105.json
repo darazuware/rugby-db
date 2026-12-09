@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "栃木ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-09T13:17:41+09:00",
+  "checked_at": "2026-12-09T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "b8a69f6bce1a0aaf"
+      "hash": "51b8ed6ba9ae928f"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "96d040b40265b34b"
+      "hash": "ab63639db78b4187"
     }
   ],
   "items": [
@@ -33,13 +33,18 @@
       "date": "2026-12-09"
     },
     {
+      "url": "https://www.honda-heat.jp/news/2518/",
+      "title": "トピックス 2026.12.9 【ホストゲームイベント】試合後は選手と乾杯！交流イベント『AFTER MATCH HAB』開催！",
+      "date": "2026-12-09"
+    },
+    {
       "url": "https://www.honda-heat.jp/news/2517/",
       "title": "トピックス 2026.12.8 【ホストゲームイベント】 ホンスタの魅力をガイド！『HEATPIA WALK』開催決定！",
       "date": "2026-12-08"
     },
     {
       "url": "https://www.honda-heat.jp/news/2516/",
-      "title": "トピックス 2026.12.8 栃木ホンダヒートのホストゲームに熱狂の楽園「HEATPIA」が誕生！",
+      "title": "トピックス 2026.12.8 栃木ホンダヒートのホストゲームに熱狂の楽園「HEATPIA」が誕生！-ソニーミュージックグループとの共創で、心躍るエンタテインメント空間へ-",
       "date": "2026-12-08"
     },
     {
@@ -59,7 +64,7 @@
     },
     {
       "url": "https://www.honda-heat.jp/news/2511/",
-      "title": "トピックス 2026.12.8 ホンダヒート・グリーンスタジアムに『HEATPIA』が誕生！",
+      "title": "トピックス 2026.12.8 「HEATPIA」とは？ 新たな熱狂が、ここから始まる！",
       "date": "2026-12-08"
     },
     {
@@ -141,11 +146,6 @@
       "url": "https://www.honda-heat.jp/news/2494/",
       "title": "トピックス 2026.11.21 【ホストゲームイベント】 12月12日（土）リーグワン第１節 遊んで、考えて、仲間とチャレンジ！ 生きる力を育む 『本気のヒート授業』 参加者募集！",
       "date": "2026-11-21"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2496/",
-      "title": "トピックス 2026.11.20 【ホストゲームイベント】HEATERの声を、選手たちの力に！ 「WALL OF VOICES」",
-      "date": "2026-11-20"
     },
     {
       "url": "https://www.honda-heat.jp/news/2474/",

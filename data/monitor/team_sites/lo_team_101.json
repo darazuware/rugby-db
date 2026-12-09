@@ -3,31 +3,51 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-09T13:17:41+09:00",
+  "checked_at": "2026-12-09T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "240af5ac801357af"
+      "hash": "26652192f68da6f5"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "5ae93713be2c81f9"
+      "hash": "03303b29adece629"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
-      "hash": "4060fee574008fd8"
+      "hash": "4a1246aa80812438"
     },
     {
       "url": "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/",
-      "hash": "b0e00fafdf90484a"
+      "hash": "22cafcec4a53e637"
     }
   ],
   "items": [
     {
+      "url": "https://www.kobesteelers.com/news/post37464/",
+      "title": "2026/12/9 チーム 2026-27シーズンオフィシャルスーツTAKEO KIKUCHI（タケオキクチ）新モデルのお知らせ",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37425/",
+      "title": "2026/12/9 社会貢献 神戸市が取り組む「森の未来都市 神戸」のPR動画が完成しました",
+      "date": "2026-12-09"
+    },
+    {
       "url": "https://www.kobesteelers.com/news/post37421/",
       "title": "2026/12/9 普及 【レポート】神戸市立樫野台小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/2026-27halftime-round01/",
+      "title": "2026/12/9 イベント・地域連携 NTTリーグワン2026-27 第1節「お楽しみLINE抽選会」のご案内",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.kobesteelers.com/leagueone-2026_27/round01/",
+      "title": "2026/12/9 試合 【更新】NTTリーグワン2026-27 ホストゲーム第1節 特設ページを公開いたしました！",
       "date": "2026-12-09"
     },
     {
@@ -196,11 +216,6 @@
       "date": "2026-11-27"
     },
     {
-      "url": "https://www.kobesteelers.com/leagueone-2026_27/round01/",
-      "title": "2026/11/27 試合 【更新】NTTリーグワン2026-27 ホストゲーム第1節 特設ページを公開いたしました！",
-      "date": "2026-11-27"
-    },
-    {
       "url": "https://www.kobesteelers.com/game/post34945/",
       "title": "2026/11/27 試合 11月28日(土)プレシーズンマッチ 花園近鉄ライナーズ戦 出場メンバーのお知らせ",
       "date": "2026-11-27"
@@ -209,21 +224,6 @@
       "url": "https://www.kobesteelers.com/news/post36948/",
       "title": "2026/11/26 普及 【レポート】神戸市立多聞の丘小学校でタグラグビー教室を実施しました",
       "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36893/",
-      "title": "2026/11/26 チーム 11月28日(土)「ネーションズチャンピオンシップ2026」ウェールズ代表戦メンバー選出のお知らせ",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36850/",
-      "title": "2026/11/26 パートナー コベルコ神戸スティーラーズ×淡路屋 「コベルコ神戸スティーラーズひっぱりだこ飯」のご紹介",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36966/",
-      "title": "2026/11/25 メディア 【ライブ配信】11月28日(土)プレシーズンマッチ花園近鉄ライナーズ戦 ライブ配信のお知らせ",
-      "date": "2026-11-25"
     },
     {
       "url": "https://www.kobesteelers.com/news/post36881/",

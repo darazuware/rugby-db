@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T13:17:41+09:00",
+  "checked_at": "2026-12-09T20:03:32+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -9,14 +9,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://urayasu-d-rocks.com/news/partner/index_2127.html",
-          "title": "パートナー 2026.12.09 浦安D-Rocks 2026-27シーズン パートナー決定のお知らせ",
-          "date": "2026-12-09",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://urayasu-d-rocks.com/",
         "https://urayasu-d-rocks.com/news/"
@@ -33,8 +26,20 @@
       "item_count": 60,
       "new_items": [
         {
-          "url": "https://www.kobesteelers.com/news/post37421/",
-          "title": "2026/12/9 普及 【レポート】神戸市立樫野台小学校でタグラグビー教室を実施しました",
+          "url": "https://www.kobesteelers.com/news/post37464/",
+          "title": "2026/12/9 チーム 2026-27シーズンオフィシャルスーツTAKEO KIKUCHI（タケオキクチ）新モデルのお知らせ",
+          "date": "2026-12-09",
+          "category": null
+        },
+        {
+          "url": "https://www.kobesteelers.com/news/post37425/",
+          "title": "2026/12/9 社会貢献 神戸市が取り組む「森の未来都市 神戸」のPR動画が完成しました",
+          "date": "2026-12-09",
+          "category": null
+        },
+        {
+          "url": "https://www.kobesteelers.com/news/2026-27halftime-round01/",
+          "title": "2026/12/9 イベント・地域連携 NTTリーグワン2026-27 第1節「お楽しみLINE抽選会」のご案内",
           "date": "2026-12-09",
           "category": null
         }
@@ -56,10 +61,7 @@
       "first_run": false,
       "item_count": 38,
       "new_items": [],
-      "changed_pages": [
-        "https://panasonic.co.jp/sports/wildknights/",
-        "https://panasonic.co.jp/sports/wildknights/news/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -69,9 +71,67 @@
       "official_url": "https://www.bravelupus.com/",
       "status": "ok",
       "first_run": false,
-      "item_count": 42,
-      "new_items": [],
-      "changed_pages": [],
+      "item_count": 49,
+      "new_items": [
+        {
+          "url": "https://www.bravelupus.com/exclusive/story_211/",
+          "title": "物語りVol.211 2026年12月1日 【物語りVol.211】2026-27プレシーズンレポート（第５回）",
+          "date": "2026-12-01",
+          "category": null
+        },
+        {
+          "url": "https://www.bravelupus.com/exclusive/story_210/",
+          "title": "物語りVol.210 2026年11月25日 【物語りVol.210】2026-27プレシーズンレポート（第４回）",
+          "date": "2026-11-25",
+          "category": null
+        },
+        {
+          "url": "https://www.bravelupus.com/exclusive/story_209/",
+          "title": "物語りVol.209 2026年11月5日 【物語りVol.209】クラウドファンディング第2弾が11月5日にスタート!!",
+          "date": "2026-11-05",
+          "category": null
+        },
+        {
+          "url": "https://www.bravelupus.com/exclusive/story_208/",
+          "title": "物語りVol.208 2026年10月30日 【物語りVol.208】2026-27プレシーズンレポート（第３回）",
+          "date": "2026-10-30",
+          "category": null
+        },
+        {
+          "url": "https://www.bravelupus.com/exclusive/story_207/",
+          "title": "物語りVol.207 2026年10月20日 【物語りVol.207】2026-27プレシーズンレポート（第2回）",
+          "date": "2026-10-20",
+          "category": null
+        },
+        {
+          "url": "https://www.bravelupus.com/exclusive/story_206/",
+          "title": "物語りVol.206 2026年10月16日 【物語りVol.206】新たなゲームモデルの構築へ",
+          "date": "2026-10-16",
+          "category": null
+        },
+        {
+          "url": "https://www.bravelupus.com/exclusive/story_205/",
+          "title": "物語りVol.205 2026年10月9日 【物語りVol.205】チーム名称を変更!! 『東芝ブレイブルーパス武蔵』に!!",
+          "date": "2026-10-09",
+          "category": null
+        },
+        {
+          "url": "https://www.bravelupus.com/exclusive/story_204/",
+          "title": "物語りVol.204 2026年9月25日 【物語りVol.204】2026-27 プレシーズンレポート（第1回）",
+          "date": "2026-09-25",
+          "category": null
+        },
+        {
+          "url": "https://www.bravelupus.com/exclusive/story_203/",
+          "title": "物語りVol.203 2026年8月11日 【物語りVol.203】唯一無二のふたつの魂～豊島翔平（後編）",
+          "date": "2026-08-11",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.bravelupus.com/",
+        "https://www.bravelupus.com/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -82,38 +142,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4429/",
-          "title": "2026.12.9 トピックス 2026-27シーズン新加入選手",
-          "date": "2026-12-09",
-          "category": "roster"
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4415",
-          "title": "【グッズ】12/12(土) 神戸S戦 新商品情報 グッズ 試合情報 2026.12.08",
-          "date": "2026-12-08",
-          "category": null
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4428/",
-          "title": "2026.12.8 グッズ 【グッズ】2026-27開幕応援福袋",
-          "date": "2026-12-08",
-          "category": null
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4427/",
-          "title": "2026.12.8 グッズ 【グッズ】2026-27オーセン＆レプリカジャージー受注（12月受注）",
-          "date": "2026-12-08",
-          "category": null
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4426/",
-          "title": "2026.12.8 グッズ 【グッズ】2026-27プレイヤーズアイテム第３弾",
-          "date": "2026-12-08",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://verblitz.toyotatimes-sports.toyota/"
       ],
@@ -129,21 +158,9 @@
       "item_count": 29,
       "new_items": [
         {
-          "url": "https://www.honda-heat.jp/news/2519/",
-          "title": "トピックス 2026.12.9 【ホストゲームイベント】 12月27日（日）リーグワン第３節 生きる力を育む 『本気のヒート授業』 参加者募集！今回は、親子で楽しむプログラムと、みんなで楽しむプログラムの2部制で開催します！",
+          "url": "https://www.honda-heat.jp/news/2518/",
+          "title": "トピックス 2026.12.9 【ホストゲームイベント】試合後は選手と乾杯！交流イベント『AFTER MATCH HAB』開催！",
           "date": "2026-12-09",
-          "category": null
-        },
-        {
-          "url": "https://www.honda-heat.jp/news/2517/",
-          "title": "トピックス 2026.12.8 【ホストゲームイベント】 ホンスタの魅力をガイド！『HEATPIA WALK』開催決定！",
-          "date": "2026-12-08",
-          "category": null
-        },
-        {
-          "url": "https://www.honda-heat.jp/news/2514/",
-          "title": "イベント 2026.12.8 【ホストゲームイベント】栃木県で開催するホストゲーム全試合でフードドライブを実施！",
-          "date": "2026-12-08",
           "category": null
         }
       ],
@@ -161,14 +178,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261209.html",
-          "title": "2026-12-09 2026-27シーズン オフィシャルパートナーのお知らせ",
-          "date": "2026-12-09",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.mhi.com/jp/company/sports/dynaboars/",
         "https://www.mhi.com/jp/company/sports/dynaboars/news"
@@ -183,29 +193,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 14,
-      "new_items": [
-        {
-          "url": "https://www.canon-eagles.jp/gameinfo/info/2026-2027/20261213.html",
-          "title": "詳細・チケット情報",
-          "date": "2026-12-13",
-          "category": null
-        },
-        {
-          "url": "https://www.canon-eagles.jp/news/interview/20261209.html",
-          "title": "2026.12.09 INTERVIEW 【新加入選手インタビュー】HO ナサニエル・ポレ",
-          "date": "2026-12-09",
-          "category": "roster"
-        },
-        {
-          "url": "https://www.canon-eagles.jp/activities/activity/20261204.html",
-          "title": "2026.12.09 TEAM 横浜市区民ご招待企画",
-          "date": "2026-12-09",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
-        "https://www.canon-eagles.jp/",
-        "https://www.canon-eagles.jp/news/",
         "https://www.canon-eagles.jp/news/info/2026.html"
       ],
       "rename_signals": []
@@ -220,8 +209,14 @@
       "item_count": 5,
       "new_items": [
         {
-          "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261209a.html",
-          "title": "2026-27シーズン開幕にむけて世田谷区を表敬訪問しました",
+          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261209b.html",
+          "title": "第5節 栃木ホンダヒート戦 チケット販売及びRAMOVE会員限定イベントのお知らせ",
+          "date": "2026-12-09",
+          "category": null
+        },
+        {
+          "url": "https://blackrams-tokyo.com/news/fanzone/2026-2027/20261209c.html",
+          "title": "RAMOVE会員限定「RamShot」プレシーズンマッチ2026 写真販売のお知らせ",
           "date": "2026-12-09",
           "category": null
         }
@@ -239,17 +234,9 @@
       "status": "ok",
       "first_run": false,
       "item_count": 60,
-      "new_items": [
-        {
-          "url": "https://www.kubota-spears.com/news/2026/12/09/120000.html",
-          "title": "2026.12.09 ニュース・トピックス",
-          "date": "2026-12-09",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
-        "https://www.kubota-spears.com/",
-        "https://www.kubota-spears.com/news/"
+        "https://www.kubota-spears.com/"
       ],
       "rename_signals": []
     },
@@ -261,7 +248,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 31,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3306",
+          "title": "2026.12.9[WED] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（11/30～12/4）",
+          "date": "2026-12-09",
+          "category": null
+        },
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3237",
+          "title": "2026.12.9[WED] EVENT 【各試合80名限定】タオルを振って豪華景品を獲得しよう！",
+          "date": "2026-12-09",
+          "category": "roster"
+        }
+      ],
       "changed_pages": [
         "https://www.shizuoka-bluerevs.com/",
         "https://www.shizuoka-bluerevs.com/news"
@@ -276,24 +276,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/izrc2526.html",
-          "title": "2026年 12月 9日 IZZY Recycle 2025-26活動報告について いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 IZZY Recycle 2025-2…",
-          "date": "2026-12-09",
-          "category": null
-        },
-        {
-          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/2627spca.html",
-          "title": "2026年 12月 9日 2026-27シーズンオフィシャルパートナー決定のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、東京サントリーサンゴリアスは、…",
-          "date": "2026-12-09",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.suntory.co.jp/culture-sports/sungoliath/",
-        "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -316,8 +300,18 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.kyudenvoltex.com/news/1034",
+          "title": "地域・社会貢献 2026年12月09日 NEW 北九州市立鴨生田小学校ラグビー体験授業を実施しました",
+          "date": "2026-12-09",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.kyudenvoltex.com/",
+        "https://www.kyudenvoltex.com/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -328,8 +322,181 @@
       "status": "ok",
       "first_run": false,
       "item_count": 47,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://blue-sharks.jp/topics/",
+          "title": "すべての記事",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/top-schedule/",
+          "title": "トップ スケジュール",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/team/mascot/",
+          "title": "鮫太朗の紹介",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/team/host/",
+          "title": "ホストのご案内",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/team/history/",
+          "title": "チームの歴史",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/team/",
+          "title": "チーム情報",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/schedule-and-result/",
+          "title": "試合日程・結果",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/partners-needed/",
+          "title": "パートナー募集",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/partner/",
+          "title": "スポンサー&パートナー",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/official-app/",
+          "title": "公式アプリ",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/members/",
+          "title": "選手・メンバー",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/host-game/",
+          "title": "ホストゲーム情報一覧",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/game-guide/rule/",
+          "title": "今さら聞けないルール",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/game-guide/highlights/",
+          "title": "見どころはコレだ！",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/game-guide/faq/",
+          "title": "観戦についてのFAQ",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/game-guide/dictionary/",
+          "title": "ラグビー用語辞典",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/game-guide/2027-1-9-%e3%83%af%e3%83%b3%e3%82%b7%e3%83%9f%e3%82%ba%e3%83%87%e3%83%bc/",
+          "title": "2027年1月9日ワンシミズデー",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/game-guide/",
+          "title": "初めての観戦NAVI",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/fanclub/",
+          "title": "ファンクラブ",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/category/training-report/",
+          "title": "研修レポート",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/category/news/",
+          "title": "ニュース",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/category/media-info/",
+          "title": "メディア情報",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/category/match-report/",
+          "title": "マッチレポート",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/category/game-info/",
+          "title": "試合情報",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/category/event/",
+          "title": "イベント",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/category/activity/",
+          "title": "普及活動",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/academy/",
+          "title": "ACADEMY",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://blue-sharks.jp/news/2026/12/27237/",
+          "title": "新加入スタッフのお知らせ",
+          "date": "2026-12-27",
+          "category": "roster"
+        }
+      ],
+      "changed_pages": [
+        "https://blue-sharks.jp/",
+        "https://blue-sharks.jp/topics/",
+        "https://blue-sharks.jp/category/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -356,8 +523,7 @@
       "item_count": 27,
       "new_items": [],
       "changed_pages": [
-        "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/"
+        "https://hanazono-liners.jp/"
       ],
       "rename_signals": []
     },
@@ -369,9 +535,17 @@
       "status": "ok",
       "first_run": false,
       "item_count": 42,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://docomo-rugby.jp/news/detail.html?id=9035",
+          "title": "お知らせ 2026年12月9日 2026-27シーズンオフィシャルスポンサー決定のお知らせ",
+          "date": "2026-12-09",
+          "category": null
+        }
+      ],
       "changed_pages": [
-        "https://docomo-rugby.jp/"
+        "https://docomo-rugby.jp/",
+        "https://docomo-rugby.jp/news/"
       ],
       "rename_signals": []
     },
@@ -383,14 +557,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 45,
-      "new_items": [
-        {
-          "url": "https://www.kurita-watergush.jp/20261209-2/",
-          "title": "私とWATER GUSH #47 テビタ・ラトゥー CTB ニュージーランドから昭島、そして世界へ 2026/12/09",
-          "date": "2026-12-09",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.kurita-watergush.jp/",
         "https://www.kurita-watergush.jp/news/"
@@ -468,17 +635,17 @@
   ],
   "highlights": [
     {
-      "source": "トヨタヴェルブリッツ",
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4429/",
-      "title": "2026.12.9 トピックス 2026-27シーズン新加入選手",
+      "source": "ヤマハ静岡ブルーレヴズ",
+      "url": "https://www.shizuoka-bluerevs.com/news/3237",
+      "title": "2026.12.9[WED] EVENT 【各試合80名限定】タオルを振って豪華景品を獲得しよう！",
       "date": "2026-12-09",
       "category": "roster"
     },
     {
-      "source": "横浜キヤノンイーグルス",
-      "url": "https://www.canon-eagles.jp/news/interview/20261209.html",
-      "title": "2026.12.09 INTERVIEW 【新加入選手インタビュー】HO ナサニエル・ポレ",
-      "date": "2026-12-09",
+      "source": "清水建設江東ブルーシャークス",
+      "url": "https://blue-sharks.jp/news/2026/12/27237/",
+      "title": "新加入スタッフのお知らせ",
+      "date": "2026-12-27",
       "category": "roster"
     }
   ],

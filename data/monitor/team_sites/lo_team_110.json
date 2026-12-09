@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-09T13:17:41+09:00",
+  "checked_at": "2026-12-09T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "f90cabeb9bc593a8"
+      "hash": "8d228ee494fed252"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "4f1f37cd28629f4c"
+      "hash": "aa9778104d3a6d1e"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://www.kyudenvoltex.com/news/1030",
       "title": "チケット・ 試合情報",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1034",
+      "title": "地域・社会貢献 2026年12月09日 NEW 北九州市立鴨生田小学校ラグビー体験授業を実施しました",
+      "date": "2026-12-09"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1033",
@@ -116,11 +121,6 @@
       "url": "https://www.kyudenvoltex.com/news/1017",
       "title": "地域・社会貢献 2026年11月02日 唐津市立馬渡小中学校でタグラグビー教室を実施しました",
       "date": "2026-11-02"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/1016",
-      "title": "地域・社会貢献 2026年10月29日 北九州市立筒井小学校でラグビー体験授業を実施しました",
-      "date": "2026-10-29"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1015",

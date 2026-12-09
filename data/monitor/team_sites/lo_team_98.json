@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-09T13:17:41+09:00",
+  "checked_at": "2026-12-09T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "b872102b5b297d31"
+      "hash": "c0c193837f126aae"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "d9016b92260868fc"
+      "hash": "0245c35e87108af7"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3306",
+      "title": "2026.12.9[WED] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（11/30～12/4）",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3237",
+      "title": "2026.12.9[WED] EVENT 【各試合80名限定】タオルを振って豪華景品を獲得しよう！",
+      "date": "2026-12-09"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3167",
       "title": "TEAM 2026/12/8 【12月】トレーニングを一般公開",
@@ -105,16 +115,6 @@
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3280",
       "title": "2026.11.25[WED] TICKET 今シーズンも登場！ いちご付きテーブルシート",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3279",
-      "title": "2026.11.25[WED] TICKET 1月と2月開催のホームゲーム2試合は11/30(月)から先行発売",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3278",
-      "title": "2026.11.25[WED] SPONSOR 第7節のマッチデーパートナーに日本軽金属ホールディングス株式会社が決定",
       "date": "2026-11-25"
     },
     {

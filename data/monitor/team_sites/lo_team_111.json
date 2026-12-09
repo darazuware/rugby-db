@@ -3,24 +3,164 @@
   "league": "league-one-d2",
   "name": "清水建設江東ブルーシャークス",
   "official_url": "https://blue-sharks.jp/",
-  "checked_at": "2026-12-09T13:17:41+09:00",
+  "checked_at": "2026-12-09T20:03:32+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blue-sharks.jp/",
-      "hash": "34f72b590c0b4083"
+      "hash": "48798e2808b2f870"
     },
     {
       "url": "https://blue-sharks.jp/topics/",
-      "hash": "73acd37d0cd0d85c"
+      "hash": "76c514234e577f7f"
     },
     {
       "url": "https://blue-sharks.jp/category/news/",
-      "hash": "62f404cb1d9b725b"
+      "hash": "7dd6717224760249"
     }
   ],
   "items": [
+    {
+      "url": "https://blue-sharks.jp/topics/",
+      "title": "すべての記事",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/top-schedule/",
+      "title": "トップ スケジュール",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/team/mascot/",
+      "title": "鮫太朗の紹介",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/team/host/",
+      "title": "ホストのご案内",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/team/history/",
+      "title": "チームの歴史",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/team/",
+      "title": "チーム情報",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/schedule-and-result/",
+      "title": "試合日程・結果",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/partners-needed/",
+      "title": "パートナー募集",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/partner/",
+      "title": "スポンサー&パートナー",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/official-app/",
+      "title": "公式アプリ",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/members/",
+      "title": "選手・メンバー",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/host-game/",
+      "title": "ホストゲーム情報一覧",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/game-guide/rule/",
+      "title": "今さら聞けないルール",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/game-guide/highlights/",
+      "title": "見どころはコレだ！",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/game-guide/faq/",
+      "title": "観戦についてのFAQ",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/game-guide/dictionary/",
+      "title": "ラグビー用語辞典",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/game-guide/2027-1-9-%e3%83%af%e3%83%b3%e3%82%b7%e3%83%9f%e3%82%ba%e3%83%87%e3%83%bc/",
+      "title": "2027年1月9日ワンシミズデー",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/game-guide/",
+      "title": "初めての観戦NAVI",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/fanclub/",
+      "title": "ファンクラブ",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/category/training-report/",
+      "title": "研修レポート",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/category/news/",
+      "title": "ニュース",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/category/media-info/",
+      "title": "メディア情報",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/category/match-report/",
+      "title": "マッチレポート",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/category/game-info/",
+      "title": "試合情報",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/category/event/",
+      "title": "イベント",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/category/activity/",
+      "title": "普及活動",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/academy/",
+      "title": "ACADEMY",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://blue-sharks.jp/news/2026/12/27237/",
+      "title": "新加入スタッフのお知らせ",
+      "date": "2026-12-27"
+    },
     {
       "url": "https://blue-sharks.jp/activity/2026/12/27197/",
       "title": "12月2日「タグラグビー教室」開催のご報告",
@@ -82,18 +222,13 @@
       "date": "2026-11-26"
     },
     {
-      "url": "https://blue-sharks.jp/activity/2026/11/26643/",
-      "title": "9月30日・10月28日「ラグビー体験教室」開催のご報告",
-      "date": "2026-11-26"
-    },
-    {
       "url": "https://blue-sharks.jp/news/2026/10/25714/",
-      "title": "2026-27シーズン キャプテン·リーダーズ及びチームスローガン決定のお知らせ",
+      "title": "ニュース 2026-27シーズン キャプテン·リーダーズ及びチームスローガン決定のお知らせ",
       "date": "2026-10-25"
     },
     {
       "url": "https://blue-sharks.jp/news/2026/10/25587/",
-      "title": "DAZN年間視聴パス（リーグワンクラブ）販売のお知らせ",
+      "title": "ニュース DAZN年間視聴パス（リーグワンクラブ）販売のお知らせ",
       "date": "2026-10-25"
     },
     {
@@ -107,84 +242,9 @@
       "date": "2026-10-25"
     },
     {
-      "url": "https://blue-sharks.jp/match-report/2026/10/25967/",
-      "title": "◇東芝ブレイブルーパス武蔵戦マッチレポート",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/match-report/2026/10/25678/",
-      "title": "◇静岡ブルーレヴズ戦マッチレポート",
-      "date": "2026-10-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/activity/2026/10/25692/",
-      "title": "10月17日 「ラグビー体験教室」開催のご報告",
-      "date": "2026-10-25"
-    },
-    {
       "url": "https://blue-sharks.jp/news/2026/09/25502/",
       "title": "ニュース Jヴィレッジラグビークリニックレポート",
       "date": "2026-09-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/schedule-and-result/2026/08/25222/",
-      "title": "試合情報",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/schedule-and-result/2026/08/25217/",
-      "title": "試合情報",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/schedule-and-result/2026/08/25113/",
-      "title": "試合情報",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/schedule-and-result/2026/08/25107/",
-      "title": "試合情報",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/schedule-and-result/2026/08/25101/",
-      "title": "試合情報",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/schedule-and-result/2026/08/25095/",
-      "title": "試合情報",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/schedule-and-result/2026/08/25089/",
-      "title": "試合情報",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/schedule-and-result/2026/08/25082/",
-      "title": "試合情報",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/schedule-and-result/2026/08/25077/",
-      "title": "試合情報",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/schedule-and-result/2026/08/25067/",
-      "title": "試合情報",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2026/08/25258/",
-      "title": "グロスターラグビー研修レポート Vol.9（長谷銀次朗）",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2026/08/25250/",
-      "title": "グロスターラグビー研修レポート Vol.8（坂本和城）",
-      "date": "2026-08-25"
     },
     {
       "url": "https://blue-sharks.jp/news/2026/08/25244/",
@@ -192,69 +252,9 @@
       "date": "2026-08-25"
     },
     {
-      "url": "https://blue-sharks.jp/news/2026/08/25236/",
-      "title": "ヤローズタラナキブルズ研修レポート Vol.7 (浦野龍基)",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2026/08/25233/",
-      "title": "グロスターラグビー研修レポート Vol.7（西端玄汰）",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2026/08/25227/",
-      "title": "ヤローズタラナキブルズ研修レポート Vol.6 (松尾磨人)",
-      "date": "2026-08-25"
-    },
-    {
       "url": "https://blue-sharks.jp/news/2026/08/25194/",
       "title": "ニュース 2026-27シーズン 新加入選手のお知らせ",
       "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2026/08/25186/",
-      "title": "ニュース 2026-27 シーズンプレシーズンマッチスケジュール決定のお知らせ",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2026/08/25060/",
-      "title": "ニュース NTTジャパンラグビーリーグワン 2026-27 大会日程決定のお知らせ",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2026/05/24753/",
-      "title": "NTTジャパンラグビー リーグワン2025-26D1/D2入替戦進出のお知らせ",
-      "date": "2026-05-24"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2026/05/24695/",
-      "title": "リーグワン2025-26ディビジョン2第14節日本製鉄釜石シーウェイブス戦開催会場変更のお知らせ",
-      "date": "2026-05-24"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2026/05/24580/",
-      "title": "ファン感謝祭2025-26 イベント内容変更のご案内",
-      "date": "2026-05-24"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2026/03/24403/",
-      "title": "3/14（土）青鮫祭り2026「小島よしおステージショー」",
-      "date": "2026-03-24"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2025/11/23835/",
-      "title": "1/10（土）ホストゲーム第2戦情報",
-      "date": "2025-11-23"
-    },
-    {
-      "url": "https://blue-sharks.jp/members/standoff/2025/11/23577/",
-      "title": "ビリー・バーンズ",
-      "date": "2025-11-23"
-    },
-    {
-      "url": "https://blue-sharks.jp/members/flanker/2025/11/23465/",
-      "title": "シオネ・タリトゥイ",
-      "date": "2025-11-23"
     }
   ]
 }
