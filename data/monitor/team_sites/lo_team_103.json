@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-09T20:03:32+09:00",
+  "checked_at": "2026-12-10T13:18:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "4dddf5af336a71d9"
+      "hash": "af43314741ce110a"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "db7d237b2785eab4"
+      "hash": "079141bf3e73c851"
     }
   ],
   "items": [
+    {
+      "url": "https://www.bravelupus.com/news/%f0%9f%93%ba%e3%80%90%e4%ba%88%e5%91%8a%e3%80%91%e3%83%aa%e3%83%bc%e3%82%b0%e9%96%8b%e5%b9%95%e7%9b%b4%e5%89%8dlive/",
+      "title": "📺【予告】リーグ開幕直前LIVE配信（クラファン＆開幕戦） 2026.12.09",
+      "date": "2026-12-09"
+    },
     {
       "url": "https://www.bravelupus.com/news/261205/",
       "title": "東芝ブレイブルーパス武蔵のホストゲームに川崎市民を招待します！（1/9：東京SG戦） チケット 2026.12.05",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.bravelupus.com/news/261127-2/",
-      "title": "新商品グッズ販売のお知らせ グッズ 2026.11.27",
+      "title": "新商品グッズ販売のお知らせ",
       "date": "2026-11-27"
     },
     {

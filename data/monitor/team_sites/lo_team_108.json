@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-09T20:03:32+09:00",
+  "checked_at": "2026-12-10T13:18:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "7fb449726fca4f2c"
+      "hash": "4179b52d46047271"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261210a.html",
+      "title": "ジャパンフーズシステム×ブラックラムズ東京 2025-26シーズン 「食」に関する取り組みレポート",
+      "date": "2026-12-10"
+    },
     {
       "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261209a.html",
       "title": "2026-27シーズン開幕にむけて世田谷区を表敬訪問しました",
@@ -31,11 +36,6 @@
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261208b.html",
       "title": "第1節 東京サントリーサンゴリアス戦 グッズ販売のお知らせ",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261208a.html",
-      "title": "2026-27シーズン ビジター戦におけるグッズ売店決済方法についてのお知らせ",
       "date": "2026-12-08"
     }
   ]

@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-09T20:03:32+09:00",
+  "checked_at": "2026-12-10T13:18:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "aeae8626cb3c897e"
+      "hash": "0bc8b8fdc4935f2b"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "cb8601e1d874bd13"
+      "hash": "f6eb7bdceb01995c"
     }
   ],
   "items": [
@@ -26,6 +26,11 @@
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/",
       "title": "試合日程一覧",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261209_01/",
+      "title": "ファンクラブ 2026年12月10日 ワイルドナイツファンクラブ＜会場限定＞新規入会キャンペーンのご案内 ニュースを見る",
+      "date": "2026-12-10"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261127_01/",
@@ -185,11 +190,6 @@
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2025/20251227_02/",
       "title": "ファンクラブ 2025年12月27日 【イベント情報】1月10日（土）静岡BR戦で選手サイン入りグッズ当たる「お正月ス... ニュースを見る",
-      "date": "2025-12-27"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2025/20251227_01/",
-      "title": "ファンクラブ 2025年12月27日 12月21日（日）浦安D-Rocks戦のファンクラブ会員来場スタンプ押印に関する... ニュースを見る",
       "date": "2025-12-27"
     },
     {

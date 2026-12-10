@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-09T20:03:32+09:00",
+  "checked_at": "2026-12-10T13:18:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "df3f1699ce278bbc"
+      "hash": "f6e5f7b82c2333de"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "b36700cac8646189"
+      "hash": "23f97cff8b241f5f"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261210.html",
+      "title": "2026-12-10 2026-27シーズン ニックネーム選手グッズ・選手タオル（第2回）受注販売のお知らせ",
+      "date": "2026-12-10"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261209.html",
       "title": "2026-12-09 2026-27シーズン オフィシャルパートナーのお知らせ",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261127.html",
-      "title": "2026-11-27 日本代表｜チャーリー・ローレンス選手、淺岡俊亮選手がウェールズ代表戦の試合登録メンバーに選出",
+      "title": "2026-11-27 [ チーム ] [ メディア ] 日本代表｜チャーリー・ローレンス選手、淺岡俊亮選手がウェールズ代表戦の試合登録メンバーに選出",
       "date": "2026-11-27"
     },
     {
@@ -210,11 +215,6 @@
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261008.html-0",
       "title": "2026-10-08 [ チーム ] [ メディア ] 男子セブンズ日本代表｜男子SDS福岡合宿 参加メンバーに服部航大選手が選出",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261008.html",
-      "title": "2026-10-08 [ チーム ] [ メディア ] 15人制男子日本代表｜別府合宿参加メンバーにチャーリー・ローレンス選手が選出",
       "date": "2026-10-08"
     }
   ]

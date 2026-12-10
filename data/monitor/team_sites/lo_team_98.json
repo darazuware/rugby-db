@@ -3,23 +3,33 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-09T20:03:32+09:00",
+  "checked_at": "2026-12-10T13:18:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "c0c193837f126aae"
+      "hash": "1d23b8ead04b262d"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "0245c35e87108af7"
+      "hash": "e75f76a4e0f3b283"
     }
   ],
   "items": [
     {
+      "url": "https://www.shizuoka-bluerevs.com/news/3300",
+      "title": "2026.12.10[THU] OTHERS 試合の日も、日常のひとときも。ブルーレヴズ公式Spotifyプレイリスト公開",
+      "date": "2026-12-10"
+    },
+    {
       "url": "https://www.shizuoka-bluerevs.com/news/3306",
       "title": "2026.12.9[WED] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（11/30～12/4）",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3302",
+      "title": "2026.12.9[WED] GOODS スヌーピーデザイン オリジナルタオルを12/13(日)より発売",
       "date": "2026-12-09"
     },
     {
@@ -103,21 +113,6 @@
       "date": "2026-11-27"
     },
     {
-      "url": "https://www.shizuoka-bluerevs.com/news/3282",
-      "title": "2026.11.25[WED] TICKET 1月16日(土)も［ペア観戦シート］でゆったり観戦！",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3281",
-      "title": "2026.11.25[WED] TICKET 新年恒例企画！ ガチャチケットで運だめし！",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3280",
-      "title": "2026.11.25[WED] TICKET 今シーズンも登場！ いちご付きテーブルシート",
-      "date": "2026-11-25"
-    },
-    {
       "url": "https://www.shizuoka-bluerevs.com/news/3262",
       "title": "FAN CLUB 2026/11/20 12/20開幕戦 会員限定イベント参加者募集",
       "date": "2026-11-20"
@@ -151,6 +146,11 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3190",
       "title": "OTHERS 2026/9/17 スポンサーセールス担当スタッフ募集(キャリア採用)",
       "date": "2026-09-17"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3165",
+      "title": "2026.9.9[WED] TEAM ホーム開幕は12月20日！NTTジャパンラグビー リーグワン2026-27日程決定！",
+      "date": "2026-09-09"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3039",
