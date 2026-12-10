@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "クリタウォーターガッシュ昭島",
   "official_url": "https://www.kurita-watergush.jp/",
-  "checked_at": "2026-12-10T13:18:11+09:00",
+  "checked_at": "2026-12-10T20:04:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kurita-watergush.jp/",
-      "hash": "675ee67d91520009"
+      "hash": "624791ca08a7d72e"
     },
     {
       "url": "https://www.kurita-watergush.jp/news/",
-      "hash": "69497f810ae1e69c"
+      "hash": "3b5a85a4f2d40ef0"
     }
   ],
   "items": [
@@ -74,7 +74,7 @@
     },
     {
       "url": "https://www.kurita-watergush.jp/20261204-4/",
-      "title": "お知らせ 2026/12/04 第1節12月12日(土) 日野レッドドルフィンズ戦 ホストゲームイベントのご案内（※12月8日更新）",
+      "title": "お知らせ 2026/12/04 第1節12月12日(土) 日野レッドドルフィンズ戦 ホストゲームイベントのご案内（※12月10日更新）",
       "date": "2026-12-04"
     },
     {

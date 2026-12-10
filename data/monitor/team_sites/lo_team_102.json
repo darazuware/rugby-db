@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-10T13:18:11+09:00",
+  "checked_at": "2026-12-10T20:04:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "0bc8b8fdc4935f2b"
+      "hash": "86700482045d7784"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "f6eb7bdceb01995c"
+      "hash": "ef8ebdfeffee1bca"
     }
   ],
   "items": [
@@ -28,14 +28,19 @@
       "date": "2026-12-12"
     },
     {
+      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261210_01/",
+      "title": "ファンクラブ 2026年12月10日 2026-27シーズン ファンクラブ「来場デジタルスタンプカード」実施のお知らせ ニュースを見る",
+      "date": "2026-12-10"
+    },
+    {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261209_01/",
       "title": "ファンクラブ 2026年12月10日 ワイルドナイツファンクラブ＜会場限定＞新規入会キャンペーンのご案内 ニュースを見る",
       "date": "2026-12-10"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261127_01/",
-      "title": "チケット 2026年12月08日 【変更のご案内】2026-27シーズン ピッチシートチケットご購入の皆さまへ ニュースを見る",
-      "date": "2026-12-08"
+      "title": "チケット 2026年12月10日 【変更のご案内】2026-27シーズン ピッチシートチケットご購入の皆さまへ ニュースを見る",
+      "date": "2026-12-10"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261212/#event",
@@ -96,11 +101,6 @@
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261114/#event",
       "title": "イベント 2026年11月10日 11月14日(土) グローバルラグビーフェスタ 2026 クイーンズランドレッズ... ニュースを見る",
       "date": "2026-11-10"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261109_01/",
-      "title": "チーム 2026年11月09日 2026年度 新加入選手のお知らせ ニュースを見る",
-      "date": "2026-11-09"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261102_01/",
@@ -185,11 +185,6 @@
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2025/20251227_03/",
       "title": "ファンクラブ 2025年12月27日 【高校生以下限定】試合日ファンクラブ限定イベント実施のお知らせ（第4節・ファンク... ニュースを見る",
-      "date": "2025-12-27"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2025/20251227_02/",
-      "title": "ファンクラブ 2025年12月27日 【イベント情報】1月10日（土）静岡BR戦で選手サイン入りグッズ当たる「お正月ス... ニュースを見る",
       "date": "2025-12-27"
     },
     {

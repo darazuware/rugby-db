@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-10T13:18:11+09:00",
+  "checked_at": "2026-12-10T20:04:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "1d23b8ead04b262d"
+      "hash": "685313eb35f6d7c4"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "e75f76a4e0f3b283"
+      "hash": "da3e9017ec18a9e0"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3308",
+      "title": "2026.12.10[THU] EVENT ホーム開幕戦で6回目の＜Blue Ties＞を実施",
+      "date": "2026-12-10"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3300",
       "title": "2026.12.10[THU] OTHERS 試合の日も、日常のひとときも。ブルーレヴズ公式Spotifyプレイリスト公開",
@@ -91,11 +96,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3225",
       "title": "TICKET 2026/11/29 【公式LINEで応募】7市1町の方を400組ご招待",
       "date": "2026-11-29"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3290",
-      "title": "2026.11.27[FRI] HOST AREA 【ホストエリア活動】第29回ジュビロ磐田メモリアルマラソンにてラグビークリニックを実施しました",
-      "date": "2026-11-27"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3289",

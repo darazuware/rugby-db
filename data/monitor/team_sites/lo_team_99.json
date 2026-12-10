@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-10T13:18:11+09:00",
+  "checked_at": "2026-12-10T20:04:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "b8e85f3c7f3cb8d6"
+      "hash": "525738820ad5838a"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "83128394c84ced3a"
+      "hash": "fc86712981c6f05d"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r1brtch.html",
+      "title": "2026年 12月10日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 1 vs リコーブラックラムズ東京 メンバー発表！",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/otcvpa.html",
+      "title": "2026年 12月10日 公式デジタルトレーディングカード「サンゴリアスコレクション」サービス開始のお知らせ 株式会社VOLZとオフィシャルパートナー契約を締結。サービス開始記念限定コンテンツが貰えるキャンペーン同時開催…",
+      "date": "2026-12-10"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r1fs.html",
       "title": "2026年 12月10日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節 東京サントリーサンゴリアスvsリコーブラックラムズ東京戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節 ※ホストゲーム開幕戦 ■試合…",
@@ -56,16 +66,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026.html",
       "title": "2026年 12月 4日 第10節～第14節のキックオフ時間が決定しました！",
       "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/26TMSBRV.html",
-      "title": "2026年 11月28日 2026 TRAINING MATCH vs ヤマハ静岡ブルーレヴズ 試合結果",
-      "date": "2026-11-28"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2611-1044.html",
-      "title": "2026年 11月27日 #1044 流 大 『自分も常に成長する』",
-      "date": "2026-11-27"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/NJRLO2627TSA.html",

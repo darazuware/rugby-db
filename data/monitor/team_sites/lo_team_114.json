@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-10T13:18:11+09:00",
+  "checked_at": "2026-12-10T20:04:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "d6a63757b5e880ec"
+      "hash": "67238a54a7d58298"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "2ea445acfc612f6a"
+      "hash": "0fd67a8deed361e9"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/10/12-12docomo-member/",
+      "title": "2026.12.10 試合関連 チーム情報 【12月12日(土)レッドハリケーンズ大阪戦】メンバーのご案内",
+      "date": "2026-12-10"
+    },
     {
       "url": "https://hanazono-liners.jp/2026/12/08/report-10/",
       "title": "2026.12.08 その他 【地域連携・普及活動】 2026 年 10月レポート",
@@ -44,7 +49,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/07/itemae-12/",
-      "title": "2026.12.07 活動報告書 その他 【番組 いてまえ！花園近鉄ライナーズ（12/1放送）】",
+      "title": "2026-12-07 活動報告書 その他 【番組 いてまえ！花園近鉄ライナーズ（12/1放送）】",
       "date": "2026-12-07"
     },
     {

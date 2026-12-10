@@ -3,13 +3,13 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-10T13:18:11+09:00",
+  "checked_at": "2026-12-10T20:04:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "4179b52d46047271"
+      "hash": "bdae7d7898cd75b3"
     }
   ],
   "items": [
@@ -19,9 +19,14 @@
       "date": "2026-12-10"
     },
     {
-      "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261209a.html",
-      "title": "2026-27シーズン開幕にむけて世田谷区を表敬訪問しました",
-      "date": "2026-12-09"
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261210b.html",
+      "title": "【メディア出演情報】12月11日(金) NHKにてブラックラムズ東京選手インタビューが紹介されます",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261210a.html",
+      "title": "第1節 東京サントリーサンゴリアス戦 メンバーのお知らせ",
+      "date": "2026-12-10"
     },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261209b.html",
@@ -32,11 +37,6 @@
       "url": "https://blackrams-tokyo.com/news/fanzone/2026-2027/20261209c.html",
       "title": "RAMOVE会員限定「RamShot」プレシーズンマッチ2026 写真販売のお知らせ",
       "date": "2026-12-09"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261208b.html",
-      "title": "第1節 東京サントリーサンゴリアス戦 グッズ販売のお知らせ",
-      "date": "2026-12-08"
     }
   ]
 }

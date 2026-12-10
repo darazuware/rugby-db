@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-10T13:18:11+09:00",
+  "checked_at": "2026-12-10T20:04:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "2742a06d5afc763c"
+      "hash": "298d8b5dccf9288a"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "c91dc6f92b0f3f6e"
+      "hash": "1dd9aec2f00012f2"
     }
   ],
   "items": [
+    {
+      "url": "https://urayasu-d-rocks.com/news/team/index_2129.html",
+      "title": "チーム 2026.12.10 2026.12 トレーニング公開日のお知らせ",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://urayasu-d-rocks.com/news/team/index_2128.html",
+      "title": "チーム 2026.12.10 【メンバー発表】NTTジャパンラグビー リーグワン 2026-27 ディビジョン1 第1節 埼玉パナソニックワイルドナイツ戦（12月12日）",
+      "date": "2026-12-10"
+    },
     {
       "url": "https://urayasu-d-rocks.com/news/partner/index_2127.html",
       "title": "パートナー 2026.12.09 浦安D-Rocks 2026-27シーズン パートナー決定のお知らせ",
@@ -44,12 +54,12 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/team/index_2115.html",
-      "title": "チーム 2026.12.04 2026-27シーズン 3rdジャージーデザイン決定のお知らせ",
+      "title": "2026.12.04 ニュース 2026-27シーズン 3rdジャージーデザイン決定のお知らせ",
       "date": "2026-12-04"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/team/index_2114.html",
-      "title": "チーム 2026.12.04 2026-27シーズン 共同キャプテンおよびチームスローガン決定のお知らせ",
+      "title": "2026.12.04 ニュース 2026-27シーズン 共同キャプテンおよびチームスローガン決定のお知らせ",
       "date": "2026-12-04"
     },
     {
@@ -206,16 +216,6 @@
       "url": "https://urayasu-d-rocks.com/news/partner/index_2077.html",
       "title": "2026.11.02 ニュース 株式会社ねこのてとのネイビーパートナーシップ契約締結のお知らせ",
       "date": "2026-11-02"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/team/index_2061.html",
-      "title": "2026.10.30 ニュース 2026-27シーズン ジャージーデザイン決定のお知らせ",
-      "date": "2026-10-30"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/goods/index_2070.html",
-      "title": "2026.10.30 ニュース 2026-27シーズン レプリカジャージー受注販売開始のお知らせ",
-      "date": "2026-10-30"
     }
   ]
 }

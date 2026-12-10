@@ -3,23 +3,33 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-10T13:18:11+09:00",
+  "checked_at": "2026-12-10T20:04:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "af43314741ce110a"
+      "hash": "8dc526f41d31ef2e"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "079141bf3e73c851"
+      "hash": "30ae2bf57cecc647"
     }
   ],
   "items": [
     {
-      "url": "https://www.bravelupus.com/news/%f0%9f%93%ba%e3%80%90%e4%ba%88%e5%91%8a%e3%80%91%e3%83%aa%e3%83%bc%e3%82%b0%e9%96%8b%e5%b9%95%e7%9b%b4%e5%89%8dlive/",
-      "title": "📺【予告】リーグ開幕直前LIVE配信（クラファン＆開幕戦） 2026.12.09",
+      "url": "https://www.bravelupus.com/news/261210/",
+      "title": "新製品グッズ販売のお知らせ グッズ 2026.12.10",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/20261210_1/",
+      "title": "公式ホームページ リニューアルのお知らせ クラブ情報 2026.12.10",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/261209/",
+      "title": "📺【予告】リーグ開幕直前LIVE配信（クラファン＆開幕戦） クラブ情報 2026.12.09",
       "date": "2026-12-09"
     },
     {
@@ -39,12 +49,12 @@
     },
     {
       "url": "https://www.bravelupus.com/news/261202/",
-      "title": "2026沖縄キャンプがスタートしました クラブ情報 2026.12.02",
+      "title": "2026沖縄キャンプがスタートしました",
       "date": "2026-12-02"
     },
     {
       "url": "https://www.bravelupus.com/news/all_story/",
-      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.211更新） クラブ情報 2026.12.01",
+      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.211更新）",
       "date": "2026-12-01"
     },
     {
@@ -243,24 +253,9 @@
       "date": "2026-09-28"
     },
     {
-      "url": "https://www.bravelupus.com/news/260928-2/",
-      "title": "2026-27シーズン新加入選手、スタッフ（追加）のお知らせ",
-      "date": "2026-09-28"
-    },
-    {
       "url": "https://www.bravelupus.com/exclusive/story_204/",
       "title": "物語りVol.204 2026年9月25日 【物語りVol.204】2026-27 プレシーズンレポート（第1回）",
       "date": "2026-09-25"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/260924/",
-      "title": "【アジアプロジェクト】タイ代表 Pachara Polpathapee選手がチーム活動に参加しました。",
-      "date": "2026-09-24"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/260924-2/",
-      "title": "「ルーパス塾 夏期集中トレーニング2026」を実施しました",
-      "date": "2026-09-24"
     },
     {
       "url": "https://www.bravelupus.com/exclusive/story_203/",
