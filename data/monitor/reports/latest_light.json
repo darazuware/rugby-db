@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T11:10:44+09:00",
+  "checked_at": "2026-12-10T13:08:30+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,14 +9,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://league-one.jp/news/6326",
-          "title": "クラブ トヨタヴェルブリッツ、2026-27シーズン新加入選手のお知らせ《追加》 2026.12.10",
-          "date": "2026-12-10",
-          "category": "roster"
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
@@ -40,15 +33,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "リーグワン公式",
-      "url": "https://league-one.jp/news/6326",
-      "title": "クラブ トヨタヴェルブリッツ、2026-27シーズン新加入選手のお知らせ《追加》 2026.12.10",
-      "date": "2026-12-10",
-      "category": "roster"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
