@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T13:08:30+09:00",
+  "checked_at": "2026-12-10T15:12:20+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6338",
+          "title": "クラブ 花園近鉄ライナーズ、東大阪市ふるさと納税 体験付きVIP指定席チケット返礼品の提供について 2026.12.10",
+          "date": "2026-12-10",
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6207",
+          "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 「DAZN年間視聴パス」販売開始のお知らせ 2026.12.10",
+          "date": "2026-12-10",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -19,7 +32,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54383",
+          "title": "未就学児向けラグビーキャラバン事業 「Canterbury Rugby Little Playfield in 愛知」 実施のお知らせ 2026.12.10 （木）",
+          "date": "2026-12-10",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
