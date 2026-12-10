@@ -650,3 +650,18 @@ body.theme-l1 {
     .theme-l1 .prose td:first-child { background: #ff0000 !important; color: #fff !important; justify-content: flex-start; text-align: left; font-size: 1.05rem; }
     .theme-l1 .prose td:first-child::before { display: none; }
 }
+
+/* 織り地（動画見本 theme.py の BG と同じ: ドット＋斜めの光＋周辺減光＋ノイズ） */
+body.theme-l1 {
+    --l1-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E");
+    --l1-weave:
+        var(--l1-noise),
+        linear-gradient(115deg, rgba(255,255,255,.16), transparent 28%, transparent 52%, rgba(255,255,255,.08) 66%, transparent 80%),
+        radial-gradient(ellipse at 50% 45%, transparent 30%, rgba(0,0,0,.7)),
+        radial-gradient(circle, rgba(255,255,255,.16) .9px, transparent 1.3px) 0 0 / 5px 5px;
+    background: #0c0c0d;
+    isolation: isolate;
+}
+body.theme-l1::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--l1-weave), #0c0c0d; }
+.theme-l1 article > header { background: var(--l1-weave), #0c0c0d; }
+.theme-l1 article { background: rgba(12,12,13,.55); }
