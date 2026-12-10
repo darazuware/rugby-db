@@ -588,3 +588,65 @@
     .hc-view { margin-inline: 0; }
     .hc-arrow { display: block; }
 }
+
+/* ===== リーグワン: 赤・黒・白（SNS画像と同じ配色。赤は #ff0000 固定） ===== */
+body.theme-l1 {
+    --bg-color: #0c0c0d;
+    --text-color: #ffffff;
+    --card-bg: #17171a;
+    --border-color: #303035;
+    --accent-dim: #222226;
+    --color-yellow-300: #ff3333;
+    --color-yellow-400: #ff0000;
+    --color-yellow-500: #ff0000;
+    --color-yellow-600: #ff4d4d;
+    color: #fff;
+    background:
+        linear-gradient(115deg, rgba(255,255,255,.09), transparent 28%, transparent 52%, rgba(255,255,255,.04) 66%, transparent 80%),
+        radial-gradient(circle, rgba(255,255,255,.11) 1.2px, transparent 1.6px) 0 0 / 9px 9px,
+        #0c0c0d;
+}
+.theme-l1 [class*="bg-yellow-400"]:not([class*="bg-yellow-400/"]),
+.theme-l1 [class*="bg-yellow-500"]:not([class*="bg-yellow-500/"]) { color: #fff; }
+.theme-l1 a[class*="bg-yellow-400"]:hover { background: #fff; color: #c40000; }
+.theme-l1 .site-header { background: #000; border-bottom: 3px solid #ff0000; }
+.theme-l1 .site-link:hover, .theme-l1 .site-link[aria-current="page"] { color: #fff; border-color: #ff0000; }
+
+/* 記事 */
+.theme-l1 article { border-radius: 0.75rem; }
+.theme-l1 article > header {
+    background:
+        radial-gradient(circle, rgba(255,255,255,.14) 1.2px, transparent 1.6px) 0 0 / 9px 9px,
+        linear-gradient(115deg, #2c2c30, #0c0c0d 55%, #1d1d20);
+}
+.theme-l1 article > header h1 { font-family: var(--font-display); font-style: italic; letter-spacing: -.02em; padding-bottom: 1rem; border-bottom: 4px solid #ff0000; }
+.theme-l1 article > header .flex:not(.flex-wrap) > span { border-radius: 0; transform: skewX(-9deg); background: #ff0000; color: #fff; padding: .35rem 1rem; }
+.theme-l1 .prose h2 { font-family: var(--font-display); font-style: italic; font-size: 1.45rem; color: #fff; background: none; border: 0; border-bottom: 3px solid #ff0000; border-radius: 0; padding: 0 0 .45rem; margin: 2.75rem 0 1.1rem; }
+.theme-l1 .prose h3 { color: #111; background: #fff; border: 0; border-left: 8px solid #ff0000; border-radius: .4rem; padding: .55rem .85rem; margin: 2rem 0 .85rem; }
+.theme-l1 .prose li::marker { color: #ff0000; }
+.theme-l1 article .prose a:not([class*="bg-"]) { color: #fff; font-weight: 700; text-decoration: underline; text-decoration-color: #ff0000; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+/* 表は白いカード＋左の赤帯 */
+.theme-l1 .prose table { background: #fff; color: #111; border-left: 7px solid #ff0000; border-radius: .6rem; border-collapse: separate; border-spacing: 0; overflow: hidden; box-shadow: 0 12px 30px rgba(0,0,0,.45); }
+.theme-l1 .prose th { background: #fff !important; color: #55555c !important; border: 0 !important; border-bottom: 2px solid #d4d4d8 !important; }
+.theme-l1 .prose td { background: transparent !important; color: #111 !important; border: 0 !important; border-bottom: 1px solid #e4e4e7 !important; font-weight: 700; }
+.theme-l1 .prose td:first-child { font-weight: 900; font-style: italic; }
+.theme-l1 .prose td::before { color: #55555c !important; }
+.theme-l1 .prose tr { background: transparent !important; border-color: #e4e4e7 !important; }
+body.theme-l1 {
+    --color-background: #0c0c0d;
+    --color-foreground: #ffffff;
+    --color-card: #17171a;
+    --color-border-dim: #303035;
+    --brand: #000000;
+    --on-brand: #ffffff;
+}
+.theme-l1 .site-header .site-logo { color: #fff; }
+.theme-l1 .site-header .site-link[aria-current="page"], .theme-l1 .site-header .site-link:hover { border-bottom-color: #ff0000; }
+.theme-l1 article > header .flex-wrap > span { color: #d4d4d8; border-color: #52525b; }
+@media (max-width: 640px) {
+    .theme-l1 .prose table { background: transparent; border: 0; box-shadow: none; border-radius: 0; overflow: visible; }
+    .theme-l1 .prose tr { background: #fff !important; border: 0 !important; border-left: 7px solid #ff0000 !important; border-radius: .6rem; overflow: hidden; padding: 0 !important; margin-bottom: .75rem; }
+    .theme-l1 .prose td { padding: .55rem .8rem !important; }
+    .theme-l1 .prose td:first-child { background: #ff0000 !important; color: #fff !important; justify-content: flex-start; text-align: left; font-size: 1.05rem; }
+    .theme-l1 .prose td:first-child::before { display: none; }
+}

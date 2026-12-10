@@ -167,6 +167,7 @@ const roundsForSidebar = groupedForSidebar.map(g => ({
 ---
 
 <Layout
+    theme={league === "league-one" ? "l1" : undefined}
     title={`${safeLeagueName} チーム一覧・最新順位・選手名鑑 | RUGBY PICKS`}
     description={`${safeLeagueName}（${leagueTitle}）の最新順位、全所属クラブのチーム情報、および登録選手のロースター・スタッツ検索。公式にはない高度なフィルタリング機能を備えたデータベース。`}
     sidebarType="results"

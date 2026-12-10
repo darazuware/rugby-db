@@ -318,6 +318,7 @@ const nameVariantsText = nameVariants.length
 ---
 
 <Layout
+  theme={leagueSegment === "league-one" ? "l1" : undefined}
   noindex={(thinPages.players as string[]).includes(player.slug)}
   title={`${mainName}${subName ? ` (${subName})` : ""} | ラグビー選手名鑑 | RUGBY PICKS`}
   description={`${mainName}${nameVariantsText}のプロフィール。${metaDesc ? `${metaDesc}。` : ""}正確な選手情報をお届けします。`}

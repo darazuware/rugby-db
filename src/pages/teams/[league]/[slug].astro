@@ -334,6 +334,7 @@ const teamStanding = leagueStandings.find((s: any) =>
 ---
 
 <Layout
+  theme={Astro.params.league === "league-one" ? "l1" : undefined}
     noindex={isThinPage}
     title={`${isLeagueOne ? teamNameDisplay : teamEnName} (${
         isLeagueOne ? teamEnName : teamNameDisplay

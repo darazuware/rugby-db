@@ -12,6 +12,7 @@ interface Props {
 	activeLeague?: string;
 	activeRound?: number | "all";
 	noindex?: boolean;
+	theme?: "l1"; // リーグワン関連ページの赤黒白テーマ
 	lastmod?: string; // ISO 8601 date string, e.g. "2026-04-19"
 }
 
@@ -23,6 +24,7 @@ const {
 	activeRound,
 	lastmod,
 	noindex = false,
+	theme: pageTheme,
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -124,7 +126,7 @@ const footerLinks: [string, string][] = [
 			});
 		</script>
 	</head>
-	<body id="top" class="selection:bg-yellow-400 selection:text-black overflow-x-hidden">
+	<body id="top" class:list={["selection:bg-yellow-400 selection:text-black overflow-x-hidden", pageTheme && `theme-${pageTheme} dark`]}>
 		<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[200] focus:bg-yellow-400 focus:text-black focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">本文へスキップ</a>
 		<nav aria-label="メインナビゲーション" class="site-header p-3 sm:p-4 sticky top-0 z-50 shadow-lg w-full">
 			<div class="max-w-[1400px] mx-auto flex flex-col lg:flex-row justify-between items-center gap-3 sm:gap-4">

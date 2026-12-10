@@ -35,6 +35,8 @@ if (!entry || (entry.data.draft && !(import.meta.env.DEV || process.env.VERCEL_E
 const { Content, headings } = await entry.render();
 // ブログ風レイアウト（学校別の出身選手記事）
 const isBlog = /^hanazono-school-/.test(slug);
+// リーグワン関連記事は赤黒白テーマ
+const isL1 = /^league-one-/.test(slug) || (entry.data.tags?.[0] ?? "") === "リーグワン";
 const toc = isBlog ? headings.filter((h) => h.depth === 2) : [];
 // 本文中の <!-- watch:サービスID --> の位置に、そのサービスの視聴ボタンを差し込む。
 // 分割結果は [HTML, ID, HTML, ID, ..., HTML] の順。印がない記事は null（通常描画）。
@@ -62,6 +64,7 @@ const formatDate = (date: Date) => {
 ---
 
 <Layout
+  theme={isL1 ? "l1" : undefined}
   title={`${entry.data.title} | ニュース | RUGBY PICKS`}
   description={articleDescription}
   lastmod={articleModifiedAt}
