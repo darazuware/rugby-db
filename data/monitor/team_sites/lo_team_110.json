@@ -3,13 +3,13 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-11T13:17:28+09:00",
+  "checked_at": "2026-12-11T20:04:06+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "d563ee2dc83e4cbf"
+      "hash": "b7be503aa949b6d4"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
@@ -18,7 +18,7 @@
   ],
   "items": [
     {
-      "url": "https://www.kyudenvoltex.com/news/1030",
+      "url": "https://www.kyudenvoltex.com/news/1028",
       "title": "チケット・ 試合情報",
       "date": "2026-12-13"
     },
@@ -26,6 +26,11 @@
       "url": "https://www.kyudenvoltex.com/game/p170",
       "title": "メンバー",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1030",
+      "title": "試合情報 2026年12月10日 NEW 【リーグワン | ホスト開幕戦】12/20(日)花園近鉄ライナーズ戦のお知らせ(12/10更新)",
+      "date": "2026-12-10"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1034",
@@ -55,11 +60,6 @@
     {
       "url": "https://www.kyudenvoltex.com/news/1029",
       "title": "地域・社会貢献 2026年12月01日 九州電力香椎競技場でラグビークリニックを開催しました",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/1028",
-      "title": "試合情報 2026年12月01日 【リーグワン | ビジター】12/13(日)JR東日本グリーンウォリアーズ東葛戦のお知らせ",
       "date": "2026-12-01"
     },
     {

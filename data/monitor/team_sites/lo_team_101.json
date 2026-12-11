@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-11T13:17:28+09:00",
+  "checked_at": "2026-12-11T20:04:06+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "79619e0fd2b96c9e"
+      "hash": "400ed01be66c8f21"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "bfa1f755a444fa20"
+      "hash": "f8cadc4dac19ef77"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -28,6 +28,11 @@
     {
       "url": "https://www.kobesteelers.com/news/post37506/",
       "title": "2026/12/11 グッズ 喜久屋書店における2026-27シーズン オフィシャルイヤーブックの販売価格の誤りに関するお詫びとお知らせ",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37502/",
+      "title": "2026/12/11 チケット NTTリーグワン2026-27 自由席エリアからのアップグレードサービスのお知らせ",
       "date": "2026-12-11"
     },
     {
@@ -236,6 +241,11 @@
       "date": "2026-11-24"
     },
     {
+      "url": "https://www.kobesteelers.com/news/post36377/",
+      "title": "試合 NTTリーグワン2026-27 ホストゲーム第1節 特設ページを公開いたしました！ 2026/11/13",
+      "date": "2026-11-13"
+    },
+    {
       "url": "https://www.kobesteelers.com/news/post36334/",
       "title": "2026/11/13 お知らせ 11月20日(金)「コベルコ神戸スティーラーズ ドライブ応援キャンペーン」募集開始のお知らせ",
       "date": "2026-11-13"
@@ -314,16 +324,6 @@
       "url": "https://www.kobesteelers.com/news/post33454/",
       "title": "2026/5/1 お知らせ フロントスタッフ(業務委託契約)募集について",
       "date": "2026-05-01"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post32945/",
-      "title": "2026/4/1 お知らせ ホストゲームにおけるサービス向上を目的としたWEBアンケートご協力のお願い(プレゼントあり)",
-      "date": "2026-04-01"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post32452/",
-      "title": "2026/3/14 お知らせ 2025-26オフィシャルチームガイドブックVol.2の誤表記に関するお詫びとお知らせ",
-      "date": "2026-03-14"
     }
   ]
 }

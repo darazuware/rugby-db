@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-11T13:17:28+09:00",
+  "checked_at": "2026-12-11T20:04:06+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "83afa068f0a60e97"
+      "hash": "c82e36e06b2ca46f"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "50c5c3c6420ab36e"
+      "hash": "662d32dcd3adbf39"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261211.html-0",
+      "title": "2026-12-11 チケット本日発売｜1/24（日）長崎・かきどまりで安達マッチデー（vsBR東京）※一般販売11/25（水）",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r1",
+      "title": "2026-12-11 NTTリーグワン開幕戦・12/13(日) vs横浜キヤノンイーグルス｜試合メンバー・イベント情報更新",
+      "date": "2026-12-11"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261210.html",
       "title": "2026-12-10 2026-27シーズン ニックネーム選手グッズ・選手タオル（第2回）受注販売のお知らせ",
@@ -49,12 +59,12 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261201.html-0",
-      "title": "EVENT 12.13 （日） リーグワン開幕戦 vs 横浜キヤノンイーグルス 13:40キックオフ／相模原ギオンスタジアム。チケット発売中 詳しく見る › EVENT 12.18 （金）まで 全緑応援バスツアー 第2弾 参加者募集 1/9（土）埼玉WK戦。相模大野駅・橋本駅から熊谷へ直行 詳しく見る ›",
+      "title": "詳しく見る ›",
       "date": "2026-12-01"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261201.html",
-      "title": "2026-12-01 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ",
+      "title": "2026-12-01 [ チーム ] [ メディア ] 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ",
       "date": "2026-12-01"
     },
     {
@@ -206,16 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/familyfesta2026",
       "title": "2026-10-14 [ イベント ] ボーノ相模大野 × ダイナボアーズ ファミリーフェスタ開催決定！",
       "date": "2026-10-14"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/jrlr2026-1#member",
-      "title": "2026-10-09 [ チーム ] リーグワン ライジング2026 日本製鉄釜石シーウェイブス 対 三菱重工相模原ダイナボアーズ｜試合メンバー更新",
-      "date": "2026-10-09"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261008.html-0",
-      "title": "2026-10-08 [ チーム ] [ メディア ] 男子セブンズ日本代表｜男子SDS福岡合宿 参加メンバーに服部航大選手が選出",
-      "date": "2026-10-08"
     }
   ]
 }

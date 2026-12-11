@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "JR東日本グリーンウォリアーズ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-11T13:17:28+09:00",
+  "checked_at": "2026-12-11T20:04:06+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "4ac289865948a985"
+      "hash": "841a9f4cc0385453"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "3ee4998f9729bf49"
+      "hash": "2e1d606e1de4b4de"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/",
-      "hash": "1237755abeab835f"
+      "hash": "1c49b7b53684125b"
     }
   ],
   "items": [
@@ -27,9 +27,19 @@
       "date": "2026-12-27"
     },
     {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1214-01/",
+      "title": "TICKET 第8節 2月6日（土） 花園近鉄ライナーズ戦のチケット販売について 2026.12.14",
+      "date": "2026-12-14"
+    },
+    {
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-13/",
       "title": "試合情報",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.jreast.co.jp/info/2026/ueno_j/20261211_u01.pdf",
+      "title": "MATCH スペシャルゲストと行く！福島・Jヴィレッジ行き団体臨時電車のお知らせ 2026.12.11",
+      "date": "2026-12-11"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1207-01/",

@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-11T13:17:28+09:00",
+  "checked_at": "2026-12-11T20:04:06+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "7b5cae9a0d550ad4"
+      "hash": "101fccec94102b77"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "c52e43013efe6b9a"
+      "hash": "ff33b5cfa099414d"
     }
   ],
   "items": [
@@ -24,7 +24,7 @@
     },
     {
       "url": "https://www.bravelupus.com/news/261211-2/",
-      "title": "第4節・18節マッチデーパートナーならびにマッチデータイトル決定」のお知らせ 試合情報 2026.12.11",
+      "title": "第4節・18節マッチデーパートナーならびにマッチデータイトル決定のお知らせ 試合情報 2026.12.11",
       "date": "2026-12-11"
     },
     {

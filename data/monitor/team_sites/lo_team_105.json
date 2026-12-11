@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "栃木ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-11T13:17:28+09:00",
+  "checked_at": "2026-12-11T20:04:06+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "c4c080acd8e2c6a9"
+      "hash": "0a38e258b0cf2bdd"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "ab63639db78b4187"
+      "hash": "af29564f2ff8e51d"
     }
   ],
   "items": [
@@ -26,6 +26,11 @@
       "url": "https://www.honda-heat.jp/hostgame/2026_27/20261212.html",
       "title": "スライダー再生 スライダー停止",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2485/",
+      "title": "ファンクラブ 2026.12.11 ★12/11更新【ファンクラブ】12/12(土)開幕戦 CLUB HEAT会員の方にご利用いただける特典のご案内",
+      "date": "2026-12-11"
     },
     {
       "url": "https://www.honda-heat.jp/news/2519/",
@@ -81,11 +86,6 @@
       "url": "https://www.honda-heat.jp/news/2429/",
       "title": "試合概要 2026.12.4 【2026/12/04更新】NTTジャパンラグビー リーグワン2026-27 試合日程決定のお知らせ",
       "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2485/",
-      "title": "ファンクラブ 2026.12.3 ★12/3更新【ファンクラブ】12/12(土)開幕戦 CLUB HEAT会員の方にご利用いただける特典のご案内",
-      "date": "2026-12-03"
     },
     {
       "url": "https://www.honda-heat.jp/news/2508/",
