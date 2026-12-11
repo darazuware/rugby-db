@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T13:08:49+09:00",
+  "checked_at": "2026-12-11T15:12:18+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6355",
+          "title": "お知らせ NTTジャパンラグビー リーグワン2026-27「危険なタックルに関する競技規則改正ならびに適用ガイドライン」の適用について 2026.12.11",
+          "date": "2026-12-11",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -19,7 +26,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54384",
+          "title": "2026年度 第3回TIDユースキャンプ（Bigman & Fastman Camp） スケジュールおよび参加メンバーのお知らせ 2026.12.11 （金） 高校 TID",
+          "date": "2026-12-11",
+          "category": null
+        },
+        {
+          "url": "https://www.rugby-japan.jp/news/54366",
+          "title": "ラグビー体験授業（倉敷市） 開催のお知らせ 2026.12.11 （金） 小学生 普及育成",
+          "date": "2026-12-11",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
