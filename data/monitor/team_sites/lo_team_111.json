@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "清水建設江東ブルーシャークス",
   "official_url": "https://blue-sharks.jp/",
-  "checked_at": "2026-12-10T20:04:11+09:00",
+  "checked_at": "2026-12-11T13:17:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blue-sharks.jp/",
-      "hash": "48798e2808b2f870"
+      "hash": "a72ed0b8f21c5cf6"
     },
     {
       "url": "https://blue-sharks.jp/topics/",
-      "hash": "76c514234e577f7f"
+      "hash": "39462b77e7d5c723"
     },
     {
       "url": "https://blue-sharks.jp/category/news/",
-      "hash": "7dd6717224760249"
+      "hash": "12a6ac4f2ecb11e6"
     }
   ],
   "items": [
@@ -157,6 +157,11 @@
       "date": "2027-01-09"
     },
     {
+      "url": "https://blue-sharks.jp/news/2026/12/27257/",
+      "title": "2026-27シーズンパートナー・コスモヘルス株式会社と連携し、ペットボトルキャップ回収プロジェクト「BLUE SHARKS CAP TRY PROJECT」を始動",
+      "date": "2026-12-27"
+    },
+    {
       "url": "https://blue-sharks.jp/news/2026/12/27237/",
       "title": "新加入スタッフのお知らせ",
       "date": "2026-12-27"
@@ -218,7 +223,7 @@
     },
     {
       "url": "https://blue-sharks.jp/activity/2026/11/26979/",
-      "title": "11月13日「タグラグビー教室」開催のご報告",
+      "title": "普及活動 11月13日「タグラグビー教室」開催のご報告",
       "date": "2026-11-26"
     },
     {
@@ -249,11 +254,6 @@
     {
       "url": "https://blue-sharks.jp/news/2026/08/25244/",
       "title": "ニュース 神輿を担いで、地元とつながる 8月16日深川八幡祭りに参加",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://blue-sharks.jp/news/2026/08/25194/",
-      "title": "ニュース 2026-27シーズン 新加入選手のお知らせ",
       "date": "2026-08-25"
     }
   ]

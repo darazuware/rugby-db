@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-10T20:04:11+09:00",
+  "checked_at": "2026-12-11T13:17:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "46db7b32c402de55"
+      "hash": "d563ee2dc83e4cbf"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "ec445b707bbd182c"
+      "hash": "cbacc1e4306fd5ef"
     }
   ],
   "items": [
@@ -23,13 +23,18 @@
       "date": "2026-12-13"
     },
     {
+      "url": "https://www.kyudenvoltex.com/game/p170",
+      "title": "メンバー",
+      "date": "2026-12-13"
+    },
+    {
       "url": "https://www.kyudenvoltex.com/news/1034",
       "title": "地域・社会貢献 2026年12月09日 NEW 北九州市立鴨生田小学校ラグビー体験授業を実施しました",
       "date": "2026-12-09"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1033",
-      "title": "地域・社会貢献 2026年12月08日 NEW 北九州市立高見小学校ラグビー体験授業を実施しました",
+      "title": "地域・社会貢献 2026年12月08日 北九州市立高見小学校ラグビー体験授業を実施しました",
       "date": "2026-12-08"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.kyudenvoltex.com/news/931",
       "title": "アカデミー 2025年11月20日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第22回",
       "date": "2025-11-20"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/930",
-      "title": "アカデミー 2025年11月18日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第21回",
-      "date": "2025-11-18"
     }
   ]
 }

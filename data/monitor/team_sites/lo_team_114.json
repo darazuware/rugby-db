@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-10T20:04:11+09:00",
+  "checked_at": "2026-12-11T13:17:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "67238a54a7d58298"
+      "hash": "72b5b68419d5e213"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "0fd67a8deed361e9"
+      "hash": "7067b21e846bbe31"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/10/sns-news/",
+      "title": "2026.12.10 その他 所属選手に関するSNS上の動画について",
+      "date": "2026-12-10"
+    },
     {
       "url": "https://hanazono-liners.jp/2026/12/10/12-12docomo-member/",
       "title": "2026.12.10 試合関連 チーム情報 【12月12日(土)レッドハリケーンズ大阪戦】メンバーのご案内",
@@ -24,7 +29,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/08/report-10/",
-      "title": "2026.12.08 その他 【地域連携・普及活動】 2026 年 10月レポート",
+      "title": "2026-12-08 その他 【地域連携・普及活動】 2026 年 10月レポート",
       "date": "2026-12-08"
     },
     {
@@ -96,11 +101,6 @@
       "url": "https://hanazono-liners.jp/2026/11/27/11-28-member/",
       "title": "2026-11-27 試合関連 チーム情報 【11月28日(土)コベルコ神戸スティーラーズ戦】メンバーのご案内",
       "date": "2026-11-27"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/11/25/1113-pleace/",
-      "title": "2026-11-25 試合関連 NTTジャパンラグビー リーグワン2026-27 第11・13節試合会場について追加決定のお知らせ",
-      "date": "2026-11-25"
     },
     {
       "url": "https://hanazono-liners.jp/2026/11/20/shotai-moto/",

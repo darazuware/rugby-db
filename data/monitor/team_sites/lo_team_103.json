@@ -3,23 +3,33 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-10T20:04:11+09:00",
+  "checked_at": "2026-12-11T13:17:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "8dc526f41d31ef2e"
+      "hash": "7b5cae9a0d550ad4"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "30ae2bf57cecc647"
+      "hash": "c52e43013efe6b9a"
     }
   ],
   "items": [
     {
+      "url": "https://www.bravelupus.com/news/261211/",
+      "title": "新商品グッズ販売のお知らせ グッズ 2026.12.11",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/261211-2/",
+      "title": "第4節・18節マッチデーパートナーならびにマッチデータイトル決定」のお知らせ 試合情報 2026.12.11",
+      "date": "2026-12-11"
+    },
+    {
       "url": "https://www.bravelupus.com/news/261210/",
-      "title": "新製品グッズ販売のお知らせ グッズ 2026.12.10",
+      "title": "新商品グッズ販売のお知らせ グッズ 2026.12.10",
       "date": "2026-12-10"
     },
     {
@@ -34,12 +44,12 @@
     },
     {
       "url": "https://www.bravelupus.com/news/261205/",
-      "title": "東芝ブレイブルーパス武蔵のホストゲームに川崎市民を招待します！（1/9：東京SG戦） チケット 2026.12.05",
+      "title": "東芝ブレイブルーパス武蔵のホストゲームに川崎市民を招待します！（1/9：東京SG戦）",
       "date": "2026-12-05"
     },
     {
       "url": "https://www.bravelupus.com/news/261205-2/",
-      "title": "まもなく50％ 新クラブハウス建設へご支援をよろしくお願いします。 クラブ情報 2026.12.05",
+      "title": "まもなく50％ 新クラブハウス建設へご支援をよろしくお願いします。",
       "date": "2026-12-05"
     },
     {
@@ -241,16 +251,6 @@
       "url": "https://www.bravelupus.com/news/261001/",
       "title": "本日より東芝ブレイブルーパス武蔵として活動して参ります。",
       "date": "2026-10-01"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/221130_1/",
-      "title": "チームスピリット・チーム歌",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/260928/",
-      "title": "東芝ブレイブルーパス東京 チーム名称変更のお知らせ",
-      "date": "2026-09-28"
     },
     {
       "url": "https://www.bravelupus.com/exclusive/story_204/",

@@ -3,20 +3,40 @@
   "league": "league-one-d1",
   "name": "トヨタヴェルブリッツ",
   "official_url": "https://verblitz.toyotatimes-sports.toyota/",
-  "checked_at": "2026-12-10T20:04:11+09:00",
+  "checked_at": "2026-12-11T13:17:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/",
-      "hash": "9b8eb3c1caaca114"
+      "hash": "9507527d6d6b974d"
     }
   ],
   "items": [
     {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4434/",
+      "title": "2026.12.11 普及・アカデミー トヨタヴェルブリッツアカデミー #24",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4442/",
+      "title": "2026.12.10 イベント “今から” 応募できます！ TRY THE CHANCE! 大抽選会 Presented by 日商エステム",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4441/",
+      "title": "2026.12.10 コラム 【開幕節プレビュー】エイダン・モーガンが10番。FL山川一瑳、努力でつかんだ初の開幕",
+      "date": "2026-12-10"
+    },
+    {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4432/",
       "title": "2026.12.10 Round 1 Preview vs Kobelco Kobe Steelers",
       "date": "2026-12-10"
+    },
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4440/",
+      "title": "2026.12.9 トピックス 開幕控え、S愛知と愛知県知事を表敬訪問",
+      "date": "2026-12-09"
     },
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4429/",
@@ -36,26 +56,6 @@
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4428/",
       "title": "2026.12.8 グッズ 【グッズ】2026-27開幕応援福袋",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4427/",
-      "title": "2026.12.8 グッズ 【グッズ】2026-27オーセン＆レプリカジャージー受注（12月受注）",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4426/",
-      "title": "2026.12.8 グッズ 【グッズ】2026-27プレイヤーズアイテム第３弾",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4425/",
-      "title": "2026.12.8 グッズ 試合情報 【グッズ】12/12(土) 神戸S戦 ヴェルガチャ出店情報",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4415/",
-      "title": "2026.12.8 グッズ 試合情報 【グッズ】12/12(土) 神戸S戦 新商品情報",
       "date": "2026-12-08"
     },
     {

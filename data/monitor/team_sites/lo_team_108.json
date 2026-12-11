@@ -3,19 +3,24 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-10T20:04:11+09:00",
+  "checked_at": "2026-12-11T13:17:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "bdae7d7898cd75b3"
+      "hash": "d7c2886e5aaa423b"
     }
   ],
   "items": [
     {
       "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261210a.html",
       "title": "ジャパンフーズシステム×ブラックラムズ東京 2025-26シーズン 「食」に関する取り組みレポート",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261210c.html",
+      "title": "俳優・高橋光臣さん 2026-27シーズン応援アンバサダー就任のお知らせ",
       "date": "2026-12-10"
     },
     {
@@ -31,11 +36,6 @@
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261209b.html",
       "title": "第5節 栃木ホンダヒート戦 チケット販売及びRAMOVE会員限定イベントのお知らせ",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/fanzone/2026-2027/20261209c.html",
-      "title": "RAMOVE会員限定「RamShot」プレシーズンマッチ2026 写真販売のお知らせ",
       "date": "2026-12-09"
     }
   ]
