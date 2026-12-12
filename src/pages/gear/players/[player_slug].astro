@@ -1,0 +1,31 @@
+---
+export const prerender = true;
+import Layout from "../../../layouts/Layout.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import { players, gearBySlug, categoryLabel, EVIDENCE_NOTE } from "../../../lib/gear";
+export function getStaticPaths() {
+  return players.map((p) => ({ params: { player_slug: p.player_slug }, props: { p } }));
+}
+const { p } = Astro.props;
+---
+<Layout title={`${p.player_name_ja}の着用ギア | ラグビー用具図鑑 RUGBY PICKS`} description={`${p.player_name_ja}（${p.team}・${p.position}）の着用ギア記録。証拠レベルと資料時期を併記。`}>
+  <Breadcrumbs items={[{ label: "用具図鑑", href: "/gear/" }, { label: "選手から探す", href: "/gear/players/" }, { label: p.player_name_ja }]} />
+  <h1 class="text-2xl sm:text-4xl font-black">{p.player_name_ja}</h1>
+  <p class="text-sm text-foreground/70 mt-1">{p.team}／{p.position}{p.national_team ? `／${p.national_team}` : ""}</p>
+  <p class="mt-4 text-sm bg-yellow-400/10 border-2 border-yellow-400 rounded-lg p-3 font-bold">本人の個別仕様と市販品は同一とは限りません。</p>
+  <ul class="mt-6 space-y-3">
+    {p.gear_records.map((r) => {
+      const linked = r.linked_gear_slug ? gearBySlug.get(r.linked_gear_slug) : null;
+      return (
+        <li class="bg-card border border-border-dim rounded-xl p-4 text-sm">
+          <p class="font-black">{r.brand} {r.series_or_model}<span class="ml-2 text-xs font-bold text-foreground/60">（{categoryLabel(r.category)}）</span></p>
+          <p class="mt-1"><span class="inline-block bg-foreground text-background text-[11px] font-black px-2 py-0.5 rounded">{EVIDENCE_NOTE(r.evidence_level)}</span> 資料時期 {r.source_date}{r.is_current === false ? "（過去の記録）" : ""}</p>
+          <p class="mt-1 text-foreground/80">{r.evidence_note}</p>
+          <p class="mt-1 text-xs break-all"><a href={r.source_url} target="_blank" rel="nofollow noopener" class="underline text-foreground/60">{r.source_url}</a></p>
+          {linked && <p class="mt-2"><a href={`/gear/${linked.category}/${linked.slug}/`} class="font-black text-yellow-500 underline">図鑑で見る: {linked.brand} {linked.model_name}</a></p>}
+        </li>
+      );
+    })}
+  </ul>
+  {p.notes && <p class="mt-4 text-xs text-foreground/60">{p.notes}</p>}
+</Layout>

@@ -1,0 +1,20 @@
+---
+export const prerender = true;
+import Layout from "../../../layouts/Layout.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import { players } from "../../../lib/gear";
+---
+<Layout title="選手の着用ギア一覧 | ラグビー用具図鑑 RUGBY PICKS" description={`ラグビー選手${players.length}人の着用ギア記録。証拠レベルと資料時期付きで、スパイク・ヘッドギアの着用例を確認できます。`}>
+  <Breadcrumbs items={[{ label: "用具図鑑", href: "/gear/" }, { label: "選手から探す" }]} />
+  <h1 class="text-2xl sm:text-4xl font-black mb-2">選手から探す</h1>
+  <p class="text-sm text-foreground/70 mb-5">{players.length}人の着用ギア記録。本人の個別仕様と市販品は同一とは限りません。</p>
+  <div class="grid grid-cols-2 gap-3">
+    {players.map((p) => (
+      <a href={`/gear/players/${p.player_slug}/`} class="flex flex-col min-h-[110px] bg-card border border-border-dim rounded-xl p-3 hover:border-yellow-400 transition-colors">
+        <span class="font-black break-words">{p.player_name_ja}</span>
+        <span class="text-xs text-foreground/60 mt-1 flex-1 break-words">{p.team}／{p.position}</span>
+        <span class="text-xs font-bold text-yellow-500 mt-2">記録{p.gear_records.length}件</span>
+      </a>
+    ))}
+  </div>
+</Layout>
