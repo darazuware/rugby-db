@@ -1,0 +1,32 @@
+---
+export const prerender = true;
+import Layout from "../../layouts/Layout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import PRNotice from "../../components/PRNotice.astro";
+import Regs from "../../components/gear/Regs.astro";
+import { CATEGORIES, gears, players } from "../../lib/gear";
+const count = (k: string) => gears.filter((g) => g.category === k).length;
+---
+<Layout title="ラグビー用具図鑑 | RUGBY PICKS" description={`ラグビー用具、全部比べた。スパイク・ヘッドギア・マウスガード・ショルダーパッド・ボール${gears.length}件を、公式戦で使えるかを示す規定バッジ付きで比較できる図鑑です。`}>
+  <Breadcrumbs items={[{ label: "用具図鑑" }]} />
+  <PRNotice />
+  <header class="mb-8">
+    <h1 class="text-3xl sm:text-5xl font-black leading-tight">ラグビー用具、<span class="bg-yellow-400 text-black px-2">全部比べた</span></h1>
+    <p class="mt-4 text-foreground/80 leading-relaxed">スパイク、ヘッドギア、マウスガード、ショルダーパッド、ボール。公式戦で使えるかを「規定バッジ」で示す用具図鑑です。</p>
+  </header>
+  <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-10">
+    {CATEGORIES.map((c) => (
+      <a href={`/gear/${c.key}/`} class="flex flex-col bg-card border border-border-dim rounded-xl p-4 hover:border-yellow-400 transition-colors min-h-[120px]">
+        <span class="font-black text-lg">{c.label}</span>
+        <span class="text-xs text-foreground/60 mt-1 flex-1">{c.desc}</span>
+        <span class="mt-2 text-yellow-500 font-black text-sm">{count(c.key)}件</span>
+      </a>
+    ))}
+    <a href="/gear/players/" class="flex flex-col bg-yellow-400 text-black rounded-xl p-4 min-h-[120px]">
+      <span class="font-black text-lg">選手から探す</span>
+      <span class="text-xs mt-1 flex-1">選手の着用ギア記録</span>
+      <span class="mt-2 font-black text-sm">{players.length}人</span>
+    </a>
+  </div>
+  <Regs />
+</Layout>

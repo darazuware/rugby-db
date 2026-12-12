@@ -1,0 +1,14 @@
+---
+const { compact = false } = Astro.props as { compact?: boolean };
+---
+<section class="bg-yellow-400/10 border-2 border-yellow-400 rounded-xl p-4 sm:p-6 text-sm leading-relaxed">
+  <h2 class="font-black text-base mb-3 text-foreground">義務・規定の要点</h2>
+  <ul class="list-disc pl-5 space-y-1.5 text-foreground/90">
+    <li>19歳未満（高校生以下）は、ヘッドギアとマウスガードの着用が義務です。</li>
+    <li>ヘッドギアとショルダーパッドは、World Rugby承認品だけが公式戦で使えます（厚さ12mm以下）。</li>
+    <li>マウスガードには色の規定があります。赤・蛍光色など、出血と見間違う色は使えません。</li>
+    <li>スタッドは21mm以下で、鋭い角やバリがないこと。サッカー用スパイクはメーカーがラグビー用として認証していないため、チーム・大会・施設の規定確認が必要です。</li>
+    <li>ショルダーパッドの着用は任意で、義務ではありません。</li>
+  </ul>
+  {!compact && <p class="mt-3 text-xs text-foreground/60">ヘッドギア・ショルダーパッドの公式な目的は、切り傷・擦り傷の防止です。</p>}
+</section>

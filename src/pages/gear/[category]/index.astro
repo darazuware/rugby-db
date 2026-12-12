@@ -1,0 +1,79 @@
+---
+export const prerender = true;
+import Layout from "../../../layouts/Layout.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import PRNotice from "../../../components/PRNotice.astro";
+import Card from "../../../components/gear/Card.astro";
+import Regs from "../../../components/gear/Regs.astro";
+import { CATEGORIES, gears, categoryLabel } from "../../../lib/gear";
+export function getStaticPaths() {
+  return CATEGORIES.map((c) => ({ params: { category: c.key }, props: { cat: c } }));
+}
+const { cat } = Astro.props;
+const items = gears.filter((g) => g.category === cat.key);
+const balls = [...new Set(items.map((g) => g.ball_size).filter(Boolean))].sort();
+---
+<Layout title={`ラグビー ${cat.label}一覧（${items.length}件） | ラグビー用具図鑑 RUGBY PICKS`} description={`ラグビー${cat.label}${items.length}件を、公式戦で使えるかを示す規定バッジ付きで比較。${cat.desc}。`}>
+  <Breadcrumbs items={[{ label: "用具図鑑", href: "/gear/" }, { label: cat.label }]} />
+  <PRNotice />
+  <h1 class="text-2xl sm:text-4xl font-black mb-2">{cat.label}一覧</h1>
+  <p class="text-sm text-foreground/70 mb-5">{items.length}件。価格は取得日時点の参考価格です。</p>
+  {(cat.key === "headgear" || cat.key === "shoulder" || cat.key === "mouthguard") && <div class="mb-5"><Regs compact /></div>}
+  <div class="flex flex-wrap items-center gap-x-4 gap-y-2 mb-5 text-sm font-bold" id="filters">
+    <label class="flex items-center gap-1.5"><input type="checkbox" id="f-ok" class="w-4 h-4 accent-yellow-400" />公式戦OKのみ</label>
+    {cat.key === "boots" && (<>
+      <select id="f-kind" class="bg-card border border-border-dim rounded px-2 py-1" aria-label="種別">
+        <option value="">ラグビー用+サッカー用</option><option value="rugby">ラグビー用のみ</option><option value="soccer">サッカー用（三列・BK向け）のみ</option>
+      </select>
+      <select id="f-stud" class="bg-card border border-border-dim rounded px-2 py-1" aria-label="スタッド">
+        <option value="">スタッド: すべて</option><option value="fixed">固定式系</option><option value="replace">取替式</option>
+      </select>
+    </>)}
+    {cat.key === "ball" && (
+      <select id="f-size" class="bg-card border border-border-dim rounded px-2 py-1" aria-label="号数">
+        <option value="">号数: すべて</option>{balls.map((b) => <option value={b}>{b}</option>)}
+      </select>
+    )}
+    {cat.key === "headgear" && <label class="flex items-center gap-1.5"><input type="checkbox" id="f-junior" class="w-4 h-4 accent-yellow-400" />ジュニアサイズあり</label>}
+    <select id="f-sort" class="bg-card border border-border-dim rounded px-2 py-1" aria-label="並び替え">
+      <option value="">並び替え: 標準</option><option value="asc">参考価格の安い順</option><option value="desc">参考価格の高い順</option>
+    </select>
+  </div>
+  <div id="grid" class="grid grid-cols-2 lg:grid-cols-3 gap-3">
+    {items.map((g) => <Card g={g} />)}
+  </div>
+  <p id="empty" class="hidden text-center text-foreground/60 py-10">条件に合う用具はありません。</p>
+  <p class="mt-8 text-xs text-foreground/50">{categoryLabel(cat.key)}の規定や仕様は変わることがあります。購入前に公式サイトや所属チームの規定を確認してください。</p>
+  <script is:inline>
+    (function () {
+      var grid = document.getElementById("grid");
+      var cards = Array.prototype.slice.call(grid.children);
+      cards.forEach(function (c, i) { c._i = i; });
+      var $ = function (id) { return document.getElementById(id); };
+      function apply() {
+        var ok = $("f-ok").checked, kind = $("f-kind") && $("f-kind").value, stud = $("f-stud") && $("f-stud").value,
+          size = $("f-size") && $("f-size").value, jr = $("f-junior") && $("f-junior").checked, sort = $("f-sort").value, shown = 0;
+        cards.forEach(function (c) {
+          var d = c.dataset, show = true;
+          if (ok && d.ok !== "1") show = false;
+          if (kind === "rugby" && d.soccer === "1") show = false;
+          if (kind === "soccer" && d.soccer !== "1") show = false;
+          if (stud && d.stud !== stud) show = false;
+          if (size && d.size !== size) show = false;
+          if (jr && d.junior !== "1") show = false;
+          c.style.display = show ? "" : "none";
+          if (show) shown++;
+        });
+        var key = function (c) { var p = c.dataset.price; return p === "" ? null : Number(p); };
+        cards.slice().sort(function (a, b) {
+          if (!sort) return a._i - b._i;
+          var x = key(a), y = key(b);
+          if (x === null) return 1; if (y === null) return -1;
+          return sort === "asc" ? x - y : y - x;
+        }).forEach(function (c) { grid.appendChild(c); });
+        $("empty").classList.toggle("hidden", shown > 0);
+      }
+      document.getElementById("filters").addEventListener("change", apply);
+    })();
+  </script>
+</Layout>

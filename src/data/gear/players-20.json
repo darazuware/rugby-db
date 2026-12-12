@@ -1,0 +1,519 @@
+[
+  {
+    "gear_records": [
+      {
+        "brand": "adidas",
+        "category": "boots",
+        "evidence_level": "B",
+        "evidence_note": "本人のInstagram投稿が「足元は屈強なadidas Kakari RS」と明記",
+        "is_current": true,
+        "linked_gear_slug": null,
+        "series_or_model": "Kakari RS",
+        "source_date": "2025-12-22",
+        "source_url": "https://www.instagram.com/p/DSj_wlIk_Dn/"
+      },
+      {
+        "brand": "adidas",
+        "category": "boots",
+        "evidence_level": "B",
+        "evidence_note": "ゲキサカのRWC2019日本代表31人スパイク調査で着用モデルとして明記",
+        "is_current": null,
+        "linked_gear_slug": null,
+        "series_or_model": "カカリ X-ケブラー2",
+        "source_date": "2019-09-27",
+        "source_url": "https://web.gekisaka.jp/news/spike/detail/?286041-286041-fl"
+      }
+    ],
+    "national_team": "日本代表",
+    "notes": "本人の個別仕様と市販品は同一とは限らない。Kakari RSは85件リスト未収載のため紐付けなし。",
+    "player_name_en": "Keita Inagaki",
+    "player_name_ja": "稲垣啓太",
+    "player_slug": "keita-inagaki",
+    "position": "PR",
+    "team": "埼玉パナソニックワイルドナイツ"
+  },
+  {
+    "gear_records": [
+      {
+        "brand": "MIZUNO",
+        "category": "boots",
+        "evidence_level": "B",
+        "evidence_note": "ゲキサカのRWC2019日本代表31人スパイク調査で着用モデルとして明記",
+        "is_current": null,
+        "linked_gear_slug": "mizuno-waitangi-ps",
+        "series_or_model": "ワイタンギPS",
+        "source_date": "2019-09-27",
+        "source_url": "https://web.gekisaka.jp/news/spike/detail/?286041-286041-fl"
+      }
+    ],
+    "national_team": "日本代表",
+    "notes": "本人の個別仕様と市販品は同一とは限らない。2019年時点の記録で現行着用は未確認。",
+    "player_name_en": "Jiwon Gu",
+    "player_name_ja": "具智元",
+    "player_slug": "jiwon-gu",
+    "position": "PR",
+    "team": "コベルコ神戸スティーラーズ"
+  },
+  {
+    "gear_records": [
+      {
+        "brand": "ASICS",
+        "category": "boots",
+        "evidence_level": "B",
+        "evidence_note": "Sportivaが着用モデルと2016年からのASICS契約・足型計測を明記",
+        "is_current": null,
+        "linked_gear_slug": null,
+        "series_or_model": "LETHAL WARNO ST 2",
+        "source_date": "2019-11-08",
+        "source_url": "https://sportiva.shueisha.co.jp/contents/information/2019/11/08/____split_3/"
+      }
+    ],
+    "national_team": "日本代表",
+    "notes": "本人の個別仕様と市販品は同一とは限らない。足型計測に基づく個別対応があったとされる。",
+    "player_name_en": "Michael Leitch",
+    "player_name_ja": "リーチ・マイケル",
+    "player_slug": "michael-leitch",
+    "position": "FL",
+    "team": "東芝ブレイブルーパス東京"
+  },
+  {
+    "gear_records": [
+      {
+        "brand": "Nike",
+        "category": "boots",
+        "evidence_level": "B",
+        "evidence_note": "Tarzanのインタビューで本人が愛用スパイクとして披露し選定理由を説明",
+        "is_current": null,
+        "linked_gear_slug": null,
+        "series_or_model": "ティエンポ レジェンド7 エリートHG",
+        "source_date": "2019",
+        "source_url": "https://tarzanweb.jp/post-194638"
+      }
+    ],
+    "national_team": "日本代表",
+    "notes": "No.8も務める。本人の個別仕様と市販品は同一とは限らない。サッカー用モデルの固定式を着用していた記録。",
+    "player_name_en": "Kazuki Himeno",
+    "player_name_ja": "姫野和樹",
+    "player_slug": "kazuki-himeno",
+    "position": "FL",
+    "team": "トヨタヴェルブリッツ"
+  },
+  {
+    "gear_records": [
+      {
+        "brand": "Canterbury",
+        "category": "headgear",
+        "evidence_level": "B",
+        "evidence_note": "Tarzanのインタビューで本人がCanterbury製ヘッドギアの愛用を明言、RWC2019全試合着用",
+        "is_current": null,
+        "linked_gear_slug": null,
+        "series_or_model": "ヘッドギア（モデル未明記）",
+        "source_date": "2020-01",
+        "source_url": "https://tarzanweb.jp/post-205336"
+      },
+      {
+        "brand": "Canterbury",
+        "category": "headgear",
+        "evidence_level": "C",
+        "evidence_note": "2026-04-25の試合写真からのブランド推定。モデルは特定できていない",
+        "is_current": true,
+        "linked_gear_slug": null,
+        "series_or_model": "ヘッドギア（モデル未明記・推定）",
+        "source_date": "2026-04-25",
+        "source_url": "https://www.instagram.com/p/DfClBT9koxw/"
+      },
+      {
+        "brand": "Nike",
+        "category": "boots",
+        "evidence_level": "B",
+        "evidence_note": "ゲキサカのRWC2019日本代表31人スパイク調査で着用モデルとして明記",
+        "is_current": null,
+        "linked_gear_slug": null,
+        "series_or_model": "ティエンポレジェンド8",
+        "source_date": "2019-09-27",
+        "source_url": "https://web.gekisaka.jp/news/spike/detail/?286041-286041-fl"
+      }
+    ],
+    "national_team": "日本代表",
+    "notes": "ヘッドギア着用で知られる選手。本人の個別仕様と市販品は同一とは限らない。ヘッドギアは切創・擦過傷対策が本来の目的で脳震盪防止をうたうものではない。",
+    "player_name_en": "Pieter Labuschagne",
+    "player_name_ja": "ピーター・ラブスカフニ",
+    "player_slug": "pieter-labuschagne",
+    "position": "FL",
+    "team": "クボタスピアーズ船橋・東京ベイ"
+  },
+  {
+    "gear_records": [
+      {
+        "brand": "Canterbury",
+        "category": "headgear",
+        "evidence_level": "C",
+        "evidence_note": "本人のInstagram投稿写真でCanterburyロゴ入りヘッドギア着用を確認したブランド推定。モデルは特定できていない",
+        "is_current": null,
+        "linked_gear_slug": null,
+        "series_or_model": "ヘッドギア（モデル未明記・推定）",
+        "source_date": "2024-12-31",
+        "source_url": "https://www.instagram.com/p/DEPj4QrT1Q5/"
+      }
+    ],
+    "national_team": "未選出",
+    "notes": "ヘッドギア着用選手として収録。本人の個別仕様と市販品は同一とは限らない。日本代表キャップは未取得のため代表歴なし。",
+    "player_name_en": "Katsuto Kubo",
+    "player_name_ja": "久保克斗",
+    "player_slug": "katsuto-kubo",
+    "position": "LO",
+    "team": "横浜キヤノンイーグルス"
+  },
+  {
+    "gear_records": [
+      {
+        "brand": "ASICS",
+        "category": "boots",
+        "evidence_level": "A",
+        "evidence_note": "ASICS公式がアドバイザリースタッフ契約とASICSラグビー関連製品の使用を明記（2021-01-01契約開始）",
+        "is_current": null,
+        "linked_gear_slug": null,
+        "series_or_model": "ラグビー関連製品（モデル未明記）",
+        "source_date": "2021-02-18",
+        "source_url": "https://corp.asics.com/jp/press/article/2021-02-18"
+      },
+      {
+        "brand": "ASICS",
+        "category": "boots",
+        "evidence_level": "B",
+        "evidence_note": "ゲキサカのRWC2019日本代表31人スパイク調査で着用モデルとして明記",
+        "is_current": null,
+        "linked_gear_slug": null,
+        "series_or_model": "DSライトX-FLY3 SL",
+        "source_date": "2019-09-27",
+        "source_url": "https://web.gekisaka.jp/news/spike/detail/?286041-286041-fl"
+      }
+    ],
+    "national_team": "日本代表",
+    "notes": "本人の個別仕様と市販品は同一とは限らない。契約の現行継続は未確認のためis_currentはnull。",
+    "player_name_en": "Yu Tamura",
+    "player_name_ja": "田村優",
+    "player_slug": "yu-tamura",
+    "position": "SO",
+    "team": "横浜キヤノンイーグルス"
+  },
+  {
+    "gear_records": [
+      {
+        "brand": "adidas",
+        "category": "boots",
+        "evidence_level": "B",
+        "evidence_note": "ゲキサカのRWC2019日本代表31人スパイク調査で着用モデルとして明記",
+        "is_current": null,
+        "linked_gear_slug": null,
+        "series_or_model": "プレデターXP",
+        "source_date": "2019-09-27",
+        "source_url": "https://web.gekisaka.jp/news/spike/detail/?286041-286041-fl"
+      }
+    ],
+    "national_team": "日本代表",
+    "notes": "本人の個別仕様と市販品は同一とは限らない。2019年時点の記録で現行着用は未確認。",
+    "player_name_en": "Ryoto Nakamura",
+    "player_name_ja": "中村亮土",
+    "player_slug": "ryoto-nakamura",
+    "position": "CTB",
+    "team": "東京サントリーサンゴリアス"
+  },
+  {
+    "gear_records": [
+      {
+        "brand": "ASICS",
+        "category": "boots",
+        "evidence_level": "C",
+        "evidence_note": "2022-01-08リーグワン試合写真からのモデル推定（ブーツスポッティング）",
+        "is_current": null,
+        "linked_gear_slug": "asics-menace-4",
+        "series_or_model": "MENACE 4",
+        "source_date": "2022-01-08",
+        "source_url": "https://0014.site/archives/leagueone-rugbybootsspotting202201.html"
+      },
+      {
+        "brand": "ASICS",
+        "category": "boots",
+        "evidence_level": "C",
+        "evidence_note": "2022-12-18リーグワン試合写真からのモデル推定（ブーツスポッティング）",
+        "is_current": null,
+        "linked_gear_slug": null,
+        "series_or_model": "DSライトX-FLY4",
+        "source_date": "2022-12-18",
+        "source_url": "https://0014.site/archives/japanrugby-leagueone-boots-spotting202223.html"
+      }
+    ],
+    "national_team": "日本代表",
+    "notes": "本人の個別仕様と市販品は同一とは限らない。写真推定のため公開時は推定表記を維持すること。",
+    "player_name_en": "Ryohei Yamanaka",
+    "player_name_ja": "山中亮平",
+    "player_slug": "ryohei-yamanaka",
+    "position": "FB",
+    "team": "浦安D-Rocks"
+  },
+  {
+    "gear_records": [
+      {
+        "brand": "ASICS",
+        "category": "boots",
+        "evidence_level": "C",
+        "evidence_note": "RWC2023試合写真からのモデル推定。取替式へのカスタム仕様とみられる",
+        "is_current": null,
+        "linked_gear_slug": null,
+        "series_or_model": "DSライトX-FLY3 SL（取替式カスタム仕様）",
+        "source_date": "2023-09",
+        "source_url": "https://0014.site/archives/10135207.html"
+      }
+    ],
+    "national_team": "日本代表",
+    "notes": "WTBも務める。本人の個別仕様と市販品は同一とは限らない。特に本件はカスタム仕様の可能性が高く市販品と同一視しないこと。",
+    "player_name_en": "Lomano Lemeki",
+    "player_name_ja": "レメキ・ロマノ・ラヴァ",
+    "player_slug": "lomano-lemeki",
+    "position": "FB",
+    "team": "栃木ホンダヒート"
+  },
+  {
+    "player_slug": "antoine-dupont",
+    "player_name_ja": "アントワーヌ・デュポン",
+    "player_name_en": "Antoine Dupont",
+    "team": "スタッド・トゥールーザン",
+    "national_team": "フランス代表",
+    "position": "SH",
+    "gear_records": [
+      {
+        "category": "boots",
+        "brand": "adidas",
+        "series_or_model": "ADIZERO RS15 Pro (シグネチャーモデル)",
+        "linked_gear_slug": "adidas-adizero-rs15-pro-sg",
+        "evidence_level": "A",
+        "evidence_note": "adidas公式がデュポンのシグネチャーADIZERO RS15を発表し、Pro/RS15/Junior展開を明記",
+        "source_url": "https://news.adidas.com/SportsBrandCombinedCategory/adidas-honors-rugby-s-antoine-dupont-with-a-signature-adizero-rs15-design/S/fab3e2a3-2e6e-4d08-92d0-3666f4e7d343",
+        "source_date": "2026-08-03",
+        "is_current": true
+      }
+    ],
+    "notes": "本人の個別仕様・特注カラーと市販品は同一とは限らない。"
+  },
+  {
+    "player_slug": "eben-etzebeth",
+    "player_name_ja": "エベン・エツェベス",
+    "player_name_en": "Eben Etzebeth",
+    "team": "シャークス",
+    "national_team": "南アフリカ代表",
+    "position": "LO",
+    "gear_records": [
+      {
+        "category": "boots",
+        "brand": "adidas",
+        "series_or_model": "Kakari RS",
+        "linked_gear_slug": null,
+        "evidence_level": "B",
+        "evidence_note": "販売店がKakari RSをエツェベスらエリートFW着用モデルとして明記 (adidas公式2024年発表でも着用予定選手に名指し)",
+        "source_url": "https://www.rugbystuff.com/products/adidas-kakari-rs-sg-rugby-boots-semi-solar-aqua",
+        "source_date": "2026-12確認",
+        "is_current": true
+      }
+    ],
+    "notes": "本人の個別仕様・特注カラーと市販品は同一とは限らない。 Kakari RSは85件リスト未収録 (収録はKakari SG/エリートSG)。"
+  },
+  {
+    "player_slug": "cheslin-kolbe",
+    "player_name_ja": "チェスリン・コルビ",
+    "player_name_en": "Cheslin Kolbe",
+    "team": "ストーマーズ (2026-27シーズンから)",
+    "national_team": "南アフリカ代表",
+    "position": "WTB",
+    "gear_records": [
+      {
+        "category": "headgear",
+        "brand": "GILBERT",
+        "series_or_model": "Air Headguard",
+        "linked_gear_slug": "gilbert-headgear-air-gb9541",
+        "evidence_level": "A",
+        "evidence_note": "Gilbert公式がAir Headguard着用選手としてコルビを明記。2026年7月には50キャップ記念特注ヘッドガードも公式発表",
+        "source_url": "https://www.gilbertrugby.com/collections/headguards",
+        "source_date": "2026-12確認",
+        "is_current": true
+      },
+      {
+        "category": "boots",
+        "brand": "Nike",
+        "series_or_model": "不明 (Nike製)",
+        "linked_gear_slug": null,
+        "evidence_level": "B",
+        "evidence_note": "南アフリカ紙がブーツのスウッシュ着用を報道。シリーズは特定できていない",
+        "source_url": "https://www.sundaytimes.timeslive.co.za/sunday-times/sport/2023-12-22-boks-banking-big-bucks/",
+        "source_date": "2023-12-22",
+        "is_current": null
+      }
+    ],
+    "notes": "ヘッドギアは母親のルールで幼少期から着用するトレードマークと本人が語っている。本人の個別仕様・特注カラーと市販品は同一とは限らない。"
+  },
+  {
+    "player_slug": "beauden-barrett",
+    "player_name_ja": "ボーデン・バレット",
+    "player_name_en": "Beauden Barrett",
+    "team": "ブルーズ",
+    "national_team": "ニュージーランド代表",
+    "position": "SO",
+    "gear_records": [
+      {
+        "category": "boots",
+        "brand": "adidas",
+        "series_or_model": "ADIZERO RS15 Pro",
+        "linked_gear_slug": "adidas-adizero-rs15-pro-sg",
+        "evidence_level": "B",
+        "evidence_note": "販売店がRS15 Pro着用選手としてバレットを明記。2026年11月の150キャップ記念ブーツもRS15 Proと報じられた",
+        "source_url": "https://en.boutique-rugby.com/adizero-rs15-pro-sg-team-royal-blue-adidas-tek.html",
+        "source_date": "2026-12確認",
+        "is_current": true
+      }
+    ],
+    "notes": "SO/FB両方でプレー。本人の個別仕様・特注カラーと市販品は同一とは限らない。"
+  },
+  {
+    "player_slug": "ardie-savea",
+    "player_name_ja": "アーディ・サヴェア",
+    "player_name_en": "Ardie Savea",
+    "team": "ブルーズ (2027シーズンから。2026年はコベルコ神戸スティーラーズ)",
+    "national_team": "ニュージーランド代表",
+    "position": "No.8",
+    "gear_records": [
+      {
+        "category": "boots",
+        "brand": "ASICS",
+        "series_or_model": "MENACE 5",
+        "linked_gear_slug": "asics-menace-5-hybrid",
+        "evidence_level": "A",
+        "evidence_note": "ASICS公式アスリートページで本人がMenaceを愛用と明言し、ASICS NZ公式がMENACE 5新色をサヴェア起用で発表",
+        "source_url": "https://www.asics.com/nz/en-nz/mk/athletes/ardie-savea",
+        "source_date": "2026-12確認",
+        "is_current": true
+      }
+    ],
+    "notes": "FL/No.8両方でプレー。代表戦ではチーム支給のadidasを履く場合があり、契約と試合着用が一致しないことがある。本人の個別仕様・特注カラーと市販品は同一とは限らない。"
+  },
+  {
+    "player_slug": "maro-itoje",
+    "player_name_ja": "マロ・イトジェ",
+    "player_name_en": "Maro Itoje",
+    "team": "サラセンズ",
+    "national_team": "イングランド代表",
+    "position": "LO",
+    "gear_records": [
+      {
+        "category": "boots",
+        "brand": "Under Armour",
+        "series_or_model": "Magnetico 5 (100キャップ記念特注)",
+        "linked_gear_slug": null,
+        "evidence_level": "B",
+        "evidence_note": "メディアが100キャップ記念の特注Under Armourブーツ (Magnetico 5シルエット) 着用を報道",
+        "source_url": "https://www.ruck.co.uk/rugby-news/iconic-maro-itoje-designs-custom-boots-for-100th-england-test",
+        "source_date": "2026-02",
+        "is_current": true
+      }
+    ],
+    "notes": "本人の個別仕様・特注カラーと市販品は同一とは限らない。 Under Armourは85件リスト未収録ブランド。"
+  },
+  {
+    "player_slug": "finn-russell",
+    "player_name_ja": "フィン・ラッセル",
+    "player_name_en": "Finn Russell",
+    "team": "バース",
+    "national_team": "スコットランド代表",
+    "position": "SO",
+    "gear_records": [
+      {
+        "category": "boots",
+        "brand": "adidas",
+        "series_or_model": "ADIZERO RS15 Pro SG",
+        "linked_gear_slug": "adidas-adizero-rs15-pro-sg",
+        "evidence_level": "B",
+        "evidence_note": "販売店がRS15 Pro SG着用選手としてラッセルを明記 (adidas公式2023年発表でもパートナー選手に名指し)",
+        "source_url": "https://www.greavessports.com/blogs/news/top-rugby-boots",
+        "source_date": "2026確認",
+        "is_current": true
+      }
+    ],
+    "notes": "本人の個別仕様・特注カラーと市販品は同一とは限らない。"
+  },
+  {
+    "player_slug": "damian-penaud",
+    "player_name_ja": "ダミアン・ペノー",
+    "player_name_en": "Damian Penaud",
+    "team": "ボルドー・ベグル",
+    "national_team": "フランス代表",
+    "position": "WTB",
+    "gear_records": [
+      {
+        "category": "boots",
+        "brand": "adidas",
+        "series_or_model": "ADIZERO RS15 Pro SG",
+        "linked_gear_slug": "adidas-adizero-rs15-pro-sg",
+        "evidence_level": "B",
+        "evidence_note": "販売店がRS15 Pro着用選手としてペノーを明記",
+        "source_url": "https://en.boutique-rugby.com/adizero-rs15-pro-sg-team-royal-blue-adidas-tek.html",
+        "source_date": "2026-12確認",
+        "is_current": true
+      }
+    ],
+    "notes": "本人の個別仕様・特注カラーと市販品は同一とは限らない。"
+  },
+  {
+    "player_slug": "mack-hansen",
+    "player_name_ja": "マック・ハンセン",
+    "player_name_en": "Mack Hansen",
+    "team": "コナート",
+    "national_team": "アイルランド代表",
+    "position": "WTB",
+    "gear_records": [
+      {
+        "category": "headgear",
+        "brand": "Canterbury",
+        "series_or_model": "不明 (Canterbury製ヘッドギア)",
+        "linked_gear_slug": null,
+        "evidence_level": "A",
+        "evidence_note": "Canterbury公式アカウントがハンセンのヘッドギア着用姿を「Head to toe, worn by the best」として発信。モデル名は未特定",
+        "source_url": "https://www.instagram.com/p/DLdBIKpNENW/",
+        "source_date": "2025-06-28",
+        "is_current": true
+      },
+      {
+        "category": "boots",
+        "brand": "Canterbury",
+        "series_or_model": "Speed Infinite Elite",
+        "linked_gear_slug": null,
+        "evidence_level": "B",
+        "evidence_note": "販売店のブートスポッティングとメディア取材でSpeed Infinite Elite着用・アンバサダーを明記",
+        "source_url": "https://www.ruck.co.uk/rugby-news/exclusive-mack-hansen-previews-irelands-rugby-world-cup-opponents-and-more-hilarious-tattoo-plans",
+        "source_date": "2023-07",
+        "is_current": null
+      }
+    ],
+    "notes": "ヘッドギア着用で知られるWTB。本人の個別仕様・特注カラーと市販品は同一とは限らない。 Speed Infiniteは85件リスト未収録。"
+  },
+  {
+    "player_slug": "bongi-mbonambi",
+    "player_name_ja": "ボンギ・ムボナンビ",
+    "player_name_en": "Bongi Mbonambi",
+    "team": "シャークス",
+    "national_team": "南アフリカ代表",
+    "position": "HO",
+    "gear_records": [
+      {
+        "category": "boots",
+        "brand": "PUMA",
+        "series_or_model": "Avant Pro II",
+        "linked_gear_slug": "puma-avant-pro-sg",
+        "evidence_level": "B",
+        "evidence_note": "本人がPUMA South Africaと組んでAvant Pro IIのローンチに起用され着用を発信",
+        "source_url": "https://www.instagram.com/reel/DTsqG5sDMk6/",
+        "source_date": "2026-01-19",
+        "is_current": true
+      }
+    ],
+    "notes": "市販リスト収録はAvant Pro SGで、世代 (II) が異なる可能性がある。本人の個別仕様・特注カラーと市販品は同一とは限らない。"
+  }
+]

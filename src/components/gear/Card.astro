@@ -1,0 +1,27 @@
+---
+import Badge from "./Badge.astro";
+import { displayPrice, yen, type Gear } from "../../lib/gear";
+const { g } = Astro.props as { g: Gear };
+const p = displayPrice(g);
+const soccer = g.subcategory === "soccer";
+---
+<a
+  href={`/gear/${g.category}/${g.slug}/`}
+  data-card
+  data-ok={g.regulation_badge === "公式戦OK" ? "1" : "0"}
+  data-price={p ?? ""}
+  data-soccer={soccer ? "1" : "0"}
+  data-stud={g.stud_type?.startsWith("取替") ? "replace" : g.stud_type ? "fixed" : ""}
+  data-size={g.ball_size ?? ""}
+  data-junior={/ジュニア|キッズ|子ども|子供/.test(`${g.target ?? ""}${g.size_range ?? ""}`) ? "1" : "0"}
+  class="flex flex-col min-h-[220px] bg-card border border-border-dim rounded-xl p-3 sm:p-4 hover:border-yellow-400 transition-colors"
+>
+  <span class="text-[11px] font-black tracking-widest text-yellow-500 uppercase break-words">{g.brand}</span>
+  <span class="mt-1 text-sm sm:text-base font-black text-foreground leading-snug break-words flex-1">{g.model_name}</span>
+  <span class="mt-2 flex flex-wrap gap-1">
+    <Badge value={g.regulation_badge} />
+    {soccer && <span class="text-[10px] font-bold border border-border-dim rounded px-1.5 py-0.5">サッカー用</span>}
+  </span>
+  <span class="mt-3 text-sm font-black text-foreground">{p != null ? yen(p) : "価格未確認"}</span>
+  <span class="text-[10px] text-foreground/50">{p != null ? `参考価格（${g.price_checked_date}時点）` : ""}</span>
+</a>

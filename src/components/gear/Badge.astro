@@ -1,0 +1,10 @@
+---
+const { value } = Astro.props as { value: string };
+const map: Record<string, [string, string]> = {
+  "公式戦OK": ["bg-green-600 text-white", "✓ "],
+  "練習用": ["bg-gray-500 text-white", "● "],
+  "要チーム確認": ["bg-yellow-400 text-black", "⚠ "],
+};
+const [cls, icon] = map[value] ?? ["bg-gray-300 text-black", ""];
+---
+<span class={`inline-block text-[10px] sm:text-xs font-black px-2 py-0.5 rounded ${cls}`}>{icon}{value}</span>
