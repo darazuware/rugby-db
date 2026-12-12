@@ -1,0 +1,121 @@
+---
+export const prerender = true;
+import Layout from "../../../layouts/Layout.astro";
+import Breadcrumbs from "../../../components/Breadcrumbs.astro";
+import PRNotice from "../../../components/PRNotice.astro";
+import Badge from "../../../components/gear/Badge.astro";
+import Card from "../../../components/gear/Card.astro";
+import { gears, categoryLabel, displayPrice, yen, buyUrl, buyLabel, similar, wearersOf, EVIDENCE_NOTE } from "../../../lib/gear";
+export function getStaticPaths() {
+  return gears.map((g) => ({ params: { category: g.category, slug: g.slug }, props: { g } }));
+}
+const { g } = Astro.props;
+const p = displayPrice(g);
+const url = buyUrl(g);
+const wearers = wearersOf(g.slug);
+const bool = (v: any) => (v === true ? "あり" : v === false ? "なし" : null);
+const specLabels: Record<string, [string, (v: any) => any][]> = {
+  boots: [["position_fit", (v) => v], ["target_positions", (v) => v], ["stud_type", (v) => v], ["stud_shape", (v) => v], ["ground", (v) => v], ["width", (v) => v]],
+  headgear: [["position_fit", (v) => v], ["world_rugby_approved", (v) => (v === true ? "承認品" : null)], ["ventilation", (v) => bool(v)]],
+  mouthguard: [["molding_type", (v) => v], ["colors", (v) => (v?.length ? v.join("・") : null)], ["color_regulation_note", (v) => v], ["braces_friendly", (v) => bool(v)], ["case_included", (v) => bool(v)]],
+  shoulder: [["position_fit", (v) => v], ["world_rugby_approved", (v) => (v === true ? "承認品" : null)], ["coverage", (v) => v], ["pad_count", (v) => v], ["pad_thickness_mm", (v) => (v != null ? `${v}mm` : null)]],
+  ball: [["ball_size", (v) => v], ["use_type", (v) => v], ["certification", (v) => v], ["material", (v) => v], ["weight_g", (v) => (v != null ? `${v}g` : null)]],
+};
+const jp: Record<string, string> = {
+  position_fit: "向いているポジション", target_positions: "対象ポジション", stud_type: "スタッド", stud_shape: "スタッド形状", ground: "グラウンド", width: "足幅",
+  world_rugby_approved: "World Rugby", ventilation: "通気孔", molding_type: "成形方法", colors: "カラー", color_regulation_note: "色の規定",
+  braces_friendly: "矯正器具対応", case_included: "ケース付属", coverage: "覆う範囲", pad_count: "パッド数", pad_thickness_mm: "パッド厚",
+  ball_size: "号数", use_type: "用途", certification: "認定", material: "素材", weight_g: "重さ",
+};
+const specs = (specLabels[g.category] ?? []).map(([k, f]) => [jp[k], f(g[k])] as const).filter(([, v]) => v != null && v !== "");
+const rows: (readonly [string, any])[] = [
+  ["品番", g.sku], ["定価", g.list_price_jpy != null ? yen(g.list_price_jpy) : null],
+  ["サイズ展開", g.size_range], ["対象", g.target], ...specs,
+].filter(([, v]) => v != null && v !== "") as any;
+const title = `${g.brand} ${g.model_name} | ラグビー用具図鑑 RUGBY PICKS`;
+const desc = `${g.brand} ${g.model_name}（${categoryLabel(g.category)}）の規定バッジ・仕様・参考価格${p != null ? `${yen(p)}（${g.price_checked_date}時点）` : ""}。`;
+---
+<Layout title={title} description={desc}>
+  <Breadcrumbs items={[{ label: "用具図鑑", href: "/gear/" }, { label: categoryLabel(g.category), href: `/gear/${g.category}/` }, { label: g.model_name }]} />
+  <PRNotice />
+  <article>
+    <p class="text-xs font-black tracking-widest text-yellow-500 uppercase">{g.brand}</p>
+    <h1 class="text-2xl sm:text-4xl font-black mt-1 mb-3 break-words">{g.model_name}</h1>
+    <Badge value={g.regulation_badge} />
+
+    {g.strong_warning && (
+      <div role="alert" class="mt-4 border-4 border-red-600 bg-red-600/10 rounded-xl p-4 font-bold text-sm leading-relaxed">
+        <p class="font-black text-red-600 text-base mb-1">⚠ 強い警告</p>
+        <p>{g.badge_reason}</p>
+      </div>
+    )}
+    {!g.strong_warning && g.badge_reason && (
+      <div class="mt-4 border-2 border-yellow-400 bg-yellow-400/10 rounded-xl p-4 text-sm leading-relaxed">
+        <p class="font-black mb-1">要チーム確認の理由</p>
+        <p>{g.badge_reason}</p>
+      </div>
+    )}
+
+    <div class="mt-6 bg-card border border-border-dim rounded-xl p-4">
+      {p != null ? (
+        <p><span class="text-xs text-foreground/60">参考価格（{g.price_checked_date}時点・{g.price_source}）</span><br /><span class="text-3xl font-black">{yen(p)}</span></p>
+      ) : <p class="font-bold">参考価格: 未確認</p>}
+      <p class="text-[11px] text-foreground/50 mt-1">価格は取得日時点の参考値で、現在の価格とは異なる場合があります。購入前に販売ページで確認してください。</p>
+      {url ? (
+        <a href={url} target="_blank" rel="sponsored nofollow noopener" class="mt-3 block text-center bg-yellow-400 hover:bg-yellow-500 text-black font-black rounded-lg py-3">{buyLabel(g)}</a>
+      ) : <p class="mt-3 text-sm text-foreground/60">販売ページのリンクは未確認です。</p>}
+      <p class="text-[10px] text-foreground/50 mt-2">PR: 本ページにはプロモーションが含まれます</p>
+    </div>
+
+    <table class="mt-6 w-full text-sm">
+      <tbody>
+        {rows.map(([k, v]) => (
+          <tr class="border-b border-border-dim align-top"><th class="text-left font-bold py-2 pr-3 w-28 text-foreground/60 whitespace-nowrap">{k}</th><td class="py-2 break-words">{String(v)}</td></tr>
+        ))}
+      </tbody>
+    </table>
+
+    {g.notes && <p class="mt-4 text-sm leading-relaxed bg-card border border-border-dim rounded-lg p-3">{g.notes}</p>}
+
+    {g.rugby_wearers?.length > 0 && (
+      <section class="mt-6">
+        <h2 class="font-black mb-2">同シリーズの着用例</h2>
+        <ul class="text-sm space-y-2">
+          {g.rugby_wearers.map((w: any) => (
+            <li class="bg-card border border-border-dim rounded-lg p-3">
+              <b>{w.player_name}</b>：{w.series_or_model_worn}（資料時期 {w.source_date}）
+              <p class="text-xs text-foreground/60 mt-1">{w.note}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {wearers.length > 0 && (
+      <section class="mt-6">
+        <h2 class="font-black mb-2">着用選手</h2>
+        <ul class="text-sm space-y-2">
+          {wearers.map(({ player, record }) => (
+            <li class="bg-card border border-border-dim rounded-lg p-3">
+              <a class="font-black text-yellow-500 underline" href={`/gear/players/${player.player_slug}/`}>{player.player_name_ja}</a>（{record.series_or_model}）
+              <p class="text-xs text-foreground/70 mt-1">{EVIDENCE_NOTE(record.evidence_level)}／資料時期 {record.source_date}｜{record.evidence_note}</p>
+              <p class="text-[11px] text-foreground/50">本人の個別仕様と市販品は同一とは限りません。</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <section class="mt-6">
+      <h2 class="font-black mb-2">出典</h2>
+      <ul class="text-xs space-y-1 break-all">
+        {g.source_urls.map((u: string) => <li><a href={u} target="_blank" rel="nofollow noopener" class="underline text-foreground/70">{u}</a></li>)}
+      </ul>
+    </section>
+
+    <section class="mt-8">
+      <h2 class="font-black mb-3">同じ{categoryLabel(g.category)}の他モデル（価格帯が近い順）</h2>
+      <div class="grid grid-cols-2 gap-3">{similar(g).map((x) => <Card g={x} />)}</div>
+    </section>
+  </article>
+</Layout>
