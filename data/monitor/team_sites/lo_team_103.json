@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-11T20:04:06+09:00",
+  "checked_at": "2026-12-12T13:15:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "101fccec94102b77"
+      "hash": "254aa2563582639a"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "ff33b5cfa099414d"
+      "hash": "7946064e2007e193"
     }
   ],
   "items": [
+    {
+      "url": "https://www.bravelupus.com/news/261211fc/",
+      "title": "12/12開幕戦より「来場履歴登録」が本格スタート！ ファンクラブ 2026.12.11",
+      "date": "2026-12-11"
+    },
     {
       "url": "https://www.bravelupus.com/news/261211/",
       "title": "新商品グッズ販売のお知らせ グッズ 2026.12.11",
@@ -25,6 +30,11 @@
     {
       "url": "https://www.bravelupus.com/news/261211-2/",
       "title": "第4節・18節マッチデーパートナーならびにマッチデータイトル決定のお知らせ 試合情報 2026.12.11",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/",
+      "title": "NEWS 一覧",
       "date": "2026-12-11"
     },
     {
@@ -54,7 +64,7 @@
     },
     {
       "url": "https://www.bravelupus.com/news/260909/",
-      "title": "NTTジャパンラグビー リーグワン2026-27 ディビジョン1 試合日程・会場決定のお知らせ ※10-14節キックオフが発表されました 試合情報 2026.12.05",
+      "title": "NTTジャパンラグビー リーグワン2026-27 ディビジョン1 試合日程・会場決定のお知らせ ※10-14節キックオフが発表されました",
       "date": "2026-12-05"
     },
     {
@@ -245,11 +255,6 @@
     {
       "url": "https://www.bravelupus.com/news/261001_02/",
       "title": "2026-27シーズン新加入スタッフ（追加）のお知らせ",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/261001/",
-      "title": "本日より東芝ブレイブルーパス武蔵として活動して参ります。",
       "date": "2026-10-01"
     },
     {

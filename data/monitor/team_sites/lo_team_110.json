@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-11T20:04:06+09:00",
+  "checked_at": "2026-12-12T13:15:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "b7be503aa949b6d4"
+      "hash": "b4c2964bb7051415"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "cbacc1e4306fd5ef"
+      "hash": "4880d135822da323"
     }
   ],
   "items": [
@@ -34,7 +34,7 @@
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1034",
-      "title": "地域・社会貢献 2026年12月09日 NEW 北九州市立鴨生田小学校ラグビー体験授業を実施しました",
+      "title": "地域・社会貢献 2026年12月09日 北九州市立鴨生田小学校ラグビー体験授業を実施しました",
       "date": "2026-12-09"
     },
     {

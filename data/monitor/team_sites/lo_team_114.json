@@ -3,20 +3,29 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-11T20:04:06+09:00",
+  "checked_at": "2026-12-12T13:15:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "a6414c9e6d6f15d6"
+      "hash": "385d7ac7e7e46262"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "c2d9930bc930b68d"
+      "hash": "8be5f4de5ca9d592"
+    },
+    {
+      "url": "https://hanazono-liners.jp/2026/12/11/news/",
+      "hash": "204c22ca3729bdbe"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/11/news/",
+      "title": "2026.12.11 その他 所属選手に関するＳＮＳ上の動画について（続報）",
+      "date": "2026-12-11"
+    },
     {
       "url": "https://hanazono-liners.jp/2026/12/10/sns-news/",
       "title": "2026.12.10 その他 所属選手に関するSNS上の動画について",
@@ -91,11 +100,6 @@
       "url": "https://hanazono-liners.jp/result/11%e6%9c%8828%e6%97%a5%e5%9c%9fvs%e3%82%b3%e3%83%99%e3%83%ab%e3%82%b3%e7%a5%9e%e6%88%b8%e3%82%b9%e3%83%86%e3%82%a3%e3%83%bc%e3%83%a9%e3%83%bc%e3%82%ba/",
       "title": "結果詳細を見る",
       "date": "2026-11-28"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/11/27/fanbook-2627/",
-      "title": "2026-11-27 ファンクラブ 【LINERS FANCLUB】パッセンジャー必見！2026-27シーズン ファンブック！",
-      "date": "2026-11-27"
     },
     {
       "url": "https://hanazono-liners.jp/2026/11/27/11-28-member/",

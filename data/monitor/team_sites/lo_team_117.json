@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "クリタウォーターガッシュ昭島",
   "official_url": "https://www.kurita-watergush.jp/",
-  "checked_at": "2026-12-11T20:04:06+09:00",
+  "checked_at": "2026-12-12T13:15:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kurita-watergush.jp/",
-      "hash": "7000847ce1792a25"
+      "hash": "ff04055bbb9a2be2"
     },
     {
       "url": "https://www.kurita-watergush.jp/news/",
-      "hash": "6372e6afe7e4078b"
+      "hash": "9e9eb41fc15de749"
     }
   ],
   "items": [
@@ -23,24 +23,14 @@
       "date": "2027-11-07"
     },
     {
-      "url": "https://www.kurita-watergush.jp/stadium/%e5%8e%9a%e6%9c%a8%e5%b8%82%e8%8d%bb%e9%87%8e%e9%81%8b%e5%8b%95%e5%85%ac%e5%9c%92%e7%ab%b6%e6%8a%80%e5%a0%b4/",
-      "title": "アクセス",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/games/",
-      "title": "全ての試合情報はこちら",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/game/20261212-wg%e6%98%ad%e5%b3%b6-vs%e6%97%a5%e9%87%8erd/",
-      "title": "このゲームの詳細情報はこちら",
-      "date": "2026-12-12"
-    },
-    {
       "url": "https://www.kurita-watergush.jp/category/with-watergush/",
       "title": "私とウォーターガッシュ",
-      "date": "2026-12-11"
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/20261212-2/",
+      "title": "私とWATER GUSH #50 アイオ・キース FL 自らの武器で挑むトップへの道 2026/12/12",
+      "date": "2026-12-12"
     },
     {
       "url": "https://www.kurita-watergush.jp/20261211-2/",
@@ -114,7 +104,7 @@
     },
     {
       "url": "https://www.kurita-watergush.jp/20261128-2/",
-      "title": "私とWATER GUSH #43 松島聡 CTB 虫取り少年がプロに挑む 2026/11/28",
+      "title": "私とウォーターガッシュ 公開日：2026/11/28 私とWATER GUSH #43 松島聡 CTB 虫取り少年がプロに挑む 今回の”私とWATER GUSH”はCTBを務める松島聡選手。入社4年目を迎え、普段は営業職として仕事に向き合い、… 続きを読む",
       "date": "2026-11-28"
     },
     {
@@ -236,11 +226,6 @@
       "url": "https://www.kurita-watergush.jp/20261105-2/",
       "title": "私とウォーターガッシュ 公開日：2026/11/05 私とWATER GUSH #22 渋谷圭 PR 仕事も、家族も、ラグビーも全力で駆け抜ける 今回の”私とWATER GUSH”はPRとして活躍する渋谷圭選手。加入から7年目を迎えるベテランの彼は、仕事・ラグ… 続きを読む",
       "date": "2026-11-05"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/20261104-2/",
-      "title": "私とウォーターガッシュ 公開日：2026/11/04 私とWATER GUSH #21 林田拓朗 SO/CTB 「このチームをもっと良くしたい」 今回の”私とWATER GUSH”はSO/CTBを担う林田拓朗選手。加入7年目を迎えた今シーズン、仕事でもラグビーでも… 続きを読む",
-      "date": "2026-11-04"
     }
   ]
 }

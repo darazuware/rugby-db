@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-11T20:04:06+09:00",
+  "checked_at": "2026-12-12T13:15:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "400ed01be66c8f21"
+      "hash": "8cc93ad74462c97a"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "f8cadc4dac19ef77"
+      "hash": "374e65cb1297a61d"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
