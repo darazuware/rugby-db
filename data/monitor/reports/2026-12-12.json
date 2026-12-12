@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T13:15:52+09:00",
+  "checked_at": "2026-12-12T20:03:29+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -25,8 +25,7 @@
       "item_count": 60,
       "new_items": [],
       "changed_pages": [
-        "https://www.kobesteelers.com/",
-        "https://www.kobesteelers.com/news/"
+        "https://www.kobesteelers.com/"
       ],
       "rename_signals": []
     },
@@ -39,7 +38,10 @@
       "first_run": false,
       "item_count": 37,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://panasonic.co.jp/sports/wildknights/",
+        "https://panasonic.co.jp/sports/wildknights/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -52,15 +54,9 @@
       "item_count": 50,
       "new_items": [
         {
-          "url": "https://www.bravelupus.com/news/261211fc/",
-          "title": "12/12開幕戦より「来場履歴登録」が本格スタート！ ファンクラブ 2026.12.11",
-          "date": "2026-12-11",
-          "category": null
-        },
-        {
-          "url": "https://www.bravelupus.com/news/",
-          "title": "NEWS 一覧",
-          "date": "2026-12-11",
+          "url": "https://www.bravelupus.com/news/261212/",
+          "title": "グッズ会場受取りサービスのお知らせ グッズ 2026.12.12",
+          "date": "2026-12-12",
           "category": null
         }
       ],
@@ -80,8 +76,8 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4444/",
-          "title": "2026.12.12 グッズ 【グッズ】三浦昌悟選手100CAPS記念グッズの販売について",
+          "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4444",
+          "title": "【グッズ】三浦昌悟選手100CAPS記念グッズの販売について グッズ 2026.12.12",
           "date": "2026-12-12",
           "category": null
         }
@@ -99,17 +95,9 @@
       "status": "ok",
       "first_run": false,
       "item_count": 29,
-      "new_items": [
-        {
-          "url": "https://www.honda-heat.jp/news/2521/",
-          "title": "トピックス 2026.12.12 26-27シーズン ホストゲーム スタジアムMC決定のお知らせ",
-          "date": "2026-12-12",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
-        "https://www.honda-heat.jp/",
-        "https://www.honda-heat.jp/news/"
+        "https://www.honda-heat.jp/"
       ],
       "rename_signals": []
     },
@@ -121,7 +109,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261212.html",
+          "title": "2026-12-12 選手長期離脱のお知らせとリーグ登録について",
+          "date": "2026-12-12",
+          "category": "roster"
+        }
+      ],
       "changed_pages": [
         "https://www.mhi.com/jp/company/sports/dynaboars/",
         "https://www.mhi.com/jp/company/sports/dynaboars/news"
@@ -187,8 +182,18 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/2thogs.html",
+          "title": "2026年 12月12日 【本日より投票開始！】第2回「推しゴリ選手権」開催のお知らせ 1月16日（土）ホストゲーム「推しゴリDAY」にて最終投票・優勝者発表を実施 いつも東京サントリーサンゴリアス…",
+          "date": "2026-12-12",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.suntory.co.jp/culture-sports/sungoliath/",
+        "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html"
+      ],
       "rename_signals": []
     },
     {
@@ -212,10 +217,7 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [
-        "https://www.kyudenvoltex.com/",
-        "https://www.kyudenvoltex.com/news/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -227,7 +229,9 @@
       "first_run": false,
       "item_count": 47,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://blue-sharks.jp/"
+      ],
       "rename_signals": []
     },
     {
@@ -254,15 +258,14 @@
       "item_count": 28,
       "new_items": [
         {
-          "url": "https://hanazono-liners.jp/2026/12/11/news/",
-          "title": "2026.12.11 その他 所属選手に関するＳＮＳ上の動画について（続報）",
-          "date": "2026-12-11",
+          "url": "https://hanazono-liners.jp/result/12%e6%9c%8812%e6%97%a5%e5%9c%9f%e3%80%80vs%e3%83%ac%e3%83%83%e3%83%89%e3%83%8f%e3%83%aa%e3%82%b1%e3%83%bc%e3%83%b3%e3%82%ba%e5%a4%a7%e9%98%aa/",
+          "title": "結果詳細を見る",
+          "date": "2026-12-12",
           "category": null
         }
       ],
       "changed_pages": [
-        "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/"
+        "https://hanazono-liners.jp/"
       ],
       "rename_signals": []
     },
@@ -288,14 +291,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 42,
-      "new_items": [
-        {
-          "url": "https://www.kurita-watergush.jp/20261212-2/",
-          "title": "私とWATER GUSH #50 アイオ・キース FL 自らの武器で挑むトップへの道 2026/12/12",
-          "date": "2026-12-12",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.kurita-watergush.jp/",
         "https://www.kurita-watergush.jp/news/"
@@ -310,18 +306,9 @@
       "status": "ok",
       "first_run": false,
       "item_count": 16,
-      "new_items": [
-        {
-          "url": "https://rrrfc.red/game/game-6799/",
-          "title": "MORE",
-          "date": "2026-12-12",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
-        "https://rrrfc.red/",
-        "https://rrrfc.red/blog/",
-        "https://rrrfc.red/categories/news/"
+        "https://rrrfc.red/"
       ],
       "rename_signals": []
     },
@@ -358,44 +345,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://league-one.jp/news/6372",
-          "title": "お知らせ ジャパンラグビーリーグワン 花園近鉄ライナーズ所属選手に関して 2026.12.12",
-          "date": "2026-12-12",
-          "category": null
-        },
-        {
-          "url": "https://league-one.jp/news/6369",
-          "title": "クラブ 東芝ブレイブルーパス武蔵、株式会社JERAが東芝ブレイブルーパス武蔵の2試合にマッチデーパートナーとして参画 2026.12.12",
-          "date": "2026-12-12",
-          "category": null
-        },
-        {
-          "url": "https://league-one.jp/news/6368",
-          "title": "クラブ リコーブラックラムズ東京、俳優・高橋光臣さん、2026-27シーズン応援アンバサダー就任のお知らせ 2026.12.12",
-          "date": "2026-12-12",
-          "category": "roster"
-        },
-        {
-          "url": "https://league-one.jp/news/6367",
-          "title": "クラブ 清水建設江東ブルーシャークス、ペットボトルキャップ回収プロジェクトのお知らせ 2026.12.12",
-          "date": "2026-12-12",
-          "category": null
-        },
-        {
-          "url": "https://league-one.jp/news/6366",
-          "title": "クラブ 花園近鉄ライナーズ、所属選手に関するSNS上の動画について 2026.12.12",
-          "date": "2026-12-12",
-          "category": null
-        },
-        {
-          "url": "https://league-one.jp/news/6365",
-          "title": "クラブ トヨタヴェルブリッツ、ラッピングバスお披露目にあわせ豊田市長がクラブハウスを訪問 2026.12.12",
-          "date": "2026-12-12",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
@@ -421,9 +371,9 @@
   ],
   "highlights": [
     {
-      "source": "リーグワン公式",
-      "url": "https://league-one.jp/news/6368",
-      "title": "クラブ リコーブラックラムズ東京、俳優・高橋光臣さん、2026-27シーズン応援アンバサダー就任のお知らせ 2026.12.12",
+      "source": "三菱重工相模原ダイナボアーズ",
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261212.html",
+      "title": "2026-12-12 選手長期離脱のお知らせとリーグ登録について",
       "date": "2026-12-12",
       "category": "roster"
     }

@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-12T13:15:52+09:00",
+  "checked_at": "2026-12-12T20:03:29+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "254aa2563582639a"
+      "hash": "5f92f37b289b8b77"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "7946064e2007e193"
+      "hash": "78c1ffb8e94e5e20"
     }
   ],
   "items": [
+    {
+      "url": "https://www.bravelupus.com/news/261212/",
+      "title": "グッズ会場受取りサービスのお知らせ グッズ 2026.12.12",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/",
+      "title": "NEWS 一覧",
+      "date": "2026-12-12"
+    },
     {
       "url": "https://www.bravelupus.com/news/261211fc/",
       "title": "12/12開幕戦より「来場履歴登録」が本格スタート！ ファンクラブ 2026.12.11",
@@ -33,11 +43,6 @@
       "date": "2026-12-11"
     },
     {
-      "url": "https://www.bravelupus.com/news/",
-      "title": "NEWS 一覧",
-      "date": "2026-12-11"
-    },
-    {
       "url": "https://www.bravelupus.com/news/261210/",
       "title": "新商品グッズ販売のお知らせ グッズ 2026.12.10",
       "date": "2026-12-10"
@@ -49,7 +54,7 @@
     },
     {
       "url": "https://www.bravelupus.com/news/261209/",
-      "title": "📺【予告】リーグ開幕直前LIVE配信（クラファン＆開幕戦） クラブ情報 2026.12.09",
+      "title": "📺【予告】リーグ開幕直前LIVE配信（クラファン＆開幕戦）",
       "date": "2026-12-09"
     },
     {
@@ -251,11 +256,6 @@
       "url": "https://www.bravelupus.com/news/261006fc/",
       "title": "【お詫び】ゴールド会員2026-27ファンクラブ 先行入会について",
       "date": "2026-10-06"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/261001_02/",
-      "title": "2026-27シーズン新加入スタッフ（追加）のお知らせ",
-      "date": "2026-10-01"
     },
     {
       "url": "https://www.bravelupus.com/exclusive/story_204/",

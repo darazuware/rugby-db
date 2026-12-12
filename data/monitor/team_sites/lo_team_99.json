@@ -3,23 +3,33 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-12T13:15:52+09:00",
+  "checked_at": "2026-12-12T20:03:29+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "7640638cc87f3d81"
+      "hash": "2a42342e8fdecde7"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "caef52ccfb6301b0"
+      "hash": "b3e988b7212350f7"
     }
   ],
   "items": [
     {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r1brtch.html",
+      "title": "2026年 12月12日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 1 vs リコーブラックラムズ東京 試合結果",
+      "date": "2026-12-12"
+    },
+    {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r1fs.html",
       "title": "2026年 12月12日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節 東京サントリーサンゴリアスvsリコーブラックラムズ東京戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節 ※ホストゲーム開幕戦 ■試合…",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/2thogs.html",
+      "title": "2026年 12月12日 【本日より投票開始！】第2回「推しゴリ選手権」開催のお知らせ 1月16日（土）ホストゲーム「推しゴリDAY」にて最終投票・優勝者発表を実施 いつも東京サントリーサンゴリアス…",
       "date": "2026-12-12"
     },
     {
@@ -31,11 +41,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026.html",
       "title": "2026年 12月11日 第10節 静岡ブルーレヴズ戦の試合日程が決定しました！",
       "date": "2026-12-11"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r1brtch.html",
-      "title": "2026年 12月10日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 1 vs リコーブラックラムズ東京 メンバー発表！",
-      "date": "2026-12-10"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/otcvpa.html",
@@ -211,11 +216,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/2526sfksfs.html",
       "title": "2026年 5月24日 NTT JAPAN RUGBY LEAGUE ONE 2025-26 プレーオフトーナメント準決勝 コベルコ神戸スティーラーズvs東京サントリーサンゴリアス戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2025-26プレーオフトーナメント 準決勝 ■試合…",
       "date": "2026-05-24"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/260522ro.html",
-      "title": "2026年 5月22日 5月10日 リコーブラックラムズ東京戦「サンゴリアス キーワードラリー」参加特典に関するお詫び 平素より東京サントリーサンゴリアスを応援いただき、誠にありがとうございます。 このたび、5/10（日）に開催い…",
-      "date": "2026-05-22"
     }
   ]
 }

@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-12T13:15:52+09:00",
+  "checked_at": "2026-12-12T20:03:29+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "b19aa5d1cb9652b8"
+      "hash": "7664e575dda00333"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "5402fd7a1c5a2f71"
+      "hash": "f41bef78e3a04c5b"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261212.html",
+      "title": "2026-12-12 選手長期離脱のお知らせとリーグ登録について",
+      "date": "2026-12-12"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261211.html-0",
       "title": "2026-12-11 チケット本日発売｜1/24（日）長崎・かきどまりで安達マッチデー（vsBR東京）※一般販売11/25（水）",
@@ -49,7 +54,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/tm2026-3",
-      "title": "2026-12-04 トレーニングマッチ vs日野レッドドルフィンズ,12/4(金)｜試合情報更新",
+      "title": "2026-12-04 [ チーム ] トレーニングマッチ vs日野レッドドルフィンズ,12/4(金)｜試合情報更新",
       "date": "2026-12-04"
     },
     {
@@ -210,11 +215,6 @@
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261014.html-0",
       "title": "2026-10-14 [ チーム ] [ メディア ] 男子セブンズ日本代表｜スリランカ遠征 参加メンバーに服部航大選手が選出",
-      "date": "2026-10-14"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/familyfesta2026",
-      "title": "2026-10-14 [ イベント ] ボーノ相模大野 × ダイナボアーズ ファミリーフェスタ開催決定！",
       "date": "2026-10-14"
     }
   ]

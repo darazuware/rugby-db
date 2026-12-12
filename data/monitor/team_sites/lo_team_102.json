@@ -3,28 +3,28 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-12T13:15:52+09:00",
+  "checked_at": "2026-12-12T20:03:29+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "ca2db84c460576bd"
+      "hash": "211763ebeb74487d"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "ef8ebdfeffee1bca"
+      "hash": "bf798ab592a758dd"
     }
   ],
   "items": [
     {
-      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261212/",
-      "title": "試合詳細",
-      "date": "2026-12-12"
-    },
-    {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/",
       "title": "試合日程一覧",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261212/",
+      "title": "結果詳細",
       "date": "2026-12-12"
     },
     {
@@ -89,7 +89,7 @@
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261114/",
-      "title": "結果詳細",
+      "title": "チーム 2026年11月14日 11月14日(土) グローバルラグビーフェスタ 2026 クイーンズランドレッズ... ニュースを見る",
       "date": "2026-11-14"
     },
     {
