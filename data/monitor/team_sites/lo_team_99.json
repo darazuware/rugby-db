@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-12T20:03:29+09:00",
+  "checked_at": "2026-12-13T13:16:27+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "2a42342e8fdecde7"
+      "hash": "161741f1f1d88b8a"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "b3e988b7212350f7"
+      "hash": "909c7ea9c569ee4b"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r3yhgfs.html",
+      "title": "2026年 12月13日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 東京サントリーサンゴリアスvsコベルコ神戸スティーラーズ戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 ※山梨開催ホストゲーム ■試…",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r2fs.html",
+      "title": "2026年 12月13日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第2節 横浜キヤノンイーグルスvs東京サントリーサンゴリアス戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第2節 ※ビジターゲーム ■試合日時…",
+      "date": "2026-12-13"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r1brtch.html",
       "title": "2026年 12月12日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 1 vs リコーブラックラムズ東京 試合結果",
@@ -45,11 +55,6 @@
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/otcvpa.html",
       "title": "2026年 12月10日 公式デジタルトレーディングカード「サンゴリアスコレクション」サービス開始のお知らせ 株式会社VOLZとオフィシャルパートナー契約を締結。サービス開始記念限定コンテンツが貰えるキャンペーン同時開催…",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r3yhgfs.html",
-      "title": "2026年 12月10日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 東京サントリーサンゴリアスvsコベルコ神戸スティーラーズ戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 ※山梨開催ホストゲーム ■試…",
       "date": "2026-12-10"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/TRck26.html",
       "title": "2026年 5月25日 チェスリン・コルビ選手 退団のお知らせ いつも東京サンゴリアスへの温かいご声援ありがとうございます。 この度、チェスリン・コルビ選手が2025－26シ…",
       "date": "2026-05-25"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/2526sfksfs.html",
-      "title": "2026年 5月24日 NTT JAPAN RUGBY LEAGUE ONE 2025-26 プレーオフトーナメント準決勝 コベルコ神戸スティーラーズvs東京サントリーサンゴリアス戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2025-26プレーオフトーナメント 準決勝 ■試合…",
-      "date": "2026-05-24"
     }
   ]
 }

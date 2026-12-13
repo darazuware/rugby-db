@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-12T20:03:29+09:00",
+  "checked_at": "2026-12-13T13:16:27+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "7fe3c10022bed2af"
+      "hash": "1c0dc9307ede15ad"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "7d28b851f14cfee5"
+      "hash": "a0d8cdc6c0d111f2"
     }
   ],
   "items": [
@@ -49,7 +49,7 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3301",
-      "title": "2026.12.5[SAT] EVENT 1/16(土)はピッチで楽しもう！＜レヴズスポーツパーク＞を開催",
+      "title": "EVENT 2026/12/5 1/16(土)はピッチで楽しもう！＜レヴズスポーツパーク＞を開催",
       "date": "2026-12-05"
     },
     {

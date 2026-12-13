@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-12T20:03:29+09:00",
+  "checked_at": "2026-12-13T13:16:27+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "4b1edd96c84b1797"
+      "hash": "3cfc169ed4ddb21f"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "8be5f4de5ca9d592"
+      "hash": "da873147ddaa27f2"
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/11/news/",
-      "hash": "204c22ca3729bdbe"
+      "hash": "c4b735f6348bfb2e"
     }
   ],
   "items": [
@@ -29,6 +29,11 @@
     {
       "url": "https://hanazono-liners.jp/result/12%e6%9c%8812%e6%97%a5%e5%9c%9f%e3%80%80vs%e3%83%ac%e3%83%83%e3%83%89%e3%83%8f%e3%83%aa%e3%82%b1%e3%83%bc%e3%83%b3%e3%82%ba%e5%a4%a7%e9%98%aa/",
       "title": "結果詳細を見る",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://hanazono-liners.jp/2026/12/12/news12-12/",
+      "title": "2026.12.12 その他 所属選手に関するSNS上の動画について（12月12日追記）",
       "date": "2026-12-12"
     },
     {
@@ -58,7 +63,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/08/hanazone-event/",
-      "title": "2026.12.08 その他 熱狂を体感しよう！ホストゲーム限定HANAZONEイベント開催決定",
+      "title": "2026-12-08 その他 熱狂を体感しよう！ホストゲーム限定HANAZONEイベント開催決定",
       "date": "2026-12-08"
     },
     {
@@ -100,11 +105,6 @@
       "url": "https://hanazono-liners.jp/2026/12/04/1-9game/",
       "title": "2026.12.04 試合関連 1月9日(土) スマイルデー vs川越狭山セコムラガッツ 試合情報",
       "date": "2026-12-04"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/11/27/11-28-member/",
-      "title": "2026-11-27 試合関連 チーム情報 【11月28日(土)コベルコ神戸スティーラーズ戦】メンバーのご案内",
-      "date": "2026-11-27"
     },
     {
       "url": "https://hanazono-liners.jp/2026/11/20/shotai-moto/",

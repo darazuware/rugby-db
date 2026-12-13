@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-12T20:03:29+09:00",
+  "checked_at": "2026-12-13T13:16:27+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "b4c2964bb7051415"
+      "hash": "01d26d3507480870"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "4880d135822da323"
+      "hash": "510323a1e0216d92"
     }
   ],
   "items": [
@@ -29,7 +29,7 @@
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1030",
-      "title": "試合情報 2026年12月10日 NEW 【リーグワン | ホスト開幕戦】12/20(日)花園近鉄ライナーズ戦のお知らせ(12/10更新)",
+      "title": "試合情報 2026年12月10日 【リーグワン | ホスト開幕戦】12/20(日)花園近鉄ライナーズ戦のお知らせ(12/10更新)",
       "date": "2026-12-10"
     },
     {
