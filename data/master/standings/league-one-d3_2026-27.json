@@ -1,12 +1,12 @@
 {
   "league": "league-one-d3",
   "season": "2026-27",
-  "scraped_at": "2026-12-13T09:30:55+09:00",
+  "scraped_at": "2026-12-13T15:17:47+09:00",
   "source_url": "https://league-one.jp/standings/",
   "rows": [
     {
       "rank": 1,
-      "team_id": "lo_team_113",
+      "team_id": "lo_team_121",
       "played": 1,
       "won": 1,
       "drawn": 0,
@@ -19,6 +19,19 @@
     },
     {
       "rank": 2,
+      "team_id": "lo_team_113",
+      "played": 1,
+      "won": 1,
+      "drawn": 0,
+      "lost": 0,
+      "points": 5,
+      "bonus": null,
+      "points_for": null,
+      "points_against": null,
+      "diff": null
+    },
+    {
+      "rank": 3,
       "team_id": "lo_team_117",
       "played": 1,
       "won": 1,
@@ -31,7 +44,7 @@
       "diff": null
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team_id": "lo_team_115",
       "played": 1,
       "won": 0,
@@ -44,8 +57,21 @@
       "diff": null
     },
     {
-      "rank": 4,
+      "rank": 5,
       "team_id": "lo_team_119",
+      "played": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1,
+      "points": 0,
+      "bonus": null,
+      "points_for": null,
+      "points_against": null,
+      "diff": null
+    },
+    {
+      "rank": 6,
+      "team_id": "lo_team_122",
       "played": 1,
       "won": 0,
       "drawn": 0,
