@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-13T13:16:27+09:00",
+  "checked_at": "2026-12-13T20:03:42+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "1c0dc9307ede15ad"
+      "hash": "d855510835496ddc"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "a0d8cdc6c0d111f2"
+      "hash": "0769e34fd3023bce"
     }
   ],
   "items": [
@@ -118,11 +118,6 @@
       "date": "2026-11-20"
     },
     {
-      "url": "https://www.shizuoka-bluerevs.com/news/3259",
-      "title": "EVENT 2026/11/17 12/13 開幕戦PV 浜松市野で観覧無料",
-      "date": "2026-11-17"
-    },
-    {
       "url": "https://www.shizuoka-bluerevs.com/news/3257",
       "title": "TICKET 2026/11/17 10名以上で最大15%お得 団体観戦チケット",
       "date": "2026-11-17"
@@ -135,11 +130,6 @@
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3224",
       "title": "TICKET 2026/11/6 【公式LINEで応募】浜松市の方を250組ご招待",
-      "date": "2026-11-06"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3223",
-      "title": "TICKET 2026/11/6 【公式LINEで応募】磐田・湖西の方を250組ご招待",
       "date": "2026-11-06"
     },
     {

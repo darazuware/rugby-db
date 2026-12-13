@@ -3,13 +3,13 @@
   "league": "league-one-d2",
   "name": "JR東日本グリーンウォリアーズ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-13T13:16:27+09:00",
+  "checked_at": "2026-12-13T20:03:42+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "c75a7d34e5880197"
+      "hash": "ab09e7f1dc769913"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
@@ -33,7 +33,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-13/",
-      "title": "試合情報",
+      "title": "結果詳細",
       "date": "2026-12-13"
     },
     {

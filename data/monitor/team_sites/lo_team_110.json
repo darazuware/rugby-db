@@ -3,13 +3,13 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-13T13:16:27+09:00",
+  "checked_at": "2026-12-13T20:03:42+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "01d26d3507480870"
+      "hash": "815dc10b97763adc"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
@@ -17,6 +17,11 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.kyudenvoltex.com/news/1030",
+      "title": "チケット・ 試合情報",
+      "date": "2026-12-20"
+    },
     {
       "url": "https://www.kyudenvoltex.com/news/1028",
       "title": "チケット・ 試合情報",
@@ -26,11 +31,6 @@
       "url": "https://www.kyudenvoltex.com/game/p170",
       "title": "メンバー",
       "date": "2026-12-13"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/1030",
-      "title": "試合情報 2026年12月10日 【リーグワン | ホスト開幕戦】12/20(日)花園近鉄ライナーズ戦のお知らせ(12/10更新)",
-      "date": "2026-12-10"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1034",
@@ -68,21 +68,6 @@
       "date": "2026-12-01"
     },
     {
-      "url": "https://www.kyudenvoltex.com/news/1025",
-      "title": "チケット・ 試合情報",
-      "date": "2026-11-28"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/game/r188",
-      "title": "試合レポート",
-      "date": "2026-11-28"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/game/p188",
-      "title": "メンバー",
-      "date": "2026-11-28"
-    },
-    {
       "url": "https://www.kyudenvoltex.com/news/1027",
       "title": "地域・社会貢献 2026年11月26日 『ナナイロプリズム福岡』の練習に参加しました",
       "date": "2026-11-26"
@@ -91,6 +76,11 @@
       "url": "https://www.kyudenvoltex.com/news/1026",
       "title": "地域・社会貢献 2026年11月24日 QTnetラグビー体験会に参加しました",
       "date": "2026-11-24"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1025",
+      "title": "試合情報 2026年11月20日 【プレシーズンマッチ】11/28(土)川越狭山RG戦のお知らせ",
+      "date": "2026-11-20"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1024",
@@ -216,6 +206,16 @@
       "url": "https://www.kyudenvoltex.com/news/931",
       "title": "アカデミー 2025年11月20日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第22回",
       "date": "2025-11-20"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/930",
+      "title": "アカデミー 2025年11月18日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第21回",
+      "date": "2025-11-18"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/929",
+      "title": "アカデミー 2025年11月17日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第20回",
+      "date": "2025-11-17"
     }
   ]
 }
