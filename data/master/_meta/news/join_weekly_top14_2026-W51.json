@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ar_charlie-hammick",
+    "name_en": "Charlie HAMMICK",
+    "name_ja": null,
+    "team_id": "pau"
+  },
+  {
+    "id": "ar_david-ainu-u",
+    "name_en": "David AINU'U",
+    "name_ja": null,
+    "team_id": "bordeaux"
+  },
+  {
+    "id": "ar_nika-sutidze",
+    "name_en": "Nika SUTIDZE",
+    "name_ja": null,
+    "team_id": "la-rochelle"
+  },
+  {
+    "id": "ar_tonga-kofe",
+    "name_en": "Tonga KOFE",
+    "name_ja": null,
+    "team_id": "racing-92"
+  }
+]

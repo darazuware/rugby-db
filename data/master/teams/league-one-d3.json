@@ -5,7 +5,7 @@
     "name_ja": "日本製鉄釜石シーウェイブス",
     "name_en": null,
     "source_url": "https://league-one.jp/team/113",
-    "scraped_at": "2026-12-08T23:41:18+09:00",
+    "scraped_at": "2026-12-14T06:56:34+09:00",
     "home_area": null,
     "home_stadiums": [
       {
@@ -38,6 +38,7 @@
       "lo_484354",
       "lo_484542",
       "lo_518009",
+      "lo_520067",
       "lo_484521",
       "lo_484509",
       "lo_483500",
@@ -134,7 +135,7 @@
     "name_ja": "日野レッドドルフィンズ",
     "name_en": null,
     "source_url": "https://league-one.jp/team/115",
-    "scraped_at": "2026-12-08T23:41:18+09:00",
+    "scraped_at": "2026-12-14T06:56:34+09:00",
     "home_area": null,
     "home_stadiums": [
       {
@@ -241,7 +242,7 @@
     "name_ja": "クリタウォーターガッシュ昭島",
     "name_en": null,
     "source_url": "https://league-one.jp/team/117",
-    "scraped_at": "2026-12-08T23:41:18+09:00",
+    "scraped_at": "2026-12-14T06:56:34+09:00",
     "home_area": "東京都昭島市",
     "home_stadiums": [
       {
@@ -304,8 +305,10 @@
       "lo_483790",
       "lo_483789",
       "lo_518887",
+      "lo_519437",
       "lo_483799",
-      "lo_483788"
+      "lo_483788",
+      "lo_519447"
     ],
     "titles": [
       {
@@ -328,7 +331,7 @@
     "name_ja": "中国電力レッドレグリオンズ",
     "name_en": null,
     "source_url": "https://league-one.jp/team/119",
-    "scraped_at": "2026-12-08T23:41:18+09:00",
+    "scraped_at": "2026-12-14T06:56:34+09:00",
     "home_area": "広島県",
     "home_stadiums": [
       {
@@ -415,7 +418,7 @@
     "name_ja": "ヤクルトレビンズ戸田",
     "name_en": null,
     "source_url": "https://league-one.jp/team/121",
-    "scraped_at": "2026-12-08T23:41:18+09:00",
+    "scraped_at": "2026-12-14T06:56:34+09:00",
     "home_area": "埼玉県戸田市",
     "home_stadiums": [
       {
@@ -466,6 +469,7 @@
       "lo_484793",
       "lo_484774",
       "lo_484764",
+      "lo_520217",
       "lo_484804",
       "lo_484798",
       "lo_484796",
@@ -520,7 +524,7 @@
     "name_ja": "ルリーロ福岡",
     "name_en": null,
     "source_url": "https://league-one.jp/team/122",
-    "scraped_at": "2026-12-08T23:41:18+09:00",
+    "scraped_at": "2026-12-14T06:56:34+09:00",
     "home_area": "筑後地区(朝倉市、うきは市、大川市、久留米市、 大刀洗町、筑後市、広川町、小郡市、大木町、柳川市、八女市)",
     "home_stadiums": [
       {
@@ -557,6 +561,7 @@
       "lo_484962",
       "lo_484928",
       "lo_484964",
+      "lo_519577",
       "lo_484960",
       "lo_484959",
       "lo_484958",
@@ -580,6 +585,8 @@
       "lo_484916",
       "lo_493707",
       "lo_517192",
+      "lo_519567",
+      "lo_520097",
       "lo_484950",
       "lo_484949",
       "lo_484924",
@@ -611,7 +618,7 @@
     "name_ja": "丸和MOMOTARO’S成田",
     "name_en": null,
     "source_url": "https://league-one.jp/team/149",
-    "scraped_at": "2026-12-08T23:41:18+09:00",
+    "scraped_at": "2026-12-14T06:56:34+09:00",
     "home_area": null,
     "home_stadiums": [],
     "founded": null,
@@ -642,6 +649,7 @@
       "lo_517249",
       "lo_517256",
       "lo_517262",
+      "lo_520077",
       "lo_517227",
       "lo_517228",
       "lo_517232",
@@ -662,6 +670,7 @@
       "lo_517226",
       "lo_517246",
       "lo_517380",
+      "lo_519537",
       "lo_483693",
       "lo_517223",
       "lo_517224",
@@ -678,6 +687,7 @@
       "lo_517242",
       "lo_517243",
       "lo_483560",
+      "lo_520057",
       "lo_484515",
       "lo_517209",
       "lo_517239",

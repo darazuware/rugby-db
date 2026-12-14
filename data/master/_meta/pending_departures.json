@@ -4080,12 +4080,6 @@
       "name_ja": null,
       "team_id": "bordeaux"
     },
-    "ar_nika-sutidze": {
-      "id": "ar_nika-sutidze",
-      "name_en": "Nika SUTIDZE",
-      "name_ja": null,
-      "team_id": "la-rochelle"
-    },
     "ar_pascal-cotet": {
       "id": "ar_pascal-cotet",
       "name_en": "Pascal COTET",
@@ -4169,6 +4163,18 @@
       "name_en": "Yonn RAMOND",
       "name_ja": null,
       "team_id": "bayonne"
+    },
+    "ar_quentin-lespiaucq": {
+      "id": "ar_quentin-lespiaucq",
+      "name_en": "Quentin LESPIAUCQ",
+      "name_ja": null,
+      "team_id": "la-rochelle"
+    },
+    "ar_setareki-toganiyadrava": {
+      "id": "ar_setareki-toganiyadrava",
+      "name_en": "Setareki TOGANIYADRAVA",
+      "name_ja": null,
+      "team_id": "perpignan"
     }
   },
   "super-rugby": {
@@ -10177,6 +10183,36 @@
       "id": "univ_東京大学__片桐広貴",
       "name_en": null,
       "name_ja": "片桐 広貴",
+      "team_id": null
+    },
+    "univ_京都大学__石原洋佑": {
+      "id": "univ_京都大学__石原洋佑",
+      "name_en": null,
+      "name_ja": "石原 洋佑",
+      "team_id": null
+    },
+    "univ_同志社大学__下平夏生": {
+      "id": "univ_同志社大学__下平夏生",
+      "name_en": "KAI SHIMODAIRA",
+      "name_ja": "下平 夏生",
+      "team_id": null
+    },
+    "univ_同志社大学__中村壮吾": {
+      "id": "univ_同志社大学__中村壮吾",
+      "name_en": "SOGO NAKAMURA",
+      "name_ja": "中村 壮吾",
+      "team_id": null
+    },
+    "univ_専修大学__金田奈琉": {
+      "id": "univ_専修大学__金田奈琉",
+      "name_en": null,
+      "name_ja": "金田 奈琉",
+      "team_id": null
+    },
+    "univ_東京大学__桑田昴": {
+      "id": "univ_東京大学__桑田昴",
+      "name_en": null,
+      "name_ja": "桑田 昴",
       "team_id": null
     }
   },

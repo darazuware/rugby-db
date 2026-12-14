@@ -5,7 +5,7 @@
     "name_ja": "バイヨンヌ",
     "name_en": null,
     "source_url": "https://all.rugby/club/bayonne/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Bayonne, France",
     "home_stadiums": [
       {
@@ -20,10 +20,12 @@
     "roster_ids": [
       "ar_andy-bordelai",
       "ar_emerick-setiano",
+      "ar_emosi-tumania",
       "ar_ignacio-calles",
       "ar_lasha-macharashvili",
       "ar_guillaume-cramont",
       "ar_lucas-martin",
+      "ar_rouane-sione",
       "ar_brian-alainu-uese",
       "ar_ewan-johnson",
       "ar_killian-geraci",
@@ -41,6 +43,7 @@
       "ar_joris-segonds",
       "ar_robert-du-preez",
       "ar_federico-mori",
+      "ar_gabriel-lapegue",
       "ar_guillaume-martocq",
       "ar_manu-tuilagi",
       "ar_sireli-maqala",
@@ -54,7 +57,6 @@
       "ar_jandre-marais",
       "ar_yohan-orabe",
       "ar_anatole-duburcq",
-      "ar_emosi-tumania",
       "ar_hugo-gonzalez",
       "ar_nicolas-vallin",
       "ar_patrice-falevalu",
@@ -62,7 +64,6 @@
       "ar_jude-trarieux",
       "ar_iban-errecart",
       "ar_louka-salvi",
-      "ar_rouane-sione",
       "ar_alejandro-barrios",
       "ar_marika-naura",
       "ar_sohan-dealle-facquez",
@@ -78,7 +79,6 @@
       "ar_diego-langlois",
       "ar_xan-carricaburu",
       "ar_clement-bourguignon",
-      "ar_gabriel-lapegue",
       "ar_joseph-magne",
       "ar_leny-maignien",
       "ar_pyrenees-boyle-tiatia",
@@ -127,7 +127,7 @@
     "name_ja": "ボルドー・ベグル",
     "name_en": null,
     "source_url": "https://all.rugby/club/bordeaux/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Bordeaux, France",
     "home_stadiums": [
       {
@@ -143,6 +143,7 @@
       "ar_amir-hattouma",
       "ar_ben-tameifuna",
       "ar_carlu-sadie",
+      "ar_david-ainu-u",
       "ar_jefferson-poirot",
       "ar_lasha-pkhakadze",
       "ar_matis-perchaud",
@@ -254,7 +255,7 @@
     "name_ja": "カストル",
     "name_en": null,
     "source_url": "https://all.rugby/club/castres/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Castres, France",
     "home_stadiums": [
       {
@@ -269,6 +270,7 @@
     "roster_ids": [
       "ar_alex-burin",
       "ar_atunaisa-sokobale",
+      "ar_giorgi-turashvili",
       "ar_levan-chilachava",
       "ar_lois-guerois-galisson",
       "ar_mael-turpin",
@@ -314,7 +316,6 @@
       "ar_elyan-duthil",
       "ar_gabin-issaly",
       "ar_gabin-waterlot",
-      "ar_giorgi-turashvili",
       "ar_jean-forestier",
       "ar_kingbenjamin-swerling-finaipepe",
       "ar_moussa-taaleb",
@@ -404,7 +405,7 @@
     "name_ja": "クレルモン",
     "name_en": null,
     "source_url": "https://all.rugby/club/clermont/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Clermont-Ferrand, France",
     "home_stadiums": [
       {
@@ -417,6 +418,7 @@
     "official_url": null,
     "roster_mode": "full",
     "roster_ids": [
+      "ar_cedric-atlan",
       "ar_cristian-ojovan",
       "ar_giorgi-akhaladze",
       "ar_giorgi-dzmanashvili",
@@ -464,7 +466,6 @@
       "ar_axel-guillaud",
       "ar_kylan-hamdaoui",
       "ar_alois-montavy",
-      "ar_cedric-atlan",
       "ar_enzo-defillon",
       "ar_hendro-hattingh",
       "ar_noah-traini",
@@ -559,7 +560,7 @@
     "name_ja": "ラ・ロシェル",
     "name_en": null,
     "source_url": "https://all.rugby/club/la-rochelle/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "La Rochelle, France",
     "home_stadiums": [
       {
@@ -580,8 +581,8 @@
       "ar_sione-ahio",
       "ar_upaleto-feao",
       "ar_zak-price",
+      "ar_nika-sutidze",
       "ar_pierre-bourgarit",
-      "ar_quentin-lespiaucq",
       "ar_tolu-latu",
       "ar_charles-kante-samba",
       "ar_salmaan-moerat",
@@ -676,7 +677,7 @@
     "name_ja": "リヨン",
     "name_en": null,
     "source_url": "https://all.rugby/club/lyon/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Lyon, France",
     "home_stadiums": [
       {
@@ -695,10 +696,12 @@
       "ar_jerome-rey",
       "ar_matteo-nocera",
       "ar_opeti-helu",
+      "ar_pierre-chanel-tafili",
       "ar_thomas-gallo",
       "ar_thomas-moukoro",
       "ar_tim-hoyt",
       "ar_camille-chat",
+      "ar_giovanny-tafili",
       "ar_guillaume-marchand",
       "ar_mathis-sarragallet",
       "ar_thomas-marceline",
@@ -740,9 +743,7 @@
       "ar_axel-baas",
       "ar_maxime-vitoux",
       "ar_nolhan-watat",
-      "ar_pierre-chanel-tafili",
       "ar_dimitry-lelong",
-      "ar_giovanny-tafili",
       "ar_morgan-robichon",
       "ar_anthony-rico",
       "ar_ruan-viviers",
@@ -833,7 +834,7 @@
     "name_ja": "モンペリエ",
     "name_en": null,
     "source_url": "https://all.rugby/club/montpellier/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Montpellier, France",
     "home_stadiums": [
       {
@@ -970,7 +971,7 @@
     "name_ja": "スタッド・フランセ",
     "name_en": null,
     "source_url": "https://all.rugby/club/paris/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Paris, France",
     "home_stadiums": [
       {
@@ -1108,7 +1109,7 @@
     "name_ja": "ポー",
     "name_en": null,
     "source_url": "https://all.rugby/club/pau/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Pau, France",
     "home_stadiums": [
       {
@@ -1122,6 +1123,7 @@
     "roster_mode": "full",
     "roster_ids": [
       "ar_alexandre-etchebehere",
+      "ar_augusto-rimini",
       "ar_daniel-bibi-biziwu",
       "ar_guram-papidze",
       "ar_hugo-parrou",
@@ -1149,6 +1151,8 @@
       "ar_remi-couty",
       "ar_sacha-zegueur",
       "ar_santiago-grondona",
+      "ar_xander-iosefo",
+      "ar_gabriel-elissalde",
       "ar_gonzalo-garcia-1999",
       "ar_thibault-daubagna",
       "ar_thomas-souverbie",
@@ -1157,6 +1161,7 @@
       "ar_joe-simmonds",
       "ar_emilien-gailleton",
       "ar_fabien-brau-boirie",
+      "ar_gael-totele",
       "ar_nathan-decron",
       "ar_quentin-valentino",
       "ar_tumua-manu",
@@ -1168,7 +1173,6 @@
       "ar_jack-maddocks",
       "ar_joachim-senga",
       "ar_adam-jami",
-      "ar_augusto-rimini",
       "ar_edouard-loizeau",
       "ar_francois-le-roux",
       "ar_ludovic-taufana",
@@ -1181,14 +1185,12 @@
       "ar_shalom-uatisone",
       "ar_taimana-ah-scha",
       "ar_tom-goedemondt",
+      "ar_charlie-hammick",
       "ar_maiwen-latuva",
       "ar_mathis-mercier",
       "ar_mehdi-tlili",
-      "ar_xander-iosefo",
-      "ar_gabriel-elissalde",
       "ar_tom-pecune",
       "ar_simon-laharrague",
-      "ar_gael-totele",
       "ar_louan-courtie",
       "ar_zach-fittler",
       "ar_diego-miranda",
@@ -1252,7 +1254,7 @@
     "name_ja": "ペルピニャン",
     "name_en": null,
     "source_url": "https://all.rugby/club/perpignan/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Perpignan, France",
     "home_stadiums": [
       {
@@ -1308,7 +1310,6 @@
       "ar_jefferson-joseph",
       "ar_lucas-dubois",
       "ar_maxim-granell",
-      "ar_setareki-toganiyadrava",
       "ar_sevu-reece",
       "ar_simon-sol",
       "ar_theo-forner",
@@ -1384,7 +1385,7 @@
     "name_ja": "ラシン92",
     "name_en": null,
     "source_url": "https://all.rugby/club/racing-92/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Nanterre, France",
     "home_stadiums": [
       {
@@ -1405,6 +1406,7 @@
       "ar_lehopa-leota",
       "ar_liam-couturier",
       "ar_taniela-tupou",
+      "ar_tonga-kofe",
       "ar_benjamin-boudou",
       "ar_diego-escobar",
       "ar_janick-tarrit",
@@ -1518,7 +1520,7 @@
     "name_ja": "トゥーロン",
     "name_en": null,
     "source_url": "https://all.rugby/club/toulon/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Toulon, France",
     "home_stadiums": [
       {
@@ -1540,8 +1542,10 @@
       "ar_rabah-slimani",
       "ar_samuel-jean-christophe",
       "ar_gianmarco-lucchesi",
+      "ar_lohann-gil",
       "ar_pierre-damond",
       "ar_teddy-baubigny",
+      "ar_christian-mendes",
       "ar_corentin-mezou",
       "ar_david-ribbans",
       "ar_junior-kpoku",
@@ -1559,6 +1563,7 @@
       "ar_zach-mercer",
       "ar_baptiste-serin",
       "ar_ben-white",
+      "ar_giani-calleya",
       "ar_luka-keletaona",
       "ar_mateo-garcia",
       "ar_tomas-albornoz",
@@ -1571,6 +1576,7 @@
       "ar_oliver-cowie",
       "ar_rayan-rebbadj",
       "ar_apete-narogo",
+      "ar_ewen-tanguy",
       "ar_gabin-villiere",
       "ar_gael-drean",
       "ar_setariki-tuicuvu",
@@ -1580,11 +1586,9 @@
       "ar_anto-natale-ghipponi",
       "ar_arthur-maza",
       "ar_samuel-renault",
-      "ar_lohann-gil",
       "ar_mathias-mazzoni",
       "ar_thomas-ametlla",
       "ar_antonio-gamez",
-      "ar_christian-mendes",
       "ar_davit-baramia",
       "ar_enzo-jean",
       "ar_heamani-suta",
@@ -1592,7 +1596,6 @@
       "ar_diego-gradoz",
       "ar_noe-soko",
       "ar_tana-keletaona",
-      "ar_giani-calleya",
       "ar_antoine-dulau",
       "ar_caylen-umaga",
       "ar_lorenzo-sirignano",
@@ -1603,7 +1606,6 @@
       "ar_kyllian-beal",
       "ar_leandre-trumeau",
       "ar_noud-robbertsen",
-      "ar_ewen-tanguy",
       "ar_mateo-gracieux",
       "ar_noe-lebrun"
     ],
@@ -1667,7 +1669,7 @@
     "name_ja": "トゥールーズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/toulouse/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Toulouse, France",
     "home_stadiums": [
       {
@@ -1682,7 +1684,6 @@
     "roster_ids": [
       "ar_benjamin-bertrand",
       "ar_cyril-baille",
-      "ar_david-ainu-u",
       "ar_dorian-aldegheri",
       "ar_georges-henri-colombe",
       "ar_joel-merkler",
@@ -1872,7 +1873,7 @@
     "name_ja": "ヴァンヌ",
     "name_en": null,
     "source_url": "https://all.rugby/club/vannes/squad",
-    "scraped_at": "2026-12-08T23:45:07+09:00",
+    "scraped_at": "2026-12-14T07:00:39+09:00",
     "home_area": "Vannes, France",
     "home_stadiums": [
       {

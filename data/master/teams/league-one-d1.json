@@ -5,7 +5,7 @@
     "name_ja": "浦安D-Rocks",
     "name_en": null,
     "source_url": "https://league-one.jp/team/100",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "千葉県浦安市",
     "home_stadiums": [
       {
@@ -77,6 +77,7 @@
       "lo_483492",
       "lo_483480",
       "lo_484350",
+      "lo_519427",
       "lo_483522",
       "lo_483519",
       "lo_483509",
@@ -101,7 +102,7 @@
     "name_ja": "コベルコ神戸スティーラーズ",
     "name_en": null,
     "source_url": "https://league-one.jp/team/101",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "兵庫県、神戸市",
     "home_stadiums": [
       {
@@ -150,6 +151,7 @@
       "lo_483954",
       "lo_483934",
       "lo_517182",
+      "lo_519467",
       "lo_483973",
       "lo_483971",
       "lo_483953",
@@ -157,6 +159,7 @@
       "lo_483974",
       "lo_483940",
       "lo_483933",
+      "lo_520237",
       "lo_483952",
       "lo_483945",
       "lo_483939",
@@ -259,7 +262,7 @@
     "name_ja": "埼玉パナソニックワイルドナイツ",
     "name_en": null,
     "source_url": "https://league-one.jp/team/102",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "埼玉県",
     "home_stadiums": [
       {
@@ -430,7 +433,7 @@
     "name_ja": "東芝ブレイブルーパス武蔵",
     "name_en": null,
     "source_url": "https://league-one.jp/team/103",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "東京都、府中市、調布市、三鷹市",
     "home_stadiums": [],
     "founded": 1948,
@@ -490,6 +493,7 @@
       "lo_518837",
       "lo_518847",
       "lo_518857",
+      "lo_519457",
       "lo_announced_david-havili",
       "lo_announced_jack-dempsey"
     ],
@@ -581,7 +585,7 @@
     "name_ja": "トヨタヴェルブリッツ",
     "name_en": null,
     "source_url": "https://league-one.jp/team/104",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "愛知県、豊田市、名古屋市、みよし市",
     "home_stadiums": [
       {
@@ -750,7 +754,7 @@
     "name_ja": "栃木ホンダヒート",
     "name_en": null,
     "source_url": "https://league-one.jp/team/105",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "三重県",
     "home_stadiums": [],
     "founded": 1961,
@@ -778,6 +782,7 @@
       "lo_484685",
       "lo_484701",
       "lo_483968",
+      "lo_520207",
       "lo_483557",
       "lo_497171",
       "lo_484662",
@@ -854,7 +859,7 @@
     "name_ja": "三菱重工相模原ダイナボアーズ",
     "name_en": null,
     "source_url": "https://league-one.jp/team/106",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "神奈川県、相模原市",
     "home_stadiums": [
       {
@@ -959,7 +964,7 @@
     "name_ja": "横浜キヤノンイーグルス",
     "name_en": null,
     "source_url": "https://league-one.jp/team/107",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "神奈川県横浜市",
     "home_stadiums": [
       {
@@ -1034,6 +1039,7 @@
       "lo_517165",
       "lo_517166",
       "lo_517371",
+      "lo_520227",
       "lo_announced_kurt-eklund"
     ],
     "titles": [
@@ -1058,7 +1064,7 @@
     "name_ja": "リコーブラックラムズ東京",
     "name_en": null,
     "source_url": "https://league-one.jp/team/108",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "東京都、世田谷区",
     "home_stadiums": [
       {
@@ -1079,7 +1085,6 @@
     "official_url": "https://blackrams-tokyo.com/",
     "roster_mode": "full",
     "roster_ids": [
-      "lo_484909",
       "lo_484907",
       "lo_484899",
       "lo_484897",
@@ -1106,6 +1111,7 @@
       "lo_484816",
       "lo_484874",
       "lo_484867",
+      "lo_484909",
       "lo_484901",
       "lo_484900",
       "lo_484892",
@@ -1118,17 +1124,18 @@
       "lo_484898",
       "lo_484871",
       "lo_484906",
+      "lo_484887",
       "lo_484886",
       "lo_484882",
       "lo_484862",
       "lo_484888",
-      "lo_484887",
       "lo_484880",
       "lo_484872",
       "lo_484866",
       "lo_484861",
       "lo_484858",
       "lo_517189",
+      "lo_520087",
       "lo_484885",
       "lo_484884",
       "lo_484820"
@@ -1214,7 +1221,7 @@
     "name_ja": "クボタスピアーズ船橋・東京ベイ",
     "name_en": null,
     "source_url": "https://league-one.jp/team/97",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "東京都江戸川区、中央区、千葉県市川市、船橋市、千葉市、市原市、成田市",
     "home_stadiums": [
       {
@@ -1328,7 +1335,7 @@
     "name_ja": "ヤマハ静岡ブルーレヴズ",
     "name_en": null,
     "source_url": "https://league-one.jp/team/98",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "静岡県",
     "home_stadiums": [
       {
@@ -1441,7 +1448,7 @@
     "name_ja": "東京サントリーサンゴリアス",
     "name_en": null,
     "source_url": "https://league-one.jp/team/99",
-    "scraped_at": "2026-12-08T23:11:06+09:00",
+    "scraped_at": "2026-12-14T06:28:25+09:00",
     "home_area": "東京都、港区、府中市、調布市、三鷹市",
     "home_stadiums": [
       {
@@ -1493,6 +1500,7 @@
       "lo_493697",
       "lo_484303",
       "lo_484308",
+      "lo_520107",
       "lo_517325",
       "lo_484304",
       "lo_484306",

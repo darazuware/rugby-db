@@ -5,7 +5,7 @@
     "name_ja": "ベネットン・ラグビー・トレヴィーゾ",
     "name_en": null,
     "source_url": "https://all.rugby/club/benetton/squad",
-    "scraped_at": "2026-12-09T00:14:44+09:00",
+    "scraped_at": "2026-12-14T07:31:48+09:00",
     "home_area": "Treviso, Italy",
     "home_stadiums": [
       {
@@ -41,6 +41,7 @@
       "ar_riccardo-favretto",
       "ar_alessandro-izekor",
       "ar_antony-miranda",
+      "ar_george-reeves",
       "ar_giulio-marini",
       "ar_lorenzo-cannone",
       "ar_manuel-zuliani",
@@ -131,7 +132,7 @@
     "name_ja": "ヴォーダコム・ブルズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/bulls/squad",
-    "scraped_at": "2026-12-08T23:59:48+09:00",
+    "scraped_at": "2026-12-14T07:16:07+09:00",
     "home_area": "Pretoria, South Africa",
     "home_stadiums": [
       {
@@ -218,7 +219,7 @@
     "name_ja": "カーディフ・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/cardiff/squad",
-    "scraped_at": "2026-12-09T00:17:03+09:00",
+    "scraped_at": "2026-12-14T07:34:17+09:00",
     "home_area": "Cardiff, Wales",
     "home_stadiums": [
       {
@@ -334,7 +335,7 @@
     "name_ja": "コナート・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/connacht/squad",
-    "scraped_at": "2026-12-09T00:10:24+09:00",
+    "scraped_at": "2026-12-14T07:27:16+09:00",
     "home_area": "Galway, Ireland",
     "home_stadiums": [
       {
@@ -430,7 +431,7 @@
     "name_ja": "ドラゴンズ・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/dragons/squad",
-    "scraped_at": "2026-12-09T00:21:33+09:00",
+    "scraped_at": "2026-12-14T07:38:56+09:00",
     "home_area": "Newport, Wales",
     "home_stadiums": [
       {
@@ -516,7 +517,7 @@
     "name_ja": "エディンバラ・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/edinburgh/squad",
-    "scraped_at": "2026-12-08T23:57:31+09:00",
+    "scraped_at": "2026-12-14T07:13:45+09:00",
     "home_area": "Edinburgh, Scotland",
     "home_stadiums": [
       {
@@ -564,6 +565,7 @@
       "ar_ross-thompson",
       "ar_charlie-mccaig",
       "ar_geordie-gwynn",
+      "ar_henry-kesterton",
       "ar_kienan-higgins",
       "ar_matthew-currie",
       "ar_mosese-tuipulotu",
@@ -592,7 +594,6 @@
       "ar_findlay-thomson",
       "ar_harry-clark",
       "ar_harry-soboil",
-      "ar_henry-kesterton",
       "ar_ben-mcdonald",
       "ar_dan-kelly-",
       "ar_nairn-moncrieff",
@@ -636,7 +637,7 @@
     "name_ja": "グラスゴー・ウォリアーズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/glasgow/squad",
-    "scraped_at": "2026-12-08T23:55:00+09:00",
+    "scraped_at": "2026-12-14T07:11:06+09:00",
     "home_area": "Glasgow, Scotland",
     "home_stadiums": [
       {
@@ -666,7 +667,6 @@
       "ar_alex-craig",
       "ar_alex-samuel",
       "ar_dylan-cockburn",
-      "ar_euan-ferrie",
       "ar_gregor-brown",
       "ar_max-williamson",
       "ar_olujare-oguntibeju",
@@ -674,6 +674,7 @@
       "ar_ryan-burke",
       "ar_scott-cummings",
       "ar_ally-miller",
+      "ar_euan-ferrie",
       "ar_jamie-ritchie",
       "ar_macenzzie-duncan",
       "ar_matt-fagerson",
@@ -776,7 +777,7 @@
     "name_ja": "レンスター・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/leinster/squad",
-    "scraped_at": "2026-12-09T00:12:50+09:00",
+    "scraped_at": "2026-12-14T07:29:51+09:00",
     "home_area": "Dublin, Ireland",
     "home_stadiums": [
       {
@@ -967,7 +968,7 @@
     "name_ja": "10ベット・ライオンズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/lions/squad",
-    "scraped_at": "2026-12-09T00:06:10+09:00",
+    "scraped_at": "2026-12-14T07:22:49+09:00",
     "home_area": "Johannesburg, South Africa",
     "home_stadiums": [
       {
@@ -1084,7 +1085,7 @@
     "name_ja": "マンスター・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/munster/squad",
-    "scraped_at": "2026-12-09T00:08:21+09:00",
+    "scraped_at": "2026-12-14T07:25:10+09:00",
     "home_area": "Limerick and Cork, Ireland",
     "home_stadiums": [
       {
@@ -1251,7 +1252,7 @@
     "name_ja": "オスプリーズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/ospreys/squad",
-    "scraped_at": "2026-12-09T00:04:09+09:00",
+    "scraped_at": "2026-12-14T07:20:40+09:00",
     "home_area": "Swansea, Wales",
     "home_stadiums": [],
     "founded": 2003,
@@ -1357,7 +1358,7 @@
     "name_ja": "スカーレッツ",
     "name_en": null,
     "source_url": "https://all.rugby/club/scarlets/squad",
-    "scraped_at": "2026-12-09T00:23:54+09:00",
+    "scraped_at": "2026-12-14T07:41:28+09:00",
     "home_area": "Llanelli, Wales",
     "home_stadiums": [
       {
@@ -1375,6 +1376,7 @@
       "ar_gabe-hawley",
       "ar_harri-o-connor",
       "ar_henry-thomas",
+      "ar_joe-apikotoa",
       "ar_josh-morse",
       "ar_kemsley-mathias",
       "ar_sam-o-connor",
@@ -1384,6 +1386,7 @@
       "ar_ryan-elias",
       "ar_alex-groves",
       "ar_cullen-grace",
+      "ar_gabe-cahsay",
       "ar_harvey-cuckson",
       "ar_jac-price-2000",
       "ar_sam-lousi",
@@ -1411,6 +1414,7 @@
       "ar_ellis-mee",
       "ar_blair-murray",
       "ar_ioan-jones",
+      "ar_iori-badham",
       "ar_isaac-murray-macgregor",
       "ar_jac-davies",
       "ar_tomi-lewis",
@@ -1419,7 +1423,6 @@
       "ar_yestyn-cook",
       "ar_harry-thomas",
       "ar_dylan-alford",
-      "ar_gabe-cahsay",
       "ar_kai-jones",
       "ar_sam-williams-21689",
       "ar_dom-kossuth",
@@ -1434,7 +1437,6 @@
       "ar_jayden-brown",
       "ar_callum-woolley",
       "ar_thomas-williams",
-      "ar_iori-badham",
       "ar_sion-jones"
     ],
     "titles": [
@@ -1459,7 +1461,7 @@
     "name_ja": "ハリウッドベッツ・シャークス",
     "name_en": null,
     "source_url": "https://all.rugby/club/sharks/squad",
-    "scraped_at": "2026-12-08T23:52:37+09:00",
+    "scraped_at": "2026-12-14T07:08:33+09:00",
     "home_area": "Durban, KwaZulu-Natal, South Africa",
     "home_stadiums": [
       {
@@ -1570,7 +1572,7 @@
     "name_ja": "DHLストーマーズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/stormers/squad",
-    "scraped_at": "2026-12-09T00:02:10+09:00",
+    "scraped_at": "2026-12-14T07:18:33+09:00",
     "home_area": "Cape Town, South Africa",
     "home_stadiums": [
       {
@@ -1694,7 +1696,7 @@
     "name_ja": "アルスター・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/ulster/squad",
-    "scraped_at": "2026-12-09T00:19:19+09:00",
+    "scraped_at": "2026-12-14T07:36:35+09:00",
     "home_area": "Belfast, Northern Ireland",
     "home_stadiums": [
       {
@@ -1840,7 +1842,7 @@
     "name_ja": "ゼブレ・パルマ",
     "name_en": null,
     "source_url": "https://all.rugby/club/zebre/squad",
-    "scraped_at": "2026-12-09T00:25:33+09:00",
+    "scraped_at": "2026-12-14T07:43:10+09:00",
     "home_area": "Parma, Italy",
     "home_stadiums": [
       {

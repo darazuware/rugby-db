@@ -1,8 +1,8 @@
 {
   "top14": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
-      "players": 1133,
+      "players": 1134,
       "teams": 14
     },
     "warnings": [
@@ -10,9 +10,9 @@
     ]
   },
   "super-rugby": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
-      "players": 384,
+      "players": 385,
       "teams": 10
     },
     "warnings": [
@@ -29,36 +29,24 @@
     ]
   },
   "league-one-d1": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
-      "players": 651,
+      "players": 659,
       "teams": 12
     },
     "warnings": [
-      "league-one-d1: 出身校19件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['-', 'なし', 'アウテニクワ']）",
-      "league-one-d1 standings: team=100 の数値欠落のため行を除外",
-      "league-one-d1 standings: team=97 の数値欠落のため行を除外",
-      "league-one-d1 standings: team=101 の数値欠落のため行を除外",
-      "league-one-d1 standings: team=102 の数値欠落のため行を除外",
-      "league-one-d1 standings: team=98 の数値欠落のため行を除外",
-      "league-one-d1 standings: team=99 の数値欠落のため行を除外",
-      "league-one-d1 standings: team=103 の数値欠落のため行を除外",
-      "league-one-d1 standings: team=104 の数値欠落のため行を除外",
-      "league-one-d1 standings: team=105 の数値欠落のため行を除外",
-      "league-one-d1 standings: team=106 の数値欠落のため行を除外",
-      "league-one-d1 standings: team=107 の数値欠落のため行を除外",
-      "league-one-d1 standings: team=108 の数値欠落のため行を除外"
+      "league-one-d1: 出身校19件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['-', 'なし', 'アウテニクワ']）"
     ]
   },
   "national": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
       "players": 1348,
       "teams": 0
     },
     "warnings": [
-      "cross_person: ['jrfu_national_513731', 'lo_493178'] が同一人物候補（name_en+birthdate一致）",
       "cross_person: ['jrfu_national_515290', 'lo_484453'] が同一人物候補（name_en+birthdate一致）",
+      "cross_person: ['jrfu_national_513731', 'lo_493178'] が同一人物候補（name_en+birthdate一致）",
       "jrfu national: 学校名12件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['クボタスピアーズ船橋・東京ベイ', 'コベルコ神戸スティーラーズ', 'トヨタヴェルブリッツ']）",
       "jrfu national: ANTHROPIC_API_KEY未設定のためSonnetフォールバックをスキップ（未判定12件は学校扱いにしない: 所属欄はcareerへ、出身校欄はeducationから除外）",
       "jrfu sevens-national: 学校名19件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['(公財)日本ラグビーフットボール協会 / トヨタヴェルブリッツ', 'ARUKAS QUEEN KUMAGAYA   WOMEN’S RUGBY FOOTBALL CLUB', 'JR東日本グリーンウォリアーズ東葛']）",
@@ -66,7 +54,7 @@
     ]
   },
   "sevens-national": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
       "players": 27,
       "teams": 0
@@ -77,7 +65,7 @@
     ]
   },
   "age-grade": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
       "players": 113,
       "teams": 0
@@ -88,9 +76,9 @@
     ]
   },
   "university": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
-      "players": 1197,
+      "players": 1195,
       "teams": 0
     },
     "warnings": [
@@ -122,7 +110,7 @@
     ]
   },
   "highschool": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
       "players": 400,
       "teams": 0
@@ -152,15 +140,15 @@
     ]
   },
   "urc": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
-      "players": 967,
+      "players": 969,
       "teams": 16
     },
     "warnings": []
   },
   "premiership": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
       "players": 640,
       "teams": 10
@@ -170,42 +158,28 @@
     ]
   },
   "league-one-d2": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
-      "players": 414,
+      "players": 415,
       "teams": 8
     },
     "warnings": [
-      "league-one-d2: 出身校13件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['-', 'IPU・環太平洋', 'UCLA']）",
-      "league-one-d2 standings: team=109 の数値欠落のため行を除外",
-      "league-one-d2 standings: team=110 の数値欠落のため行を除外",
-      "league-one-d2 standings: team=118 の数値欠落のため行を除外",
-      "league-one-d2 standings: team=111 の数値欠落のため行を除外",
-      "league-one-d2 standings: team=112 の数値欠落のため行を除外",
-      "league-one-d2 standings: team=114 の数値欠落のため行を除外",
-      "league-one-d2 standings: team=120 の数値欠落のため行を除外",
-      "league-one-d2 standings: team=116 の数値欠落のため行を除外"
+      "league-one-d2: 出身校13件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['-', 'IPU・環太平洋', 'UCLA']）"
     ]
   },
   "league-one-d3": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
-      "players": 355,
+      "players": 365,
       "teams": 7
     },
     "warnings": [
       "league-one-d3: 出身校8件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['なし', 'クイーンズ大ベルファスト', '九州共立']）",
-      "league-one-d3 standings: team=117 の数値欠落のため行を除外",
-      "league-one-d3 standings: team=119 の数値欠落のため行を除外",
-      "league-one-d3 standings: team=113 の数値欠落のため行を除外",
-      "league-one-d3 standings: team=115 の数値欠落のため行を除外",
-      "league-one-d3 standings: team=121 の数値欠落のため行を除外",
-      "league-one-d3 standings: team=122 の数値欠落のため行を除外",
       "league-one-d3 standings: team=149 の数値欠落のため行を除外"
     ]
   },
   "mlr": {
-    "run_at": "2026-12-09T02:12:34+09:00",
+    "run_at": "2026-12-14T09:32:06+09:00",
     "counts": {
       "players": 199,
       "teams": 6
