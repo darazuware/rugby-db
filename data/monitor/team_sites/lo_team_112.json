@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "豊田自動織機シャトルズ愛知",
   "official_url": "https://shuttles-aichi.com/",
-  "checked_at": "2026-12-13T20:03:42+09:00",
+  "checked_at": "2026-12-14T13:18:49+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://shuttles-aichi.com/",
-      "hash": "ee65d400b9398c2d"
+      "hash": "8ebc4f0e3fa08354"
     },
     {
       "url": "https://shuttles-aichi.com/news/",
-      "hash": "a4f1ac76aab6a284"
+      "hash": "43704cbef1c1c9db"
     }
   ],
   "items": [
@@ -25,6 +25,11 @@
     {
       "url": "https://shuttles-aichi.com/news/making-a-promo-video-for-nagoya-tech/",
       "title": "お知らせ 26年12月02日 名古屋デザインテクノロジー専門学校との産学連携プロジェクトでプロモーション動画を制作しました！",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://shuttles-aichi.com/news/december-12-2026-sat-round-1-photo-gallery/",
+      "title": "フォトギャラリー 26年12月14日 2026/12/12(土)第1節フォトギャラリー",
       "date": "2026-12-12"
     },
     {
@@ -40,6 +45,11 @@
     {
       "url": "https://shuttles-aichi.com/news/%e7%ac%ac8%e7%af%80%e3%83%bb%e7%ac%ac9%e7%af%80-%e3%83%bb%e7%ac%ac10%e7%af%80%e3%83%bb%e7%ac%ac11%e7%af%80%e3%82%ad%e3%83%83%e3%82%af%e3%82%aa%e3%83%95%e6%99%82%e9%96%93%e6%b1%ba%e5%ae%9a%e3%81%ae/",
       "title": "お知らせ 26年12月04日 第8節・第9節 ・第10節・第11節キックオフ時間決定のお知らせ",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://shuttles-aichi.com/news/",
+      "title": "ニュース一覧",
       "date": "2026-12-12"
     },
     {

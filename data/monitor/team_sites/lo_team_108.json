@@ -3,25 +3,30 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-13T20:03:42+09:00",
+  "checked_at": "2026-12-14T13:18:49+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "9724cd77e0184660"
+      "hash": "34bb9da3770dcc71"
     }
   ],
   "items": [
     {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261213b.html",
+      "title": "「2026-27シーズン激励・決起会」実施レポート",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261213a.html",
+      "title": "「2026-27シーズン出陣式」開催レポート",
+      "date": "2026-12-13"
+    },
+    {
       "url": "https://blackrams-tokyo.com/members/index.html",
       "title": "リーグワン登録にあわせて選手のポジションを修正しました",
       "date": "2026-12-11"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261210a.html",
-      "title": "ジャパンフーズシステム×ブラックラムズ東京 2025-26シーズン 「食」に関する取り組みレポート",
-      "date": "2026-12-10"
     },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261210c.html",
@@ -31,11 +36,6 @@
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261210b.html",
       "title": "【メディア出演情報】12月11日(金) NHKにてブラックラムズ東京選手インタビューが紹介されます",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261210a.html",
-      "title": "第1節 東京サントリーサンゴリアス戦 メンバーのお知らせ",
       "date": "2026-12-10"
     }
   ]

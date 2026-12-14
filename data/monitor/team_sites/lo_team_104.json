@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "トヨタヴェルブリッツ",
   "official_url": "https://verblitz.toyotatimes-sports.toyota/",
-  "checked_at": "2026-12-13T20:03:42+09:00",
+  "checked_at": "2026-12-14T13:18:49+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/",
-      "hash": "506c98d42b918b52"
+      "hash": "3a97a0dac249d713"
     }
   ],
   "items": [
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4446/",
+      "title": "2026.12.14 コラム 第1節マッチレポート 「苦労したのは無駄じゃなかった」（FL山川一瑳）",
+      "date": "2026-12-14"
+    },
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4444",
       "title": "【グッズ】三浦昌悟選手100CAPS記念グッズの販売について グッズ 2026.12.12",
@@ -46,11 +51,6 @@
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4440/",
       "title": "2026.12.9 トピックス 開幕控え、S愛知と愛知県知事を表敬訪問",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4429/",
-      "title": "2026.12.9 トピックス 2026-27シーズン新加入選手",
       "date": "2026-12-09"
     },
     {

@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-13T20:03:42+09:00",
+  "checked_at": "2026-12-14T13:18:49+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "993f9b33bf3064a6"
+      "hash": "049d71fd94892ecc"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "0c0c7c32e5aeb601"
+      "hash": "d36b414e04b3a2d0"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
       "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9042",
+      "title": "お知らせ 2026年12月14日 12月19日（土曜）第2節 ホストゲーム時のイベント予定について",
+      "date": "2026-12-14"
     },
     {
       "url": "https://docomo-rugby.jp/game/member.html?id=338",
@@ -220,11 +225,6 @@
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=8917",
       "title": "お知らせ 2026年10月8日 熱活GAMESにレッドハリケーンズ大阪が出場！",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://docomo-rugby.jp/game/member.html?id=336",
-      "title": "試合情報 2026年10月8日 【JAPAN RUGBY LEAGUE ONE RISING】JAPAN RUGBY LEAGUE ONE RISING 花園近鉄ライナーズ メンバー発表",
       "date": "2026-10-08"
     }
   ]
