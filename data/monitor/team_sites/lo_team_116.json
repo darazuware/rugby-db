@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-14T13:18:49+09:00",
+  "checked_at": "2026-12-14T20:03:59+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "049d71fd94892ecc"
+      "hash": "7e419e8b42035b1e"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "d36b414e04b3a2d0"
+      "hash": "96e97773fb23bea0"
     }
   ],
   "items": [
@@ -23,8 +23,18 @@
       "date": "2026-12-19"
     },
     {
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9047",
+      "title": "お知らせ 2026年12月14日 2026-27シーズン NEW公式グッズのご紹介",
+      "date": "2026-12-14"
+    },
+    {
       "url": "https://docomo-rugby.jp/news/detail.html?id=9042",
       "title": "お知らせ 2026年12月14日 12月19日（土曜）第2節 ホストゲーム時のイベント予定について",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://docomo-rugby.jp/game/report.html?id=338",
+      "title": "試合情報 2026年12月14日 【NTT JAPAN RUGBY LEAGUE ONE 2026-27 DIVISION 2】第1節 花園近鉄ライナーズ",
       "date": "2026-12-14"
     },
     {
@@ -216,16 +226,6 @@
       "url": "https://docomo-rugby.jp/news/detail.html?id=8919",
       "title": "試合情報 2026年10月13日 プレシーズンマッチ 10月24日（土曜）豊田自動織機シャトルズ愛知戦のご案内",
       "date": "2026-10-13"
-    },
-    {
-      "url": "https://docomo-rugby.jp/game/report.html?id=336",
-      "title": "試合情報 2026年10月13日 【JAPAN RUGBY LEAGUE ONE RISING】JAPAN RUGBY LEAGUE ONE RISING 花園近鉄ライナーズ",
-      "date": "2026-10-13"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8917",
-      "title": "お知らせ 2026年10月8日 熱活GAMESにレッドハリケーンズ大阪が出場！",
-      "date": "2026-10-08"
     }
   ]
 }

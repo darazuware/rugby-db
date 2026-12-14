@@ -3,23 +3,28 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-14T13:18:49+09:00",
+  "checked_at": "2026-12-14T20:03:59+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "96eb483a828398ab"
+      "hash": "970879d3ac16f9eb"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "80e7c5537d750964"
+      "hash": "3ff4c0d4d81090dc"
     }
   ],
   "items": [
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3314",
       "title": "2026.12.14[MON] HOST AREA 静岡県ふるさと納税に返礼品を登録",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3264",
+      "title": "2026.12.14[MON] FAN CLUB 【CLUB REVS会員限定】来場ポイントはホーム開幕戦からスタート",
       "date": "2026-12-14"
     },
     {
@@ -105,11 +110,6 @@
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3288",
       "title": "2026.11.27[FRI] GOODS 2027卓上カレンダー販売開始！新グッズ情報（vs.東京サントリーサンゴリアス／ヤマハ大久保グラウンド）",
-      "date": "2026-11-27"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3283",
-      "title": "2026.11.27[FRI] FAN CLUB 12/27(日)は＜CLUB REVS特別企画＞を実施！",
       "date": "2026-11-27"
     },
     {

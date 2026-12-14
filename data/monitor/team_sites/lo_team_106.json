@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-14T13:18:49+09:00",
+  "checked_at": "2026-12-14T20:03:59+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "6f730ed67e3a9b6d"
+      "hash": "0090a7a96dc98964"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "e54046071a2eca4c"
+      "hash": "4764cacd23846188"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r2",
+      "title": "2026-12-14 NTTリーグワン第2節・12/20(日) vsヤマハ静岡ブルーレヴズ｜試合情報掲載（PV、コラボグッズ、無料配信情報あり）",
+      "date": "2026-12-14"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261212.html",
       "title": "2026-12-12 選手長期離脱のお知らせとリーグ登録について",
@@ -59,7 +64,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/schedule#3",
-      "title": "2026-12-04 日程更新｜NTTリーグワン公式戦 第14節までのキックオフ時間が決定！",
+      "title": "2026-12-04 [ イベント ] 日程更新｜NTTリーグワン公式戦 第14節までのキックオフ時間が決定！",
       "date": "2026-12-04"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261015.html",
       "title": "2026-10-15 [ メディア ] DAZN年間視聴パス販売開始｜11/14までの購入で13か月視聴可能",
       "date": "2026-10-15"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261014.html-0",
-      "title": "2026-10-14 [ チーム ] [ メディア ] 男子セブンズ日本代表｜スリランカ遠征 参加メンバーに服部航大選手が選出",
-      "date": "2026-10-14"
     }
   ]
 }

@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "豊田自動織機シャトルズ愛知",
   "official_url": "https://shuttles-aichi.com/",
-  "checked_at": "2026-12-14T13:18:49+09:00",
+  "checked_at": "2026-12-14T20:03:59+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://shuttles-aichi.com/",
-      "hash": "8ebc4f0e3fa08354"
+      "hash": "79645381c51fde57"
     },
     {
       "url": "https://shuttles-aichi.com/news/",
-      "hash": "43704cbef1c1c9db"
+      "hash": "81b62ecf0db3eb5e"
     }
   ],
   "items": [
+    {
+      "url": "https://shuttles-aichi.com/news/training-match-announcement/",
+      "title": "お知らせ 26年12月14日 トレーニングマッチ実施のお知らせ",
+      "date": "2026-12-12"
+    },
     {
       "url": "https://shuttles-aichi.com/news/members-participating-in-the-match-vs-shimizu-kensetsu-koto-blue-sharks-on-saturday-12-12-2026/",
       "title": "お知らせ 26年12月10日 2026/12/12(土) vs清水建設江東ブルーシャークス出場メンバー",
@@ -35,11 +40,6 @@
     {
       "url": "https://shuttles-aichi.com/news/2026-27season-promo-video-released/",
       "title": "26年12月10日 2026-27シーズン プロモーションビデオ公開！",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://shuttles-aichi.com/news/12-4-notice-of-match-information/",
-      "title": "お知らせ 26年11月26日 12/4(金)試合情報のお知らせ",
       "date": "2026-12-12"
     },
     {

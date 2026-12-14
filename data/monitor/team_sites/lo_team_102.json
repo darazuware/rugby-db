@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-14T13:18:49+09:00",
+  "checked_at": "2026-12-14T20:03:59+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "79d9b44f621b2569"
+      "hash": "8fff9f12d7ec98ec"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "bf798ab592a758dd"
+      "hash": "a94bf05a407a860b"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/",
       "title": "試合日程一覧",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261214_01/",
+      "title": "活動レポート 2026年12月14日 【クラウドファンディング活動報告】～誰もが、誰とでも、ラグビーを楽しめる熊谷へ～ ニュースを見る",
+      "date": "2026-12-14"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261212/",
@@ -141,11 +146,6 @@
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20260916_01/",
       "title": "活動レポート 2026年09月16日 留学記：NZ編 谷山隼大⑤ ニュースを見る",
       "date": "2026-09-16"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20260909_01/",
-      "title": "活動レポート 2026年09月09日 留学記：NZ編 齊藤誉哉④ ニュースを見る",
-      "date": "2026-09-09"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20260801_01/",

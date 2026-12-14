@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-14T13:18:49+09:00",
+  "checked_at": "2026-12-14T20:03:59+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "99c384d8d49da9d0"
+      "hash": "708a4c5d8a3a9e2a"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "b70517053bdb007c"
+      "hash": "7ee5f023425f82e3"
     }
   ],
   "items": [
+    {
+      "url": "https://urayasu-d-rocks.com/news/game/index_2117.html",
+      "title": "ゲーム 2026.12.14 【1月9日(土) BR東京戦】TVアニメ『SAKAMOTO DAYS』×浦安D-Rocks コラボマッチ限定うちわ配布のお知らせ",
+      "date": "2026-12-14"
+    },
     {
       "url": "https://urayasu-d-rocks.com/news/team/index_2130.html",
       "title": "チーム 2026.12.11 2026-27シーズン スタジアムMC決定のお知らせ",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/game/index_2119.html",
-      "title": "ゲーム 2026.12.07 2026-27シーズン 第10節〜第14節 キックオフ時間決定のお知らせ",
+      "title": "2026.12.07 ニュース 2026-27シーズン 第10節〜第14節 キックオフ時間決定のお知らせ",
       "date": "2026-12-07"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://urayasu-d-rocks.com/news/event/index_2083.html",
       "title": "2026.11.05 ニュース 2026.11.1 宮崎市・都城市にてラグビークリニックを開催しました",
       "date": "2026-11-05"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/partner/index_2078.html",
-      "title": "2026.11.04 ニュース 株式会社Reg.andとのネイビーパートナーシップ契約締結のお知らせ",
-      "date": "2026-11-04"
     }
   ]
 }
