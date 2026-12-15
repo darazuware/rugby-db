@@ -3,21 +3,21 @@
   "league": "league-one-d1",
   "name": "横浜キヤノンイーグルス",
   "official_url": "https://www.canon-eagles.jp/",
-  "checked_at": "2026-12-15T13:17:04+09:00",
+  "checked_at": "2026-12-15T20:03:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.canon-eagles.jp/",
-      "hash": "714cc274c102b3a7"
+      "hash": "0af9ecca00a81e73"
     },
     {
       "url": "https://www.canon-eagles.jp/news/",
-      "hash": "8824e10eb5e3748d"
+      "hash": "fe1b0e6e3a165e81"
     },
     {
       "url": "https://www.canon-eagles.jp/news/info/2026.html",
-      "hash": "663a4d6d3af6a844"
+      "hash": "9ad3f33e2c9a27b0"
     }
   ],
   "items": [
@@ -25,6 +25,21 @@
       "url": "https://www.canon-eagles.jp/lp/game/20261220.html",
       "title": "詳細・チケット情報",
       "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.canon-eagles.jp/news/info/20261215.html",
+      "title": "2026.12.15 TEAM 横浜スカイビルとの「フードドライブ プロジェクト」実施のお知らせ",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://www.canon-eagles.jp/news/info/20261215-2.html",
+      "title": "2026.12.15 TEAM 横浜スカイビルとの「ブック リサイクル プロジェクト」実施のお知らせ",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://www.canon-eagles.jp/news/info/20261214.html",
+      "title": "2026.12.14 TEAM （1/9 第4節）2026-27シーズンホストゲームでの託児サービス実施のお知らせ",
+      "date": "2026-12-14"
     },
     {
       "url": "https://www.canon-eagles.jp/academy/info/20261214.html",
@@ -90,21 +105,6 @@
       "url": "https://www.canon-eagles.jp/news/info/20261205.html",
       "title": "2026.12.05 TEAM 1月9日（土）第4節 ももいろクローバーZ 高城れにさんの来場が決定！",
       "date": "2026-12-05"
-    },
-    {
-      "url": "https://www.canon-eagles.jp/news/info/20261204.html",
-      "title": "2026.12.04 TEAM キックオフ時間決定（第10～14節）のお知らせ",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.canon-eagles.jp/news/info/20261202.html",
-      "title": "2026.12.02 TEAM 6節 トヨタヴェルブリッツ戦の観戦情報を公開しました",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.canon-eagles.jp/news/info/20261201-2.html",
-      "title": "2026.12.01 TEAM 「横濱ハーバースペシャルマッチ」の開催が決定しました",
-      "date": "2026-12-01"
     }
   ]
 }

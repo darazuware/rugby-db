@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "豊田自動織機シャトルズ愛知",
   "official_url": "https://shuttles-aichi.com/",
-  "checked_at": "2026-12-15T13:17:04+09:00",
+  "checked_at": "2026-12-15T20:03:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://shuttles-aichi.com/",
-      "hash": "3b858cca2c9cffe4"
+      "hash": "58513d6dfc8b509d"
     },
     {
       "url": "https://shuttles-aichi.com/news/",
-      "hash": "81b62ecf0db3eb5e"
+      "hash": "039d8ea5899bd295"
     }
   ],
   "items": [
@@ -23,13 +23,18 @@
       "date": "2026-12-12"
     },
     {
-      "url": "https://shuttles-aichi.com/news/members-participating-in-the-match-vs-shimizu-kensetsu-koto-blue-sharks-on-saturday-12-12-2026/",
-      "title": "お知らせ 26年12月10日 2026/12/12(土) vs清水建設江東ブルーシャークス出場メンバー",
+      "url": "https://shuttles-aichi.com/news/tokai-city-funashima-elementary-school-tag-rugby-visiting-class-implementation-report/",
+      "title": "フォトギャラリー お知らせ 26年12月05日 東海市立船島小学校 タグラグビー訪問授業 実施報告",
       "date": "2026-12-12"
     },
     {
-      "url": "https://shuttles-aichi.com/news/making-a-promo-video-for-nagoya-tech/",
-      "title": "お知らせ 26年12月02日 名古屋デザインテクノロジー専門学校との産学連携プロジェクトでプロモーション動画を制作しました！",
+      "url": "https://shuttles-aichi.com/news/obu-city-daito-elementary-school-tag-rugby-visiting-class-implementation-report/",
+      "title": "フォトギャラリー お知らせ 26年12月12日 大府市立大東小学校 タグラグビー訪問授業 実施報告",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://shuttles-aichi.com/news/members-participating-in-the-match-vs-shimizu-kensetsu-koto-blue-sharks-on-saturday-12-12-2026/",
+      "title": "お知らせ 26年12月10日 2026/12/12(土) vs清水建設江東ブルーシャークス出場メンバー",
       "date": "2026-12-12"
     },
     {
@@ -40,11 +45,6 @@
     {
       "url": "https://shuttles-aichi.com/news/2026-27season-promo-video-released/",
       "title": "26年12月10日 2026-27シーズン プロモーションビデオ公開！",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://shuttles-aichi.com/news/%e7%ac%ac8%e7%af%80%e3%83%bb%e7%ac%ac9%e7%af%80-%e3%83%bb%e7%ac%ac10%e7%af%80%e3%83%bb%e7%ac%ac11%e7%af%80%e3%82%ad%e3%83%83%e3%82%af%e3%82%aa%e3%83%95%e6%99%82%e9%96%93%e6%b1%ba%e5%ae%9a%e3%81%ae/",
-      "title": "お知らせ 26年12月04日 第8節・第9節 ・第10節・第11節キックオフ時間決定のお知らせ",
       "date": "2026-12-12"
     },
     {

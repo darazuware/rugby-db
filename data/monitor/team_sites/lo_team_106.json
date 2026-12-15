@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-15T13:17:04+09:00",
+  "checked_at": "2026-12-15T20:03:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "8e7982a906f86eae"
+      "hash": "683f696a84c29cdd"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "364dc0d856e39433"
+      "hash": "7e4deffd8efe83e2"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r1#report",
+      "title": "2026-12-15 試合レポート更新｜vs横浜E --試合の“入り方”に失敗して開幕戦を落とす 持ち味発揮の後半に猛反撃…反省を活かして初勝利へ",
+      "date": "2026-12-15"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r2",
       "title": "2026-12-14 NTTリーグワン第2節・12/20(日) vsヤマハ静岡ブルーレヴズ｜試合情報掲載（PV、コラボグッズ、無料配信情報あり）",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261207.html",
-      "title": "2026-12-07 2026-27シーズン公式戦ジャージー 掲載パートナー追加のお知らせ",
+      "title": "2026-12-07 [ チーム ] [ メディア ] 2026-27シーズン公式戦ジャージー 掲載パートナー追加のお知らせ",
       "date": "2026-12-07"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261019.html",
       "title": "2026-10-19 [ メディア ] [Alexandros]×ダイナボアーズ 3年目のコラボはラガーマン「ドロスくん」のロンT！",
       "date": "2026-10-19"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261015.html",
-      "title": "2026-10-15 [ メディア ] DAZN年間視聴パス販売開始｜11/14までの購入で13か月視聴可能",
-      "date": "2026-10-15"
     }
   ]
 }

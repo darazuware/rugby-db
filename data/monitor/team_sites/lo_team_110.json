@@ -3,13 +3,13 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-15T13:17:04+09:00",
+  "checked_at": "2026-12-15T20:03:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "bbb72f0080310e40"
+      "hash": "d8d76e68f238bfdc"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
@@ -25,6 +25,11 @@
     {
       "url": "https://www.kyudenvoltex.com/news/1028",
       "title": "チケット・ 試合情報",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/game/r170",
+      "title": "試合レポート",
       "date": "2026-12-13"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.kyudenvoltex.com/news/930",
       "title": "アカデミー 2025年11月18日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第21回",
       "date": "2025-11-18"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/929",
-      "title": "アカデミー 2025年11月17日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第20回",
-      "date": "2025-11-17"
     }
   ]
 }

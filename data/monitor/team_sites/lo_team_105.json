@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "栃木ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-15T13:17:04+09:00",
+  "checked_at": "2026-12-15T20:03:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "d0eff8b9f3319e9d"
+      "hash": "9d0266c968b599c1"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "1b190e4169df1101"
+      "hash": "bcb9c67cc41e4576"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://www.honda-heat.jp/hostgame/2026_27/20261227.html",
       "title": "スライダー再生 スライダー停止",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2525/",
+      "title": "2026/12/15 試合観戦・ファンサービスに関するご協力のお願い",
+      "date": "2026-12-15"
     },
     {
       "url": "https://www.honda-heat.jp/news/2523/",
@@ -141,11 +146,6 @@
       "url": "https://www.honda-heat.jp/news/2498/",
       "title": "試合概要 2026.11.24 【トレーニングマッチ：非公開試合】12月4日 ヤクルトレビンズ戸田戦 試合案内",
       "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2495/",
-      "title": "トピックス 2026.11.23 負傷にともなう長期離脱選手のお知らせ",
-      "date": "2026-11-23"
     },
     {
       "url": "https://www.honda-heat.jp/news/2474/",

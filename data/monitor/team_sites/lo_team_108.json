@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-15T13:17:04+09:00",
+  "checked_at": "2026-12-15T20:03:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "694c4154ee431c03"
+      "hash": "9c5fceead6447ace"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261215a.html",
+      "title": "第2節 コベルコ神戸スティーラーズ戦 グッズ販売のお知らせ",
+      "date": "2026-12-15"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261214c.html",
       "title": "第2節 コベルコ神戸スティーラーズ戦 駐車場・シャトルバス情報",
@@ -27,11 +32,6 @@
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261214a.html",
       "title": "2026-27シーズン アシスタントMCにゆめぽて（川端結愛）さん就任のお知らせ",
       "date": "2026-12-14"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261213b.html",
-      "title": "「2026-27シーズン激励・決起会」実施レポート",
-      "date": "2026-12-13"
     },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261213a.html",

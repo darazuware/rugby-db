@@ -3,24 +3,34 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-15T13:17:04+09:00",
+  "checked_at": "2026-12-15T20:03:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "6d49098127e341a5"
+      "hash": "87fad92dae1b8500"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "a94bf05a407a860b"
+      "hash": "16e37e59d87b9f7f"
     }
   ],
   "items": [
     {
+      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261226/",
+      "title": "試合詳細",
+      "date": "2026-12-26"
+    },
+    {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/",
       "title": "試合日程一覧",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261226/#event",
+      "title": "イベント 2026年12月15日 12月26日(土) 第3節 トヨタヴェルブリッツ戦 イベント情報 ニュースを見る",
+      "date": "2026-12-15"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261214_01/",
@@ -171,11 +181,6 @@
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20260425/#event",
       "title": "イベント 2026年04月18日 4月25日(土) 第16節 三菱重工相模原ダイナボアーズ戦 イベント情報 ニュースを見る",
       "date": "2026-04-18"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20260406_01/",
-      "title": "イベント 2026年04月07日 5月9日（土）ホストゲーム最終戦2万人プロジェクト、始動。 ニュースを見る",
-      "date": "2026-04-07"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20260101_01/",
