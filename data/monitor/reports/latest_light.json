@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T15:12:38+09:00",
+  "checked_at": "2026-12-15T17:09:40+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,38 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6394",
+          "title": "クラブ 東京サントリーサンゴリアス、「サンゴリアス×学生 スポーツマーケティングチャレンジsupported by マインドシェア」始動のお知らせ 2026.12.15",
+          "date": "2026-12-15",
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6393",
+          "title": "クラブ リコーブラックラムズ東京、2026-27シーズンアシスタントMCにゆめぽて（川端結愛）さん就任のお知らせ 2026.12.15",
+          "date": "2026-12-15",
+          "category": "roster"
+        },
+        {
+          "url": "https://league-one.jp/news/6392",
+          "title": "お知らせ ジャパンラグビー リーグワンと日本財団 「スポーツの社会活用に関する連携協定」締結のお知らせ 2026.12.15",
+          "date": "2026-12-15",
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6391",
+          "title": "お知らせ 横浜キヤノンイーグルス 山菅一史選手のプレーに対する追加的処分について 2026.12.15",
+          "date": "2026-12-15",
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6386",
+          "title": "お知らせ 2026-27シーズン 競技規則・規律違反一覧（2026.12.15更新） 2026.12.15",
+          "date": "2026-12-15",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -33,7 +64,15 @@
       "rename_signals": []
     }
   ],
-  "highlights": [],
+  "highlights": [
+    {
+      "source": "リーグワン公式",
+      "url": "https://league-one.jp/news/6393",
+      "title": "クラブ リコーブラックラムズ東京、2026-27シーズンアシスタントMCにゆめぽて（川端結愛）さん就任のお知らせ 2026.12.15",
+      "date": "2026-12-15",
+      "category": "roster"
+    }
+  ],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
