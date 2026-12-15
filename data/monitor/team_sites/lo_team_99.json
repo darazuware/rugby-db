@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-14T20:03:59+09:00",
+  "checked_at": "2026-12-15T13:17:04+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "161741f1f1d88b8a"
+      "hash": "127f319f056c6b0c"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "909c7ea9c569ee4b"
+      "hash": "254acffc8542d20e"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/sgsmcsbms.html",
+      "title": "2026年 12月15日 学生との取り組みがプロジェクトに！「サンゴリアス×学生 スポーツマーケティングチャレンジ supported by マインドシェア」始動のお知らせ 2026-27シーズンでは4試合において学生との連携企画を実施 いつも東京サントリーサンゴリアスへの温かいご…",
+      "date": "2026-12-15"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r3yhgfs.html",
       "title": "2026年 12月13日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 東京サントリーサンゴリアスvsコベルコ神戸スティーラーズ戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 ※山梨開催ホストゲーム ■試…",
@@ -211,11 +216,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/lo2526pot3pmfs.html",
       "title": "2026年 5月31日 NTT JAPAN RUGBY LEAGUE ONE 2025-26 プレーオフトーナメント3位決定戦 東京サントリーサンゴリアスvs埼玉パナソニックワイルドナイツ戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2025-26プレーオフトーナメント 3位決定戦 ■…",
       "date": "2026-05-31"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/TRck26.html",
-      "title": "2026年 5月25日 チェスリン・コルビ選手 退団のお知らせ いつも東京サンゴリアスへの温かいご声援ありがとうございます。 この度、チェスリン・コルビ選手が2025－26シ…",
-      "date": "2026-05-25"
     }
   ]
 }

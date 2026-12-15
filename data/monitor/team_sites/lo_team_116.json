@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-14T20:03:59+09:00",
+  "checked_at": "2026-12-15T13:17:04+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "7e419e8b42035b1e"
+      "hash": "b92f9851dc4e290c"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "96e97773fb23bea0"
+      "hash": "86cf0cd2a6ffaf56"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
       "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9050",
+      "title": "お知らせ 2026年12月15日 ホストゲームにおける「CRTM レッハリどこでもほいくえん」の実施のお知らせ",
+      "date": "2026-12-15"
     },
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=9047",
@@ -221,11 +226,6 @@
       "url": "https://docomo-rugby.jp/news/detail.html?id=8904",
       "title": "お知らせ 2026年10月16日 【リリース】第2節12月19日（土曜） 「中央自動車工業プレゼンツCENTRALプレミアムマッチ」開催決定のお知らせ",
       "date": "2026-10-16"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8919",
-      "title": "試合情報 2026年10月13日 プレシーズンマッチ 10月24日（土曜）豊田自動織機シャトルズ愛知戦のご案内",
-      "date": "2026-10-13"
     }
   ]
 }
