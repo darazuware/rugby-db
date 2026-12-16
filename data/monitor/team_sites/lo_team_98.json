@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-15T20:03:46+09:00",
+  "checked_at": "2026-12-16T13:12:27+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "9e0471d05b5c53d5"
+      "hash": "5f3250c5e4b55d70"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "f58392c574214cbf"
+      "hash": "ca1cff66bc814179"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3312",
+      "title": "2026.12.16[WED] SPONSOR ヤマハ発動機株式会社による［来たぜ！ヤマハスタジアム！フォトブース］が設置",
+      "date": "2026-12-16"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3313",
       "title": "2026.12.15[TUE] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（12/7～12/11）",

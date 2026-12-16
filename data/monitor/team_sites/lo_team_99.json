@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-15T20:03:46+09:00",
+  "checked_at": "2026-12-16T13:12:27+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "127f319f056c6b0c"
+      "hash": "643b1cb29a6d0311"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "254acffc8542d20e"
+      "hash": "852dacefc411e4f1"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/smilecafe/2026c/825.html",
+      "title": "2026年 12月16日 Day825 『リーグワン開幕戦』",
+      "date": "2026-12-16"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/sgsmcsbms.html",
       "title": "2026年 12月15日 学生との取り組みがプロジェクトに！「サンゴリアス×学生 スポーツマーケティングチャレンジ supported by マインドシェア」始動のお知らせ 2026-27シーズンでは4試合において学生との連携企画を実施 いつも東京サントリーサンゴリアスへの温かいご…",
@@ -211,11 +216,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/2526segt.html",
       "title": "2026年 6月 7日 2025-26シーズンもご声援ありがとうございました！ 6月6日（土）に行われたNTT JAPAN RUGBY LEAGUE ONE 2025-26 プレーオフトーナ…",
       "date": "2026-06-07"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/lo2526pot3pmfs.html",
-      "title": "2026年 5月31日 NTT JAPAN RUGBY LEAGUE ONE 2025-26 プレーオフトーナメント3位決定戦 東京サントリーサンゴリアスvs埼玉パナソニックワイルドナイツ戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2025-26プレーオフトーナメント 3位決定戦 ■…",
-      "date": "2026-05-31"
     }
   ]
 }

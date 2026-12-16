@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "トヨタヴェルブリッツ",
   "official_url": "https://verblitz.toyotatimes-sports.toyota/",
-  "checked_at": "2026-12-15T20:03:46+09:00",
+  "checked_at": "2026-12-16T13:12:27+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/",
-      "hash": "f137f6670dabc7c6"
+      "hash": "8a0d3ae800709083"
     }
   ],
   "items": [
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4443/",
+      "title": "2026.12.16 グッズ 【グッズ】リーグワン オフィシャルオンラインストアでのヴェルブリッツグッズ販売開始のお知らせ",
+      "date": "2026-12-16"
+    },
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4450/",
       "title": "2026.12.15 イベント 試合情報 【試合情報・場内コンコースイベント】選手直筆！必勝祈願絵馬を展示！",
@@ -20,7 +25,7 @@
     },
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4439/",
-      "title": "2026.12.15 【試合情報・場外イベント】12月19日(土) クボタスピアーズ船橋戦 場外ステージ出演者＆タイムテーブル決定！",
+      "title": "2026.12.15 イベント 試合情報 【試合情報・場外イベント】12月19日(土) S東京ベイ戦 場外ステージ出演者＆タイムテーブル決定！",
       "date": "2026-12-15"
     },
     {
@@ -35,17 +40,12 @@
     },
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4403/",
-      "title": "2026.12.15 イベント 試合情報 【試合情報・VER’Sキッチン】12月19日(土)S東京ベイ戦「全緑グルメフェス」「VERBLITZ CHRISTMASグルメフェス」開催！",
+      "title": "2026.12.15 イベント 試合情報 【試合情報・VER’Sキッチン】12月19日(土)「全緑グルメフェス」「VERBLITZ CHRISTMASグルメフェス」開催！",
       "date": "2026-12-15"
     },
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4447/",
       "title": "2026.12.14 Round 1 Match Report vs Kobelco Kobe Steelers",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4416/",
-      "title": "2026.12.14 グッズ 【グッズ】12/19(土) S東京ベイ戦 新商品情報",
       "date": "2026-12-14"
     },
     {
