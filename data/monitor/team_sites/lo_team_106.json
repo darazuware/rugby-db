@@ -3,28 +3,33 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-16T13:12:27+09:00",
+  "checked_at": "2026-12-16T20:03:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "cc2dca2d92327fe8"
+      "hash": "ee3e56016684f9a8"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "a9c828d641c0f9af"
+      "hash": "84f61ff9e38a63a0"
     }
   ],
   "items": [
     {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261216.html",
+      "title": "2026-12-16 12/27（日）B武蔵戦 ビッグフラッグベアラー＆スタジアム見学ツアー参加者募集（応募は12/20まで）",
+      "date": "2026-12-16"
+    },
+    {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r1#report",
-      "title": "2026-12-15 試合レポート更新｜vs横浜E --試合の“入り方”に失敗して開幕戦を落とす 持ち味発揮の後半に猛反撃…反省を活かして初勝利へ",
+      "title": "2026-12-15 横浜E戦試合レポート｜試合の“入り方”に失敗して開幕戦を落とす 持ち味発揮の後半に猛反撃…反省を活かして初勝利へ",
       "date": "2026-12-15"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r2",
-      "title": "2026-12-14 NTTリーグワン第2節・12/20(日) vsヤマハ静岡ブルーレヴズ｜試合情報掲載（PV、コラボグッズ、無料配信情報あり）",
+      "title": "2026-12-14 NTTリーグワン第2節・12/20(日) vsヤマハ静岡ブルーレヴズ｜試合情報掲載（PV、グッズ、無料配信情報）",
       "date": "2026-12-14"
     },
     {
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261208.html",
-      "title": "2026-12-08 ホストゲームに来場してポイントを貯めよう！2026-27シーズン 来場ポイント特典のご案内",
+      "title": "2026-12-08 [ ファンクラブ ] ホストゲームに来場してポイントを貯めよう！2026-27シーズン 来場ポイント特典のご案内",
       "date": "2026-12-08"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261022.html",
       "title": "2026-10-22 [ チーム ] [ メディア ] 日本代表｜チャーリー・ローレンス選手がフィジー代表戦（10/24）に12番で先発出場予定",
       "date": "2026-10-22"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261019.html",
-      "title": "2026-10-19 [ メディア ] [Alexandros]×ダイナボアーズ 3年目のコラボはラガーマン「ドロスくん」のロンT！",
-      "date": "2026-10-19"
     }
   ]
 }

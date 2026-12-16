@@ -3,23 +3,33 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-16T13:12:27+09:00",
+  "checked_at": "2026-12-16T20:03:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "5f3250c5e4b55d70"
+      "hash": "ad4776190b4bbeef"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "ca1cff66bc814179"
+      "hash": "6b1e6b33705366ed"
     }
   ],
   "items": [
     {
+      "url": "https://www.shizuoka-bluerevs.com/news/3316",
+      "title": "2026.12.16[WED] GOODS 【12/20(日) 発売】新グッズ情報（vs.三菱重工相模原ダイナボアーズ／ヤマハスタジアム）",
+      "date": "2026-12-16"
+    },
+    {
       "url": "https://www.shizuoka-bluerevs.com/news/3312",
       "title": "2026.12.16[WED] SPONSOR ヤマハ発動機株式会社による［来たぜ！ヤマハスタジアム！フォトブース］が設置",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3304",
+      "title": "2026.12.16[WED] SPONSOR マッチデープログラムを持ってボートレース浜名湖へ！",
       "date": "2026-12-16"
     },
     {
@@ -29,7 +39,7 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3314",
-      "title": "2026.12.14[MON] HOST AREA 静岡県ふるさと納税に返礼品を登録",
+      "title": "HOST AREA 2026/12/14 静岡県ふるさと納税に返礼品を登録",
       "date": "2026-12-14"
     },
     {
@@ -103,16 +113,6 @@
       "date": "2026-12-01"
     },
     {
-      "url": "https://www.shizuoka-bluerevs.com/news/3293",
-      "title": "2026.11.30[MON] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（11/24～11/27）",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3271",
-      "title": "2026.11.30[MON] EVENT 【Rev-1お笑い大集合！】よしもと芸人4組の来場が決定！",
-      "date": "2026-11-30"
-    },
-    {
       "url": "https://www.shizuoka-bluerevs.com/news/3225",
       "title": "TICKET 2026/11/29 【公式LINEで応募】7市1町の方を400組ご招待",
       "date": "2026-11-29"
@@ -121,6 +121,11 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3257",
       "title": "TICKET 2026/11/17 10名以上で最大15%お得 団体観戦チケット",
       "date": "2026-11-17"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3258",
+      "title": "TICKET 2026/11/11 ひのたけシートで親子ペアをご招待",
+      "date": "2026-11-11"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3224",

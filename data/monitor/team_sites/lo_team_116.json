@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-16T13:12:27+09:00",
+  "checked_at": "2026-12-16T20:03:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "832b8489d9156d42"
+      "hash": "a5c6ea694639c032"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "86cf0cd2a6ffaf56"
+      "hash": "e14f28949fd67c28"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
       "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9052",
+      "title": "お知らせ 2026年12月16日 トレーニングマッチ実施のお知らせ",
+      "date": "2026-12-16"
     },
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=9050",
@@ -220,11 +225,6 @@
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=8924",
       "title": "お知らせ 2026年10月16日 2026-27シーズン リーダーズ・クラブリーダーズ決定のお知らせ",
-      "date": "2026-10-16"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8904",
-      "title": "お知らせ 2026年10月16日 【リリース】第2節12月19日（土曜） 「中央自動車工業プレゼンツCENTRALプレミアムマッチ」開催決定のお知らせ",
       "date": "2026-10-16"
     }
   ]

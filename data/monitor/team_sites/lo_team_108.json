@@ -3,16 +3,26 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-16T13:12:27+09:00",
+  "checked_at": "2026-12-16T20:03:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "9c5fceead6447ace"
+      "hash": "525dd32208176855"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261216a.html",
+      "title": "12月19日(土)「日本大学スポーツ科学部スポーツフェスタ」参加のお知らせ",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261216b.html",
+      "title": "「J SPORTSオンデマンド ラグビーシーズンパス2026-27」販売および購入者限定プレゼントキャンペーンのお知らせ",
+      "date": "2026-12-16"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261215a.html",
       "title": "第2節 コベルコ神戸スティーラーズ戦 グッズ販売のお知らせ",
@@ -27,16 +37,6 @@
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261214b.html",
       "title": "2026-27シーズン スタジアムMCに児玉ユウスケさん就任のお知らせ",
       "date": "2026-12-14"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261214a.html",
-      "title": "2026-27シーズン アシスタントMCにゆめぽて（川端結愛）さん就任のお知らせ",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261213a.html",
-      "title": "「2026-27シーズン出陣式」開催レポート",
-      "date": "2026-12-13"
     }
   ]
 }

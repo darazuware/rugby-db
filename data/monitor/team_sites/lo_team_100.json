@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-16T13:12:27+09:00",
+  "checked_at": "2026-12-16T20:03:11+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "fd048023be8190fd"
+      "hash": "1ed6f7c7d1866754"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "7ee5f023425f82e3"
+      "hash": "8d27eae20beba617"
     }
   ],
   "items": [
+    {
+      "url": "https://urayasu-d-rocks.com/news/event/index_2133.html",
+      "title": "イベント 2026.12.16 【12月20日(日) 栃木H戦】場内ラジオ「D-Rocks ON AIR」実施のお知らせ",
+      "date": "2026-12-16"
+    },
     {
       "url": "https://urayasu-d-rocks.com/news/game/index_2117.html",
       "title": "ゲーム 2026.12.14 【1月9日(土) BR東京戦】TVアニメ『SAKAMOTO DAYS』×浦安D-Rocks コラボマッチ限定うちわ配布のお知らせ",
@@ -49,7 +54,7 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/partner/index_2118.html",
-      "title": "パートナー 2026.12.07 2026-27シーズン 第7節（東京サントリーサンゴリアス戦） 冠マッチパートナー決定のお知らせ",
+      "title": "2026.12.07 ニュース 2026-27シーズン 第7節（東京サントリーサンゴリアス戦） 冠マッチパートナー決定のお知らせ",
       "date": "2026-12-07"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://urayasu-d-rocks.com/news/index_2082.html",
       "title": "2026.11.06 ニュース 2026-27シーズン 第4節〜第9節 キックオフ時間決定のお知らせ",
       "date": "2026-11-06"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/event/index_2083.html",
-      "title": "2026.11.05 ニュース 2026.11.1 宮崎市・都城市にてラグビークリニックを開催しました",
-      "date": "2026-11-05"
     }
   ]
 }
