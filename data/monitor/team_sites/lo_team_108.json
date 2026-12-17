@@ -3,35 +3,35 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-17T13:13:00+09:00",
+  "checked_at": "2026-12-17T20:02:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "ceb6bc0174b565cb"
+      "hash": "8899ff718974029f"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261217b.html",
+      "title": "第2節 コベルコ神戸スティーラーズ戦 「マスコット大集合」のお知らせ",
+      "date": "2026-12-17"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261217a.html",
       "title": "第2節 コベルコ神戸スティーラーズ戦 「試合後ピッチ開放」のお知らせ",
       "date": "2026-12-17"
     },
     {
+      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261217c.html",
+      "title": "【Review】第1節 vs.東京サントリーサンゴリアス",
+      "date": "2026-12-17"
+    },
+    {
       "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261216a.html",
       "title": "12月19日(土)「日本大学スポーツ科学部スポーツフェスタ」参加のお知らせ",
       "date": "2026-12-16"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261216b.html",
-      "title": "「J SPORTSオンデマンド ラグビーシーズンパス2026-27」販売および購入者限定プレゼントキャンペーンのお知らせ",
-      "date": "2026-12-16"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261215a.html",
-      "title": "第2節 コベルコ神戸スティーラーズ戦 グッズ販売のお知らせ",
-      "date": "2026-12-15"
     },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261214c.html",

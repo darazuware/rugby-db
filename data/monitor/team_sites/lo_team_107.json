@@ -3,21 +3,21 @@
   "league": "league-one-d1",
   "name": "横浜キヤノンイーグルス",
   "official_url": "https://www.canon-eagles.jp/",
-  "checked_at": "2026-12-17T13:13:00+09:00",
+  "checked_at": "2026-12-17T20:02:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.canon-eagles.jp/",
-      "hash": "3f84f284483dbda5"
+      "hash": "8372bcc616dbf2d2"
     },
     {
       "url": "https://www.canon-eagles.jp/news/",
-      "hash": "553091073af56a2c"
+      "hash": "e5d9cf2831ff3e30"
     },
     {
       "url": "https://www.canon-eagles.jp/news/info/2026.html",
-      "hash": "b8abc02f20fe5b9c"
+      "hash": "f259502b54aacba7"
     }
   ],
   "items": [
@@ -25,6 +25,21 @@
       "url": "https://www.canon-eagles.jp/gameinfo/info/2026-2027/20261220.html",
       "title": "詳細・チケット情報",
       "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.canon-eagles.jp/supporters/2026-27/2026-27.html",
+      "title": "2026.12.17 SUPPORTER 【2026-27シーズン】サポーターズクラブ会員限定イベント トレーディングカード配布",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.canon-eagles.jp/news/info/20261217.html",
+      "title": "2026.12.17 TEAM 応援コールをお知らせします！",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.canon-eagles.jp/news/info/20261217-2.html",
+      "title": "2026.12.17 TEAM 第2節（12/20）雨天時は屋根のある席を開放します",
+      "date": "2026-12-17"
     },
     {
       "url": "https://www.canon-eagles.jp/news/supporters/20261216.html",
@@ -72,16 +87,6 @@
       "date": "2026-12-11"
     },
     {
-      "url": "https://www.canon-eagles.jp/news/interview/20261210.html",
-      "title": "2026.12.10 INTERVIEW 【新加入選手インタビュー】LO/FL/NO.8 サミペニ・フィナウ",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.canon-eagles.jp/news/interview/20261210-2.html",
-      "title": "2026.12.10 INTERVIEW 【新加入選手インタビュー】SO/FB スティーブン・ペロフェタ",
-      "date": "2026-12-10"
-    },
-    {
       "url": "https://www.canon-eagles.jp/news/info/20261210.html",
       "title": "2026.12.10 TEAM 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ",
       "date": "2026-12-10"
@@ -92,19 +97,9 @@
       "date": "2026-12-09"
     },
     {
-      "url": "https://www.canon-eagles.jp/news/info/20261208.html",
-      "title": "2026.12.08 TEAM 2026-27シーズン ジャージパートナーのお知らせ",
-      "date": "2026-12-08"
-    },
-    {
       "url": "https://www.canon-eagles.jp/news/info/20261208-2.html",
       "title": "2026.12.08 TEAM 12月20日(日)第2節「横浜キヤノンイーグルス クラフトビールフェスティバル」を開催！",
       "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.canon-eagles.jp/news/info/20261207.html",
-      "title": "2026.12.07 TEAM 2026-27シーズン キャプテンおよびリーダー陣決定のお知らせ",
-      "date": "2026-12-07"
     }
   ]
 }

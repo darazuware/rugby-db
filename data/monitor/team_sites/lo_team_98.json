@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-17T13:13:00+09:00",
+  "checked_at": "2026-12-17T20:02:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "50e23f8a2523ba60"
+      "hash": "1564890fa5796779"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "c439de0630d7bb0c"
+      "hash": "c65ddd03f8abffb6"
     }
   ],
   "items": [

@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-17T13:13:00+09:00",
+  "checked_at": "2026-12-17T20:02:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "87fad92dae1b8500"
+      "hash": "60bc482950ec1382"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "16e37e59d87b9f7f"
+      "hash": "15ac8435baa70e60"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261226/",
       "title": "試合詳細",
       "date": "2026-12-26"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261219/",
+      "title": "試合詳細",
+      "date": "2026-12-19"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/",
@@ -101,16 +106,6 @@
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261106_01/",
       "title": "チーム 2026年11月19日 宮崎合宿実施のお知らせ ニュースを見る",
       "date": "2026-11-19"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261114/",
-      "title": "チーム 2026年11月14日 11月14日(土) グローバルラグビーフェスタ 2026 クイーンズランドレッズ... ニュースを見る",
-      "date": "2026-11-14"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261205/#ticket",
-      "title": "チケット 2026年11月13日 12月5日(土) 強化試合 8戦目 栃木ホンダヒート戦 一般チケット販売開始 ニュースを見る",
-      "date": "2026-11-13"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261114/#event",

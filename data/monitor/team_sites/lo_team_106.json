@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-17T13:13:00+09:00",
+  "checked_at": "2026-12-17T20:02:54+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "e9290c81866e6216"
+      "hash": "d4a5c7d6a559b0c7"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "a37e98969a9e91a2"
+      "hash": "97243d59c46aca70"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r3#event",
+      "title": "2026-12-17 12/27（日）東芝ブレイブルーパス武蔵戦、「猫ひた」面髙ケンスケさんがギオンスに潜入！BMXショーも開催",
+      "date": "2026-12-17"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261216.html",
       "title": "2026-12-16 12/27（日）B武蔵戦 ビッグフラッグベアラー＆スタジアム見学ツアー参加者募集（応募は12/20まで）",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261209.html",
-      "title": "2026-12-09 2026-27シーズン オフィシャルパートナーのお知らせ",
+      "title": "2026-12-09 [ メディア ] 2026-27シーズン オフィシャルパートナーのお知らせ",
       "date": "2026-12-09"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261026.html",
       "title": "2026-10-26 [ チーム ] [ メディア ] 15人制男子日本代表｜ヨーロッパ遠征参加メンバーにチャーリー・ローレンス選手が選出",
       "date": "2026-10-26"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261022.html",
-      "title": "2026-10-22 [ チーム ] [ メディア ] 日本代表｜チャーリー・ローレンス選手がフィジー代表戦（10/24）に12番で先発出場予定",
-      "date": "2026-10-22"
     }
   ]
 }
