@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T19:05:57+09:00",
+  "checked_at": "2026-12-17T11:08:05+09:00",
   "teams": [],
   "sources": [
     {
@@ -19,7 +19,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54387",
+          "title": "株式会社サーバーワークスとの「JRFUオフィシャルクラウド活用支援プロバイダー」契約締結のお知らせ 2026.12.17 （木）",
+          "date": "2026-12-17",
+          "category": "roster"
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -33,7 +40,15 @@
       "rename_signals": []
     }
   ],
-  "highlights": [],
+  "highlights": [
+    {
+      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
+      "url": "https://www.rugby-japan.jp/news/54387",
+      "title": "株式会社サーバーワークスとの「JRFUオフィシャルクラウド活用支援プロバイダー」契約締結のお知らせ 2026.12.17 （木）",
+      "date": "2026-12-17",
+      "category": "roster"
+    }
+  ],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"

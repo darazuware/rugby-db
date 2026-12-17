@@ -1,7 +1,13 @@
 {
-  "checked_at": "2026-12-16T20:03:11+09:00",
+  "checked_at": "2026-12-17T11:08:05+09:00",
   "url": "https://www.rugby-japan.jp/news/",
   "items": [
+    {
+      "url": "https://www.rugby-japan.jp/news/54387",
+      "title": "株式会社サーバーワークスとの「JRFUオフィシャルクラウド活用支援プロバイダー」契約締結のお知らせ 2026.12.17 （木）",
+      "date": "2026-12-17",
+      "category": "roster"
+    },
     {
       "url": "https://www.rugby-japan.jp/news/54384",
       "title": "2026年度 第3回TIDユースキャンプ（Bigman & Fastman Camp） スケジュールおよび参加メンバーのお知らせ 2026.12.11 （金） 高校 TID",
@@ -45,11 +51,6 @@
     {
       "url": "https://www.rugby-japan.jp/news/54338",
       "title": "（12/8更新）第13回全国女子ラグビーフットボール選手権大会実施概要 および決勝の冠スポンサー決定のお知らせ 2026.12.08 （火） 15人制女子日本代表 女子",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.rugby-japan.jp/news/54329",
-      "title": "（12/8更新）第63回全国大学ラグビーフットボール選手権大会 放送・配信予定のお知らせ 2026.12.08 （火） 大学 大学選手権",
       "date": "2026-12-08"
     }
   ]
