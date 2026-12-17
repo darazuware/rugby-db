@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T13:06:21+09:00",
+  "checked_at": "2026-12-17T15:09:08+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,14 +9,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://league-one.jp/news/6397",
-          "title": "クラブ JR東日本グリーンウォリアーズ東葛、2026-27 シーズンパートナー決定のお知らせ 2026.12.17",
-          "date": "2026-12-17",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
@@ -26,7 +19,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54388",
+          "title": "【U20日本代表】U20日本代表 「ワールドラグビー ジュニアワールドチャンピオンシップ 2027」 出場および試合スケジュールのお知らせ 2026.12.17 （木） U20日本代表",
+          "date": "2026-12-17",
+          "category": "squad"
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -40,7 +40,15 @@
       "rename_signals": []
     }
   ],
-  "highlights": [],
+  "highlights": [
+    {
+      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
+      "url": "https://www.rugby-japan.jp/news/54388",
+      "title": "【U20日本代表】U20日本代表 「ワールドラグビー ジュニアワールドチャンピオンシップ 2027」 出場および試合スケジュールのお知らせ 2026.12.17 （木） U20日本代表",
+      "date": "2026-12-17",
+      "category": "squad"
+    }
+  ],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
