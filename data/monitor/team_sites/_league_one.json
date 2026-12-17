@@ -1,17 +1,22 @@
 {
-  "checked_at": "2026-12-17T17:07:09+09:00",
+  "checked_at": "2026-12-17T19:05:29+09:00",
   "url": "https://league-one.jp/news/",
   "items": [
     {
       "url": "https://league-one.jp/news/6398",
       "title": "クラブ 丸和MOMOTARO‘S成田、12月20日「AZ-COM丸和マッチデー」開催のお知らせ 2026.12.17",
-      "date": "2026-12-17",
-      "category": null
+      "date": "2026-12-17"
     },
     {
       "url": "https://league-one.jp/news/6397",
       "title": "クラブ JR東日本グリーンウォリアーズ東葛、2026-27 シーズンパートナー決定のお知らせ 2026.12.17",
       "date": "2026-12-17"
+    },
+    {
+      "url": "https://league-one.jp/news/6396",
+      "title": "お知らせ 【重要なお知らせ】Japan Rugby ID利用規約改定のお知らせ 2026.12.17",
+      "date": "2026-12-17",
+      "category": null
     },
     {
       "url": "https://league-one.jp/news/6394",
@@ -47,11 +52,6 @@
       "url": "https://league-one.jp/news/6375",
       "title": "クラブ 東京サントリーサンゴリアス、第2回「推しゴリ選手権」開催のお知らせ 2026.12.13",
       "date": "2026-12-13"
-    },
-    {
-      "url": "https://league-one.jp/news/6369",
-      "title": "クラブ 東芝ブレイブルーパス武蔵、株式会社JERAが東芝ブレイブルーパス武蔵の2試合にマッチデーパートナーとして参画 2026.12.12",
-      "date": "2026-12-12"
     }
   ]
 }
