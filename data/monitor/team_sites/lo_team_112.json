@@ -3,29 +3,44 @@
   "league": "league-one-d2",
   "name": "豊田自動織機シャトルズ愛知",
   "official_url": "https://shuttles-aichi.com/",
-  "checked_at": "2026-12-16T20:03:11+09:00",
+  "checked_at": "2026-12-17T13:13:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://shuttles-aichi.com/",
-      "hash": "b8330bc9ed966c65"
+      "hash": "1a9b0bd595ff25c7"
     },
     {
       "url": "https://shuttles-aichi.com/news/",
-      "hash": "da06b0659f38578d"
+      "hash": "65d35a38efdf0d2a"
     }
   ],
   "items": [
     {
       "url": "https://shuttles-aichi.com/news/training-match-announcement/",
       "title": "お知らせ 26年12月14日 トレーニングマッチ実施のお知らせ",
-      "date": "2026-12-12"
+      "date": "2026-12-19"
     },
     {
       "url": "https://shuttles-aichi.com/news/obu-city-daito-elementary-school-tag-rugby-visiting-class-implementation-report/",
       "title": "フォトギャラリー お知らせ 26年12月12日 大府市立大東小学校 タグラグビー訪問授業 実施報告",
-      "date": "2026-12-12"
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://shuttles-aichi.com/news/matchday-program-vol-1/",
+      "title": "お知らせ 26年12月15日 マッチデープログラム vol.1",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://shuttles-aichi.com/news/december-19-2026-sat-vs-mazda-skyactivs-hiroshima-players-for-the-match/",
+      "title": "お知らせ 26年12月17日 2026/12/19(土) vsマツダスカイアクティブズ広島 出場メンバー",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://shuttles-aichi.com/news/",
+      "title": "ニュース一覧",
+      "date": "2026-12-19"
     },
     {
       "url": "https://shuttles-aichi.com/news/members-participating-in-the-match-vs-shimizu-kensetsu-koto-blue-sharks-on-saturday-12-12-2026/",
@@ -33,23 +48,8 @@
       "date": "2026-12-12"
     },
     {
-      "url": "https://shuttles-aichi.com/news/matchday-program-vol-1/",
-      "title": "お知らせ 26年12月15日 マッチデープログラム vol.1",
-      "date": "2026-12-12"
-    },
-    {
       "url": "https://shuttles-aichi.com/news/december-12-2026-sat-round-1-photo-gallery/",
       "title": "フォトギャラリー 26年12月14日 2026/12/12(土)第1節フォトギャラリー",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://shuttles-aichi.com/news/2026-27season-promo-video-released/",
-      "title": "26年12月10日 2026-27シーズン プロモーションビデオ公開！",
-      "date": "2026-12-12"
-    },
-    {
-      "url": "https://shuttles-aichi.com/news/",
-      "title": "ニュース一覧",
       "date": "2026-12-12"
     },
     {

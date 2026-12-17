@@ -3,24 +3,29 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-16T20:03:11+09:00",
+  "checked_at": "2026-12-17T13:13:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "385327c4b399c5d8"
+      "hash": "d32738d953054525"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "d02e96088ab2d242"
+      "hash": "fa56dce4f5559044"
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/11/news/",
-      "hash": "11d282fe7707b5ce"
+      "hash": "2d97a4556f21019a"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/17/yao-shotai/",
+      "title": "2026.12.17 その他 八尾市民招待キャンペーンのお知らせ",
+      "date": "2026-12-17"
+    },
     {
       "url": "https://hanazono-liners.jp/shiaiyotei-kekka/",
       "title": "試合日程を見る",
@@ -68,7 +73,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/08/cheerphone/",
-      "title": "2026.12.08 その他 新感覚ラグビー観戦！ 元監督×現役選手が耳元で生解説する副音声サービス実施決定！",
+      "title": "2026-12-08 その他 新感覚ラグビー観戦！ 元監督×現役選手が耳元で生解説する副音声サービス実施決定！",
       "date": "2026-12-08"
     },
     {
@@ -84,11 +89,6 @@
     {
       "url": "https://hanazono-liners.jp/2026/12/04/kikaku/",
       "title": "2026-12-04 その他 〜完売〜【企画チケット】選手解説シート",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/12/04/8-11kickoff/",
-      "title": "2026-12-04 試合関連 NTTジャパンラグビー リーグワン2026-27 第8~11節キックオフ時間について追加決定のお知らせ",
       "date": "2026-12-04"
     },
     {

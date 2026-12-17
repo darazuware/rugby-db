@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "JR東日本グリーンウォリアーズ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-16T20:03:11+09:00",
+  "checked_at": "2026-12-17T13:13:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "306d7c4933d6ec86"
+      "hash": "b229d42e5433d78d"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "2e1d606e1de4b4de"
+      "hash": "5bc73d54d8ec50f4"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/",
-      "hash": "1c49b7b53684125b"
+      "hash": "9c83f1640c698791"
     }
   ],
   "items": [
@@ -25,6 +25,11 @@
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-27/",
       "title": "試合情報",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1217-02/",
+      "title": "TEAM 2026-27シーズンパートナー決定のお知らせ 2026.12.17",
+      "date": "2026-12-17"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1214-01/",
@@ -213,7 +218,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0825-01/",
-      "title": "TEAM 2026-27シーズン新加入選手追加のお知らせ 2026.08.25",
+      "title": "記事の詳細を見る",
       "date": "2026-08-25"
     },
     {
@@ -240,11 +245,6 @@
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/#2026-07-21-01",
       "title": "FAN CLUB GW東葛公式ファンクラブ「CLUB GREEN WARRIORS」9 月中旬入会開始予定 2026.07.21",
       "date": "2026-07-21"
-    },
-    {
-      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0701-01/",
-      "title": "記事の詳細を見る",
-      "date": "2026-07-01"
     }
   ]
 }

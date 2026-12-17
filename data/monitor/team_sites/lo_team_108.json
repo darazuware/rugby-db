@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-16T20:03:11+09:00",
+  "checked_at": "2026-12-17T13:13:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "525dd32208176855"
+      "hash": "ceb6bc0174b565cb"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261217a.html",
+      "title": "第2節 コベルコ神戸スティーラーズ戦 「試合後ピッチ開放」のお知らせ",
+      "date": "2026-12-17"
+    },
     {
       "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261216a.html",
       "title": "12月19日(土)「日本大学スポーツ科学部スポーツフェスタ」参加のお知らせ",
@@ -30,12 +35,7 @@
     },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261214c.html",
-      "title": "第2節 コベルコ神戸スティーラーズ戦 駐車場・シャトルバス情報",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261214b.html",
-      "title": "2026-27シーズン スタジアムMCに児玉ユウスケさん就任のお知らせ",
+      "title": "(12/17更新) 第2節 コベルコ神戸スティーラーズ戦 駐車場・シャトルバス情報",
       "date": "2026-12-14"
     }
   ]

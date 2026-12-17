@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-16T20:03:11+09:00",
+  "checked_at": "2026-12-17T13:13:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "3efd9ff5e60c561e"
+      "hash": "43c7762606f78f48"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "67da344ce58bea88"
+      "hash": "8852b74ae2e329b7"
     }
   ],
   "items": [
+    {
+      "url": "https://www.bravelupus.com/news/261217/",
+      "title": "新商品グッズ販売のお知らせ グッズ 2026.12.17",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/",
+      "title": "NEWS 一覧",
+      "date": "2026-12-17"
+    },
     {
       "url": "https://www.bravelupus.com/news/all_story/",
       "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.212更新） クラブ情報 2026.12.16",
@@ -30,11 +40,6 @@
     {
       "url": "https://www.bravelupus.com/news/20261216_1/",
       "title": "漫画刃牙シリーズ コラボ決定のお知らせ クラブ情報 2026.12.16",
-      "date": "2026-12-16"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/",
-      "title": "NEWS 一覧",
       "date": "2026-12-16"
     },
     {
@@ -59,7 +64,7 @@
     },
     {
       "url": "https://www.bravelupus.com/news/261211-2/",
-      "title": "第4節・18節マッチデーパートナーならびにマッチデータイトル決定のお知らせ 試合情報 2026.12.11",
+      "title": "第4節・18節マッチデーパートナーならびにマッチデータイトル決定のお知らせ",
       "date": "2026-12-11"
     },
     {
@@ -256,11 +261,6 @@
       "url": "https://www.bravelupus.com/exclusive/story_205/",
       "title": "物語りVol.205 2026年10月9日 【物語りVol.205】チーム名称を変更!! 『東芝ブレイブルーパス武蔵』に!!",
       "date": "2026-10-09"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/261008/",
-      "title": "男子日本代表 別府合宿参加メンバーのお知らせ",
-      "date": "2026-10-08"
     },
     {
       "url": "https://www.bravelupus.com/exclusive/story_204/",
