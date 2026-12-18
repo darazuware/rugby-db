@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-17T20:02:54+09:00",
+  "checked_at": "2026-12-18T13:12:47+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "d9bd5dfc0a149c54"
+      "hash": "fc20abce28f98d91"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "2ba2d2dc24818294"
+      "hash": "eb00e31766d84188"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
       "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9042",
+      "title": "お知らせ 2026年12月18日 12月19日（土曜）第2節 ホストゲーム時のイベント予定について",
+      "date": "2026-12-18"
     },
     {
       "url": "https://docomo-rugby.jp/game/member.html?id=339",
@@ -40,11 +45,6 @@
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=9047",
       "title": "お知らせ 2026年12月14日 2026-27シーズン NEW公式グッズのご紹介",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=9042",
-      "title": "お知らせ 2026年12月14日 12月19日（土曜）第2節 ホストゲーム時のイベント予定について",
       "date": "2026-12-14"
     },
     {

@@ -3,23 +3,28 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-17T20:02:54+09:00",
+  "checked_at": "2026-12-18T13:12:47+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "1b2a98412d45456a"
+      "hash": "a979f1916d12539e"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "8ce87eb558410f51"
+      "hash": "d23d4c85c5858203"
     }
   ],
   "items": [
     {
       "url": "https://www.bravelupus.com/news/261217/",
       "title": "新商品グッズ販売のお知らせ グッズ 2026.12.17",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/20261217_fc2/",
+      "title": "ファンクラブ グッグッズ特典の発送状況について ファンクラブ 2026.12.17",
       "date": "2026-12-17"
     },
     {
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.bravelupus.com/news/261212/",
-      "title": "グッズ会場受取りサービスのお知らせ グッズ 2026.12.12",
+      "title": "グッズ会場受取りサービスのお知らせ",
       "date": "2026-12-12"
     },
     {
@@ -251,11 +256,6 @@
       "url": "https://www.bravelupus.com/news/261013fc/",
       "title": "★新規受付開始★【2026-27ファンクラブ】入会受付のご案内",
       "date": "2026-10-13"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/261010/",
-      "title": "2026-27シーズン公式戦ジャージーデザイン、およびオフィシャルパートナー決定のお知らせ",
-      "date": "2026-10-10"
     },
     {
       "url": "https://www.bravelupus.com/exclusive/story_205/",

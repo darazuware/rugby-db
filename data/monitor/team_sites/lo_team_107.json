@@ -3,21 +3,21 @@
   "league": "league-one-d1",
   "name": "横浜キヤノンイーグルス",
   "official_url": "https://www.canon-eagles.jp/",
-  "checked_at": "2026-12-17T20:02:54+09:00",
+  "checked_at": "2026-12-18T13:12:47+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.canon-eagles.jp/",
-      "hash": "8372bcc616dbf2d2"
+      "hash": "325c0f3eaa31081d"
     },
     {
       "url": "https://www.canon-eagles.jp/news/",
-      "hash": "e5d9cf2831ff3e30"
+      "hash": "fec6d04c6e50985a"
     },
     {
       "url": "https://www.canon-eagles.jp/news/info/2026.html",
-      "hash": "f259502b54aacba7"
+      "hash": "2285addb9cbc0eb3"
     }
   ],
   "items": [
@@ -25,6 +25,16 @@
       "url": "https://www.canon-eagles.jp/gameinfo/info/2026-2027/20261220.html",
       "title": "詳細・チケット情報",
       "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.canon-eagles.jp/news/info/20261218.html",
+      "title": "2026.12.18 TEAM オフィシャルパートナー契約締結のお知らせ 京浜急行電鉄株式会社",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.canon-eagles.jp/news/info/20261218-2.html",
+      "title": "2026.12.18 TEAM 2026-27シーズンオフィシャルパートナー決定のお知らせ",
+      "date": "2026-12-18"
     },
     {
       "url": "https://www.canon-eagles.jp/supporters/2026-27/2026-27.html",
@@ -82,24 +92,9 @@
       "date": "2026-12-11"
     },
     {
-      "url": "https://www.canon-eagles.jp/news/gameinfo/20261211.html",
-      "title": "2026.12.11 GAME 第1節 （12/13）三菱重工相模原ダイナボアーズ戦 出場選手",
-      "date": "2026-12-11"
-    },
-    {
       "url": "https://www.canon-eagles.jp/news/info/20261210.html",
       "title": "2026.12.10 TEAM 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ",
       "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.canon-eagles.jp/activities/activity/20261204.html",
-      "title": "2026.12.09 TEAM 横浜市区民ご招待企画",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.canon-eagles.jp/news/info/20261208-2.html",
-      "title": "2026.12.08 TEAM 12月20日(日)第2節「横浜キヤノンイーグルス クラフトビールフェスティバル」を開催！",
-      "date": "2026-12-08"
     }
   ]
 }

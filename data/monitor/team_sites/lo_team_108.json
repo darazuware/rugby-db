@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-17T20:02:54+09:00",
+  "checked_at": "2026-12-18T13:12:47+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "8899ff718974029f"
+      "hash": "27f7ea62ec87fb58"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261218a.html",
+      "title": "第2節 コベルコ神戸スティーラーズ戦 メンバーのお知らせ",
+      "date": "2026-12-18"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261217b.html",
       "title": "第2節 コベルコ神戸スティーラーズ戦 「マスコット大集合」のお知らせ",
@@ -27,11 +32,6 @@
       "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261217c.html",
       "title": "【Review】第1節 vs.東京サントリーサンゴリアス",
       "date": "2026-12-17"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/sdgs/news/2026-2027/20261216a.html",
-      "title": "12月19日(土)「日本大学スポーツ科学部スポーツフェスタ」参加のお知らせ",
-      "date": "2026-12-16"
     },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261214c.html",

@@ -3,24 +3,29 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-17T20:02:54+09:00",
+  "checked_at": "2026-12-18T13:12:47+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "2187430e4f4a1fd2"
+      "hash": "cfdd1f57d3a28019"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "fa56dce4f5559044"
+      "hash": "1e96bbea25cc67ac"
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/11/news/",
-      "hash": "2d97a4556f21019a"
+      "hash": "16c719ff98a4a2bd"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/18/vskyudenmember/",
+      "title": "2026.12.18 試合関連 チーム情報 【12月20日(日)九州電力キューデンヴォルテクス戦】メンバーのご案内",
+      "date": "2026-12-18"
+    },
     {
       "url": "https://hanazono-liners.jp/2026/12/17/yao-shotai/",
       "title": "2026.12.17 その他 八尾市民招待キャンペーンのお知らせ",

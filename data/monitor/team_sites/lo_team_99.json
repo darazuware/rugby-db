@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-17T20:02:54+09:00",
+  "checked_at": "2026-12-18T13:12:47+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "643b1cb29a6d0311"
+      "hash": "b3e10ddb6a27971f"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "852dacefc411e4f1"
+      "hash": "6a212377099d336a"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2612-1047.html",
+      "title": "2026年 12月18日 #1047 尾﨑 泰雅 『大胆かつ丁寧にプレー』",
+      "date": "2026-12-18"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/smilecafe/2026c/825.html",
       "title": "2026年 12月16日 Day825 『リーグワン開幕戦』",
@@ -211,11 +216,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/2526smsa.html",
       "title": "2026年 6月10日 2025-26 SEASON MEMORIAL SPECIAL AUCTION 実施のお知らせ 日頃より東京サントリーサンゴリアスに多大なるご支援、ご声援を賜り、誠にありがとうございます。 今シーズンは「P…",
       "date": "2026-06-10"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/2526segt.html",
-      "title": "2026年 6月 7日 2025-26シーズンもご声援ありがとうございました！ 6月6日（土）に行われたNTT JAPAN RUGBY LEAGUE ONE 2025-26 プレーオフトーナ…",
-      "date": "2026-06-07"
     }
   ]
 }

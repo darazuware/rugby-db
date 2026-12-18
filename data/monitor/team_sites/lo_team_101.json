@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-17T20:02:54+09:00",
+  "checked_at": "2026-12-18T13:12:47+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "84ed794023c3a1b8"
+      "hash": "cec3b8b8b8ece52e"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "397fc58960fc999e"
+      "hash": "b816fa64e9ae504b"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -25,6 +25,31 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37741/",
+      "title": "2026/12/18 ファンクラブ 最大4名で2,000円！ファンクラブ有料会員限定「誘い誘われキャンペーン」のお知らせ",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37738/",
+      "title": "2026/12/18 チケット 【2月のユニバー3連戦】「ペアくじシート」販売のお知らせ",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37706/",
+      "title": "2026/12/18 チケット 【2月のユニバー3連戦】オリジナルブランケット特別販売のお知らせ",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.kobesteelers.com/leagueone-2026_27/round05/",
+      "title": "2026/12/18 試合 NTTリーグワン2026-27 ホストゲーム第5節 特設ページを公開いたしました！",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.kobesteelers.com/game/post35232/",
+      "title": "2026/12/18 試合 12月20日(日)NTTリーグワン2026-27 第2節 リコーブラックラムズ東京戦 出場メンバーのお知らせ",
+      "date": "2026-12-18"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37680/",
       "title": "2026/12/17 イベント・地域連携 【ビジターゲーム情報】NTTリーグワン2026-27 第2節 リコーブラックラムズ東京戦",
@@ -204,31 +229,6 @@
       "url": "https://www.kobesteelers.com/news/post37195/",
       "title": "2026/12/3 チーム プレシーズンマッチ・トレーニングマッチのご観戦にあたってのお願い",
       "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37190/",
-      "title": "2026/12/3 普及 【レポート】神戸市立唐櫃小学校でタグラグビー教室を実施しました",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37111/",
-      "title": "2026/12/3 ファンクラブ 2026-27シーズンファンクラブ「ポイントサービス」について",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.kobesteelers.com/game/post34946/",
-      "title": "2026/12/3 試合 12月4日(金)プレシーズンマッチ レッドハリケーンズ大阪戦 出場メンバーのお知らせ",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37186/",
-      "title": "2026/12/2 普及 【レポート】神戸市立東垂水小学校でタグラグビー教室を実施しました",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post36990/",
-      "title": "2026/12/2 ファンクラブ 冬のラグビー観戦をもっと快適に！防寒グッズ貸出サービスのお知らせ",
-      "date": "2026-12-02"
     },
     {
       "url": "https://www.kobesteelers.com/news/post36881/",
