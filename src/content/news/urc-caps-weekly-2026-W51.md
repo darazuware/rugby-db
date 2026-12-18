@@ -1,9 +1,9 @@
 ---
 title: "URC所属選手の代表キャップ更新まとめ（2026-W51）"
-pubDate: 2026-12-17
+pubDate: 2026-12-18
 category: "NEWS"
 tags: ["URC", "キャップ更新"]
-source_diff: "2026-12-17_urc.json"
+source_diff: "2026-12-18_urc.json"
 draft: true
 ---
 
