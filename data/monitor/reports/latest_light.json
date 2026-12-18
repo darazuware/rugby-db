@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T17:07:01+09:00",
+  "checked_at": "2026-12-18T19:05:23+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,20 +9,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://league-one.jp/news/6407",
-          "title": "クラブ JR東日本グリーンウォリアーズ東葛、2026-27シーズン新加入選手（追加）のお知らせ 2026.12.18",
-          "date": "2026-12-18",
-          "category": "roster"
-        },
-        {
-          "url": "https://league-one.jp/news/6404",
-          "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 海外放送追加決定のお知らせ 2026.12.18",
-          "date": "2026-12-18",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
@@ -46,15 +33,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "リーグワン公式",
-      "url": "https://league-one.jp/news/6407",
-      "title": "クラブ JR東日本グリーンウォリアーズ東葛、2026-27シーズン新加入選手（追加）のお知らせ 2026.12.18",
-      "date": "2026-12-18",
-      "category": "roster"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
