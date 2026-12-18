@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-18T13:12:47+09:00",
+  "checked_at": "2026-12-18T20:02:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "60bc482950ec1382"
+      "hash": "9d549da24ffb73d9"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "15ac8435baa70e60"
+      "hash": "fae8aec2efa71797"
     }
   ],
   "items": [
@@ -33,9 +33,14 @@
       "date": "2026-12-19"
     },
     {
+      "url": "https://panasonic.co.jp/sports/wildknights/team/schedule/",
+      "title": "チーム 2026年12月18日 1月度チームスケジュール ニュースを見る",
+      "date": "2026-12-18"
+    },
+    {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261226/#event",
-      "title": "イベント 2026年12月15日 12月26日(土) 第3節 トヨタヴェルブリッツ戦 イベント情報 ニュースを見る",
-      "date": "2026-12-15"
+      "title": "イベント 2026年12月18日 12月26日(土) 第3節 トヨタヴェルブリッツ戦 イベント情報 ニュースを見る",
+      "date": "2026-12-18"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261214_01/",
@@ -78,11 +83,6 @@
       "date": "2026-12-03"
     },
     {
-      "url": "https://panasonic.co.jp/sports/wildknights/team/schedule/",
-      "title": "チーム 2026年12月01日 12月度チームスケジュール ニュースを見る",
-      "date": "2026-12-01"
-    },
-    {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261130_01/",
       "title": "チーム 2026年11月30日 代表交代のお知らせ ニュースを見る",
       "date": "2026-11-30"
@@ -101,11 +101,6 @@
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261113_01/",
       "title": "イベント 2026年11月26日 （更新）【無料招待】2026-27シーズンホストゲーム開幕戦学生無料招待受付開始... ニュースを見る",
       "date": "2026-11-26"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261106_01/",
-      "title": "チーム 2026年11月19日 宮崎合宿実施のお知らせ ニュースを見る",
-      "date": "2026-11-19"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261114/#event",

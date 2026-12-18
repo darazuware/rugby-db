@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-18T13:12:47+09:00",
+  "checked_at": "2026-12-18T20:02:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "fd25a5c117fdcfb4"
+      "hash": "3e7ba62fd8874c4d"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "ca1e767174b43540"
+      "hash": "0ffdad0e97965710"
     }
   ],
   "items": [
@@ -26,6 +26,11 @@
       "url": "https://www.kyudenvoltex.com/game/p171",
       "title": "メンバー",
       "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1036",
+      "title": "お知らせ 2026年12月18日 NEW 北九州市を表敬訪問いたしました",
+      "date": "2026-12-18"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1028",
@@ -156,11 +161,6 @@
       "url": "https://www.kyudenvoltex.com/news/989",
       "title": "お知らせ 2026年09月10日 「ジャパンラグビー リーグワン ライジング 2026」開催のお知らせ(9/10更新)",
       "date": "2026-09-10"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/1005",
-      "title": "お知らせ 2026年09月07日 「ジャパンラグビー リーグワン ライジング 2026」一部試合開催中止のお知らせ",
-      "date": "2026-09-07"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/996",

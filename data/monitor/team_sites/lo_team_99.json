@@ -3,23 +3,28 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-18T13:12:47+09:00",
+  "checked_at": "2026-12-18T20:02:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "b3e10ddb6a27971f"
+      "hash": "0fddb917b377bc17"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "6a212377099d336a"
+      "hash": "e31476a13b518f10"
     }
   ],
   "items": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2612-1047.html",
       "title": "2026年 12月18日 #1047 尾﨑 泰雅 『大胆かつ丁寧にプレー』",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r2ycenv.html",
+      "title": "2026年 12月18日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 2 vs 横浜キヤノンイーグルス メンバー発表",
       "date": "2026-12-18"
     },
     {
@@ -56,11 +61,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/2thogs.html",
       "title": "2026年 12月12日 【本日より投票開始！】第2回「推しゴリ選手権」開催のお知らせ 1月16日（土）ホストゲーム「推しゴリDAY」にて最終投票・優勝者発表を実施 いつも東京サントリーサンゴリアス…",
       "date": "2026-12-12"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2612-1046.html",
-      "title": "2026年 12月11日 #1046 齋藤 直人 『チャレンジする』",
-      "date": "2026-12-11"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026.html",

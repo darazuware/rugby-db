@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-18T13:12:47+09:00",
+  "checked_at": "2026-12-18T20:02:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "346f6649ecbae15a"
+      "hash": "fb07da3ed2650e8d"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "9c824b70da59fb75"
+      "hash": "997a037e455bf4e4"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3317",
+      "title": "2026.12.18[FRI] SDGs エプソンジャパンとの取組みが［静岡SOIP支援事業］に採択",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3311",
+      "title": "2026.12.18[FRI] EVENT 静岡県内プロスポーツクラブ初のブックドライブを実施します",
+      "date": "2026-12-18"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3316",
       "title": "2026.12.16[WED] GOODS 【12/20(日) 発売】新グッズ情報（vs.三菱重工相模原ダイナボアーズ／ヤマハスタジアム）",
@@ -98,18 +108,8 @@
       "date": "2026-12-02"
     },
     {
-      "url": "https://www.shizuoka-bluerevs.com/news/3294",
-      "title": "2026.12.1[TUE] GOODS ＜2026-27勝守・必勝祈願熊手＞ 見付天神 矢奈比賣神社にて授与開始",
-      "date": "2026-12-01"
-    },
-    {
       "url": "https://www.shizuoka-bluerevs.com/news/3292",
       "title": "2026.12.1[TUE] SPONSOR オフィシャルパートナー(2026-27シーズン)のご紹介",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3287",
-      "title": "SCHOOL 2026/12/1 スクール体験で開幕戦に親子ご招待",
       "date": "2026-12-01"
     },
     {

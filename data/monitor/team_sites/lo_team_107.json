@@ -3,21 +3,21 @@
   "league": "league-one-d1",
   "name": "横浜キヤノンイーグルス",
   "official_url": "https://www.canon-eagles.jp/",
-  "checked_at": "2026-12-18T13:12:47+09:00",
+  "checked_at": "2026-12-18T20:02:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.canon-eagles.jp/",
-      "hash": "325c0f3eaa31081d"
+      "hash": "3962392b6ef4a1d2"
     },
     {
       "url": "https://www.canon-eagles.jp/news/",
-      "hash": "fec6d04c6e50985a"
+      "hash": "87e70679401c12eb"
     },
     {
       "url": "https://www.canon-eagles.jp/news/info/2026.html",
-      "hash": "2285addb9cbc0eb3"
+      "hash": "932d7d00c78955c8"
     }
   ],
   "items": [
@@ -34,6 +34,16 @@
     {
       "url": "https://www.canon-eagles.jp/news/info/20261218-2.html",
       "title": "2026.12.18 TEAM 2026-27シーズンオフィシャルパートナー決定のお知らせ",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.canon-eagles.jp/news/gameinfo/20261218.html",
+      "title": "2026.12.18 GAME 第2節 （12/20）東京サントリーサンゴリアス戦 出場選手",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.canon-eagles.jp/academy/class/monthly_rugby.html",
+      "title": "2026.12.18 ACADEMY 横浜キヤノンイーグルス×新横浜公園 ラグビー教室（1月16日）",
       "date": "2026-12-18"
     },
     {
@@ -79,11 +89,6 @@
     {
       "url": "https://www.canon-eagles.jp/news/info/20261214.html",
       "title": "2026.12.14 TEAM （1/9 第4節）2026-27シーズンホストゲームでの託児サービス実施のお知らせ",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://www.canon-eagles.jp/academy/info/20261214.html",
-      "title": "2026.12.14 ACADEMY 【募集受付開始】中区キッズラグビー教室＠YCAC 開催",
       "date": "2026-12-14"
     },
     {

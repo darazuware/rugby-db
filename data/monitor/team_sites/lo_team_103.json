@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-18T13:12:47+09:00",
+  "checked_at": "2026-12-18T20:02:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "a979f1916d12539e"
+      "hash": "67c5ed6273716963"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "d23d4c85c5858203"
+      "hash": "371d813a92474ef2"
     }
   ],
   "items": [
+    {
+      "url": "https://www.bravelupus.com/news/20261218_1/",
+      "title": "2026-27シーズン 新応援コール クラブ情報 2026.12.18",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/",
+      "title": "NEWS 一覧",
+      "date": "2026-12-18"
+    },
     {
       "url": "https://www.bravelupus.com/news/261217/",
       "title": "新商品グッズ販売のお知らせ グッズ 2026.12.17",
@@ -33,13 +43,8 @@
       "date": "2026-12-17"
     },
     {
-      "url": "https://www.bravelupus.com/news/",
-      "title": "NEWS 一覧",
-      "date": "2026-12-17"
-    },
-    {
       "url": "https://www.bravelupus.com/news/all_story/",
-      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.212更新） クラブ情報 2026.12.16",
+      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.212更新）",
       "date": "2026-12-16"
     },
     {
@@ -251,11 +256,6 @@
       "url": "https://www.bravelupus.com/news/260923/",
       "title": "(10/16更新) 【プレシーズンマッチ】10/17（土）vs 埼玉パナソニックワイルドナイツ 観戦について",
       "date": "2026-10-15"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/261013fc/",
-      "title": "★新規受付開始★【2026-27ファンクラブ】入会受付のご案内",
-      "date": "2026-10-13"
     },
     {
       "url": "https://www.bravelupus.com/exclusive/story_205/",

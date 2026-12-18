@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-18T13:12:47+09:00",
+  "checked_at": "2026-12-18T20:02:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "0ef3aabe2ae7dfc2"
+      "hash": "329b88a09ecc4851"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "dc8b0d09fbaef18a"
+      "hash": "106c1f1bbabe1da1"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r2#member",
+      "title": "2026-12-18 NTTリーグワン第2節・12/20(日) vsヤマハ静岡ブルーレヴズ｜試合メンバー更新",
+      "date": "2026-12-18"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r3#event",
       "title": "2026-12-17 12/27（日）東芝ブレイブルーパス武蔵戦、「猫ひた」面髙ケンスケさんがギオンスに潜入！BMXショーも開催",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261210.html",
-      "title": "2026-12-10 2026-27シーズン ニックネーム選手グッズ・選手タオル（第2回）受注販売のお知らせ",
+      "title": "2026-12-10 [ グッズ ] 2026-27シーズン ニックネーム選手グッズ・選手タオル（第2回）受注販売のお知らせ",
       "date": "2026-12-10"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261028.html",
       "title": "2026-10-28 [ イベント ] 地域感謝祭｜ファンクラブ会員向け企画のお知らせ（選手入場花道・来場ポイント）",
       "date": "2026-10-28"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261026.html",
-      "title": "2026-10-26 [ チーム ] [ メディア ] 15人制男子日本代表｜ヨーロッパ遠征参加メンバーにチャーリー・ローレンス選手が選出",
-      "date": "2026-10-26"
     }
   ]
 }

@@ -3,20 +3,35 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-18T13:12:47+09:00",
+  "checked_at": "2026-12-18T20:02:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "1ed6f7c7d1866754"
+      "hash": "f7fae87685f79428"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "8d27eae20beba617"
+      "hash": "8d4f57d0fa5d9417"
     }
   ],
   "items": [
+    {
+      "url": "https://urayasu-d-rocks.com/news/team/index_2136.html",
+      "title": "チーム 2026.12.18 和才博美様の訃報に接して",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://urayasu-d-rocks.com/news/game/index_2134.html",
+      "title": "ゲーム 2026.12.18 【メンバー発表】NTTジャパンラグビー リーグワン 2026-27 ディビジョン1 第2節 栃木ホンダヒート戦（12月20日）",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://urayasu-d-rocks.com/news/fanclub/index_2135.html",
+      "title": "ファンクラブ 2026.12.18 Club D-Rockers会員対象 ホストゲーム会場限定「来場ポイント」運用開始のお知らせ",
+      "date": "2026-12-18"
+    },
     {
       "url": "https://urayasu-d-rocks.com/news/event/index_2133.html",
       "title": "イベント 2026.12.16 【12月20日(日) 栃木H戦】場内ラジオ「D-Rocks ON AIR」実施のお知らせ",
@@ -49,7 +64,7 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/csr/index_2124.html",
-      "title": "サステナビリティ 2026.12.08 2026.11.30 Save the Ocean株式会社「洗濯講座」を実施しました",
+      "title": "2026.12.08 ニュース 2026.11.30 Save the Ocean株式会社「洗濯講座」を実施しました",
       "date": "2026-12-08"
     },
     {
@@ -59,7 +74,7 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/game/index_2120.html",
-      "title": "ゲーム 2026.12.07 【1月22日(金)神戸S戦・2月5日(金)東京SG戦 】MUFG国立開催2試合来場者プレゼント決定のお知らせ",
+      "title": "2026.12.07 ニュース 【1月22日(金)神戸S戦・2月5日(金)東京SG戦 】MUFG国立開催2試合来場者プレゼント決定のお知らせ",
       "date": "2026-12-07"
     },
     {
@@ -201,21 +216,6 @@
       "url": "https://urayasu-d-rocks.com/news/index_2041.html",
       "title": "2026.11.12 ニュース 【11.12 議事録追記】2026.9.25「D-Rockersテーマ別対話会（応援）」「Club D-Rockers交流会」を開催しました",
       "date": "2026-11-12"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/event/index_2085.html",
-      "title": "2026.11.11 ニュース 2026.11.9 「青少年館まつり」に参加しました",
-      "date": "2026-11-11"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/event/index_2084.html",
-      "title": "2026.11.09 ニュース 2026.11.18 浦安Dパーク開放イベント「ウェルネスプロジェクト～アニマルフロー～」実施のお知らせ",
-      "date": "2026-11-09"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/index_2082.html",
-      "title": "2026.11.06 ニュース 2026-27シーズン 第4節〜第9節 キックオフ時間決定のお知らせ",
-      "date": "2026-11-06"
     }
   ]
 }

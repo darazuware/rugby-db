@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "JR東日本グリーンウォリアーズ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-18T13:12:47+09:00",
+  "checked_at": "2026-12-18T20:02:52+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "5293e1a3ecd477e0"
+      "hash": "8f1c7ce90088cce1"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "69d75745e3fb7690"
+      "hash": "5c769b167d80ed61"
     }
   ],
   "items": [
@@ -23,8 +23,13 @@
       "date": "2026-12-27"
     },
     {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1218-01/",
+      "title": "TEAM 2026-27シーズンの新加入選手（追加）のお知らせ 2026.12.18",
+      "date": "2026-12-18"
+    },
+    {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/#2026-12-18-01",
-      "title": "TEAM オフィシャルオンラインストアのサイトメンテナンスについて 2026.12.18",
+      "title": "TEAM オフィシャルオンラインストアのサイトメンテナンスについて(終了しました) 2026.12.18",
       "date": "2026-12-18"
     },
     {
@@ -174,7 +179,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1007-01/",
-      "title": "TEAM 2026-27シーズンの新加入スタッフ（追加）および退団スタッフのお知らせ 2026.10.08",
+      "title": "記事の詳細を見る",
       "date": "2026-10-08"
     },
     {
@@ -236,11 +241,6 @@
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0710-01/",
       "title": "記事の詳細を見る",
       "date": "2026-07-28"
-    },
-    {
-      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0722-01/",
-      "title": "記事の詳細を見る",
-      "date": "2026-07-22"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/#2026-07-21-01",
