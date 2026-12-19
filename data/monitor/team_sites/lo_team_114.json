@@ -3,24 +3,29 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-18T20:02:52+09:00",
+  "checked_at": "2026-12-19T13:12:25+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "39acf64f52eaf80e"
+      "hash": "c18335da19cc1d76"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "1e96bbea25cc67ac"
+      "hash": "d89dc9351a17db5c"
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/11/news/",
-      "hash": "16c719ff98a4a2bd"
+      "hash": "e317f2e8d81ae482"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/19/shotai-teisei/",
+      "title": "2026.12.19 その他 「東大阪市民招待申込日訂正」のお知らせ",
+      "date": "2026-12-19"
+    },
     {
       "url": "https://hanazono-liners.jp/2026/12/18/vskyudenmember/",
       "title": "2026.12.18 試合関連 チーム情報 【12月20日(日)九州電力キューデンヴォルテクス戦】メンバーのご案内",
@@ -58,7 +63,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/10/12-12docomo-member/",
-      "title": "2026.12.10 試合関連 チーム情報 【12月12日(土)レッドハリケーンズ大阪戦】メンバーのご案内",
+      "title": "2026-12-10 試合関連 チーム情報 【12月12日(土)レッドハリケーンズ大阪戦】メンバーのご案内",
       "date": "2026-12-10"
     },
     {
@@ -83,7 +88,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/08/12-12new/",
-      "title": "2026.12.08 試合関連 【12/8更新】カワモリ産業 presents 大阪ダービー 試合情報",
+      "title": "2026-12-08 試合関連 【12/8更新】カワモリ産業 presents 大阪ダービー 試合情報",
       "date": "2026-12-08"
     },
     {
@@ -94,11 +99,6 @@
     {
       "url": "https://hanazono-liners.jp/2026/12/04/kikaku/",
       "title": "2026-12-04 その他 〜完売〜【企画チケット】選手解説シート",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/12/04/270109-fcgiveaway/",
-      "title": "2026-12-04 ファンクラブ 【1/9 川越狭山RG戦】ファンクラブ来場特典のお知らせ",
       "date": "2026-12-04"
     },
     {
@@ -113,7 +113,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/11/20/shotai-moto/",
-      "title": "2026.11.20 その他 花園近鉄ライナーズご招待企画 大阪府・東大阪市・枚方市・奈良市・天理市",
+      "title": "2026.11.20 その他 花園近鉄ライナーズご招待企画 対象自治体",
       "date": "2026-11-20"
     },
     {
@@ -164,6 +164,11 @@
     {
       "url": "https://hanazono-liners.jp/2026/10/08/docomo-member/",
       "title": "2026.10.08 試合関連 チーム情報 【10月10日(土)レッドハリケーンズ大阪戦】メンバーのご案内",
+      "date": "2026-10-08"
+    },
+    {
+      "url": "https://hanazono-liners.jp/2026/10/08/2026-27jersey/",
+      "title": "2026.10.08 チーム情報 パートナー 2026-27 ジャージーデザイン決定のお知らせ",
       "date": "2026-10-08"
     }
   ]

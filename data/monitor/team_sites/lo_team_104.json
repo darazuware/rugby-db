@@ -3,19 +3,29 @@
   "league": "league-one-d1",
   "name": "トヨタヴェルブリッツ",
   "official_url": "https://verblitz.toyotatimes-sports.toyota/",
-  "checked_at": "2026-12-18T20:02:52+09:00",
+  "checked_at": "2026-12-19T13:12:25+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/",
-      "hash": "fb83992762818816"
+      "hash": "34ac26742ee63bdc"
     }
   ],
   "items": [
     {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4460/",
+      "title": "2026.12.18 イベント 試合情報 【試合情報・場外イベント】12月19日(土)S東京ベイ戦 おもてなしヴェルちゃんズ開催！",
+      "date": "2026-12-18"
+    },
+    {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4455/",
       "title": "2026.12.18 普及・アカデミー トヨタヴェルブリッツアカデミー #25",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4410/",
+      "title": "2026.12.18 イベント 【パートナー】12/19(土) グッズ交換で豪華景品をゲット！リレーユース体験ブース supported by KOMEHYO 実施！",
       "date": "2026-12-18"
     },
     {
@@ -31,16 +41,6 @@
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4458/",
       "title": "2026.12.17 コラム 第2節プレビュー 「毎週絶対に成長を止めない」（SH茂野海人）",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4457/",
-      "title": "2026.12.17 グッズ 【グッズ】12/19(土) S東京ベイ戦 ヴェルガチャ出店情報",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4452/",
-      "title": "2026.12.17 グッズ 【グッズ】スヌーピーデザイン オリジナルタオル発売",
       "date": "2026-12-17"
     },
     {

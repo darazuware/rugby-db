@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-18T20:02:52+09:00",
+  "checked_at": "2026-12-19T13:12:25+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "329b88a09ecc4851"
+      "hash": "043a417b3bdc6553"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "106c1f1bbabe1da1"
+      "hash": "b88113abeb38e65a"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261219.html",
+      "title": "2026-12-19 選手長期離脱のお知らせ（高城勝一選手、マット・ヴァエガ選手）",
+      "date": "2026-12-19"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r2#member",
       "title": "2026-12-18 NTTリーグワン第2節・12/20(日) vsヤマハ静岡ブルーレヴズ｜試合メンバー更新",
@@ -49,7 +54,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261211.html-0",
-      "title": "2026-12-11 チケット本日発売｜1/24（日）長崎・かきどまりで安達マッチデー（vsBR東京）※一般販売11/25（水）",
+      "title": "2026-12-11 [ イベント ] チケット本日発売｜1/24（日）長崎・かきどまりで安達マッチデー（vsBR東京）※一般販売11/25（水）",
       "date": "2026-12-11"
     },
     {
@@ -210,11 +215,6 @@
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261028.html-0",
       "title": "2026-10-28 [ チーム ] [ メディア ] 南アフリカ代表｜カート＝リー・アレンゼ選手がネーションズ・チャンピオンシップ後半戦のスコッドに選出",
-      "date": "2026-10-28"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261028.html",
-      "title": "2026-10-28 [ イベント ] 地域感謝祭｜ファンクラブ会員向け企画のお知らせ（選手入場花道・来場ポイント）",
       "date": "2026-10-28"
     }
   ]
