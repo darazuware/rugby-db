@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "クリタウォーターガッシュ昭島",
   "official_url": "https://www.kurita-watergush.jp/",
-  "checked_at": "2026-12-19T13:12:25+09:00",
+  "checked_at": "2026-12-19T20:02:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kurita-watergush.jp/",
-      "hash": "17d3b12469ca2726"
+      "hash": "7cecb8db486fcbc5"
     },
     {
       "url": "https://www.kurita-watergush.jp/news/",
-      "hash": "9432861ea7e6b2c7"
+      "hash": "bd927d81e92711d0"
     }
   ],
   "items": [
@@ -21,6 +21,26 @@
       "url": "https://www.kurita-watergush.jp/20271107-2/",
       "title": "私とウォーターガッシュ 公開日：2026/11/07 私とWATER GUSH #24 山本快 WTB 凡事徹底、やるならちゃんと 今回の”私とWATER GUSH”はWTBとして鋭い走りでチームを牽引する山本快選手。ラグビーへの向き合い方、仕事… 続きを読む",
       "date": "2027-11-07"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/stadium/agf%e3%83%95%e3%82%a3%e3%83%bc%e3%83%ab%e3%83%89%e6%9d%b1%e4%ba%ac/",
+      "title": "アクセス",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/games/",
+      "title": "全ての試合情報はこちら",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/game/20270109-wg%e6%98%ad%e5%b3%b6-vs%e9%87%9c%e7%9f%b3sw/",
+      "title": "このゲームの詳細情報はこちら",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/game/20261219-%e4%b8%ad%e5%9b%bdrr-vswg%e6%98%ad%e5%b3%b6/",
+      "title": "試合詳細結果",
+      "date": "2026-12-19"
     },
     {
       "url": "https://www.kurita-watergush.jp/category/with-watergush/",
@@ -96,11 +116,6 @@
       "url": "https://www.kurita-watergush.jp/20261129-2/",
       "title": "地域貢献 2026/11/29 【地域活動報告】児童の登校見守り活動④",
       "date": "2026-11-29"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/game/20261128-wg%e6%98%ad%e5%b3%b6-vs%e4%b8%ad%e5%9b%bdrr/",
-      "title": "試合詳細結果",
-      "date": "2026-11-28"
     },
     {
       "url": "https://www.kurita-watergush.jp/20261128-2/",

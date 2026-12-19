@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-19T13:12:25+09:00",
+  "checked_at": "2026-12-19T20:02:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "fdab2ddfb8609ac1"
+      "hash": "efd5a3387e3e2a30"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "d12f86b8e15e85e1"
+      "hash": "34da9f49256104b8"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3324",
+      "title": "2026.12.19[SAT] TICKET 12/20(日)の三菱重工相模原ダイナボアーズ戦の当日券販売について",
+      "date": "2026-12-19"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3305",
       "title": "EVENT 2026/12/19 浜松駅・磐田駅⇔IAIスタジアムの観戦バスツアー",
@@ -105,11 +110,6 @@
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3267",
       "title": "2026.12.4[FRI] EVENT アイスタ初！先着10,000名様に〈ONE SHIZUOKA シャツ〉をプレゼント！",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3263",
-      "title": "2026.12.4[FRI] FAN CLUB CLUB REVS限定キッズガチャは12月20日(日)から！",
       "date": "2026-12-04"
     },
     {

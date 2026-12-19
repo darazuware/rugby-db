@@ -3,23 +3,23 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-19T13:12:25+09:00",
+  "checked_at": "2026-12-19T20:02:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "c33c33972a091b0b"
+      "hash": "3d3db1042fe8df42"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "eb00e31766d84188"
+      "hash": "2579de9a53196879"
     }
   ],
   "items": [
     {
-      "url": "https://docomo-rugby.jp/campaign/2027/lp/20261219_no_inv.html",
-      "title": "12月19日（土）CENTRALプ レミアムマッチ特設サイト MORE",
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9056",
+      "title": "お知らせ 2026年12月19日 DIVISION 2ホストゲーム史上最多入場者数を記録！",
       "date": "2026-12-19"
     },
     {
@@ -220,11 +220,6 @@
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=8941",
       "title": "お知らせ 2026年10月22日 有料会員向けチケット先行販売開始延期のお知らせ",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://docomo-rugby.jp/game/member.html?id=353",
-      "title": "試合情報 2026年10月22日 プレシーズンマッチ 豊田自動織機シャトルズ愛知 メンバー発表",
       "date": "2026-10-22"
     }
   ]

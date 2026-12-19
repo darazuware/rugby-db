@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-19T13:12:25+09:00",
+  "checked_at": "2026-12-19T20:02:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "d1a74c187e73f0d1"
+      "hash": "ade1fc55d77668fc"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "51a40a252eca57b5"
+      "hash": "243028ca20d402ac"
     }
   ],
   "items": [
@@ -23,13 +23,13 @@
       "date": "2026-12-26"
     },
     {
-      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261219/",
-      "title": "試合詳細",
-      "date": "2026-12-19"
-    },
-    {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/",
       "title": "試合日程一覧",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261219/",
+      "title": "結果詳細",
       "date": "2026-12-19"
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261205/",
-      "title": "結果詳細",
+      "title": "チーム 2026年12月05日 12月5日(土) 強化試合 8戦目 栃木ホンダヒート戦 試合結果 ニュースを見る",
       "date": "2026-12-05"
     },
     {

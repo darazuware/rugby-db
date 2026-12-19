@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T13:12:25+09:00",
+  "checked_at": "2026-12-19T20:02:46+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -10,7 +10,9 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://urayasu-d-rocks.com/"
+      ],
       "rename_signals": []
     },
     {
@@ -22,10 +24,7 @@
       "first_run": false,
       "item_count": 60,
       "new_items": [],
-      "changed_pages": [
-        "https://www.kobesteelers.com/",
-        "https://www.kobesteelers.com/news/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -65,20 +64,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4460/",
-          "title": "2026.12.18 イベント 試合情報 【試合情報・場外イベント】12月19日(土)S東京ベイ戦 おもてなしヴェルちゃんズ開催！",
-          "date": "2026-12-18",
-          "category": null
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4410/",
-          "title": "2026.12.18 イベント 【パートナー】12/19(土) グッズ交換で豪華景品をゲット！リレーユース体験ブース supported by KOMEHYO 実施！",
-          "date": "2026-12-18",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://verblitz.toyotatimes-sports.toyota/"
       ],
@@ -104,14 +90,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261219.html",
-          "title": "2026-12-19 選手長期離脱のお知らせ（高城勝一選手、マット・ヴァエガ選手）",
-          "date": "2026-12-19",
-          "category": "roster"
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.mhi.com/jp/company/sports/dynaboars/",
         "https://www.mhi.com/jp/company/sports/dynaboars/news"
@@ -164,15 +143,9 @@
       "item_count": 30,
       "new_items": [
         {
-          "url": "https://www.shizuoka-bluerevs.com/news/3305",
-          "title": "EVENT 2026/12/19 浜松駅・磐田駅⇔IAIスタジアムの観戦バスツアー",
+          "url": "https://www.shizuoka-bluerevs.com/news/3324",
+          "title": "2026.12.19[SAT] TICKET 12/20(日)の三菱重工相模原ダイナボアーズ戦の当日券販売について",
           "date": "2026-12-19",
-          "category": null
-        },
-        {
-          "url": "https://www.shizuoka-bluerevs.com/news/3318",
-          "title": "GOODS 2026/12/18 【はいチーズ！フォト】NTTリーグワン2026-27公式戦写真を販売",
-          "date": "2026-12-18",
           "category": null
         }
       ],
@@ -227,7 +200,9 @@
       "first_run": false,
       "item_count": 48,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://blue-sharks.jp/"
+      ],
       "rename_signals": []
     },
     {
@@ -252,24 +227,9 @@
       "status": "ok",
       "first_run": false,
       "item_count": 30,
-      "new_items": [
-        {
-          "url": "https://hanazono-liners.jp/2026/12/19/shotai-teisei/",
-          "title": "2026.12.19 その他 「東大阪市民招待申込日訂正」のお知らせ",
-          "date": "2026-12-19",
-          "category": null
-        },
-        {
-          "url": "https://hanazono-liners.jp/2026/10/08/2026-27jersey/",
-          "title": "2026.10.08 チーム情報 パートナー 2026-27 ジャージーデザイン決定のお知らせ",
-          "date": "2026-10-08",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
-        "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/",
-        "https://hanazono-liners.jp/2026/12/11/news/"
+        "https://hanazono-liners.jp/"
       ],
       "rename_signals": []
     },
@@ -280,10 +240,18 @@
       "official_url": "https://docomo-rugby.jp/",
       "status": "ok",
       "first_run": false,
-      "item_count": 42,
-      "new_items": [],
+      "item_count": 41,
+      "new_items": [
+        {
+          "url": "https://docomo-rugby.jp/news/detail.html?id=9056",
+          "title": "お知らせ 2026年12月19日 DIVISION 2ホストゲーム史上最多入場者数を記録！",
+          "date": "2026-12-19",
+          "category": null
+        }
+      ],
       "changed_pages": [
-        "https://docomo-rugby.jp/"
+        "https://docomo-rugby.jp/",
+        "https://docomo-rugby.jp/news/"
       ],
       "rename_signals": []
     },
@@ -294,8 +262,33 @@
       "official_url": "https://www.kurita-watergush.jp/",
       "status": "ok",
       "first_run": false,
-      "item_count": 42,
-      "new_items": [],
+      "item_count": 45,
+      "new_items": [
+        {
+          "url": "https://www.kurita-watergush.jp/stadium/agf%e3%83%95%e3%82%a3%e3%83%bc%e3%83%ab%e3%83%89%e6%9d%b1%e4%ba%ac/",
+          "title": "アクセス",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://www.kurita-watergush.jp/games/",
+          "title": "全ての試合情報はこちら",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://www.kurita-watergush.jp/game/20270109-wg%e6%98%ad%e5%b3%b6-vs%e9%87%9c%e7%9f%b3sw/",
+          "title": "このゲームの詳細情報はこちら",
+          "date": "2027-01-09",
+          "category": null
+        },
+        {
+          "url": "https://www.kurita-watergush.jp/game/20261219-%e4%b8%ad%e5%9b%bdrr-vswg%e6%98%ad%e5%b3%b6/",
+          "title": "試合詳細結果",
+          "date": "2026-12-19",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://www.kurita-watergush.jp/",
         "https://www.kurita-watergush.jp/news/"
@@ -310,19 +303,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 16,
-      "new_items": [
-        {
-          "url": "https://rrrfc.red/game/game-6800/",
-          "title": "MORE",
-          "date": "2026-12-19",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://rrrfc.red/",
-        "https://rrrfc.red/blog/",
-        "https://rrrfc.red/categories/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -370,10 +352,10 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://www.rugby-japan.jp/news/54391",
-          "title": "レポート：2026年度 第3回TIDユースキャンプ（Bigman & Fastman Camp） 2026.12.19 （土） 高校日本代表 高校 TID アカデミー・強化育成",
+          "url": "https://www.rugby-japan.jp/news/54283",
+          "title": "（12/19更新）第63回全国大学ラグビーフットボール選手権大会 大会概要及び試合日程について 2026.12.19 （土） 大学",
           "date": "2026-12-19",
-          "category": "squad"
+          "category": null
         }
       ],
       "rename_signals": []
@@ -382,29 +364,12 @@
       "key": "pnc",
       "name": "パシフィック・ネーションズカップ（World Rugby）",
       "url": "https://www.world.rugby/news",
-      "status": "ok",
-      "first_run": false,
-      "item_count": 0,
+      "status": "unreachable",
       "new_items": [],
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "三菱重工相模原ダイナボアーズ",
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261219.html",
-      "title": "2026-12-19 選手長期離脱のお知らせ（高城勝一選手、マット・ヴァエガ選手）",
-      "date": "2026-12-19",
-      "category": "roster"
-    },
-    {
-      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
-      "url": "https://www.rugby-japan.jp/news/54391",
-      "title": "レポート：2026年度 第3回TIDユースキャンプ（Bigman & Fastman Camp） 2026.12.19 （土） 高校日本代表 高校 TID アカデミー・強化育成",
-      "date": "2026-12-19",
-      "category": "squad"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "川越狭山セコムラガッツ: official_url 未設定（discover を先に実行）",
@@ -413,6 +378,6 @@
     "日野レッドドルフィンズ: official_url 未設定（discover を先に実行）",
     "ヤクルトレビンズ戸田: 記事リンクを抽出できない（JS描画の可能性）: https://www.yakult.co.jp/sports/rugby/",
     "丸和MOMOTARO’S成田: official_url 未設定（discover を先に実行）",
-    "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
+    "パシフィック・ネーションズカップ（World Rugby）: ニュース一覧を取得できない"
   ]
 }
