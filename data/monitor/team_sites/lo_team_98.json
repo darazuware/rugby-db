@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-20T13:12:18+09:00",
+  "checked_at": "2026-12-20T20:02:29+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "7313788726e84b5f"
+      "hash": "06eb4c7edc9f5a6f"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "e518cf13360a7b15"
+      "hash": "7b8cddebe21f11cb"
     }
   ],
   "items": [
@@ -131,11 +131,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3258",
       "title": "TICKET 2026/11/11 ひのたけシートで親子ペアをご招待",
       "date": "2026-11-11"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3224",
-      "title": "TICKET 2026/11/6 【公式LINEで応募】浜松市の方を250組ご招待",
-      "date": "2026-11-06"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3190",

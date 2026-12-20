@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-20T13:12:18+09:00",
+  "checked_at": "2026-12-20T20:02:29+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "27f7ea62ec87fb58"
+      "hash": "51965d982fc47c2d"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261220a.html",
+      "title": "【重要】第2節 コベルコ神戸スティーラーズ戦 試合及び試合成立のお知らせ",
+      "date": "2026-12-20"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261218a.html",
       "title": "第2節 コベルコ神戸スティーラーズ戦 メンバーのお知らせ",
@@ -32,11 +37,6 @@
       "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261217c.html",
       "title": "【Review】第1節 vs.東京サントリーサンゴリアス",
       "date": "2026-12-17"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261214c.html",
-      "title": "(12/17更新) 第2節 コベルコ神戸スティーラーズ戦 駐車場・シャトルバス情報",
-      "date": "2026-12-14"
     }
   ]
 }

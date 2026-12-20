@@ -3,13 +3,13 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-20T13:12:18+09:00",
+  "checked_at": "2026-12-20T20:02:29+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "3e7ba62fd8874c4d"
+      "hash": "b2c8ba4634fdfb47"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
@@ -31,21 +31,6 @@
       "url": "https://www.kyudenvoltex.com/news/1036",
       "title": "お知らせ 2026年12月18日 NEW 北九州市を表敬訪問いたしました",
       "date": "2026-12-18"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/1028",
-      "title": "チケット・ 試合情報",
-      "date": "2026-12-13"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/game/r170",
-      "title": "試合レポート",
-      "date": "2026-12-13"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/game/p170",
-      "title": "メンバー",
-      "date": "2026-12-13"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1034",
@@ -75,6 +60,11 @@
     {
       "url": "https://www.kyudenvoltex.com/news/1029",
       "title": "地域・社会貢献 2026年12月01日 九州電力香椎競技場でラグビークリニックを開催しました",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1028",
+      "title": "試合情報 2026年12月01日 【リーグワン | ビジター】12/13(日)JR東日本グリーンウォリアーズ東葛戦のお知らせ",
       "date": "2026-12-01"
     },
     {
@@ -216,6 +206,16 @@
       "url": "https://www.kyudenvoltex.com/news/931",
       "title": "アカデミー 2025年11月20日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第22回",
       "date": "2025-11-20"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/930",
+      "title": "アカデミー 2025年11月18日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第21回",
+      "date": "2025-11-18"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/929",
+      "title": "アカデミー 2025年11月17日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第20回",
+      "date": "2025-11-17"
     }
   ]
 }
