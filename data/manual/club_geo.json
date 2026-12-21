@@ -1,0 +1,677 @@
+{
+ "source": "OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL)",
+ "fetched": "2026-12-14",
+ "clubs": {
+  "lo_team_105": {
+   "lat": 34.734,
+   "lng": 136.5154,
+   "query": "三重県",
+   "precision": "pref",
+   "display": "三重県, 日本"
+  },
+  "lo_team_98": {
+   "lat": 34.7251,
+   "lng": 137.8751,
+   "query": "ヤマハスタジアム 磐田",
+   "precision": "stadium",
+   "display": "ヤマハスタジアム, 国道1号, 三ケ野台, 磐田市, 静岡県, 438-0016, 日本"
+  },
+  "lo_team_103": {
+   "lat": 35.6694,
+   "lng": 139.4774,
+   "query": "府中市 東京都",
+   "precision": "city",
+   "display": "府中市, 東京都, 日本"
+  },
+  "lo_team_99": {
+   "lat": 35.6642,
+   "lng": 139.5271,
+   "query": "味の素スタジアム",
+   "precision": "stadium",
+   "display": "味の素スタジアム, 甲州街道, 上石原一丁目, 上石原, 調布市, 東京都, 182-0035, 日本"
+  },
+  "lo_team_100": {
+   "lat": 35.6539,
+   "lng": 139.9026,
+   "query": "浦安市",
+   "precision": "city",
+   "display": "浦安市, 千葉県, 日本"
+  },
+  "lo_team_102": {
+   "lat": 36.1684,
+   "lng": 139.4023,
+   "query": "熊谷ラグビー場",
+   "precision": "stadium",
+   "display": "熊谷ラグビー場, スポーツ公園通り, 上川上, 熊谷市, 埼玉県, 360-0015, 日本"
+  },
+  "lo_team_97": {
+   "lat": 35.7066,
+   "lng": 139.8687,
+   "query": "江戸川区 東京都",
+   "precision": "city",
+   "display": "江戸川区, 東京都, 日本"
+  },
+  "lo_team_101": {
+   "lat": 34.6932,
+   "lng": 135.1944,
+   "query": "神戸市 兵庫県",
+   "precision": "city",
+   "display": "神戸市, 兵庫県, 日本"
+  },
+  "lo_team_107": {
+   "lat": 35.51,
+   "lng": 139.6064,
+   "query": "日産スタジアム",
+   "precision": "stadium",
+   "display": "日産スタジアム, 港北区小机町3300, 東ゲート広場, 港北区, 横浜市, 神奈川県, 222-0036, 日本"
+  },
+  "lo_team_106": {
+   "lat": 35.5273,
+   "lng": 139.3863,
+   "query": "相模原ギオンスタジアム",
+   "precision": "stadium",
+   "display": "相模原ギオンスタジアム, 相模原町田線, 下溝, 南区, 相模原市, 神奈川県, 252-0335, 日本"
+  },
+  "lo_team_108": {
+   "lat": 35.6726,
+   "lng": 139.7177,
+   "query": "秩父宮ラグビー場",
+   "precision": "stadium",
+   "display": "秩父宮ラグビー場, スタジアム通り, 北青山二丁目, 北青山, 港区, 東京都, 107-0061, 日本"
+  },
+  "lo_team_104": {
+   "lat": 35.0846,
+   "lng": 137.1709,
+   "query": "豊田スタジアム",
+   "precision": "stadium",
+   "display": "豊田スタジアム, 国道301号, 八幡町一丁目, 白浜町, 豊田市, 愛知県, 471-8501, 日本"
+  },
+  "lo_team_109": {
+   "lat": 35.8676,
+   "lng": 139.9757,
+   "query": "柏市",
+   "precision": "city",
+   "display": "柏市, 千葉県, 日本"
+  },
+  "lo_team_112": {
+   "lat": 35.1246,
+   "lng": 136.9426,
+   "query": "瑞穂公園 名古屋市",
+   "precision": "stadium",
+   "display": "瑞穂公園, Level 1, 山下通五丁目, 山下通, 瑞穂区, 名古屋市, 愛知県, 467-0062, 日本"
+  },
+  "lo_team_114": {
+   "lat": 34.6693,
+   "lng": 135.6266,
+   "query": "東大阪市花園ラグビー場",
+   "precision": "stadium",
+   "display": "東大阪市花園ラグビー場, 八尾茨木線, 菱屋東二丁目, 東大阪市, 大阪府, 578-0948, 日本"
+  },
+  "lo_team_116": {
+   "lat": 34.6141,
+   "lng": 135.5185,
+   "query": "ヤンマースタジアム長居",
+   "precision": "stadium",
+   "display": "ヤンマースタジアム長居, 南スロープ, 長居公園, 東住吉区, 大阪市, 大阪府, 546-0035, 日本"
+  },
+  "lo_team_118": {
+   "lat": 35.8611,
+   "lng": 139.4119,
+   "query": "狭山市 埼玉県",
+   "precision": "city",
+   "display": "狭山市, 埼玉県, 日本"
+  },
+  "lo_team_117": {
+   "lat": 35.7058,
+   "lng": 139.3536,
+   "query": "昭島市",
+   "precision": "city",
+   "display": "昭島市, 東京都, 日本"
+  },
+  "ca-legion": {
+   "lat": 34.0537,
+   "lng": -118.2428,
+   "query": "Los Angeles, California",
+   "precision": "region",
+   "display": "Los Angeles, Los Angeles County, California, United States"
+  },
+  "chicago": {
+   "lat": 41.8756,
+   "lng": -87.6244,
+   "query": "Chicago, Illinois",
+   "precision": "city",
+   "display": "Chicago, South Chicago Township, Cook County, Illinois, United States"
+  },
+  "new-england-free-jacks": {
+   "lat": 42.3588,
+   "lng": -71.0578,
+   "query": "Boston, Massachusetts",
+   "precision": "region",
+   "display": "Boston, Suffolk County, Massachusetts, United States"
+  },
+  "old-glory": {
+   "lat": 38.8951,
+   "lng": -77.0364,
+   "query": "Washington, D.C.",
+   "precision": "region",
+   "display": "Washington, District of Columbia, United States"
+  },
+  "seattle-seawolves": {
+   "lat": 47.6038,
+   "lng": -122.3301,
+   "query": "Seattle, Washington",
+   "precision": "city",
+   "display": "Seattle, King County, Washington, United States"
+  },
+  "anthem-rc": {
+   "lat": 35.2272,
+   "lng": -80.8431,
+   "query": "Charlotte, North Carolina",
+   "precision": "city",
+   "display": "Charlotte, Mecklenburg County, North Carolina, United States"
+  },
+  "harlequins": {
+   "lat": 51.4502,
+   "lng": -0.3443,
+   "query": "Twickenham Stoop",
+   "precision": "stadium",
+   "display": "Twickenham Stoop Stadium, Langhorn Drive, Strawberry Hill, Twickenham, Greater London, Eng"
+  },
+  "bristol": {
+   "lat": 51.4399,
+   "lng": -2.6203,
+   "query": "Ashton Gate Stadium, Bristol",
+   "precision": "stadium",
+   "display": "Ashton Gate Stadium, Ashton Road, Bower Ashton, Ashton Gate, Bristol, City of Bristol, Wes"
+  },
+  "bath": {
+   "lat": 51.3814,
+   "lng": -2.3597,
+   "query": "Bath, Somerset, England",
+   "precision": "city",
+   "display": "Bath, Bath and North East Somerset, West of England, England, United Kingdom"
+  },
+  "saracens": {
+   "lat": 51.6034,
+   "lng": -0.2242,
+   "query": "StoneX Stadium, Hendon",
+   "precision": "stadium",
+   "display": "StoneX Stadium, Greenlands Lane, Hendon, London Borough of Barnet, Greater London, England"
+  },
+  "newcastle": {
+   "lat": 55.0187,
+   "lng": -1.6723,
+   "query": "Kingston Park, Newcastle upon Tyne",
+   "precision": "stadium",
+   "display": "Kingston Park, Brunton Road, Kingston Park, Woolsington, Newcastle upon Tyne, Tyne and Wea"
+  },
+  "leicester": {
+   "lat": 52.6243,
+   "lng": -1.133,
+   "query": "Welford Road Stadium, Leicester",
+   "precision": "stadium",
+   "display": "Mattioli Woods Welford Road, Aylestone Road, Bede Island, Leicester, City of Leicester, En"
+  },
+  "exeter": {
+   "lat": 50.7094,
+   "lng": -3.4675,
+   "query": "Sandy Park, Exeter",
+   "precision": "stadium",
+   "display": "Sandy Park Stadium, Sandy Park Way, Digby, Topsham, Exeter, Devon, Devon and Torbay, Engla"
+  },
+  "sale": {
+   "lat": 53.4693,
+   "lng": -2.3752,
+   "query": "Salford Community Stadium",
+   "precision": "stadium",
+   "display": "CorpAcq Stadium, 1, Salford Western Gateway, Peel Green, Worsley, Salford, Greater Manches"
+  },
+  "northampton": {
+   "lat": 52.2395,
+   "lng": -0.9196,
+   "query": "Franklin's Gardens, Northampton",
+   "precision": "stadium",
+   "display": "cinch Stadium, Weedon Road, Spencer, Northampton, West Northamptonshire, England, NN5 5BG,"
+  },
+  "gloucester": {
+   "lat": 51.8716,
+   "lng": -2.2429,
+   "query": "Kingsholm Stadium, Gloucester",
+   "precision": "stadium",
+   "display": "Kingsholm Stadium, Deans Way, Kingsholm, Gloucester, Gloucestershire, England, GL1 2PS, Un"
+  },
+  "highlanders": {
+   "lat": -45.8694,
+   "lng": 170.5249,
+   "query": "Forsyth Barr Stadium, Dunedin",
+   "precision": "stadium",
+   "display": "Forsyth Barr Stadium, Anzac Avenue, North Dunedin, Dunedin, Dunedin City, Otago, 9016, New"
+  },
+  "western-force": {
+   "lat": -31.9457,
+   "lng": 115.8699,
+   "query": "HBF Park, Perth",
+   "precision": "stadium",
+   "display": "HBF Park, 310, Pier Street, Perth, Western Australia, 6000, Australia"
+  },
+  "brumbies": {
+   "lat": -35.25,
+   "lng": 149.1026,
+   "query": "Canberra Stadium",
+   "precision": "stadium",
+   "display": "GIO Stadium Canberra, Battye Street, Bruce, District of Belconnen, Australian Capital Terr"
+  },
+  "reds": {
+   "lat": -27.4649,
+   "lng": 153.0096,
+   "query": "Lang Park, Brisbane",
+   "precision": "stadium",
+   "display": "Suncorp Stadium, 40, Castlemaine Street, Milton, Brisbane, Queensland, 4064, Australia"
+  },
+  "waratahs": {
+   "lat": -33.8892,
+   "lng": 151.2251,
+   "query": "Sydney Football Stadium",
+   "precision": "stadium",
+   "display": "Allianz Stadium, Moore Park Road, Paddington, Sydney, New South Wales, 2021, Australia"
+  },
+  "fijian-drua": {
+   "lat": -17.7993,
+   "lng": 177.4179,
+   "query": "Nadi, Fiji",
+   "precision": "city",
+   "display": "Nadi, Ba, Western, Viti"
+  },
+  "hurricanes": {
+   "lat": -41.2731,
+   "lng": 174.7859,
+   "query": "Wellington Regional Stadium",
+   "precision": "stadium",
+   "display": "Hnry Stadium, 105, Waterloo Quay, Pipitea, Wellington, Wellington City, Wellington, 6011, "
+  },
+  "blues": {
+   "lat": -36.875,
+   "lng": 174.7441,
+   "query": "Eden Park, Auckland",
+   "precision": "stadium",
+   "display": "Eden Park, Rossmay Terrace, Western Springs, Morningside, Albert-Eden, Auckland, 1021, New"
+  },
+  "crusaders": {
+   "lat": -43.5438,
+   "lng": 172.6041,
+   "query": "Apollo Projects Stadium, Christchurch",
+   "precision": "stadium",
+   "display": "Orangetheory Stadium Site, Addington, Spreydon-Cashmere Community, Christchurch City, Cant"
+  },
+  "chiefs": {
+   "lat": -37.7812,
+   "lng": 175.2682,
+   "query": "FMG Stadium Waikato, Hamilton",
+   "precision": "stadium",
+   "display": "FMG Stadium Waikato, 128, Seddon Road, Maeroa, Hamilton City, Waikato, 3204, New Zealand /"
+  },
+  "moana-pasifika": {
+   "lat": -36.7273,
+   "lng": 174.7024,
+   "query": "North Harbour Stadium, Auckland",
+   "precision": "stadium",
+   "display": "North Harbour Stadium, Stadium Drive, Albany Village, Albany, Upper Harbour, Auckland, 063"
+  },
+  "pau": {
+   "lat": 43.3095,
+   "lng": -0.3169,
+   "query": "Stade du Hameau, Pau",
+   "precision": "stadium",
+   "display": "Stade du Hameau, Résidence Le Hameau, Pissard-Santarelli, Copernic - Ousse des Bois - Haut"
+  },
+  "vannes": {
+   "lat": 47.6519,
+   "lng": -2.7611,
+   "query": "Stade de la Rabine, Vannes",
+   "precision": "stadium",
+   "display": "Stade de la Rabine, Rue Madame Molé, Centre - Le Port, Vannes, Morbihan, Bretagne, France "
+  },
+  "clermont": {
+   "lat": 45.7894,
+   "lng": 3.106,
+   "query": "Stade Marcel-Michelin, Clermont-Ferrand",
+   "precision": "stadium",
+   "display": "Stade Marcel-Michelin, Allée du Tennis, Champfleuri, Montferrand, Clermont-Ferrand, Puy-de"
+  },
+  "toulouse": {
+   "lat": 43.6219,
+   "lng": 1.4154,
+   "query": "Stade Ernest-Wallon, Toulouse",
+   "precision": "stadium",
+   "display": "Stade Ernest-Wallon, Rue des Troènes, Sept Deniers, Sept Deniers / Ginestous-Sesquières / "
+  },
+  "lyon": {
+   "lat": 45.7238,
+   "lng": 4.8323,
+   "query": "Stade de Gerland, Lyon",
+   "precision": "stadium",
+   "display": "Matmut Stadium de Gerland, Rue Jean Bouin, Gerland, Lyon 7e Arrondissement, Lyon, Métropol"
+  },
+  "perpignan": {
+   "lat": 42.7155,
+   "lng": 2.8915,
+   "query": "Stade Aimé Giral, Perpignan",
+   "precision": "stadium",
+   "display": "Stade Aimé-Giral, Allée Aimé Giral, La Poudrière, Haut Vernet, Perpignan, Pyrénées-Orienta"
+  },
+  "bayonne": {
+   "lat": 43.4852,
+   "lng": -1.4796,
+   "query": "Stade Jean-Dauger, Bayonne",
+   "precision": "stadium",
+   "display": "Stade Jean Dauger, Avenue Docteur Léon Moynac, Lapurdi, Saint-Léon, Bayonne, Pyrénées-Atla"
+  },
+  "toulon": {
+   "lat": 43.119,
+   "lng": 5.9366,
+   "query": "Stade Mayol, Toulon",
+   "precision": "stadium",
+   "display": "Stade Mayol, Accès Parking Mayol, Centre commercial Mayol, Mayol, Toulon, Var, Provence-Al"
+  },
+  "montpellier": {
+   "lat": 43.6115,
+   "lng": 3.8769,
+   "query": "Montpellier, France",
+   "precision": "city",
+   "display": "Montpellier, Hérault, Occitanie, France métropolitaine, France"
+  },
+  "racing-92": {
+   "lat": 48.8924,
+   "lng": 2.2071,
+   "query": "Nanterre, France",
+   "precision": "city",
+   "display": "Nanterre, Hauts-de-Seine, Île-de-France, France métropolitaine, 92000, France"
+  },
+  "paris": {
+   "lat": 48.8433,
+   "lng": 2.253,
+   "query": "Stade Jean-Bouin, Paris",
+   "precision": "stadium",
+   "display": "Stade Jean-Bouin, 20 - 40, Avenue du Général Sarrail, Quartier d'Auteuil, Paris 16e Arrond"
+  },
+  "bordeaux": {
+   "lat": 44.8293,
+   "lng": -0.5983,
+   "query": "Stade Chaban-Delmas, Bordeaux",
+   "precision": "stadium",
+   "display": "Stade Chaban-Delmas, Rue Albert Thomas, Barrière Saint-Augustin, Médoquine, Saint-Augustin"
+  },
+  "castres": {
+   "lat": 43.6108,
+   "lng": 2.2527,
+   "query": "Stade Pierre-Fabre, Castres",
+   "precision": "stadium",
+   "display": "Stade Pierre-Fabre, Rue de Bisseous, Bisséous, Castres, Tarn, Occitanie, France métropolit"
+  },
+  "la-rochelle": {
+   "lat": 46.1582,
+   "lng": -1.178,
+   "query": "Stade Marcel-Deflandre, La Rochelle",
+   "precision": "stadium",
+   "display": "Stade Marcel-Deflandre, Avenue du Maréchal Juin, Port Neuf, La Rochelle, Charente-Maritime"
+  },
+  "benetton": {
+   "lat": 45.8067,
+   "lng": 12.2063,
+   "query": "Treviso, Italy",
+   "precision": "city",
+   "display": "Treviso, Veneto, Italia"
+  },
+  "dragons": {
+   "lat": 51.589,
+   "lng": -2.9905,
+   "query": "Rodney Parade, Newport",
+   "precision": "stadium",
+   "display": "Newport Squash Club, Rodney Parade, Victoria, Newport, Cymru / Wales, NP19 0UU, United Kin"
+  },
+  "edinburgh": {
+   "lat": 55.9533,
+   "lng": -3.1884,
+   "query": "Edinburgh, Scotland",
+   "precision": "city",
+   "display": "City of Edinburgh, Alba / Scotland, United Kingdom"
+  },
+  "leinster": {
+   "lat": 53.3258,
+   "lng": -6.2292,
+   "query": "RDS Arena, Dublin",
+   "precision": "stadium",
+   "display": "RDS Arena, Anglesea Road, Ballsbridge, Pembroke East E ED, Dublin, County Dublin, Leinster"
+  },
+  "connacht": {
+   "lat": 53.2744,
+   "lng": -9.0491,
+   "query": "Galway, Ireland",
+   "precision": "city",
+   "display": "Cathair na Gaillimhe, County Galway, Connacht, Éire / Ireland"
+  },
+  "munster": {
+   "lat": 52.6744,
+   "lng": -8.6428,
+   "query": "Thomond Park, Limerick",
+   "precision": "stadium",
+   "display": "Thomond Park, Knockalisheen Road, Ballynanty ED, The Metropolitan District of Limerick Cit"
+  },
+  "ulster": {
+   "lat": 54.5767,
+   "lng": -5.9045,
+   "query": "Ravenhill Stadium, Belfast",
+   "precision": "stadium",
+   "display": "Affidea Stadium, 85, Ravenhill Park, Ballynafeigh, Ballynafoy, Belfast City District, Coun"
+  },
+  "sharks": {
+   "lat": -29.8248,
+   "lng": 31.029,
+   "query": "Kings Park Stadium, Durban",
+   "precision": "stadium",
+   "display": "Hollywoodbets Kings Park, Isaiah Ntshangase Road, eThekwini Ward 27, Durban, eThekwini Met"
+  },
+  "stormers": {
+   "lat": -33.9035,
+   "lng": 18.4111,
+   "query": "DHL Stadium, Cape Town",
+   "precision": "stadium",
+   "display": "DHL Stadium, South Forecourt, Cape Town Ward 115, Cape Town, City of Cape Town, Western Ca"
+  },
+  "bulls": {
+   "lat": -25.7532,
+   "lng": 28.2229,
+   "query": "Loftus Versfeld Stadium, Pretoria",
+   "precision": "stadium",
+   "display": "Loftus Versfeld Stadium, Kirkness Street, Arcadia, Tshwane Ward 92, Pretoria, City of Tshw"
+  },
+  "zebre": {
+   "lat": 44.6952,
+   "lng": 10.098,
+   "query": "Parma, Italy",
+   "precision": "city",
+   "display": "Parma, Emilia-Romagna, Italia"
+  },
+  "cardiff": {
+   "lat": 51.4796,
+   "lng": -3.1836,
+   "query": "Cardiff Arms Park",
+   "precision": "stadium",
+   "display": "Cardiff Arms Park, Principality Stadium Gate 1, Castle Quarter, Castle, Cardiff, Cymru / W"
+  },
+  "glasgow": {
+   "lat": 55.8817,
+   "lng": -4.3423,
+   "query": "Scotstoun Stadium, Glasgow",
+   "precision": "stadium",
+   "display": "Scotstoun Stadium, Danes Drive, Scotstounhill, Scotstoun, Glasgow, Glasgow City, Alba / Sc"
+  },
+  "lions": {
+   "lat": -26.1975,
+   "lng": 28.0608,
+   "query": "Ellis Park Stadium, Johannesburg",
+   "precision": "stadium",
+   "display": "Emirates Park, 7th Street, Commercial area, Troyeville, Johannesburg Ward 123, Johannesbur"
+  },
+  "scarlets": {
+   "lat": 51.6788,
+   "lng": -4.1275,
+   "query": "Parc y Scarlets, Llanelli",
+   "precision": "stadium",
+   "display": "Parc y Scarlets, Maes ar Ddafen Road, Pemberton, Llanelli Rural, Dafen, Sir Gaerfyrddin, C"
+  },
+  "ospreys": {
+   "lat": 51.6196,
+   "lng": -3.9459,
+   "query": "Swansea, Wales",
+   "precision": "city",
+   "display": "Swansea, Cymru / Wales, SA1 3BN, United Kingdom"
+  }
+ },
+ "nations": {
+  "argentina": {
+   "lat": -34.6096,
+   "lng": -58.3888,
+   "query": "Buenos Aires, Argentina",
+   "display": "Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, Arg"
+  },
+  "australia": {
+   "lat": -35.2976,
+   "lng": 149.1013,
+   "query": "Canberra, Australia",
+   "display": "Canberra, District of Canberra Central, Australian Capital T"
+  },
+  "canada": {
+   "lat": 45.4209,
+   "lng": -75.6901,
+   "query": "Ottawa, Canada",
+   "display": "Ottawa, Eastern Ontario, Ontario, Canada"
+  },
+  "chile": {
+   "lat": -33.4377,
+   "lng": -70.6511,
+   "query": "Santiago, Chile",
+   "display": "Santiago, Provincia de Santiago, Región Metropolitana de San"
+  },
+  "england": {
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "query": "London, England",
+   "display": "Greater London, England, United Kingdom"
+  },
+  "fiji": {
+   "lat": -18.1416,
+   "lng": 178.4422,
+   "query": "Suva, Fiji",
+   "display": "Suva, Rewa, Central, Viti"
+  },
+  "france": {
+   "lat": 48.8589,
+   "lng": 2.32,
+   "query": "Paris, France",
+   "display": "Paris, Île-de-France, France métropolitaine, France"
+  },
+  "georgia": {
+   "lat": 41.6935,
+   "lng": 44.8014,
+   "query": "Tbilisi, Georgia",
+   "display": "თბილისი, საქართველო"
+  },
+  "hong-kong": {
+   "lat": 22.3492,
+   "lng": 114.1858,
+   "query": "Hong Kong",
+   "display": "香港 Hong Kong, 中国"
+  },
+  "ireland": {
+   "lat": 53.3494,
+   "lng": -6.2606,
+   "query": "Dublin, Ireland",
+   "display": "Dublin, County Dublin, Leinster, Éire / Ireland"
+  },
+  "italy": {
+   "lat": 41.8933,
+   "lng": 12.4829,
+   "query": "Rome, Italy",
+   "display": "Roma, Roma Capitale, Lazio, Italia"
+  },
+  "japan": {
+   "lat": 35.6769,
+   "lng": 139.7639,
+   "query": "Tokyo, Japan",
+   "display": "東京都, 日本"
+  },
+  "new-zealand": {
+   "lat": -41.2888,
+   "lng": 174.7772,
+   "query": "Wellington, New Zealand",
+   "display": "Wellington, Wellington City, Wellington, 6011, New Zealand /"
+  },
+  "portugal": {
+   "lat": 38.7078,
+   "lng": -9.1366,
+   "query": "Lisbon, Portugal",
+   "display": "Lisboa, Portugal"
+  },
+  "romania": {
+   "lat": 44.4361,
+   "lng": 26.1027,
+   "query": "Bucharest, Romania",
+   "display": "București, România"
+  },
+  "samoa": {
+   "lat": -13.8345,
+   "lng": -171.7631,
+   "query": "Apia, Samoa",
+   "display": "Apia, Tuamasaga, Sāmoa"
+  },
+  "scotland": {
+   "lat": 55.9533,
+   "lng": -3.1884,
+   "query": "Edinburgh, Scotland",
+   "display": "City of Edinburgh, Alba / Scotland, United Kingdom"
+  },
+  "south-africa": {
+   "lat": -25.7459,
+   "lng": 28.1879,
+   "query": "Pretoria, South Africa",
+   "display": "Pretoria, City of Tshwane Metropolitan Municipality, Gauteng"
+  },
+  "spain": {
+   "lat": 40.4168,
+   "lng": -3.7035,
+   "query": "Madrid, Spain",
+   "display": "Madrid, Comunidad de Madrid, España"
+  },
+  "tonga": {
+   "lat": -21.1343,
+   "lng": -175.2018,
+   "query": "Nuku'alofa, Tonga",
+   "display": "Nukuʻalofa, Vahe Kolofo'ou, Tongatapu, Tonga"
+  },
+  "uruguay": {
+   "lat": -34.9059,
+   "lng": -56.1913,
+   "query": "Montevideo, Uruguay",
+   "display": "Montevideo, Uruguay"
+  },
+  "usa": {
+   "lat": 38.8951,
+   "lng": -77.0364,
+   "query": "Washington, D.C., United States",
+   "display": "Washington, District of Columbia, United States"
+  },
+  "wales": {
+   "lat": 51.4817,
+   "lng": -3.1792,
+   "query": "Cardiff, Wales",
+   "display": "Cardiff, Cymru / Wales, CF10 2AF, United Kingdom"
+  },
+  "zimbabwe": {
+   "lat": -17.8318,
+   "lng": 31.0457,
+   "query": "Harare, Zimbabwe",
+   "display": "Harare Province, Zimbabwe"
+  }
+ }
+}

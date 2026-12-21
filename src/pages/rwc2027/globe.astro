@@ -1,0 +1,218 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+
+export const prerender = true;
+
+import sdJson from "../../../data/rwc2027/squad_distribution.json";
+import geoJson from "../../../data/manual/club_geo.json";
+import cfgJson from "../../../data/national_teams_config.json";
+import tLo1 from "../../../data/master/teams/league-one-d1.json";
+import tLo2 from "../../../data/master/teams/league-one-d2.json";
+import tLo3 from "../../../data/master/teams/league-one-d3.json";
+import tTop14 from "../../../data/master/teams/top14.json";
+import tPrem from "../../../data/master/teams/premiership.json";
+import tUrc from "../../../data/master/teams/urc.json";
+import tSuper from "../../../data/master/teams/super-rugby.json";
+import tMlr from "../../../data/master/teams/mlr.json";
+const sd: any = sdJson;
+const geo: any = geoJson;
+const cfg = cfgJson as Array<{ slug: string; name: string }>;
+const labels: Record<string, string> = sd.league_labels_ja;
+
+// クラブ名・リーグ（data/master/teams）
+const teamMeta = new Map<string, { league: string; name: string | null }>();
+const teamFiles: Record<string, any[]> = {
+  "league-one-d1": tLo1, "league-one-d2": tLo2, "league-one-d3": tLo3, top14: tTop14, premiership: tPrem, urc: tUrc, "super-rugby": tSuper, mlr: tMlr,
+};
+for (const [f, list] of Object.entries(teamFiles)) {
+  for (const t of list) teamMeta.set(t.id, { league: f, name: t.name_ja ?? null });
+}
+// 日本語名が未登録のクラブ（カタカナ表記）
+const fallbackName: Record<string, string> = {
+  highlanders: "オタゴ・ハイランダーズ", "western-force": "ウェスタン・フォース", brumbies: "ACTブランビーズ",
+  reds: "クイーンズランド・レッズ", waratahs: "NSWワラターズ", "fijian-drua": "フィジアン・ドゥルア",
+  hurricanes: "ウェリントン・ハリケーンズ", blues: "オークランド・ブルーズ", crusaders: "カンタベリー・クルセイダーズ",
+  chiefs: "ワイカト・チーフス", "moana-pasifika": "モアナ・パシフィカ",
+  "ca-legion": "カリフォルニア・レギオン", chicago: "シカゴ・ハウンズ", "new-england-free-jacks": "ニューイングランド・フリージャックス",
+  "old-glory": "オールド・グローリーDC", "seattle-seawolves": "シアトル・シーウルブズ", "anthem-rc": "アンセム・ラグビー・カロライナ",
+};
+const leagueMeta: Record<string, { label: string; color: string }> = {
+  "league-one-d1": { label: "リーグワンD1", color: "#ef4444" },
+  "league-one-d2": { label: "リーグワンD2", color: "#f97316" },
+  "league-one-d3": { label: "リーグワンD3", color: "#fb923c" },
+  top14: { label: "トップ14", color: "#3b82f6" },
+  premiership: { label: "プレミアシップ", color: "#a855f7" },
+  urc: { label: "URC", color: "#22c55e" },
+  "super-rugby": { label: "スーパーラグビー", color: "#eab308" },
+  mlr: { label: "MLR", color: "#06b6d4" },
+};
+const posJa: Record<string, string> = {
+  Prop: "プロップ", Hooker: "フッカー", Lock: "ロック", "Back row": "バックロー", "Scrum-half": "スクラムハーフ",
+  "Fly-half": "スタンドオフ", Centre: "センター", Winger: "ウィング", Fullback: "フルバック", FW: "FW", BK: "BK",
+};
+
+// クラブ一覧（座標あり・選手が1人以上いるもの）
+const usedClubs = new Set<string>();
+for (const v of Object.values(sd.countries) as any[]) for (const p of v.players) if (p.team_id && geo.clubs[p.team_id]) usedClubs.add(p.team_id);
+const clubs = [...usedClubs].map((id) => {
+  const m = teamMeta.get(id)!;
+  return { id, name: m.name ?? fallbackName[id] ?? id, league: m.league, lat: geo.clubs[id].lat, lng: geo.clubs[id].lng };
+});
+
+const nationName = new Map(cfg.map((c) => [c.slug, c.name]));
+const nations = cfg
+  .filter((c) => sd.countries[c.slug] && geo.nations[c.slug])
+  .map((c) => {
+    const v = sd.countries[c.slug];
+    const mappedPlayers = v.players.filter((p: any) => p.team_id && geo.clubs[p.team_id]);
+    const byLeague: Record<string, number> = {};
+    for (const p of mappedPlayers) byLeague[p.league] = (byLeague[p.league] ?? 0) + 1;
+    return {
+      slug: c.slug, name: c.name, lat: geo.nations[c.slug].lat, lng: geo.nations[c.slug].lng,
+      total: v.total, mapped: mappedPlayers.length, other: v.total - mappedPlayers.length, byLeague,
+      players: mappedPlayers.map((p: any) => [p.team_id, p.name_ja ?? p.name_en ?? "", posJa[p.position] ?? p.position ?? "", p.caps ?? null]),
+    };
+  });
+const globeData = { nations, clubs, leagues: leagueMeta };
+
+// ---- 下の表（テキストでも読める分布） ----
+const clubTotals = new Map<string, { total: number; by: Map<string, number> }>();
+for (const n of nations) for (const p of n.players as any[]) {
+  const e = clubTotals.get(p[0]) ?? { total: 0, by: new Map() };
+  e.total++; e.by.set(n.name.replace(/代表$/, ""), (e.by.get(n.name.replace(/代表$/, "")) ?? 0) + 1);
+  clubTotals.set(p[0], e);
+}
+const clubRank = clubs.map((c) => ({ c, ...clubTotals.get(c.id)! })).filter((x) => x.total).sort((a, b) => b.total - a.total).slice(0, 15);
+const matrixLeagues = ["league-one-d1", "top14", "premiership", "urc", "super-rugby", "mlr"];
+const mappedAll = nations.reduce((s, n) => s + n.mapped, 0);
+const totalAll = nations.reduce((s, n) => s + n.total, 0);
+const asOf: string = sd.as_of;
+const asOfJa = asOf.replace(/^(\d+)-(\d+)-(\d+)$/, (_m: string, y: string, mo: string, d: string) => `${y}年${parseInt(mo, 10)}月${parseInt(d, 10)}日`);
+
+const title = "ラグビーW杯2027出場24か国の選手はどこでプレーしている？3D地球儀で見るクラブ分布 | RUGBY PICKS";
+const description = `RWC2027に出る24か国の選手が、どの国のどのクラブでプレーしているかを3D地球儀で見られます。フランス・イングランドのクラブに集まる各国選手や、日本代表の海外組まで、${asOfJa}時点のデータで一覧できます。`;
+---
+
+<Layout title={title} description={description} lastmod={asOf} wide>
+  <Breadcrumbs items={[{ label: "RWC 2027", href: "/rwc2027" }, { label: "選手の所属クラブ3D地球儀" }]} />
+
+  <div class="min-h-screen bg-background">
+    <div class="pt-6 pb-16 px-3 sm:px-4">
+      <div class="max-w-7xl mx-auto">
+        <h1 class="text-2xl sm:text-4xl font-black text-foreground italic tracking-tighter mb-3 leading-tight break-words">
+          RWC2027出場国の選手は、どこでプレーしている？<span class="block text-base sm:text-xl not-italic font-bold text-foreground/70 mt-2">所属クラブを3D地球儀で見る</span>
+        </h1>
+        <p class="text-foreground/70 text-sm sm:text-base mb-5 max-w-3xl leading-relaxed">
+          柱はクラブ、高さはそのクラブに所属する選手の数です。ドラッグで地球儀を回し、国名を選ぶと、その国の選手が散らばるクラブへ弧が伸びます。柱や国の点をタップすると選手名も見られます。
+        </p>
+
+        <div id="globe-root" class="grid grid-cols-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_340px] gap-4">
+          <div>
+            <div class="relative rounded-2xl overflow-hidden border border-border-dim" style="background:radial-gradient(ellipse at 50% 40%,#10203d 0%,#070d1a 70%)">
+              <div id="globe-stage" class="relative w-full h-[62vh] min-h-[360px] max-h-[720px]"></div>
+              <div id="globe-tip" class="pointer-events-none absolute left-0 top-0 text-[12px] font-bold text-white bg-black/75 border border-white/20 rounded px-2 py-1 whitespace-nowrap" style="opacity:0;transition:opacity .15s"></div>
+              <noscript><p class="absolute inset-0 flex items-center justify-center text-white/80 text-sm p-6 text-center">3D地球儀の表示にはJavaScriptが必要です。下の表で分布を確認できます。</p></noscript>
+              <p class="absolute left-3 bottom-2 text-[10px] text-white/45">ドラッグで回転・ピンチ／ホイールで拡大</p>
+            </div>
+            <ul id="globe-legend" class="flex flex-wrap gap-x-4 gap-y-1 mt-3 text-xs text-foreground/70"></ul>
+            <div id="globe-nations" class="globe-chips mt-3" role="group" aria-label="国を選ぶ"></div>
+          </div>
+          <aside id="globe-info" class="globe-info rounded-2xl border border-border-dim bg-card p-4 text-sm lg:max-h-[780px] lg:overflow-y-auto" aria-live="polite"></aside>
+        </div>
+
+        <section class="mt-14 max-w-4xl">
+          <h2 class="text-xl sm:text-2xl font-black text-foreground mb-3">選手がいちばん多いクラブ</h2>
+          <p class="text-foreground/70 text-sm mb-4">24か国の選手が所属するクラブを、人数の多い順に並べました。複数の国の選手が同じクラブに集まっていることが分かります。</p>
+          <div class="overflow-x-auto rounded-xl border border-border-dim">
+            <table class="w-full text-sm">
+              <thead class="bg-card text-foreground/60 text-xs"><tr><th class="text-left p-3">クラブ</th><th class="text-left p-3">リーグ</th><th class="text-right p-3">人数</th><th class="text-left p-3">内訳（国）</th></tr></thead>
+              <tbody>
+                {clubRank.map((x) => (
+                  <tr class="border-t border-border-dim">
+                    <td class="p-3 font-bold text-foreground whitespace-nowrap">{x.c.name}</td>
+                    <td class="p-3 text-foreground/70 whitespace-nowrap">{leagueMeta[x.c.league].label}</td>
+                    <td class="p-3 text-right font-black text-foreground">{x.total}</td>
+                    <td class="p-3 text-foreground/70">{[...x.by.entries()].sort((a, b) => b[1] - a[1]).map(([n, v]) => `${n}${v}`).join("・")}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="mt-12 max-w-5xl">
+          <h2 class="text-xl sm:text-2xl font-black text-foreground mb-3">出場国ごとの所属リーグ</h2>
+          <p class="text-foreground/70 text-sm mb-4">各国の選手が、どのリーグのクラブに所属しているかの人数です。「その他」は国内リーグやこの地図に含めていないリーグの選手です。</p>
+          <div class="overflow-x-auto rounded-xl border border-border-dim">
+            <table class="w-full text-sm">
+              <thead class="bg-card text-foreground/60 text-xs">
+                <tr>
+                  <th class="text-left p-3">国</th>
+                  {matrixLeagues.map((l) => <th class="text-right p-3 whitespace-nowrap">{leagueMeta[l].label}</th>)}
+                  <th class="text-right p-3">その他</th>
+                  <th class="text-right p-3">合計</th>
+                </tr>
+              </thead>
+              <tbody>
+                {nations.map((n) => (
+                  <tr class="border-t border-border-dim">
+                    <td class="p-3 font-bold whitespace-nowrap"><a class="text-foreground hover:underline" href={`/national-teams/${n.slug}`}>{n.name}</a></td>
+                    {matrixLeagues.map((l) => {
+                      const v = l === "league-one-d1" ? (n.byLeague["league-one-d1"] ?? 0) + (n.byLeague["league-one-d2"] ?? 0) + (n.byLeague["league-one-d3"] ?? 0) : (n.byLeague[l] ?? 0);
+                      return <td class={`p-3 text-right ${v ? "text-foreground" : "text-foreground/25"}`}>{v || "–"}</td>;
+                    })}
+                    <td class="p-3 text-right text-foreground/70">{n.other || "–"}</td>
+                    <td class="p-3 text-right font-black text-foreground">{n.total}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="text-xs text-foreground/50 mt-3">リーグワンの列はD1〜D3を合計しています。選手データは{asOfJa}時点で、{totalAll}人のうち{mappedAll}人を地図に載せています。RWC2027の最終メンバーは大会に向けて決まっていくため、人数や顔ぶれは今後変わります。</p>
+        </section>
+
+        <section class="mt-12 max-w-3xl text-sm text-foreground/70 leading-relaxed">
+          <h2 class="text-xl sm:text-2xl font-black text-foreground mb-3">地球儀の見かた</h2>
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li>柱の色はリーグ、高さはそのクラブに所属する選手の数です。</li>
+            <li>国を選ぶと、その国の首都から所属クラブへ弧が伸び、柱はその国の選手だけを数えます。</li>
+            <li>日本は、リーグワンのクラブにいる国内組と、海外クラブにいる選手の両方を見られます。</li>
+            <li>クラブの位置は本拠地の所在地です（一部は都市の中心）。<a class="underline" href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">© OpenStreetMap contributors</a></li>
+          </ul>
+          <p class="mt-4"><a class="underline font-bold text-foreground" href="/rwc2027">RWC2027の日程・組み合わせへ戻る</a></p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script id="globe-data" type="application/json" set:html={JSON.stringify(globeData)} />
+  <script>
+    import "../../scripts/rwc-globe.ts";
+  </script>
+</Layout>
+
+<style is:global>
+  .globe-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .globe-chips button { font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border-color); background: var(--card-bg); color: var(--text-color); cursor: pointer; }
+  .globe-chips button.on { background: #fbbf24; border-color: #fbbf24; color: #111; }
+  .globe-info h3 { font-size: 13px; font-weight: 800; margin: 14px 0 6px; color: var(--text-color); }
+  .globe-info h3.g-h { font-size: 20px; margin: 0 0 6px; }
+  .globe-info .g-lead { color: color-mix(in srgb, var(--text-color) 72%, transparent); line-height: 1.7; font-size: 13px; }
+  .globe-info .g-lead b { color: var(--text-color); }
+  .globe-info .g-note { color: color-mix(in srgb, var(--text-color) 55%, transparent); font-size: 12px; margin-top: 6px; }
+  .globe-info .g-bar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; margin: 10px 0 6px; }
+  .globe-info .g-lg { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 11px; color: color-mix(in srgb, var(--text-color) 70%, transparent); list-style: none; padding: 0; margin: 0; }
+  .globe-info i, #globe-legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; }
+  .globe-info .g-list { list-style: none; padding: 0; margin: 0; }
+  .globe-info .g-list button { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 6px 4px; border-bottom: 1px solid var(--border-color); font-size: 13px; text-align: left; color: var(--text-color); cursor: pointer; background: none; }
+  .globe-info .g-list button:hover { background: var(--accent-dim); }
+  .globe-info .g-link { font-weight: 700; font-size: 13px; text-decoration: underline; }
+  .globe-info .g-club { border: 1px solid var(--border-color); border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; background: var(--bg-color); }
+  .globe-info .g-club h3 { margin: 0 0 6px; font-size: 15px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+  .globe-info .g-club h3 small { font-size: 11px; font-weight: 600; opacity: .6; margin-left: 6px; }
+  .globe-info .g-club ul { list-style: none; padding: 0; margin: 0; max-height: 260px; overflow-y: auto; }
+  .globe-info .g-club li { display: flex; justify-content: space-between; gap: 10px; padding: 3px 0; font-size: 12.5px; border-bottom: 1px dashed var(--border-color); }
+  .globe-info .g-club li em { font-style: normal; opacity: .6; font-size: 11.5px; text-align: right; }
+  #globe-legend { list-style: none; padding: 0; }
+</style>

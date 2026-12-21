@@ -14,6 +14,7 @@ interface Props {
 	noindex?: boolean;
 	theme?: "l1"; // リーグワン関連ページの赤黒白テーマ
 	lastmod?: string; // ISO 8601 date string, e.g. "2026-04-19"
+	wide?: boolean; // true: 右サイドバーを出さず本文を横幅いっぱいに使う
 }
 
 const {
@@ -25,6 +26,7 @@ const {
 	lastmod,
 	noindex = false,
 	theme: pageTheme,
+	wide = false,
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -186,11 +188,11 @@ const footerLinks: [string, string][] = [
 		</nav>
 
 		<div class="max-w-[1400px] mx-auto px-4 py-8 lg:py-16 overflow-x-hidden">
-			<div class="grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-8 xl:gap-20">
+			<div class={wide ? "grid grid-cols-1 gap-8" : "grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-8 xl:gap-20"}>
 				<main id="main-content" class="min-w-0 w-full">
 					<slot />
 				</main>
-				<div class="hidden lg:block space-y-8">
+				<div class={wide ? "hidden" : "hidden lg:block space-y-8"}>
 					<RightSidebar 
 						type={sidebarType} 
 						activeLeague={activeLeague} 
