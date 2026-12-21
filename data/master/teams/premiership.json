@@ -5,7 +5,7 @@
     "name_ja": "バース・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/bath/squad",
-    "scraped_at": "2026-12-14T08:04:22+09:00",
+    "scraped_at": "2026-12-21T07:54:10+09:00",
     "home_area": "Bath, Somerset, England",
     "home_stadiums": [
       {
@@ -158,7 +158,7 @@
     "name_ja": "ブリストル・ベアーズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/bristol/squad",
-    "scraped_at": "2026-12-14T07:59:19+09:00",
+    "scraped_at": "2026-12-21T07:58:56+09:00",
     "home_area": "Bristol, England",
     "home_stadiums": [
       {
@@ -290,7 +290,7 @@
     "name_ja": "エクセター・チーフス",
     "name_en": null,
     "source_url": "https://all.rugby/club/exeter/squad",
-    "scraped_at": "2026-12-14T08:11:24+09:00",
+    "scraped_at": "2026-12-21T08:05:16+09:00",
     "home_area": "Exeter, Devon, England",
     "home_stadiums": [
       {
@@ -357,7 +357,6 @@
       "ar_ben-smith-",
       "ar_isaac-godfrey",
       "ar_josh-mann",
-      "ar_luke-evans",
       "ar_george-newman",
       "ar_nic-allison",
       "ar_noah-fenton"
@@ -426,7 +425,7 @@
     "name_ja": "グロスター・ラグビー",
     "name_en": null,
     "source_url": "https://all.rugby/club/gloucester/squad",
-    "scraped_at": "2026-12-14T07:54:10+09:00",
+    "scraped_at": "2026-12-21T07:56:42+09:00",
     "home_area": "Gloucester, Gloucestershire, England",
     "home_stadiums": [
       {
@@ -576,7 +575,7 @@
     "name_ja": "ハーレクインズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/harlequins/squad",
-    "scraped_at": "2026-12-14T07:56:53+09:00",
+    "scraped_at": "2026-12-21T07:51:36+09:00",
     "home_area": "Twickenham, London, England",
     "home_stadiums": [
       {
@@ -727,7 +726,7 @@
     "name_ja": "レスター・タイガーズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/leicester/squad",
-    "scraped_at": "2026-12-14T07:49:01+09:00",
+    "scraped_at": "2026-12-21T07:46:39+09:00",
     "home_area": "Leicester, England",
     "home_stadiums": [
       {
@@ -878,7 +877,7 @@
     "name_ja": "ニューカッスル・ファルコンズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/newcastle/squad",
-    "scraped_at": "2026-12-14T08:09:13+09:00",
+    "scraped_at": "2026-12-21T08:07:41+09:00",
     "home_area": "Newcastle upon Tyne, Tyne and Wear, England",
     "home_stadiums": [
       {
@@ -1000,7 +999,7 @@
     "name_ja": "ノーサンプトン・セインツ",
     "name_en": null,
     "source_url": "https://all.rugby/club/northampton/squad",
-    "scraped_at": "2026-12-14T08:06:44+09:00",
+    "scraped_at": "2026-12-21T08:03:14+09:00",
     "home_area": "Northampton, England",
     "home_stadiums": [
       {
@@ -1086,7 +1085,7 @@
     "name_ja": "セール・シャークス",
     "name_en": null,
     "source_url": "https://all.rugby/club/sale/squad",
-    "scraped_at": "2026-12-14T08:01:39+09:00",
+    "scraped_at": "2026-12-21T08:01:04+09:00",
     "home_area": "Barton-upon-Irwell, Salford, England",
     "home_stadiums": [
       {
@@ -1203,7 +1202,7 @@
     "name_ja": "サラセンズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/saracens/squad",
-    "scraped_at": "2026-12-14T07:51:32+09:00",
+    "scraped_at": "2026-12-21T07:49:00+09:00",
     "home_area": "Hendon, Greater London, England",
     "home_stadiums": [
       {
@@ -1262,9 +1261,9 @@
       "ar_sione-va-enuku",
       "ar_jack-bracken",
       "ar_lucio-luna",
-      "ar_max-malins",
       "ar_noah-caluori",
       "ar_rotimi-segun",
+      "ar_max-malins",
       "ar_tobias-elliott",
       "ar_alan-poku",
       "ar_tom-dargan",

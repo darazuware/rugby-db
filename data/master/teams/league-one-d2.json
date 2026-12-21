@@ -5,7 +5,7 @@
     "name_ja": "JR東日本グリーンウォリアーズ東葛",
     "name_en": null,
     "source_url": "https://league-one.jp/team/109",
-    "scraped_at": "2026-12-14T06:43:25+09:00",
+    "scraped_at": "2026-12-21T06:43:09+09:00",
     "home_area": "千葉県我孫子市、柏市、松戸市、流山市、野田市、鎌ケ谷市、白井市、印西市",
     "home_stadiums": [],
     "founded": 1985,
@@ -98,7 +98,7 @@
     "name_ja": "九州電力キューデンヴォルテクス",
     "name_en": null,
     "source_url": "https://league-one.jp/team/110",
-    "scraped_at": "2026-12-14T06:43:25+09:00",
+    "scraped_at": "2026-12-21T06:43:09+09:00",
     "home_area": "福岡市",
     "home_stadiums": [
       {
@@ -146,6 +146,7 @@
       "lo_483706",
       "lo_483696",
       "lo_483690",
+      "lo_520287",
       "lo_483720",
       "lo_483700",
       "lo_483685",
@@ -214,7 +215,7 @@
     "name_ja": "清水建設江東ブルーシャークス",
     "name_en": null,
     "source_url": "https://league-one.jp/team/111",
-    "scraped_at": "2026-12-14T06:43:25+09:00",
+    "scraped_at": "2026-12-21T06:43:09+09:00",
     "home_area": "東京都江東区",
     "home_stadiums": [
       {
@@ -308,7 +309,7 @@
     "name_ja": "豊田自動織機シャトルズ愛知",
     "name_en": null,
     "source_url": "https://league-one.jp/team/112",
-    "scraped_at": "2026-12-14T06:43:25+09:00",
+    "scraped_at": "2026-12-21T06:43:09+09:00",
     "home_area": "愛知県",
     "home_stadiums": [
       {
@@ -427,7 +428,7 @@
     "name_ja": "花園近鉄ライナーズ",
     "name_en": null,
     "source_url": "https://league-one.jp/team/114",
-    "scraped_at": "2026-12-14T06:43:25+09:00",
+    "scraped_at": "2026-12-21T06:43:09+09:00",
     "home_area": "東大阪市、大阪府",
     "home_stadiums": [
       {
@@ -582,7 +583,7 @@
     "name_ja": "レッドハリケーンズ大阪",
     "name_en": null,
     "source_url": "https://league-one.jp/team/116",
-    "scraped_at": "2026-12-14T06:43:25+09:00",
+    "scraped_at": "2026-12-21T06:43:09+09:00",
     "home_area": "大阪府大阪市",
     "home_stadiums": [
       {
@@ -691,7 +692,7 @@
     "name_ja": "川越狭山セコムラガッツ",
     "name_en": null,
     "source_url": "https://league-one.jp/team/118",
-    "scraped_at": "2026-12-14T06:43:25+09:00",
+    "scraped_at": "2026-12-21T06:43:09+09:00",
     "home_area": null,
     "home_stadiums": [],
     "founded": 1985,
@@ -792,7 +793,7 @@
     "name_ja": "マツダスカイアクティブズ広島",
     "name_en": null,
     "source_url": "https://league-one.jp/team/120",
-    "scraped_at": "2026-12-14T06:43:25+09:00",
+    "scraped_at": "2026-12-21T06:43:09+09:00",
     "home_area": null,
     "home_stadiums": [
       {

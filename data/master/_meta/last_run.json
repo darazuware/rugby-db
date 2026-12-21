@@ -1,6 +1,6 @@
 {
   "top14": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
       "players": 1134,
       "teams": 14
@@ -10,7 +10,7 @@
     ]
   },
   "super-rugby": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
       "players": 385,
       "teams": 10
@@ -29,24 +29,29 @@
     ]
   },
   "league-one-d1": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
       "players": 659,
       "teams": 12
     },
     "warnings": [
+      "dup_id_merged: lo_493687 (league-one-d1 内で重複掲載、team_id=lo_team_100 側に統合、lo_team_100 側を除外)",
+      "dup_id_merged: lo_483520 (league-one-d1 内で重複掲載、team_id=lo_team_100 側に統合、lo_team_100 側を除外)",
+      "dup_id_merged: lo_483510 (league-one-d1 内で重複掲載、team_id=lo_team_100 側に統合、lo_team_100 側を除外)",
+      "dup_id_merged: lo_483503 (league-one-d1 内で重複掲載、team_id=lo_team_100 側に統合、lo_team_100 側を除外)",
+      "dup_id_merged: lo_484048 (league-one-d1 内で重複掲載、team_id=lo_team_100 側に統合、lo_team_100 側を除外)",
       "league-one-d1: 出身校19件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['-', 'なし', 'アウテニクワ']）"
     ]
   },
   "national": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
       "players": 1348,
       "teams": 0
     },
     "warnings": [
-      "cross_person: ['jrfu_national_515290', 'lo_484453'] が同一人物候補（name_en+birthdate一致）",
       "cross_person: ['jrfu_national_513731', 'lo_493178'] が同一人物候補（name_en+birthdate一致）",
+      "cross_person: ['jrfu_national_515290', 'lo_484453'] が同一人物候補（name_en+birthdate一致）",
       "jrfu national: 学校名12件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['クボタスピアーズ船橋・東京ベイ', 'コベルコ神戸スティーラーズ', 'トヨタヴェルブリッツ']）",
       "jrfu national: ANTHROPIC_API_KEY未設定のためSonnetフォールバックをスキップ（未判定12件は学校扱いにしない: 所属欄はcareerへ、出身校欄はeducationから除外）",
       "jrfu sevens-national: 学校名19件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['(公財)日本ラグビーフットボール協会 / トヨタヴェルブリッツ', 'ARUKAS QUEEN KUMAGAYA   WOMEN’S RUGBY FOOTBALL CLUB', 'JR東日本グリーンウォリアーズ東葛']）",
@@ -54,7 +59,7 @@
     ]
   },
   "sevens-national": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
       "players": 27,
       "teams": 0
@@ -65,7 +70,7 @@
     ]
   },
   "age-grade": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
       "players": 113,
       "teams": 0
@@ -76,9 +81,9 @@
     ]
   },
   "university": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
-      "players": 1195,
+      "players": 1179,
       "teams": 0
     },
     "warnings": [
@@ -98,6 +103,7 @@
       "university 拓殖大学: 名簿抽出0件（regex/Sonnetいずれも不可。JS描画サイト・フィルタUI経由の可能性）、スキップ",
       "university 白鷗大学: 名簿ページ取得失敗（接続不可/DNS不可/404）、スキップ",
       "university 國學院大學: 名簿ページ取得失敗（接続不可/DNS不可/404）、スキップ",
+      "university 朝鮮大学校: 名簿ページ取得失敗（接続不可/DNS不可/404）、スキップ",
       "university 立命館大学: 名簿抽出0件（regex/Sonnetいずれも不可。JS描画サイト・フィルタUI経由の可能性）、スキップ",
       "university 摂南大学: 名簿抽出0件（regex/Sonnetいずれも不可。JS描画サイト・フィルタUI経由の可能性）、スキップ",
       "university 関西大学: 名簿抽出0件（regex/Sonnetいずれも不可。JS描画サイト・フィルタUI経由の可能性）、スキップ",
@@ -110,7 +116,7 @@
     ]
   },
   "highschool": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
       "players": 400,
       "teams": 0
@@ -140,17 +146,17 @@
     ]
   },
   "urc": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
-      "players": 969,
+      "players": 971,
       "teams": 16
     },
     "warnings": []
   },
   "premiership": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
-      "players": 640,
+      "players": 639,
       "teams": 10
     },
     "warnings": [
@@ -158,9 +164,9 @@
     ]
   },
   "league-one-d2": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
-      "players": 415,
+      "players": 416,
       "teams": 8
     },
     "warnings": [
@@ -168,18 +174,17 @@
     ]
   },
   "league-one-d3": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
       "players": 365,
       "teams": 7
     },
     "warnings": [
-      "league-one-d3: 出身校8件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['なし', 'クイーンズ大ベルファスト', '九州共立']）",
-      "league-one-d3 standings: team=149 の数値欠落のため行を除外"
+      "league-one-d3: 出身校8件を正規表現・辞書・Sonnetいずれでもtype判定できず（例: ['なし', 'クイーンズ大ベルファスト', '九州共立']）"
     ]
   },
   "mlr": {
-    "run_at": "2026-12-14T09:32:06+09:00",
+    "run_at": "2026-12-21T09:26:07+09:00",
     "counts": {
       "players": 199,
       "teams": 6

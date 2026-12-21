@@ -4164,17 +4164,17 @@
       "name_ja": null,
       "team_id": "bayonne"
     },
-    "ar_quentin-lespiaucq": {
-      "id": "ar_quentin-lespiaucq",
-      "name_en": "Quentin LESPIAUCQ",
-      "name_ja": null,
-      "team_id": "la-rochelle"
-    },
     "ar_setareki-toganiyadrava": {
       "id": "ar_setareki-toganiyadrava",
       "name_en": "Setareki TOGANIYADRAVA",
       "name_ja": null,
       "team_id": "perpignan"
+    },
+    "ar_jacques-nguimbous": {
+      "id": "ar_jacques-nguimbous",
+      "name_en": "Jacques NGUIMBOUS",
+      "name_ja": null,
+      "team_id": "bordeaux"
     }
   },
   "super-rugby": {
@@ -7855,6 +7855,12 @@
       "name_en": "Zac NEARCHOU",
       "name_ja": null,
       "team_id": "northampton"
+    },
+    "ar_luke-evans": {
+      "id": "ar_luke-evans",
+      "name_en": "Luke EVANS",
+      "name_ja": null,
+      "team_id": "exeter"
     }
   },
   "national": {
@@ -10213,6 +10219,114 @@
       "id": "univ_東京大学__桑田昴",
       "name_en": null,
       "name_ja": "桑田 昴",
+      "team_id": null
+    },
+    "univ_専修大学__今崎仁": {
+      "id": "univ_専修大学__今崎仁",
+      "name_en": null,
+      "name_ja": "今崎 仁",
+      "team_id": null
+    },
+    "univ_日本体育大学__小渡颯斗": {
+      "id": "univ_日本体育大学__小渡颯斗",
+      "name_en": null,
+      "name_ja": "小渡　颯斗",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__呂秀東": {
+      "id": "univ_朝鮮大学校__呂秀東",
+      "name_en": null,
+      "name_ja": "呂　秀東",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__夫善紀": {
+      "id": "univ_朝鮮大学校__夫善紀",
+      "name_en": null,
+      "name_ja": "夫　善紀",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__姜翔暁": {
+      "id": "univ_朝鮮大学校__姜翔暁",
+      "name_en": null,
+      "name_ja": "姜　翔暁",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__宋将輝": {
+      "id": "univ_朝鮮大学校__宋将輝",
+      "name_en": null,
+      "name_ja": "宋　将輝",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__朴理貴": {
+      "id": "univ_朝鮮大学校__朴理貴",
+      "name_en": null,
+      "name_ja": "朴　理貴",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__李博寿": {
+      "id": "univ_朝鮮大学校__李博寿",
+      "name_en": null,
+      "name_ja": "李　博寿",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__李智成": {
+      "id": "univ_朝鮮大学校__李智成",
+      "name_en": null,
+      "name_ja": "李　智成",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__李豪純": {
+      "id": "univ_朝鮮大学校__李豪純",
+      "name_en": null,
+      "name_ja": "李　豪純",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__権熙燮": {
+      "id": "univ_朝鮮大学校__権熙燮",
+      "name_en": null,
+      "name_ja": "権　熙燮",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__裵柄賢": {
+      "id": "univ_朝鮮大学校__裵柄賢",
+      "name_en": null,
+      "name_ja": "裵　柄賢",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__許龍旭": {
+      "id": "univ_朝鮮大学校__許龍旭",
+      "name_en": null,
+      "name_ja": "許　龍旭",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__郭仙和": {
+      "id": "univ_朝鮮大学校__郭仙和",
+      "name_en": null,
+      "name_ja": "郭　仙和",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__金忠孝": {
+      "id": "univ_朝鮮大学校__金忠孝",
+      "name_en": null,
+      "name_ja": "金　忠孝",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__金昇志": {
+      "id": "univ_朝鮮大学校__金昇志",
+      "name_en": null,
+      "name_ja": "金　昇志",
+      "team_id": null
+    },
+    "univ_朝鮮大学校__金誠宇": {
+      "id": "univ_朝鮮大学校__金誠宇",
+      "name_en": null,
+      "name_ja": "金　誠宇",
+      "team_id": null
+    },
+    "univ_東京大学__須藤哲之介": {
+      "id": "univ_東京大学__須藤哲之介",
+      "name_en": null,
+      "name_ja": "須藤 哲之介",
       "team_id": null
     }
   },
