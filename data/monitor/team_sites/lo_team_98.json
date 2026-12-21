@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-20T20:02:29+09:00",
+  "checked_at": "2026-12-21T13:14:26+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "06eb4c7edc9f5a6f"
+      "hash": "2e0f92083a7890f3"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "7b8cddebe21f11cb"
+      "hash": "14746c04b61a62a3"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3325",
+      "title": "2026.12.21[MON] TEAM 負傷による選手の長期欠場のお知らせ",
+      "date": "2026-12-21"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3324",
       "title": "2026.12.19[SAT] TICKET 12/20(日)の三菱重工相模原ダイナボアーズ戦の当日券販売について",
@@ -106,11 +111,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3301",
       "title": "EVENT 2026/12/5 1/16(土)はピッチで楽しもう！＜レヴズスポーツパーク＞を開催",
       "date": "2026-12-05"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3267",
-      "title": "2026.12.4[FRI] EVENT アイスタ初！先着10,000名様に〈ONE SHIZUOKA シャツ〉をプレゼント！",
-      "date": "2026-12-04"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3299",

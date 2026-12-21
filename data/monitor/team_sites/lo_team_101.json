@@ -3,28 +3,38 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-20T20:02:29+09:00",
+  "checked_at": "2026-12-21T13:14:26+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "0344a46c2d7d4afb"
+      "hash": "496ea8c9100e4fc9"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "722d77cd5bf5d9c5"
+      "hash": "4a9d8f9977dc2a7e"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
-      "hash": "ec4b7f38f51d6c6a"
+      "hash": "78c86e6b02d17c67"
     },
     {
       "url": "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/",
-      "hash": "e18f5cc62c175c53"
+      "hash": "3e31e3606d475207"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37781/",
+      "title": "2026/12/21 普及 【レポート】多可町立八千代小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://www.kobesteelers.com/interview/post37826/",
+      "title": "2026/12/21 チーム 【試合レポート】12月20日(日) NTTリーグワン2026-27 第2節リコーブラックラムズ東京戦",
+      "date": "2026-12-21"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37808/",
       "title": "2026/12/18 チケット 1月16日(土) 横浜キヤノンイーグルス戦 地下駐車場チケットの販売について",
@@ -224,16 +234,6 @@
       "url": "https://www.kobesteelers.com/news/post37196/",
       "title": "2026/12/4 チケット 謹賀新年！「おみくじシート」販売のお知らせ",
       "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37182/",
-      "title": "2026/12/4 イベント・地域連携 【レポート】11月28日(土)「新長田1番街商店街50周年イベント」に参加しました",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37236/",
-      "title": "2026/12/3 メディア 12月4日(金)Kiss FM KOBE「トライ！コベルコ神戸スティーラーズ」コーナー再開のお知らせ",
-      "date": "2026-12-03"
     },
     {
       "url": "https://www.kobesteelers.com/news/post36881/",

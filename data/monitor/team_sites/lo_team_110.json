@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-20T20:02:29+09:00",
+  "checked_at": "2026-12-21T13:14:26+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "b2c8ba4634fdfb47"
+      "hash": "44a4d28dc1a21cc6"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "0ffdad0e97965710"
+      "hash": "7846537fa8dbc7e2"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kyudenvoltex.com/news/1035",
+      "title": "試合情報 2026年12月21日 NEW 【トレーニングマッチ】12/26(土)ルリーロ福岡戦のお知らせ",
+      "date": "2026-12-21"
+    },
     {
       "url": "https://www.kyudenvoltex.com/news/1030",
       "title": "チケット・ 試合情報",
@@ -29,7 +34,7 @@
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1036",
-      "title": "お知らせ 2026年12月18日 NEW 北九州市を表敬訪問いたしました",
+      "title": "お知らせ 2026年12月18日 北九州市を表敬訪問いたしました",
       "date": "2026-12-18"
     },
     {
@@ -176,11 +181,6 @@
       "url": "https://www.kyudenvoltex.com/news/981",
       "title": "試合情報 2026年04月30日 【リーグワン | 最終節】5/9(土)日野レッドドルフィンズ戦のお知らせ(4/30更新)",
       "date": "2026-04-30"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/982",
-      "title": "試合情報 2026年04月27日 【リーグワン | ビジター】5/2(土)清水建設江東ブルーシャークス戦のお知らせ",
-      "date": "2026-04-27"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/950",

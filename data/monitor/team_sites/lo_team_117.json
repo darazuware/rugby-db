@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "クリタウォーターガッシュ昭島",
   "official_url": "https://www.kurita-watergush.jp/",
-  "checked_at": "2026-12-20T20:02:29+09:00",
+  "checked_at": "2026-12-21T13:14:26+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kurita-watergush.jp/",
-      "hash": "c84996623b5f7203"
+      "hash": "13eab8fba866e777"
     },
     {
       "url": "https://www.kurita-watergush.jp/news/",
-      "hash": "a58094c06e3b7856"
+      "hash": "d73a999814f424b2"
     }
   ],
   "items": [
@@ -36,6 +36,16 @@
       "url": "https://www.kurita-watergush.jp/game/20270109-wg%e6%98%ad%e5%b3%b6-vs%e9%87%9c%e7%9f%b3sw/",
       "title": "このゲームの詳細情報はこちら",
       "date": "2027-01-09"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/category/news/",
+      "title": "お知らせ",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://www.kurita-watergush.jp/20261221-2/",
+      "title": "お知らせ 2026/12/21 第3節1月9日(土) 日本製鉄釜石シーウェイブス戦 ホストゲームイベントのご案内",
+      "date": "2026-12-21"
     },
     {
       "url": "https://www.kurita-watergush.jp/category/community/",
@@ -71,11 +81,6 @@
       "url": "https://www.kurita-watergush.jp/20261211-2/",
       "title": "私とWATER GUSH #49 オスカー・コラー SO 新天地で挑む新たな挑戦 2026/12/11",
       "date": "2026-12-11"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/category/news/",
-      "title": "お知らせ",
-      "date": "2026-12-10"
     },
     {
       "url": "https://www.kurita-watergush.jp/20261210-3/",
@@ -174,7 +179,7 @@
     },
     {
       "url": "https://www.kurita-watergush.jp/20261120-3/",
-      "title": "お知らせ 2026/11/20 11月28日（土）プレシーズンマッチ 中国電力レッドレグリオンズ戦イベントのご案内（※11月28日更新）",
+      "title": "お知らせ 公開日：2026/11/20 11月28日（土）プレシーズンマッチ 中国電力レッドレグリオンズ戦イベントのご案内（※11月28日更新） ■タイムスケジュールについて 11:00 開場予定 12:00 KO ※昭島市産業まつり連携イベント「親子でタグラグビ… 続きを読む",
       "date": "2026-11-20"
     },
     {
@@ -241,11 +246,6 @@
       "url": "https://www.kurita-watergush.jp/20261108-2/",
       "title": "私とウォーターガッシュ 公開日：2026/11/08 私とWATER GUSH #25 大谷晃生 PR 仕事もラグビーも、全力で。 今回の”私とWATER GUSH”は今シーズンで2年目を迎えるPRの大谷晃生選手。ポジションはプロップ。ラグビーと… 続きを読む",
       "date": "2026-11-08"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/20261106-2/",
-      "title": "私とウォーターガッシュ 公開日：2026/11/06 私とWATER GUSH #23 中村翔 SH ラグビーへの純粋な愛と覚悟 今回の”私とWATER GUSH”は2021年9月に入社し今年で6年目を迎えるベテランの中村翔選手。幼稚園のころから… 続きを読む",
-      "date": "2026-11-06"
     }
   ]
 }
