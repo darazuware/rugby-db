@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T19:05:23+09:00",
+  "checked_at": "2026-12-21T11:07:36+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6420",
+          "title": "お知らせ 一般社団法人ジャパンラグビーリーグワン 令和8年熊本地震に伴う支援募金 寄付金額のお知らせ 2026.12.21",
+          "date": "2026-12-21",
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6382",
+          "title": "お知らせ 2026-27シーズン 累計入場者数（2026.12.20更新） 2026.12.21",
+          "date": "2026-12-20",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
