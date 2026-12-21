@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "トヨタヴェルブリッツ",
   "official_url": "https://verblitz.toyotatimes-sports.toyota/",
-  "checked_at": "2026-12-21T13:14:26+09:00",
+  "checked_at": "2026-12-21T20:02:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/",
-      "hash": "155660a7a64300f5"
+      "hash": "c48df204874df213"
     }
   ],
   "items": [
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4464/",
+      "title": "2026.12.21 Round 2 Match Report vs Kubota Spears Funabashi Tokyo Bay",
+      "date": "2026-12-21"
+    },
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4463/",
       "title": "2026.12.20 コラム 第2節マッチレポート",
@@ -46,11 +51,6 @@
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4459/",
       "title": "2026.12.17 Round 2 Preview vs Kubota Spears Funabashi Tokyo Bay",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4458/",
-      "title": "2026.12.17 コラム 第2節プレビュー 「毎週絶対に成長を止めない」（SH茂野海人）",
       "date": "2026-12-17"
     },
     {

@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-21T13:14:26+09:00",
+  "checked_at": "2026-12-21T20:02:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "2e0f92083a7890f3"
+      "hash": "fc1d18808b703197"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "14746c04b61a62a3"
+      "hash": "339047150f8ca458"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3329",
+      "title": "2026.12.21[MON] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（12/14～12/18）",
+      "date": "2026-12-21"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3325",
       "title": "2026.12.21[MON] TEAM 負傷による選手の長期欠場のお知らせ",

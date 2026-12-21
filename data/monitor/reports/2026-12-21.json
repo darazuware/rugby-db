@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T13:14:26+09:00",
+  "checked_at": "2026-12-21T20:02:58+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -23,14 +23,8 @@
       "item_count": 60,
       "new_items": [
         {
-          "url": "https://www.kobesteelers.com/news/post37781/",
-          "title": "2026/12/21 普及 【レポート】多可町立八千代小学校でタグラグビー教室を実施しました",
-          "date": "2026-12-21",
-          "category": null
-        },
-        {
-          "url": "https://www.kobesteelers.com/interview/post37826/",
-          "title": "2026/12/21 チーム 【試合レポート】12月20日(日) NTTリーグワン2026-27 第2節リコーブラックラムズ東京戦",
+          "url": "https://www.kobesteelers.com/news/post37840/",
+          "title": "2026/12/21 イベント・地域連携 【ビジターゲームイベントレポート】12月20日(日) NTTリーグワン2026-27 第2節 リコーブラックラムズ東京戦",
           "date": "2026-12-21",
           "category": null
         }
@@ -52,9 +46,7 @@
       "first_run": false,
       "item_count": 36,
       "new_items": [],
-      "changed_pages": [
-        "https://panasonic.co.jp/sports/wildknights/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -79,15 +71,9 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4463/",
-          "title": "2026.12.20 コラム 第2節マッチレポート",
-          "date": "2026-12-20",
-          "category": null
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4462/",
-          "title": "2026.12.19 コラム ミライマッチ第1戦レポート",
-          "date": "2026-12-19",
+          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4464/",
+          "title": "2026.12.21 Round 2 Match Report vs Kubota Spears Funabashi Tokyo Bay",
+          "date": "2026-12-21",
           "category": null
         }
       ],
@@ -105,9 +91,7 @@
       "first_run": false,
       "item_count": 28,
       "new_items": [],
-      "changed_pages": [
-        "https://www.honda-heat.jp/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -148,9 +132,7 @@
       "first_run": false,
       "item_count": 5,
       "new_items": [],
-      "changed_pages": [
-        "https://blackrams-tokyo.com/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -161,18 +143,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 60,
-      "new_items": [
-        {
-          "url": "https://www.kubota-spears.com/calendar/league01/2026/1219/1430_00.html",
-          "title": "2026.12.21 ニュース・トピックス",
-          "date": "2026-12-21",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.kubota-spears.com/",
-        "https://www.kubota-spears.com/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -182,13 +154,13 @@
       "official_url": "https://www.shizuoka-bluerevs.com",
       "status": "ok",
       "first_run": false,
-      "item_count": 29,
+      "item_count": 30,
       "new_items": [
         {
-          "url": "https://www.shizuoka-bluerevs.com/news/3325",
-          "title": "2026.12.21[MON] TEAM 負傷による選手の長期欠場のお知らせ",
+          "url": "https://www.shizuoka-bluerevs.com/news/3329",
+          "title": "2026.12.21[MON] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（12/14～12/18）",
           "date": "2026-12-21",
-          "category": "injury"
+          "category": null
         }
       ],
       "changed_pages": [
@@ -206,7 +178,10 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://www.suntory.co.jp/culture-sports/sungoliath/",
+        "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html"
+      ],
       "rename_signals": []
     },
     {
@@ -216,9 +191,25 @@
       "official_url": "https://www.jreast.co.jp/greenwarriors/",
       "status": "ok",
       "first_run": false,
-      "item_count": 46,
-      "new_items": [],
-      "changed_pages": [],
+      "item_count": 44,
+      "new_items": [
+        {
+          "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2027-01-10/",
+          "title": "STOP 2 Latest result 試合結果 ジャパン ラグビーリーグワン グリーンウォリアーズ東葛の得点 45 2026 12.13 九州電力キューデンヴォルテクスの得点 36 前半 31 - 対 12 後半 14 - 対 24 結果詳細",
+          "date": "2027-01-10",
+          "category": null
+        },
+        {
+          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1221-01/",
+          "title": "EVENT グリウォリ電車 ADトレイン延長のお知らせ 2026.12.21",
+          "date": "2026-12-21",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.jreast.co.jp/greenwarriors/",
+        "https://www.jreast.co.jp/greenwarriors/news/2026/"
+      ],
       "rename_signals": []
     },
     {
@@ -229,17 +220,9 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://www.kyudenvoltex.com/news/1035",
-          "title": "試合情報 2026年12月21日 NEW 【トレーニングマッチ】12/26(土)ルリーロ福岡戦のお知らせ",
-          "date": "2026-12-21",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
-        "https://www.kyudenvoltex.com/",
-        "https://www.kyudenvoltex.com/news/"
+        "https://www.kyudenvoltex.com/"
       ],
       "rename_signals": []
     },
@@ -251,11 +234,16 @@
       "status": "ok",
       "first_run": false,
       "item_count": 48,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://blue-sharks.jp/schedule-and-result/2026/12/27342/",
+          "title": "試合情報",
+          "date": "2026-12-27",
+          "category": null
+        }
+      ],
       "changed_pages": [
-        "https://blue-sharks.jp/",
-        "https://blue-sharks.jp/topics/",
-        "https://blue-sharks.jp/category/news/"
+        "https://blue-sharks.jp/"
       ],
       "rename_signals": []
     },
@@ -267,9 +255,17 @@
       "status": "ok",
       "first_run": false,
       "item_count": 8,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://shuttles-aichi.com/news/2026-12-19%e5%9c%9f%e7%ac%ac2%e7%af%80%e3%83%95%e3%82%a9%e3%83%88%e3%82%ae%e3%83%a3%e3%83%a9%e3%83%aa%e3%83%bc/",
+          "title": "フォトギャラリー 26年12月21日 2026/12/19(土)第2節フォトギャラリー",
+          "date": "2026-12-19",
+          "category": null
+        }
+      ],
       "changed_pages": [
-        "https://shuttles-aichi.com/"
+        "https://shuttles-aichi.com/",
+        "https://shuttles-aichi.com/news/"
       ],
       "rename_signals": []
     },
@@ -283,9 +279,7 @@
       "item_count": 30,
       "new_items": [],
       "changed_pages": [
-        "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/",
-        "https://hanazono-liners.jp/2026/12/11/news/"
+        "https://hanazono-liners.jp/"
       ],
       "rename_signals": []
     },
@@ -297,9 +291,23 @@
       "status": "ok",
       "first_run": false,
       "item_count": 41,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://docomo-rugby.jp/news/detail.html?id=9059",
+          "title": "お知らせ 2026年12月21日 【無料ご招待】 第5節1月23日（土） 「CRTM 紅蒼燃ゆる魂のトライ」開催決定",
+          "date": "2026-12-21",
+          "category": null
+        },
+        {
+          "url": "https://docomo-rugby.jp/game/report.html?id=339",
+          "title": "試合情報 2026年12月21日 【NTT JAPAN RUGBY LEAGUE ONE 2026-27 DIVISION 2】第2節 清水建設江東ブルーシャークス",
+          "date": "2026-12-21",
+          "category": null
+        }
+      ],
       "changed_pages": [
-        "https://docomo-rugby.jp/"
+        "https://docomo-rugby.jp/",
+        "https://docomo-rugby.jp/news/"
       ],
       "rename_signals": []
     },
@@ -311,14 +319,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 46,
-      "new_items": [
-        {
-          "url": "https://www.kurita-watergush.jp/20261221-2/",
-          "title": "お知らせ 2026/12/21 第3節1月9日(土) 日本製鉄釜石シーウェイブス戦 ホストゲームイベントのご案内",
-          "date": "2026-12-21",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.kurita-watergush.jp/",
         "https://www.kurita-watergush.jp/news/"
@@ -394,15 +395,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "ヤマハ静岡ブルーレヴズ",
-      "url": "https://www.shizuoka-bluerevs.com/news/3325",
-      "title": "2026.12.21[MON] TEAM 負傷による選手の長期欠場のお知らせ",
-      "date": "2026-12-21",
-      "category": "injury"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "川越狭山セコムラガッツ: official_url 未設定（discover を先に実行）",

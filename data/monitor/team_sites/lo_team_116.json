@@ -3,20 +3,30 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-21T13:14:26+09:00",
+  "checked_at": "2026-12-21T20:02:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "77338bca2f0d459b"
+      "hash": "9620470df68cdc51"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "2579de9a53196879"
+      "hash": "409054110fe96ff7"
     }
   ],
   "items": [
+    {
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9059",
+      "title": "お知らせ 2026年12月21日 【無料ご招待】 第5節1月23日（土） 「CRTM 紅蒼燃ゆる魂のトライ」開催決定",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://docomo-rugby.jp/game/report.html?id=339",
+      "title": "試合情報 2026年12月21日 【NTT JAPAN RUGBY LEAGUE ONE 2026-27 DIVISION 2】第2節 清水建設江東ブルーシャークス",
+      "date": "2026-12-21"
+    },
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=9056",
       "title": "お知らせ 2026年12月19日 DIVISION 2ホストゲーム史上最多入場者数を記録！",
@@ -211,16 +221,6 @@
       "url": "https://docomo-rugby.jp/news/detail.html?id=8953",
       "title": "お知らせ 2026年10月23日 2026-27シーズン ホストゲーム開幕戦（12月19日（土）CENTRALプ レミアムマッチ）特設サイト公開のお知らせ",
       "date": "2026-10-23"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8946",
-      "title": "お知らせ 2026年10月23日 有料会員向けチケット先行販売開始日決定のお知らせ",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8941",
-      "title": "お知らせ 2026年10月22日 有料会員向けチケット先行販売開始延期のお知らせ",
-      "date": "2026-10-22"
     }
   ]
 }

@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-21T13:14:26+09:00",
+  "checked_at": "2026-12-21T20:02:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "33faa327218a4206"
+      "hash": "2b9cdf4279f940e9"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "3c8b51bc58cf7c13"
+      "hash": "afe4956873debf08"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r3yhgfs.html",
+      "title": "2026年 12月21日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 東京サントリーサンゴリアスvsコベルコ神戸スティーラーズ戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 ※山梨開催ホストゲーム ■試…",
+      "date": "2026-12-21"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r2ycenv.html",
       "title": "2026年 12月20日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 2 vs 横浜キヤノンイーグルス 試合結果",
@@ -36,11 +41,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/sgsmcsbms.html",
       "title": "2026年 12月15日 学生との取り組みがプロジェクトに！「サンゴリアス×学生 スポーツマーケティングチャレンジ supported by マインドシェア」始動のお知らせ 2026-27シーズンでは4試合において学生との連携企画を実施 いつも東京サントリーサンゴリアスへの温かいご…",
       "date": "2026-12-15"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r3yhgfs.html",
-      "title": "2026年 12月14日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 東京サントリーサンゴリアスvsコベルコ神戸スティーラーズ戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第3節 ※山梨開催ホストゲーム ■試…",
-      "date": "2026-12-14"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r2fs.html",

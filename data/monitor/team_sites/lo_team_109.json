@@ -3,33 +3,42 @@
   "league": "league-one-d2",
   "name": "JR東日本グリーンウォリアーズ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-21T13:14:26+09:00",
+  "checked_at": "2026-12-21T20:02:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "8f1c7ce90088cce1"
+      "hash": "9eec3e7b938f7d00"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "5c769b167d80ed61"
+      "hash": "8a83dec627a32ad6"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/",
+      "hash": "5cfda07c241de100"
     }
   ],
   "items": [
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2027-01-10/",
+      "title": "STOP 2 Latest result 試合結果 ジャパン ラグビーリーグワン グリーンウォリアーズ東葛の得点 45 2026 12.13 九州電力キューデンヴォルテクスの得点 36 前半 31 - 対 12 後半 14 - 対 24 結果詳細",
+      "date": "2027-01-10"
+    },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-27/",
       "title": "試合情報",
       "date": "2026-12-27"
     },
     {
-      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1218-01/",
-      "title": "TEAM 2026-27シーズンの新加入選手（追加）のお知らせ 2026.12.18",
-      "date": "2026-12-18"
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1221-01/",
+      "title": "EVENT グリウォリ電車 ADトレイン延長のお知らせ 2026.12.21",
+      "date": "2026-12-21"
     },
     {
-      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/#2026-12-18-01",
-      "title": "TEAM オフィシャルオンラインストアのサイトメンテナンスについて(終了しました) 2026.12.18",
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1218-01/",
+      "title": "TEAM 2026-27シーズンの新加入選手（追加）のお知らせ 2026.12.18",
       "date": "2026-12-18"
     },
     {
@@ -134,18 +143,8 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1027-01/",
-      "title": "EVENT ふるさと田中みこし祭り 2026.10.28",
+      "title": "記事の詳細を見る",
       "date": "2026-10-28"
-    },
-    {
-      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/#2026-10-23-01",
-      "title": "TICKET 【重要】開幕戦(第1節・九州KV戦)のチケット販売延期について 2026.10.23",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/#2026-10-22-01",
-      "title": "TEAM オフィシャルサイトお問合せフォームの停止について 2026.10.22",
-      "date": "2026-10-22"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1021-01/",
@@ -179,7 +178,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1007-01/",
-      "title": "記事の詳細を見る",
+      "title": "TEAM 2026-27シーズンの新加入スタッフ（追加）および退団スタッフのお知らせ 2026.10.08",
       "date": "2026-10-08"
     },
     {
@@ -219,7 +218,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0828-01/",
-      "title": "記事の詳細を見る",
+      "title": "TEAM 2026-27シーズンの新加入選手（追加）および新加入スタッフ（追加）のお知らせ 2026.08.28",
       "date": "2026-08-28"
     },
     {
@@ -236,11 +235,6 @@
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0807-01/",
       "title": "記事の詳細を見る",
       "date": "2026-08-07"
-    },
-    {
-      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0710-01/",
-      "title": "記事の詳細を見る",
-      "date": "2026-07-28"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/#2026-07-21-01",

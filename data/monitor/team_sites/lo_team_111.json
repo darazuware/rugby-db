@@ -3,13 +3,13 @@
   "league": "league-one-d2",
   "name": "清水建設江東ブルーシャークス",
   "official_url": "https://blue-sharks.jp/",
-  "checked_at": "2026-12-21T13:14:26+09:00",
+  "checked_at": "2026-12-21T20:02:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blue-sharks.jp/",
-      "hash": "4579552d12f79b9f"
+      "hash": "3f98e94ed1c9e4f9"
     },
     {
       "url": "https://blue-sharks.jp/topics/",
@@ -157,6 +157,11 @@
       "date": "2027-01-09"
     },
     {
+      "url": "https://blue-sharks.jp/schedule-and-result/2026/12/27342/",
+      "title": "試合情報",
+      "date": "2026-12-27"
+    },
+    {
       "url": "https://blue-sharks.jp/news/2026/12/27257/",
       "title": "2026-27シーズンパートナー・コスモヘルス株式会社と連携し、ペットボトルキャップ回収プロジェクト「BLUE SHARKS CAP TRY PROJECT」を始動",
       "date": "2026-12-27"
@@ -168,7 +173,7 @@
     },
     {
       "url": "https://blue-sharks.jp/match-report/2026/12/27297/",
-      "title": "マッチレポート",
+      "title": "◇豊田自動織機シャトルズ愛知戦マッチレポート",
       "date": "2026-12-27"
     },
     {
@@ -179,7 +184,7 @@
     {
       "url": "https://blue-sharks.jp/tickets/",
       "title": "チケット情報",
-      "date": "2026-12-12"
+      "date": "2026-12-19"
     },
     {
       "url": "https://blue-sharks.jp/game-guide/2026-12-12-%e6%b5%b7%e5%b9%95%e6%88%a6/",
@@ -214,11 +219,6 @@
     {
       "url": "https://blue-sharks.jp/news/2026/11/26456/",
       "title": "清水建設江東ブルーシャークス 2026-27シーズンパートナー決定のお知らせ",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://blue-sharks.jp/match-report/2026/11/26480/",
-      "title": "◇JR東日本グリーンウォリアーズ東葛戦マッチレポート",
       "date": "2026-11-26"
     },
     {

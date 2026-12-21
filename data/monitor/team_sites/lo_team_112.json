@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "豊田自動織機シャトルズ愛知",
   "official_url": "https://shuttles-aichi.com/",
-  "checked_at": "2026-12-21T13:14:26+09:00",
+  "checked_at": "2026-12-21T20:02:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://shuttles-aichi.com/",
-      "hash": "5b16d82ddf187c24"
+      "hash": "b810d1f4cdfad714"
     },
     {
       "url": "https://shuttles-aichi.com/news/",
-      "hash": "65d35a38efdf0d2a"
+      "hash": "c7484ac5e6a3d4bd"
     }
   ],
   "items": [
@@ -38,14 +38,14 @@
       "date": "2026-12-19"
     },
     {
-      "url": "https://shuttles-aichi.com/news/",
-      "title": "ニュース一覧",
+      "url": "https://shuttles-aichi.com/news/2026-12-19%e5%9c%9f%e7%ac%ac2%e7%af%80%e3%83%95%e3%82%a9%e3%83%88%e3%82%ae%e3%83%a3%e3%83%a9%e3%83%aa%e3%83%bc/",
+      "title": "フォトギャラリー 26年12月21日 2026/12/19(土)第2節フォトギャラリー",
       "date": "2026-12-19"
     },
     {
-      "url": "https://shuttles-aichi.com/news/members-participating-in-the-match-vs-shimizu-kensetsu-koto-blue-sharks-on-saturday-12-12-2026/",
-      "title": "お知らせ 26年12月10日 2026/12/12(土) vs清水建設江東ブルーシャークス出場メンバー",
-      "date": "2026-12-12"
+      "url": "https://shuttles-aichi.com/news/",
+      "title": "ニュース一覧",
+      "date": "2026-12-19"
     },
     {
       "url": "https://shuttles-aichi.com/news/december-12-2026-sat-round-1-photo-gallery/",

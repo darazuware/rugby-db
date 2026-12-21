@@ -3,28 +3,33 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-21T13:14:26+09:00",
+  "checked_at": "2026-12-21T20:02:58+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "496ea8c9100e4fc9"
+      "hash": "29938d6e8c314c8b"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "4a9d8f9977dc2a7e"
+      "hash": "8d2d7def424462b8"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
-      "hash": "78c86e6b02d17c67"
+      "hash": "cfa40b85296b13e9"
     },
     {
       "url": "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/",
-      "hash": "3e31e3606d475207"
+      "hash": "f3d5f89e12459d07"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37840/",
+      "title": "2026/12/21 イベント・地域連携 【ビジターゲームイベントレポート】12月20日(日) NTTリーグワン2026-27 第2節 リコーブラックラムズ東京戦",
+      "date": "2026-12-21"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37781/",
       "title": "2026/12/21 普及 【レポート】多可町立八千代小学校でタグラグビー教室を実施しました",
@@ -228,11 +233,6 @@
     {
       "url": "https://www.kobesteelers.com/news/post37249/",
       "title": "2026/12/4 イベント・地域連携 NTTリーグワン2026-27の開幕に向け、兵庫県・神戸市・神戸新聞社を表敬訪問しました",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37196/",
-      "title": "2026/12/4 チケット 謹賀新年！「おみくじシート」販売のお知らせ",
       "date": "2026-12-04"
     },
     {
