@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T13:07:18+09:00",
+  "checked_at": "2026-12-21T15:12:45+09:00",
   "teams": [],
   "sources": [
     {
@@ -19,21 +19,16 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://www.rugby-japan.jp/news/54325",
-          "title": "（12/21更新）第32回全国ジュニアラグビーフットボール大会 開催のお知らせ 2026.12.21 （月） 中学 普及育成 全国ジュニア大会 男子 女子",
-          "date": "2026-12-21",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
       "key": "pnc",
       "name": "パシフィック・ネーションズカップ（World Rugby）",
       "url": "https://www.world.rugby/news",
-      "status": "unreachable",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 0,
       "new_items": [],
       "rename_signals": []
     }
@@ -41,6 +36,6 @@
   "highlights": [],
   "league_rename_news": [],
   "warnings": [
-    "パシフィック・ネーションズカップ（World Rugby）: ニュース一覧を取得できない"
+    "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
   ]
 }
