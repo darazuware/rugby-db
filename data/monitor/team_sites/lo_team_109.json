@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "JR東日本グリーンウォリアーズ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-21T20:02:58+09:00",
+  "checked_at": "2026-12-22T13:13:20+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "9eec3e7b938f7d00"
+      "hash": "9c91be2ad1367cca"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "8a83dec627a32ad6"
+      "hash": "4803662afdb0898d"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/",
-      "hash": "5cfda07c241de100"
+      "hash": "cd583160a09997aa"
     }
   ],
   "items": [
@@ -33,7 +33,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1221-01/",
-      "title": "EVENT グリウォリ電車 ADトレイン延長のお知らせ 2026.12.21",
+      "title": "EVENT グリウォリ電車 ADトレイン期間延長のお知らせ 2026.12.21",
       "date": "2026-12-21"
     },
     {
