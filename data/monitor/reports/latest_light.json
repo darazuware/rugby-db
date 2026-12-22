@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T11:07:38+09:00",
+  "checked_at": "2026-12-22T13:06:19+09:00",
   "teams": [],
   "sources": [
     {
@@ -19,7 +19,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54392",
+          "title": "2026年度奈良県女子活動拠点事業「NARAラグビーガールズフェス」開催のお知らせ 2026.12.22 （火） 女子",
+          "date": "2026-12-22",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
