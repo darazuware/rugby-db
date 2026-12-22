@@ -54,7 +54,7 @@ const posJa: Record<string, string> = {
 
 // クラブ一覧（座標あり・選手が1人以上いるもの）
 const usedClubs = new Set<string>();
-for (const v of Object.values(sd.countries) as any[]) for (const p of v.players) if (p.team_id && geo.clubs[p.team_id]) usedClubs.add(p.team_id);
+for (const v of Object.values(sd.countries) as any[]) for (const p of v.players) if (p.team_id && geo.clubs[p.team_id] && teamMeta.has(p.team_id)) usedClubs.add(p.team_id);
 const clubs = [...usedClubs].map((id) => {
   const m = teamMeta.get(id)!;
   return { id, name: m.name ?? fallbackName[id] ?? id, league: m.league, lat: geo.clubs[id].lat, lng: geo.clubs[id].lng };
@@ -65,7 +65,7 @@ const nations = cfg
   .filter((c) => sd.countries[c.slug] && geo.nations[c.slug])
   .map((c) => {
     const v = sd.countries[c.slug];
-    const mappedPlayers = v.players.filter((p: any) => p.team_id && geo.clubs[p.team_id]);
+    const mappedPlayers = v.players.filter((p: any) => p.team_id && usedClubs.has(p.team_id));
     const byLeague: Record<string, number> = {};
     for (const p of mappedPlayers) byLeague[p.league] = (byLeague[p.league] ?? 0) + 1;
     return {
