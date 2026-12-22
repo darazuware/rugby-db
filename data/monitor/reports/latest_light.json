@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T13:06:19+09:00",
+  "checked_at": "2026-12-22T15:09:54+09:00",
   "teams": [],
   "sources": [
     {
@@ -21,10 +21,10 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://www.rugby-japan.jp/news/54392",
-          "title": "2026年度奈良県女子活動拠点事業「NARAラグビーガールズフェス」開催のお知らせ 2026.12.22 （火） 女子",
+          "url": "https://www.rugby-japan.jp/news/54393",
+          "title": "【男子セブンズ日本代表コラム】 ラストゲームで有終の美を飾るもアジア王座は逃したシーズン回顧、そしてオリンピックにかける思い 2026.12.22 （火） 男子セブンズ日本代表 セブンズ 日本代表コラムシリーズ 男子セブンズ",
           "date": "2026-12-22",
-          "category": null
+          "category": "squad"
         }
       ],
       "rename_signals": []
@@ -40,7 +40,15 @@
       "rename_signals": []
     }
   ],
-  "highlights": [],
+  "highlights": [
+    {
+      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
+      "url": "https://www.rugby-japan.jp/news/54393",
+      "title": "【男子セブンズ日本代表コラム】 ラストゲームで有終の美を飾るもアジア王座は逃したシーズン回顧、そしてオリンピックにかける思い 2026.12.22 （火） 男子セブンズ日本代表 セブンズ 日本代表コラムシリーズ 男子セブンズ",
+      "date": "2026-12-22",
+      "category": "squad"
+    }
+  ],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
