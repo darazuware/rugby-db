@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-22T13:13:20+09:00",
+  "checked_at": "2026-12-22T20:03:03+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "0ea05ba8f7d23dea"
+      "hash": "3d7f6923eaf4c73a"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "8d4f57d0fa5d9417"
+      "hash": "8e3a8e46c9e49467"
     }
   ],
   "items": [
@@ -59,7 +59,7 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/partner/index_2127.html",
-      "title": "パートナー 2026.12.09 浦安D-Rocks 2026-27シーズン パートナー決定のお知らせ",
+      "title": "2026.12.09 ニュース 浦安D-Rocks 2026-27シーズン パートナー決定のお知らせ",
       "date": "2026-12-09"
     },
     {

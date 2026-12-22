@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "JR東日本グリーンウォリアーズ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-22T13:13:20+09:00",
+  "checked_at": "2026-12-22T20:03:03+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "9c91be2ad1367cca"
+      "hash": "604801f8bb35c465"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "4803662afdb0898d"
+      "hash": "6a5645a2d61daca3"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/",
-      "hash": "cd583160a09997aa"
+      "hash": "8a90989f23c2206a"
     }
   ],
   "items": [
@@ -30,6 +30,11 @@
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-27/",
       "title": "試合情報",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1127-01/",
+      "title": "EVENT 白井市立白井第三小学校タグラグビー教室 2026.12.22",
+      "date": "2026-12-22"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1221-01/",
@@ -133,7 +138,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1027-02/",
-      "title": "EVENT あびこカッパまつり 2026.10.29",
+      "title": "記事の詳細を見る",
       "date": "2026-10-29"
     },
     {
@@ -230,11 +235,6 @@
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0818-01/",
       "title": "記事の詳細を見る",
       "date": "2026-08-18"
-    },
-    {
-      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0807-01/",
-      "title": "記事の詳細を見る",
-      "date": "2026-08-07"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/#2026-07-21-01",

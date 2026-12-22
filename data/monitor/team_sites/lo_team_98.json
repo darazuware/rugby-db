@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-22T13:13:20+09:00",
+  "checked_at": "2026-12-22T20:03:03+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "bed972af1137f54a"
+      "hash": "2243bf89214bc3fb"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "aac4dd957329b233"
+      "hash": "b9441a7424ebc860"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3327",
+      "title": "2026.12.22[TUE] HOST AREA 【ホストエリア活動】女性・女子向けタグラグビー体験会を実施しました",
+      "date": "2026-12-22"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3329",
       "title": "2026.12.21[MON] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（12/14～12/18）",
@@ -69,7 +74,7 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3313",
-      "title": "2026.12.15[TUE] HOST AREA REVSгВ≠гГ£гГ©гГРгГ≥ supported by е§ІиИИйЗСе±Ю гВ¶гВ£гГЉгВѓгГ™гГЉгГђгГЭгГЉгГИпЉИ12/7пљЮ12/11пЉЙ",
+      "title": "2026.12.15[TUE] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（12/7～12/11）",
       "date": "2026-12-15"
     },
     {
@@ -79,32 +84,32 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3264",
-      "title": "2026.12.14[MON] FAN CLUB гАРCLUB REVSдЉЪеУ°йЩРеЃЪгАСжЭ•е†ігГЭгВ§гГ≥гГИгБѓгГЫгГЉгГ†йЦЛеєХжИ¶гБЛгВЙгВєгВњгГЉгГИ",
+      "title": "2026.12.14[MON] FAN CLUB 【CLUB REVS会員限定】来場ポイントはホーム開幕戦からスタート",
       "date": "2026-12-14"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3308",
-      "title": "2026.12.10[THU] EVENT гГЫгГЉгГ†йЦЛеєХжИ¶гБІ6еЫЮзЫЃгБЃпЉЬBlue TiesпЉЮгВТеЃЯжЦљ",
+      "title": "2026.12.10[THU] EVENT ホーム開幕戦で6回目の＜Blue Ties＞を実施",
       "date": "2026-12-10"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3300",
-      "title": "2026.12.10[THU] OTHERS и©¶еРИгБЃжЧ•гВВгАБжЧ•еЄЄгБЃгБ≤гБ®гБ®гБНгВВгАВгГЦгГЂгГЉгГђгГігВЇеЕђеЉПSpotifyгГЧгГђгВ§гГ™гВєгГИеЕђйЦЛ",
+      "title": "2026.12.10[THU] OTHERS 試合の日も、日常のひとときも。ブルーレヴズ公式Spotifyプレイリスト公開",
       "date": "2026-12-10"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3306",
-      "title": "2026.12.9[WED] HOST AREA REVSгВ≠гГ£гГ©гГРгГ≥ supported by е§ІиИИйЗСе±Ю гВ¶гВ£гГЉгВѓгГ™гГЉгГђгГЭгГЉгГИпЉИ11/30пљЮ12/4пЉЙ",
+      "title": "2026.12.9[WED] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（11/30～12/4）",
       "date": "2026-12-09"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3302",
-      "title": "2026.12.9[WED] GOODS гВєгГМгГЉгГФгГЉгГЗгВґгВ§гГ≥ гВ™гГ™гВЄгГКгГЂгВњгВ™гГЂгВТ12/13(жЧ•)гВИгВКзЩЇе£≤",
+      "title": "2026.12.9[WED] GOODS スヌーピーデザイン オリジナルタオルを12/13(日)より発売",
       "date": "2026-12-09"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3237",
-      "title": "2026.12.9[WED] EVENT гАРеРДи©¶еРИ80еРНйЩРеЃЪгАСгВњгВ™гГЂгВТжМѓгБ£гБ¶и±™иПѓжЩѓеУБгВТзН≤еЊЧгБЧгВИгБЖпЉБ",
+      "title": "2026.12.9[WED] EVENT 【各試合80名限定】タオルを振って豪華景品を獲得しよう！",
       "date": "2026-12-09"
     },
     {
@@ -144,7 +149,7 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3165",
-      "title": "2026.9.9[WED] TEAM гГЫгГЉгГ†йЦЛеєХгБѓ12жЬИ20жЧ•пЉБNTTгВЄгГ£гГСгГ≥гГ©гВ∞гГУгГЉ гГ™гГЉгВ∞гГѓгГ≥2026-27жЧ•з®Лж±ЇеЃЪпЉБ",
+      "title": "2026.9.9[WED] TEAM ホーム開幕は12月20日！NTTジャパンラグビー リーグワン2026-27日程決定！",
       "date": "2026-09-09"
     },
     {

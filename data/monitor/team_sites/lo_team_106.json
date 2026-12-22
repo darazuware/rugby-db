@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-22T13:13:20+09:00",
+  "checked_at": "2026-12-22T20:03:03+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "3839088e50921263"
+      "hash": "fcd1615e2f6a87b6"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "7a907d54a19d258f"
+      "hash": "a76429916ba95af6"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r2#result",
+      "title": "2026-12-22 静岡BR戦試合レポート｜スクラムの劣勢から逆転負け…それでも見えた光明 攻撃力発揮へ「解決策は自分たちの中にある」",
+      "date": "2026-12-22"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261219.html",
       "title": "2026-12-19 選手長期離脱のお知らせ（高城勝一選手、マット・ヴァエガ選手）",
@@ -59,7 +64,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r1",
-      "title": "2026-12-11 NTTリーグワン開幕戦・12/13(日) vs横浜キヤノンイーグルス｜試合メンバー・イベント情報更新",
+      "title": "2026-12-11 [ チーム ] NTTリーグワン開幕戦・12/13(日) vs横浜キヤノンイーグルス｜試合メンバー・イベント情報更新",
       "date": "2026-12-11"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/JRLR2026-2",
       "title": "2026-10-29 [ チーム ] リーグワン ライジング2026 三菱重工相模原ダイナボアーズ 対 レッドハリケーンズ大阪｜試合メンバー等更新",
       "date": "2026-10-29"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261028.html-0",
-      "title": "2026-10-28 [ チーム ] [ メディア ] 南アフリカ代表｜カート＝リー・アレンゼ選手がネーションズ・チャンピオンシップ後半戦のスコッドに選出",
-      "date": "2026-10-28"
     }
   ]
 }

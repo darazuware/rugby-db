@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "豊田自動織機シャトルズ愛知",
   "official_url": "https://shuttles-aichi.com/",
-  "checked_at": "2026-12-22T13:13:20+09:00",
+  "checked_at": "2026-12-22T20:03:03+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://shuttles-aichi.com/",
-      "hash": "aad3c76be1563bd6"
+      "hash": "b06d858b64b11d79"
     },
     {
       "url": "https://shuttles-aichi.com/news/",
-      "hash": "c7484ac5e6a3d4bd"
+      "hash": "67524ab9c11c4785"
     }
   ],
   "items": [

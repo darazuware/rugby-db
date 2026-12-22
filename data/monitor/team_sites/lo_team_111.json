@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "清水建設江東ブルーシャークス",
   "official_url": "https://blue-sharks.jp/",
-  "checked_at": "2026-12-22T13:13:20+09:00",
+  "checked_at": "2026-12-22T20:03:03+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blue-sharks.jp/",
-      "hash": "3f98e94ed1c9e4f9"
+      "hash": "79a1dba536c262d3"
     },
     {
       "url": "https://blue-sharks.jp/topics/",
-      "hash": "5415eafc274b28b1"
+      "hash": "77b0533567371019"
     },
     {
       "url": "https://blue-sharks.jp/category/news/",
@@ -172,6 +172,11 @@
       "date": "2026-12-27"
     },
     {
+      "url": "https://blue-sharks.jp/match-report/2026/12/27356/",
+      "title": "マッチレポート",
+      "date": "2026-12-27"
+    },
+    {
       "url": "https://blue-sharks.jp/match-report/2026/12/27297/",
       "title": "◇豊田自動織機シャトルズ愛知戦マッチレポート",
       "date": "2026-12-27"
@@ -218,12 +223,7 @@
     },
     {
       "url": "https://blue-sharks.jp/news/2026/11/26456/",
-      "title": "清水建設江東ブルーシャークス 2026-27シーズンパートナー決定のお知らせ",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://blue-sharks.jp/event/2026/11/26625/",
-      "title": "イベント 11/22（日）出陣祭2026のご案内について",
+      "title": "ニュース 清水建設江東ブルーシャークス 2026-27シーズンパートナー決定のお知らせ",
       "date": "2026-11-26"
     },
     {

@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-22T13:13:20+09:00",
+  "checked_at": "2026-12-22T20:03:03+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "db919dab3abd82bf"
+      "hash": "c62c04dd6cbd6442"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "2afdf42eb96ca263"
+      "hash": "b6318c9990352ec7"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -25,6 +25,16 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37889/",
+      "title": "2026/12/22 チーム コベルコ神戸スティーラーズが「DAZN AWARDS 2026」にて「ラグビー熱狂賞」を受賞しました",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37850/",
+      "title": "2026/12/22 メディア サンテレビでのNTTリーグワン2026-27 試合中継のお知らせ",
+      "date": "2026-12-22"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37840/",
       "title": "2026/12/21 イベント・地域連携 【ビジターゲームイベントレポート】12月20日(日) NTTリーグワン2026-27 第2節 リコーブラックラムズ東京戦",
@@ -231,11 +241,6 @@
       "date": "2026-12-05"
     },
     {
-      "url": "https://www.kobesteelers.com/news/post37249/",
-      "title": "2026/12/4 イベント・地域連携 NTTリーグワン2026-27の開幕に向け、兵庫県・神戸市・神戸新聞社を表敬訪問しました",
-      "date": "2026-12-04"
-    },
-    {
       "url": "https://www.kobesteelers.com/news/post36881/",
       "title": "2026/11/24 お知らせ サーバーメンテナンスのお知らせ",
       "date": "2026-11-24"
@@ -319,11 +324,6 @@
       "url": "https://www.kobesteelers.com/news/post32945/",
       "title": "2026/4/1 お知らせ ホストゲームにおけるサービス向上を目的としたWEBアンケートご協力のお願い(プレゼントあり)",
       "date": "2026-04-01"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post32452/",
-      "title": "2026/3/14 お知らせ 2025-26オフィシャルチームガイドブックVol.2の誤表記に関するお詫びとお知らせ",
-      "date": "2026-03-14"
     }
   ]
 }
