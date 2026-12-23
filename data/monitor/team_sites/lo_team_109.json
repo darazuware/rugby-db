@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "JR東日本グリーンウォリアーズ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-23T13:13:40+09:00",
+  "checked_at": "2026-12-23T20:02:56+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "604801f8bb35c465"
+      "hash": "6f710ca31d12a4ef"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "6a5645a2d61daca3"
+      "hash": "dfabdb1009422957"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/",
-      "hash": "8a90989f23c2206a"
+      "hash": "7ebac1ee735f9431"
     }
   ],
   "items": [
@@ -30,6 +30,16 @@
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-27/",
       "title": "試合情報",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1223-01/",
+      "title": "FAN CLUB 1月10日(日) CLUB GREEN WARRIORS 会員限定イベントのお知らせ 2026.12.23",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1217-01/",
+      "title": "EVENT 柏レイソルホームゲームPR＆ラグビー体験 2026.12.22",
+      "date": "2026-12-22"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1127-01/",
@@ -133,7 +143,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1104-01/",
-      "title": "EVENT 鎌ヶ谷市立五本松小学校タグラグビー教室 2026.11.04",
+      "title": "記事の詳細を見る",
       "date": "2026-11-04"
     },
     {
@@ -225,16 +235,6 @@
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0828-01/",
       "title": "TEAM 2026-27シーズンの新加入選手（追加）および新加入スタッフ（追加）のお知らせ 2026.08.28",
       "date": "2026-08-28"
-    },
-    {
-      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0825-01/",
-      "title": "記事の詳細を見る",
-      "date": "2026-08-25"
-    },
-    {
-      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-0818-01/",
-      "title": "記事の詳細を見る",
-      "date": "2026-08-18"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/#2026-07-21-01",

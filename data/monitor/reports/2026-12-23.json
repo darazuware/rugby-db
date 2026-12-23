@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T13:13:40+09:00",
+  "checked_at": "2026-12-23T20:02:56+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -10,7 +10,10 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://urayasu-d-rocks.com/",
+        "https://urayasu-d-rocks.com/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -21,20 +24,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 60,
-      "new_items": [
-        {
-          "url": "https://www.kobesteelers.com/news/post37856/",
-          "title": "2026/12/23 普及 【レポート】尼崎市立成徳小学校でタグラグビー教室を実施しました",
-          "date": "2026-12-23",
-          "category": null
-        },
-        {
-          "url": "https://www.kobesteelers.com/news/post37698/",
-          "title": "2026/12/23 チケット NTTリーグワン2026-27 神戸総合運動公園ユニバー記念競技場における自由席一部エリアへの立入禁止のお知らせ",
-          "date": "2026-12-23",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.kobesteelers.com/",
         "https://www.kobesteelers.com/news/"
@@ -63,9 +53,9 @@
       "item_count": 50,
       "new_items": [
         {
-          "url": "https://www.bravelupus.com/exclusive/story_213/",
-          "title": "物語りVol.213 2026年12月22日 【物語りVol.213】リーグワン第２節レビュー 手ごたえを確信へ変えていく",
-          "date": "2026-12-22",
+          "url": "https://www.bravelupus.com/news/261223/",
+          "title": "新商品グッズ販売のお知らせ グッズ 2026.12.23",
+          "date": "2026-12-23",
           "category": null
         }
       ],
@@ -84,7 +74,9 @@
       "first_run": false,
       "item_count": 10,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://verblitz.toyotatimes-sports.toyota/"
+      ],
       "rename_signals": []
     },
     {
@@ -97,14 +89,14 @@
       "item_count": 28,
       "new_items": [
         {
-          "url": "https://www.honda-heat.jp/news/2530/",
-          "title": "社会貢献 2026.12.23 【普及活動】ラグビー講座「ラグビーのコーチングから学ぶ体育授業の作り方」を開催致しました。",
+          "url": "https://www.honda-heat.jp/news/2534/",
+          "title": "ファンクラブ 2026.12.23 ヒートファンクラブ事務局 年末年始休業のお知らせ",
           "date": "2026-12-23",
           "category": null
         },
         {
-          "url": "https://www.honda-heat.jp/news/2526/",
-          "title": "イベント 2026.12.23 【ホストゲームイベント】12月27日 横浜キヤノンイーグルス戦にて伝説のF1®名機「McLaren Honda MP4/5」展示＆記念撮影会イベントを開催！",
+          "url": "https://www.honda-heat.jp/news/2531/",
+          "title": "チケット 2026.12.23 【チケット】ウィンターキャンペーンのご案内",
           "date": "2026-12-23",
           "category": null
         }
@@ -138,8 +130,19 @@
       "status": "ok",
       "first_run": false,
       "item_count": 15,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.canon-eagles.jp/news/info/20261223.html",
+          "title": "2026.12.23 TEAM 1月23日（土）第6節 「横濱ハーバースペシャルマッチ」に\"ハマの番長\"三浦大輔さんの来場が決定！",
+          "date": "2026-12-23",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.canon-eagles.jp/",
+        "https://www.canon-eagles.jp/news/",
+        "https://www.canon-eagles.jp/news/info/2026.html"
+      ],
       "rename_signals": []
     },
     {
@@ -150,8 +153,17 @@
       "status": "ok",
       "first_run": false,
       "item_count": 5,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261223a.html",
+          "title": "ブラックラムズ東京公式ボランティア「Ramgelist」と静岡ブルーレヴズ公式ボランティア「REVS CREW」、合同活動についてのお知らせ",
+          "date": "2026-12-23",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://blackrams-tokyo.com/"
+      ],
       "rename_signals": []
     },
     {
@@ -162,17 +174,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 60,
-      "new_items": [
-        {
-          "url": "https://www.kubota-spears.com/hostarea/2026/12/23/120000.html",
-          "title": "2026.12.23 ホストエリア活動",
-          "date": "2026-12-23",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.kubota-spears.com/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -183,7 +186,26 @@
       "status": "ok",
       "first_run": false,
       "item_count": 31,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3330",
+          "title": "2026.12.23[WED] GOODS 【12/27(日) 発売】新グッズ情報（vs.リコーブラックラムズ東京／ヤマハスタジアム）",
+          "date": "2026-12-23",
+          "category": null
+        },
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3326",
+          "title": "2026.12.23[WED] HOST AREA 【ホストエリア活動】静岡市 令和8年度 スポーツみっけ！しずおか にてラグビー体験を担当しました",
+          "date": "2026-12-23",
+          "category": null
+        },
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3321",
+          "title": "2026.12.23[WED] OTHERS 12/27(日) REVS CREW × Ramgelist 合同ボランティア活動実施のお知らせ",
+          "date": "2026-12-23",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://www.shizuoka-bluerevs.com/",
         "https://www.shizuoka-bluerevs.com/news"
@@ -210,8 +232,25 @@
       "status": "ok",
       "first_run": false,
       "item_count": 44,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1223-01/",
+          "title": "FAN CLUB 1月10日(日) CLUB GREEN WARRIORS 会員限定イベントのお知らせ 2026.12.23",
+          "date": "2026-12-23",
+          "category": null
+        },
+        {
+          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1217-01/",
+          "title": "EVENT 柏レイソルホームゲームPR＆ラグビー体験 2026.12.22",
+          "date": "2026-12-22",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.jreast.co.jp/greenwarriors/",
+        "https://www.jreast.co.jp/greenwarriors/news/2026/",
+        "https://www.jreast.co.jp/greenwarriors/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -222,18 +261,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://www.kyudenvoltex.com/news/1039",
-          "title": "お知らせ 2026年12月23日 NEW 【1/24(日) リーグワン 第5節 】福岡市民無料招待&福岡県民優待のお知らせ",
-          "date": "2026-12-23",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.kyudenvoltex.com/",
-        "https://www.kyudenvoltex.com/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -269,12 +298,36 @@
       "official_url": "https://hanazono-liners.jp/",
       "status": "ok",
       "first_run": false,
-      "item_count": 30,
-      "new_items": [],
+      "item_count": 29,
+      "new_items": [
+        {
+          "url": "https://hanazono-liners.jp/2026/12/23/vsmatsuda/",
+          "title": "2026.12.23 試合関連 1月24日(日)vsマツダスカイアクティブズ広島 試合情報​",
+          "date": "2026-12-23",
+          "category": null
+        },
+        {
+          "url": "https://hanazono-liners.jp/2026/12/23/kikaku-2/",
+          "title": "2026.12.23 その他 【企画チケット】選手解説シート",
+          "date": "2026-12-23",
+          "category": null
+        },
+        {
+          "url": "https://hanazono-liners.jp/2026/12/23/270124-fcgiveaway/",
+          "title": "2026.12.23 ファンクラブ 【1/24 SA広島戦】ファンクラブ来場特典のお知らせ",
+          "date": "2026-12-23",
+          "category": null
+        },
+        {
+          "url": "https://hanazono-liners.jp/2026/12/23/270124-fanclub-program/",
+          "title": "2026.12.23 ファンクラブ イベント 【1/24 SA広島戦】ファンクラブ会員限定 ホストゲーム当日プログラム開催のお知らせ",
+          "date": "2026-12-23",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/",
-        "https://hanazono-liners.jp/2026/12/11/news/"
+        "https://hanazono-liners.jp/news/"
       ],
       "rename_signals": []
     },

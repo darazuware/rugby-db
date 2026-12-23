@@ -3,20 +3,35 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-23T13:13:40+09:00",
+  "checked_at": "2026-12-23T20:02:56+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "5ba90360d401a846"
+      "hash": "4362136aa1bbbf7a"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "aefb540c84bee90a"
+      "hash": "ed9a4eb6a287ba74"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3330",
+      "title": "2026.12.23[WED] GOODS 【12/27(日) 発売】新グッズ情報（vs.リコーブラックラムズ東京／ヤマハスタジアム）",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3326",
+      "title": "2026.12.23[WED] HOST AREA 【ホストエリア活動】静岡市 令和8年度 スポーツみっけ！しずおか にてラグビー体験を担当しました",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3321",
+      "title": "2026.12.23[WED] OTHERS 12/27(日) REVS CREW × Ramgelist 合同ボランティア活動実施のお知らせ",
+      "date": "2026-12-23"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3327",
       "title": "2026.12.22[TUE] HOST AREA 【ホストエリア活動】女性・女子向けタグラグビー体験会を実施しました",
@@ -96,21 +111,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3300",
       "title": "2026.12.10[THU] OTHERS 試合の日も、日常のひとときも。ブルーレヴズ公式Spotifyプレイリスト公開",
       "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3306",
-      "title": "2026.12.9[WED] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（11/30～12/4）",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3302",
-      "title": "2026.12.9[WED] GOODS スヌーピーデザイン オリジナルタオルを12/13(日)より発売",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3237",
-      "title": "2026.12.9[WED] EVENT 【各試合80名限定】タオルを振って豪華景品を獲得しよう！",
-      "date": "2026-12-09"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3167",

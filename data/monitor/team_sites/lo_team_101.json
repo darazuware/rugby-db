@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-23T13:13:40+09:00",
+  "checked_at": "2026-12-23T20:02:56+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "c4deb1abbd4148ef"
+      "hash": "c6d4e82609665fe9"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "b82f8d11cf9d8767"
+      "hash": "7f05ac82c074b07c"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -42,7 +42,7 @@
     },
     {
       "url": "https://www.kobesteelers.com/news/post37850/",
-      "title": "2026/12/22 メディア サンテレビでのNTTリーグワン2026-27 試合中継のお知らせ",
+      "title": "2026/12/22 メディア サンテレビでのNTTリーグワン2026-27 第5節 試合中継のお知らせ",
       "date": "2026-12-22"
     },
     {

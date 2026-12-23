@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-23T13:13:40+09:00",
+  "checked_at": "2026-12-23T20:02:56+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "3d7f6923eaf4c73a"
+      "hash": "9bd2df36bcb27edf"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "8e3a8e46c9e49467"
+      "hash": "97086a20c409c909"
     }
   ],
   "items": [

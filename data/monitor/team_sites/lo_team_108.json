@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-23T13:13:40+09:00",
+  "checked_at": "2026-12-23T20:02:56+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "9ecfdb2c2be91611"
+      "hash": "47bcaa376a8be663"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261223a.html",
+      "title": "ブラックラムズ東京公式ボランティア「Ramgelist」と静岡ブルーレヴズ公式ボランティア「REVS CREW」、合同活動についてのお知らせ",
+      "date": "2026-12-23"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261222a.html",
       "title": "第3節 ヤマハ静岡ブルーレヴズ戦 ブース出店に関するお知らせ",
@@ -27,11 +32,6 @@
       "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261218a.html",
       "title": "第2節 コベルコ神戸スティーラーズ戦 メンバーのお知らせ",
       "date": "2026-12-18"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261217b.html",
-      "title": "第2節 コベルコ神戸スティーラーズ戦 「マスコット大集合」のお知らせ",
-      "date": "2026-12-17"
     },
     {
       "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261217c.html",
