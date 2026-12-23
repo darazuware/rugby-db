@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T13:06:32+09:00",
+  "checked_at": "2026-12-23T15:09:17+09:00",
   "teams": [],
   "sources": [
     {
@@ -19,14 +19,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://www.rugby-japan.jp/news/54394",
-          "title": "第34回全国クラブラグビーフットボール大会 開催のお知らせ 2026.12.23 （水） クラブ",
-          "date": "2026-12-23",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
