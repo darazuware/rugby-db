@@ -1,16 +1,20 @@
 {
-  "checked_at": "2026-12-23T11:07:47+09:00",
+  "checked_at": "2026-12-23T13:06:32+09:00",
   "url": "https://www.rugby-japan.jp/news/",
   "items": [
     {
       "url": "https://www.rugby-japan.jp/news/54397",
       "title": "レポート：2026年度 試合会場での環境サステナビリティ推進活動 2026.12.23 （水） サステナビリティ",
-      "date": "2026-12-23",
-      "category": null
+      "date": "2026-12-23"
     },
     {
       "url": "https://www.rugby-japan.jp/news/54395",
       "title": "レポート：未就学児向けラグビーキャラバン事業「Canterbury Rugby Little Playfield」 2026年度開催 集合型イベント 2026.12.23 （水） レポート",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.rugby-japan.jp/news/54394",
+      "title": "第34回全国クラブラグビーフットボール大会 開催のお知らせ 2026.12.23 （水） クラブ",
       "date": "2026-12-23",
       "category": null
     },
@@ -47,11 +51,6 @@
     {
       "url": "https://www.rugby-japan.jp/news/54386",
       "title": "2026年度（公財）日本ラグビーフットボール協会トレーナー研修会（関東）開催のお知らせ 2026.12.18 （金） トレーナー研修会",
-      "date": "2026-12-18"
-    },
-    {
-      "url": "https://www.rugby-japan.jp/news/54373",
-      "title": "ラグビー体験授業（名古屋市） 開催のお知らせ 2026.12.18 （金） 小学生 普及育成",
       "date": "2026-12-18"
     }
   ]
