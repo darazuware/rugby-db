@@ -3,28 +3,38 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-22T20:03:03+09:00",
+  "checked_at": "2026-12-23T13:13:40+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "401960420dff09e1"
+      "hash": "d2260c59ce6f0fd8"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "26d6fa8298513a06"
+      "hash": "bade4355187e1f3b"
     }
   ],
   "items": [
     {
-      "url": "https://www.bravelupus.com/news/20261218_1/",
-      "title": "2026-27シーズン 新応援コール クラブ情報 2026.12.18",
-      "date": "2026-12-18"
+      "url": "https://www.bravelupus.com/news/all_story/",
+      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.213更新） クラブ情報 2026.12.22",
+      "date": "2026-12-22"
     },
     {
       "url": "https://www.bravelupus.com/news/",
       "title": "NEWS 一覧",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.bravelupus.com/exclusive/story_213/",
+      "title": "物語りVol.213 2026年12月22日 【物語りVol.213】リーグワン第２節レビュー 手ごたえを確信へ変えていく",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/20261218_1/",
+      "title": "2026-27シーズン 新応援コール クラブ情報 2026.12.18",
       "date": "2026-12-18"
     },
     {
@@ -43,18 +53,13 @@
       "date": "2026-12-17"
     },
     {
-      "url": "https://www.bravelupus.com/news/all_story/",
-      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.212更新）",
-      "date": "2026-12-16"
-    },
-    {
       "url": "https://www.bravelupus.com/news/261216/",
       "title": "新商品グッズ販売のお知らせ グッズ 2026.12.16",
       "date": "2026-12-16"
     },
     {
       "url": "https://www.bravelupus.com/news/20261216_1/",
-      "title": "漫画刃牙シリーズ コラボ決定のお知らせ クラブ情報 2026.12.16",
+      "title": "漫画刃牙シリーズ コラボ決定のお知らせ",
       "date": "2026-12-16"
     },
     {
@@ -261,11 +266,6 @@
       "url": "https://www.bravelupus.com/exclusive/story_205/",
       "title": "物語りVol.205 2026年10月9日 【物語りVol.205】チーム名称を変更!! 『東芝ブレイブルーパス武蔵』に!!",
       "date": "2026-10-09"
-    },
-    {
-      "url": "https://www.bravelupus.com/exclusive/story_204/",
-      "title": "物語りVol.204 2026年9月25日 【物語りVol.204】2026-27 プレシーズンレポート（第1回）",
-      "date": "2026-09-25"
     }
   ]
 }

@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "栃木ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-22T20:03:03+09:00",
+  "checked_at": "2026-12-23T13:13:40+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "098f23b0f0f8a0b3"
+      "hash": "35950a9b10b351cb"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "e4a6ba477346c443"
+      "hash": "7f89c3b1537c6d65"
     }
   ],
   "items": [
@@ -21,6 +21,16 @@
       "url": "https://www.honda-heat.jp/hostgame/2026_27/20261227.html",
       "title": "スライダー再生 スライダー停止",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2530/",
+      "title": "社会貢献 2026.12.23 【普及活動】ラグビー講座「ラグビーのコーチングから学ぶ体育授業の作り方」を開催致しました。",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2526/",
+      "title": "イベント 2026.12.23 【ホストゲームイベント】12月27日 横浜キヤノンイーグルス戦にて伝説のF1®名機「McLaren Honda MP4/5」展示＆記念撮影会イベントを開催！",
+      "date": "2026-12-23"
     },
     {
       "url": "https://www.honda-heat.jp/news/2528/",
@@ -130,16 +140,6 @@
     {
       "url": "https://www.honda-heat.jp/news/2505/",
       "title": "イベント 2026.11.27 【イベント活動】『小山市立体育館スポーツフェスタ』 参加のお知らせ",
-      "date": "2026-11-27"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2504/",
-      "title": "試合概要 2026.11.27 【トレーニングマッチ】12/26(土) 横浜キヤノンイーグルス戦 試合案内",
-      "date": "2026-11-27"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2502/",
-      "title": "トピックス 2026.11.27 12月27日(日) NTTリーグワン 第3節 『足利銀行 Presents マッチデー』開催のお知らせ",
       "date": "2026-11-27"
     },
     {

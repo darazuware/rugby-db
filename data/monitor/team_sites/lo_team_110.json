@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-22T20:03:03+09:00",
+  "checked_at": "2026-12-23T13:13:40+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "6535d58acc222afd"
+      "hash": "fef6a56f719207f1"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "7846537fa8dbc7e2"
+      "hash": "447ecc96425a6834"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://www.kyudenvoltex.com/news/1035",
       "title": "チケット・ 試合情報",
       "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1039",
+      "title": "お知らせ 2026年12月23日 NEW 【1/24(日) リーグワン 第5節 】福岡市民無料招待&福岡県民優待のお知らせ",
+      "date": "2026-12-23"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1030",
@@ -156,11 +161,6 @@
       "url": "https://www.kyudenvoltex.com/news/1006",
       "title": "試合情報 2026年09月29日 【リーグワン ライジング|ホスト】10/10(土)中国RR戦のお知らせ",
       "date": "2026-09-29"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/989",
-      "title": "お知らせ 2026年09月10日 「ジャパンラグビー リーグワン ライジング 2026」開催のお知らせ(9/10更新)",
-      "date": "2026-09-10"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/996",

@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-22T20:03:03+09:00",
+  "checked_at": "2026-12-23T13:13:40+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "c62c04dd6cbd6442"
+      "hash": "c4deb1abbd4148ef"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "b6318c9990352ec7"
+      "hash": "b82f8d11cf9d8767"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -25,6 +25,16 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37856/",
+      "title": "2026/12/23 普及 【レポート】尼崎市立成徳小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37698/",
+      "title": "2026/12/23 チケット NTTリーグワン2026-27 神戸総合運動公園ユニバー記念競技場における自由席一部エリアへの立入禁止のお知らせ",
+      "date": "2026-12-23"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37889/",
       "title": "2026/12/22 チーム コベルコ神戸スティーラーズが「DAZN AWARDS 2026」にて「ラグビー熱狂賞」を受賞しました",
@@ -223,16 +233,6 @@
     {
       "url": "https://www.kobesteelers.com/news/post37158/",
       "title": "2026/12/7 試合 12月12日(土) ノエビアスタジアム神戸の屋根開閉について",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37105/",
-      "title": "2026/12/7 社会貢献 「第106回全国高校ラグビー大会」へのKOBELCOグループ特別協賛のお知らせ",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.kobesteelers.com/interview/post37389/",
-      "title": "2026/12/7 チーム 【試合レポート】12月4日(金) プレシーズンマッチ レッドハリケーンズ大阪戦",
       "date": "2026-12-07"
     },
     {
