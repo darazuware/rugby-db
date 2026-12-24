@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-24T13:14:09+09:00",
+  "checked_at": "2026-12-24T20:03:14+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "f9819f6ef85e1372"
+      "hash": "90cc39a537814a99"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "b51989e783cecdc9"
+      "hash": "db905ba43b5075a3"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/24/signevent/",
+      "title": "2026.12.24 イベント 全国高校ラグビー大会期間中に花園近鉄ライナーズ選手のサイン会を実施します。 ＠花園中央公園噴水広場",
+      "date": "2026-12-24"
+    },
     {
       "url": "https://hanazono-liners.jp/2026/12/23/vsmatsuda/",
       "title": "2026.12.23 試合関連 1月24日(日)vsマツダスカイアクティブズ広島 試合情報​",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/18/vskyudenmember/",
-      "title": "2026.12.18 試合関連 チーム情報 【12月20日(日)九州電力キューデンヴォルテクス戦】メンバーのご案内",
+      "title": "2026-12-18 試合関連 チーム情報 【12月20日(日)九州電力キューデンヴォルテクス戦】メンバーのご案内",
       "date": "2026-12-18"
     },
     {
@@ -84,17 +89,12 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/08/kids-station/",
-      "title": "2026.12.08 イベント 今季もホストゲーム全試合で、スタジアム託児所「ライナーズキッズステーション」を開設します",
+      "title": "2026-12-08 イベント 今季もホストゲーム全試合で、スタジアム託児所「ライナーズキッズステーション」を開設します",
       "date": "2026-12-08"
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/08/hanazone-event/",
-      "title": "2026-12-08 その他 熱狂を体感しよう！ホストゲーム限定HANAZONEイベント開催決定",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/12/08/cheerphone/",
-      "title": "2026-12-08 その他 新感覚ラグビー観戦！ 元監督×現役選手が耳元で生解説する副音声サービス実施決定！",
+      "title": "2026.12.08 その他 熱狂を体感しよう！ホストゲーム限定HANAZONEイベント開催決定",
       "date": "2026-12-08"
     },
     {
@@ -103,64 +103,9 @@
       "date": "2026-12-08"
     },
     {
-      "url": "https://hanazono-liners.jp/2026/12/04/270109-fanclub-program/",
-      "title": "2026.12.04 ファンクラブ イベント 【1/9 川越狭山RG戦】ファンクラブ会員限定 ホストゲーム当日プログラム開催のお知らせ",
-      "date": "2026-12-04"
-    },
-    {
       "url": "https://hanazono-liners.jp/2026/12/04/1-9game/",
       "title": "2026.12.04 試合関連 1月9日(土) スマイルデー vs川越狭山セコムラガッツ 試合情報",
       "date": "2026-12-04"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/11/20/shotai-moto/",
-      "title": "2026.11.20 その他 花園近鉄ライナーズご招待企画 対象自治体",
-      "date": "2026-11-20"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/11/19/11-21-member/",
-      "title": "2026.11.19 試合関連 チーム情報 【11月21日(土)豊田自動織機シャトルズ愛知戦】メンバーのご案内",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/11/13/11-21-pregame/",
-      "title": "2026.11.13 試合関連 11月21日(土)豊田自動織機シャトルズ戦についてのお知らせ",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/11/12/brumbies-member/",
-      "title": "2026.11.12 試合関連 チーム情報 【11月14日(土)ACT ブランビーズ戦】メンバーのご案内",
-      "date": "2026-11-12"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/10/23/ticket-schedule/",
-      "title": "2026.10.23 その他 NTT ジャパンラグビーリーグワン 2026-27シーズンホストゲーム販売スケジュールが決定しました。",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/10/10/f2627-cmtowel/",
-      "title": "2026.10.10 ファンクラブ イベント 【LINERS FANCLUB】2026-27シーズン 応援タオル デザイン決定のお知らせ",
-      "date": "2026-10-10"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/10/08/2026-27jersey/",
-      "title": "2026.10.08 チーム情報 パートナー 2026-27 ジャージーデザイン決定のお知らせ",
-      "date": "2026-10-08"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/10/06/10-10vsdocomo/",
-      "title": "2026.10.06 試合関連 10月10日(土)レッドハリケーンズ大阪戦についてのお知らせ",
-      "date": "2026-10-06"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/09/07/liners-fanclub-3/",
-      "title": "2026.09.07 ファンクラブ イベント 【LINERS FANCLUB】花園近鉄ライナーズ公式アプリ サービス終了に伴うデジタル会員証の利用について",
-      "date": "2026-09-07"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/09/07/app-fin/",
-      "title": "2026.09.07 その他 花園近鉄ライナーズ公式アプリ サービス終了のお知らせおよび公式LINEアカウント一時休止のご案内",
-      "date": "2026-09-07"
     }
   ]
 }

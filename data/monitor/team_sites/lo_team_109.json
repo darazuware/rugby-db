@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "JR東日本グリーンウォリアーズ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-24T13:14:09+09:00",
+  "checked_at": "2026-12-24T20:03:14+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "55306788ceb8b5a9"
+      "hash": "6087753af8f4d9c9"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "694ff34df965790c"
+      "hash": "9c53c4f8939bcfce"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/",
-      "hash": "21d2316c7a02e9aa"
+      "hash": "f1055e0b414d370c"
     }
   ],
   "items": [
@@ -93,7 +93,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1214-01/",
-      "title": "TICKET 第8節 2月6日（土） 花園近鉄ライナーズ戦のチケット販売について 2026.12.14",
+      "title": "TICKET 第6節 2月6日（土） 花園近鉄ライナーズ戦のチケット販売について 2026.12.14",
       "date": "2026-12-14"
     },
     {

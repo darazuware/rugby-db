@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-24T13:14:09+09:00",
+  "checked_at": "2026-12-24T20:03:14+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "23140de22f3c43d7"
+      "hash": "62ed0f110c29217b"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "409054110fe96ff7"
+      "hash": "7cdb62d5b26d33b3"
     }
   ],
   "items": [
+    {
+      "url": "https://docomo-rugby.jp/game/game.html?id=357",
+      "title": "試合情報 2026年12月24日 【トレーニングマッチ】 豊田自動織機シャトルズ愛知",
+      "date": "2026-12-24"
+    },
     {
       "url": "https://docomo-rugby.jp/news/detail.html?id=9059",
       "title": "お知らせ 2026年12月21日 【無料ご招待】 第5節1月23日（土） 「CRTM 紅蒼燃ゆる魂のトライ」開催決定",
@@ -216,11 +221,6 @@
       "url": "https://docomo-rugby.jp/game/report.html?id=353",
       "title": "試合情報 2026年10月26日 【プレシーズンマッチ】 豊田自動織機シャトルズ愛知に勝利",
       "date": "2026-10-26"
-    },
-    {
-      "url": "https://docomo-rugby.jp/news/detail.html?id=8953",
-      "title": "お知らせ 2026年10月23日 2026-27シーズン ホストゲーム開幕戦（12月19日（土）CENTRALプ レミアムマッチ）特設サイト公開のお知らせ",
-      "date": "2026-10-23"
     }
   ]
 }

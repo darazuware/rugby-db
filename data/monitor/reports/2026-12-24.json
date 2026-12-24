@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T13:14:09+09:00",
+  "checked_at": "2026-12-24T20:03:14+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -9,8 +9,18 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://urayasu-d-rocks.com/news/game/index_2139.html",
+          "title": "ゲーム 2026.12.24 【メンバー発表】NTTジャパンラグビー リーグワン 2026-27 ディビジョン1 第3節 クボタスピアーズ船橋・東京ベイ戦（12月26日）",
+          "date": "2026-12-24",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://urayasu-d-rocks.com/",
+        "https://urayasu-d-rocks.com/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -23,17 +33,15 @@
       "item_count": 60,
       "new_items": [
         {
-          "url": "https://www.kobesteelers.com/news/post37776/",
-          "title": "2026/12/24 イベント・地域連携 【ビジターゲーム情報】NTTリーグワン2026-27 第3節 東京サントリーサンゴリアス戦",
+          "url": "https://www.kobesteelers.com/news/post37890/",
+          "title": "2026/12/24 チーム コベルコ神戸スティーラーズが第70回「関西スポーツ賞」を受賞しました",
           "date": "2026-12-24",
           "category": null
         }
       ],
       "changed_pages": [
         "https://www.kobesteelers.com/",
-        "https://www.kobesteelers.com/news/",
-        "https://www.kobesteelers.com/news/cat_news/information/",
-        "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/"
+        "https://www.kobesteelers.com/news/"
       ],
       "rename_signals": []
     },
@@ -44,7 +52,7 @@
       "official_url": "https://panasonic.co.jp/sports/wildknights/",
       "status": "ok",
       "first_run": false,
-      "item_count": 36,
+      "item_count": 35,
       "new_items": [],
       "changed_pages": [
         "https://panasonic.co.jp/sports/wildknights/",
@@ -60,18 +68,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 49,
-      "new_items": [
-        {
-          "url": "https://www.bravelupus.com/news/261224/",
-          "title": "【1/9（土）東京SG戦】川崎フロンターレとのホストエリアコラボレーション決定のお知らせ クラブ情報 2026.12.24",
-          "date": "2026-12-24",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.bravelupus.com/",
-        "https://www.bravelupus.com/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -84,15 +82,15 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4445/",
-          "title": "2026.12.24 トピックス VOLTsの皆様へお願い | A Kind Request to Our VOLTs Supporters",
+          "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4471",
+          "title": "年末年始の休業について グッズ チケット・ファンクラブ 2026.12.24",
           "date": "2026-12-24",
           "category": null
         },
         {
-          "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4398",
-          "title": "【試合情報・チケット】1/9(土)栃木H戦 3階スペシャルシート with ゴリパラ 販売決定！ チケット・ファンクラブ 2026.11.13",
-          "date": "2026-11-13",
+          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4471/",
+          "title": "2026.12.24 グッズ チケット・ファンクラブ 年末年始の休業について",
+          "date": "2026-12-24",
           "category": null
         }
       ],
@@ -111,14 +109,8 @@
       "item_count": 29,
       "new_items": [
         {
-          "url": "https://www.honda-heat.jp/hostgame/2026_27/20270124.html",
-          "title": "スライダー再生 スライダー停止",
-          "date": "2027-01-24",
-          "category": null
-        },
-        {
-          "url": "https://www.honda-heat.jp/news/2533/",
-          "title": "トピックス 2026.12.24 NTTリーグワン 第3節 『下野新聞 presents マッチデー』開催のお知らせ",
+          "url": "https://www.honda-heat.jp/news/2535/",
+          "title": "試合概要 2026.12.24 【トレーニングマッチ：非公開試合】12/27(日) 丸和MOMOTARO’S成田戦 試合案内",
           "date": "2026-12-24",
           "category": null
         }
@@ -152,8 +144,25 @@
       "status": "ok",
       "first_run": false,
       "item_count": 15,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.canon-eagles.jp/news/supporters/20261224.html",
+          "title": "2026.12.24 SUPPORTER サポーターズクラブからのお知らせ（冬期休業について）",
+          "date": "2026-12-24",
+          "category": null
+        },
+        {
+          "url": "https://www.canon-eagles.jp/news/info/20261224.html",
+          "title": "2026.12.24 TEAM 「Dr.stretchスペシャルマッチ」の開催が決定しました",
+          "date": "2026-12-24",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.canon-eagles.jp/",
+        "https://www.canon-eagles.jp/news/",
+        "https://www.canon-eagles.jp/news/info/2026.html"
+      ],
       "rename_signals": []
     },
     {
@@ -164,7 +173,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 5,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261224b.html",
+          "title": "年末年始休業期間（冬季休業）のお知らせ",
+          "date": "2026-12-24",
+          "category": null
+        },
+        {
+          "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261224a.html",
+          "title": "【Review】第2節 vs.コベルコ神戸スティーラーズ",
+          "date": "2026-12-24",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://blackrams-tokyo.com/"
       ],
@@ -192,20 +214,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 31,
-      "new_items": [
-        {
-          "url": "https://www.shizuoka-bluerevs.com/news/3328",
-          "title": "2026.12.24[THU] SPONSOR 12/27(日)は三井住友海上火災保険がブース出展",
-          "date": "2026-12-24",
-          "category": null
-        },
-        {
-          "url": "https://www.shizuoka-bluerevs.com/news/3309",
-          "title": "2026.12.15[TUE] HOST AREA 【ホストエリア活動】ラグビー講座 ウィークリーレポート（12/8～12/10）",
-          "date": "2026-12-15",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.shizuoka-bluerevs.com/",
         "https://www.shizuoka-bluerevs.com/news"
@@ -232,44 +241,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 50,
-      "new_items": [
-        {
-          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1224-01/",
-          "title": "EVENT JR東日本グリーンウォリアーズ東葛ジュニア発足に向けた体験会および説明会開催のお知らせ 2026.12.24",
-          "date": "2026-12-24",
-          "category": null
-        },
-        {
-          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1223-02/",
-          "title": "EVENT まつどDEスポーツ 2026.12.24",
-          "date": "2026-12-24",
-          "category": null
-        },
-        {
-          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1207-02/",
-          "title": "EVENT 流山市立南流山第二小学校食育交流・ラグビー体験会 2026.12.24",
-          "date": "2026-12-24",
-          "category": null
-        },
-        {
-          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1204-03/",
-          "title": "EVENT 野田市産業祭 2026.12.24",
-          "date": "2026-12-24",
-          "category": null
-        },
-        {
-          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1204-02/",
-          "title": "EVENT 中央学院大学祭「あびこ祭」 2026.12.24",
-          "date": "2026-12-24",
-          "category": null
-        },
-        {
-          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1204-01/",
-          "title": "EVENT 柴青睦ふるさと祭り 2026.12.24",
-          "date": "2026-12-24",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.jreast.co.jp/greenwarriors/",
         "https://www.jreast.co.jp/greenwarriors/news/2026/",
@@ -285,24 +257,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://www.kyudenvoltex.com/game/p189",
-          "title": "メンバー",
-          "date": "2026-12-26",
-          "category": null
-        },
-        {
-          "url": "https://www.kyudenvoltex.com/news/1038",
-          "title": "試合情報 2026年12月24日 NEW 【リーグワン | ビジター】1/9(土)清水建設江東ブルーシャークス戦のお知らせ",
-          "date": "2026-12-24",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.kyudenvoltex.com/",
-        "https://www.kyudenvoltex.com/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -326,9 +282,7 @@
       "first_run": false,
       "item_count": 7,
       "new_items": [],
-      "changed_pages": [
-        "https://shuttles-aichi.com/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -338,30 +292,12 @@
       "official_url": "https://hanazono-liners.jp/",
       "status": "ok",
       "first_run": false,
-      "item_count": 29,
+      "item_count": 18,
       "new_items": [
         {
-          "url": "https://hanazono-liners.jp/2026/10/08/2026-27jersey/",
-          "title": "2026.10.08 チーム情報 パートナー 2026-27 ジャージーデザイン決定のお知らせ",
-          "date": "2026-10-08",
-          "category": null
-        },
-        {
-          "url": "https://hanazono-liners.jp/2026/10/06/10-10vsdocomo/",
-          "title": "2026.10.06 試合関連 10月10日(土)レッドハリケーンズ大阪戦についてのお知らせ",
-          "date": "2026-10-06",
-          "category": null
-        },
-        {
-          "url": "https://hanazono-liners.jp/2026/09/07/liners-fanclub-3/",
-          "title": "2026.09.07 ファンクラブ イベント 【LINERS FANCLUB】花園近鉄ライナーズ公式アプリ サービス終了に伴うデジタル会員証の利用について",
-          "date": "2026-09-07",
-          "category": null
-        },
-        {
-          "url": "https://hanazono-liners.jp/2026/09/07/app-fin/",
-          "title": "2026.09.07 その他 花園近鉄ライナーズ公式アプリ サービス終了のお知らせおよび公式LINEアカウント一時休止のご案内",
-          "date": "2026-09-07",
+          "url": "https://hanazono-liners.jp/2026/12/24/signevent/",
+          "title": "2026.12.24 イベント 全国高校ラグビー大会期間中に花園近鉄ライナーズ選手のサイン会を実施します。 ＠花園中央公園噴水広場",
+          "date": "2026-12-24",
           "category": null
         }
       ],
@@ -379,9 +315,17 @@
       "status": "ok",
       "first_run": false,
       "item_count": 41,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://docomo-rugby.jp/game/game.html?id=357",
+          "title": "試合情報 2026年12月24日 【トレーニングマッチ】 豊田自動織機シャトルズ愛知",
+          "date": "2026-12-24",
+          "category": null
+        }
+      ],
       "changed_pages": [
-        "https://docomo-rugby.jp/"
+        "https://docomo-rugby.jp/",
+        "https://docomo-rugby.jp/news/"
       ],
       "rename_signals": []
     },
@@ -445,14 +389,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://league-one.jp/news/6428",
-          "title": "クラブ 栃木ホンダヒート、第6節 マッチデーパートナー/マッチデータイトル決定のお知らせ 2026.12.24",
-          "date": "2026-12-24",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {

@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-24T13:14:09+09:00",
+  "checked_at": "2026-12-24T20:03:14+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "9bd2df36bcb27edf"
+      "hash": "9e442af094c00f0e"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "97086a20c409c909"
+      "hash": "2fecd9d924dbc951"
     }
   ],
   "items": [
+    {
+      "url": "https://urayasu-d-rocks.com/news/game/index_2139.html",
+      "title": "ゲーム 2026.12.24 【メンバー発表】NTTジャパンラグビー リーグワン 2026-27 ディビジョン1 第3節 クボタスピアーズ船橋・東京ベイ戦（12月26日）",
+      "date": "2026-12-24"
+    },
     {
       "url": "https://urayasu-d-rocks.com/news/team/index_2136.html",
       "title": "チーム 2026.12.18 和才博美様の訃報に接して",
@@ -211,11 +216,6 @@
       "url": "https://urayasu-d-rocks.com/news/partner/index_2086.html",
       "title": "2026.11.13 ニュース オリックス株式会社とのシルバーパートナーシップ契約締結のお知らせ",
       "date": "2026-11-13"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/index_2041.html",
-      "title": "2026.11.12 ニュース 【11.12 議事録追記】2026.9.25「D-Rockersテーマ別対話会（応援）」「Club D-Rockers交流会」を開催しました",
-      "date": "2026-11-12"
     }
   ]
 }

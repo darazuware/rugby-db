@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-24T13:14:09+09:00",
+  "checked_at": "2026-12-24T20:03:14+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "0acfe40ef0b7ff89"
+      "hash": "ce0bb86d47839288"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "3f1ae1f72f874e88"
+      "hash": "b78d557cb36f6b1f"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -25,6 +25,11 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37890/",
+      "title": "2026/12/24 チーム コベルコ神戸スティーラーズが第70回「関西スポーツ賞」を受賞しました",
+      "date": "2026-12-24"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37776/",
       "title": "2026/12/24 イベント・地域連携 【ビジターゲーム情報】NTTリーグワン2026-27 第3節 東京サントリーサンゴリアス戦",
@@ -228,11 +233,6 @@
     {
       "url": "https://www.kobesteelers.com/news/post37253/",
       "title": "2026/12/7 普及 【レポート】神戸市立北山小学校でタグラグビー教室を実施しました",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37238/",
-      "title": "2026/12/7 イベント・地域連携 NTTリーグワン2026-27の開幕に向け、神戸・大阪でチーム広告を展開中",
       "date": "2026-12-07"
     },
     {

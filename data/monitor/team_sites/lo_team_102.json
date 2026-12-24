@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-24T13:14:09+09:00",
+  "checked_at": "2026-12-24T20:03:14+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "653248d7687cf630"
+      "hash": "2f19e7f745dc7da9"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "1fefcc373fa7086e"
+      "hash": "86dc2c7f91704c13"
     }
   ],
   "items": [
@@ -81,11 +81,6 @@
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261203_01/",
       "title": "お知らせ 2026年12月03日 「IKOUポータブルチェア」の貸出開始について ニュースを見る",
       "date": "2026-12-03"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261130_01/",
-      "title": "チーム 2026年11月30日 代表交代のお知らせ ニュースを見る",
-      "date": "2026-11-30"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261127_03/",

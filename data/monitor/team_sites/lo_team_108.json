@@ -3,16 +3,26 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-24T13:14:09+09:00",
+  "checked_at": "2026-12-24T20:03:14+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "69a2b1c4f894b37e"
+      "hash": "59a122bf0756467d"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261224b.html",
+      "title": "年末年始休業期間（冬季休業）のお知らせ",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261224a.html",
+      "title": "【Review】第2節 vs.コベルコ神戸スティーラーズ",
+      "date": "2026-12-24"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261223a.html",
       "title": "ブラックラムズ東京公式ボランティア「Ramgelist」と静岡ブルーレヴズ公式ボランティア「REVS CREW」、合同活動についてのお知らせ",
@@ -27,16 +37,6 @@
       "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261220a.html",
       "title": "【重要】第2節 コベルコ神戸スティーラーズ戦 試合及び試合成立のお知らせ",
       "date": "2026-12-20"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261218a.html",
-      "title": "第2節 コベルコ神戸スティーラーズ戦 メンバーのお知らせ",
-      "date": "2026-12-18"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261217c.html",
-      "title": "【Review】第1節 vs.東京サントリーサンゴリアス",
-      "date": "2026-12-17"
     }
   ]
 }

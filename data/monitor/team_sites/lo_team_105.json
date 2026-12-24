@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "栃木ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-24T13:14:09+09:00",
+  "checked_at": "2026-12-24T20:03:14+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "7400bbe23beedfe1"
+      "hash": "81b2f4e14c33c3cc"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "e4bf92c1f3a037d4"
+      "hash": "1ddbfba1fc12882c"
     }
   ],
   "items": [
@@ -28,8 +28,13 @@
       "date": "2026-12-27"
     },
     {
+      "url": "https://www.honda-heat.jp/news/2535/",
+      "title": "試合概要 2026.12.24 【トレーニングマッチ：非公開試合】12/27(日) 丸和MOMOTARO’S成田戦 試合案内",
+      "date": "2026-12-24"
+    },
+    {
       "url": "https://www.honda-heat.jp/news/2533/",
-      "title": "トピックス 2026.12.24 NTTリーグワン 第3節 『下野新聞 presents マッチデー』開催のお知らせ",
+      "title": "トピックス 2026.12.24 NTTリーグワン 第6節 『下野新聞 presents マッチデー』開催のお知らせ",
       "date": "2026-12-24"
     },
     {
@@ -141,11 +146,6 @@
       "url": "https://www.honda-heat.jp/news/2508/",
       "title": "イベント 2026.12.2 【イベント活動】『ふれる・つくる・考える 学びの杜の冬休み』 参加のお知らせ",
       "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2507/",
-      "title": "トピックス 2026.12.1 HEAT BINDER （ホストゲーム会場でのボランティアスタッフ）募集のご案内",
-      "date": "2026-12-01"
     },
     {
       "url": "https://www.honda-heat.jp/news/2474/",
