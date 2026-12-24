@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T19:05:30+09:00",
+  "checked_at": "2026-12-24T11:08:09+09:00",
   "teams": [],
   "sources": [
     {
@@ -26,9 +26,7 @@
       "key": "pnc",
       "name": "パシフィック・ネーションズカップ（World Rugby）",
       "url": "https://www.world.rugby/news",
-      "status": "ok",
-      "first_run": false,
-      "item_count": 0,
+      "status": "unreachable",
       "new_items": [],
       "rename_signals": []
     }
@@ -36,6 +34,6 @@
   "highlights": [],
   "league_rename_news": [],
   "warnings": [
-    "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
+    "パシフィック・ネーションズカップ（World Rugby）: ニュース一覧を取得できない"
   ]
 }
