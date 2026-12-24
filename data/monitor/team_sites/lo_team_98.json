@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-23T20:02:56+09:00",
+  "checked_at": "2026-12-24T13:14:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "4362136aa1bbbf7a"
+      "hash": "f9f13da29bee4590"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "ed9a4eb6a287ba74"
+      "hash": "cc98010dbb8b7cf4"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3328",
+      "title": "2026.12.24[THU] SPONSOR 12/27(日)は三井住友海上火災保険がブース出展",
+      "date": "2026-12-24"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3330",
       "title": "2026.12.23[WED] GOODS 【12/27(日) 発売】新グッズ情報（vs.リコーブラックラムズ東京／ヤマハスタジアム）",
@@ -93,6 +98,11 @@
       "date": "2026-12-15"
     },
     {
+      "url": "https://www.shizuoka-bluerevs.com/news/3309",
+      "title": "2026.12.15[TUE] HOST AREA 【ホストエリア活動】ラグビー講座 ウィークリーレポート（12/8～12/10）",
+      "date": "2026-12-15"
+    },
+    {
       "url": "https://www.shizuoka-bluerevs.com/news/3314",
       "title": "HOST AREA 2026/12/14 静岡県ふるさと納税に返礼品を登録",
       "date": "2026-12-14"
@@ -101,16 +111,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3264",
       "title": "2026.12.14[MON] FAN CLUB 【CLUB REVS会員限定】来場ポイントはホーム開幕戦からスタート",
       "date": "2026-12-14"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3308",
-      "title": "2026.12.10[THU] EVENT ホーム開幕戦で6回目の＜Blue Ties＞を実施",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3300",
-      "title": "2026.12.10[THU] OTHERS 試合の日も、日常のひとときも。ブルーレヴズ公式Spotifyプレイリスト公開",
-      "date": "2026-12-10"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3167",

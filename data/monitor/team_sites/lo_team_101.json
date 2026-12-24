@@ -3,28 +3,33 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-23T20:02:56+09:00",
+  "checked_at": "2026-12-24T13:14:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "c6d4e82609665fe9"
+      "hash": "0acfe40ef0b7ff89"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "7f05ac82c074b07c"
+      "hash": "3f1ae1f72f874e88"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
-      "hash": "cfa40b85296b13e9"
+      "hash": "9d27ad5d9275b536"
     },
     {
       "url": "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/",
-      "hash": "f3d5f89e12459d07"
+      "hash": "9acbe8add64a52e6"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37776/",
+      "title": "2026/12/24 イベント・地域連携 【ビジターゲーム情報】NTTリーグワン2026-27 第3節 東京サントリーサンゴリアス戦",
+      "date": "2026-12-24"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37856/",
       "title": "2026/12/23 普及 【レポート】尼崎市立成徳小学校でタグラグビー教室を実施しました",
@@ -228,11 +233,6 @@
     {
       "url": "https://www.kobesteelers.com/news/post37238/",
       "title": "2026/12/7 イベント・地域連携 NTTリーグワン2026-27の開幕に向け、神戸・大阪でチーム広告を展開中",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37158/",
-      "title": "2026/12/7 試合 12月12日(土) ノエビアスタジアム神戸の屋根開閉について",
       "date": "2026-12-07"
     },
     {

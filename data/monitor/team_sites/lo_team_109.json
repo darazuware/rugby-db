@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "JR東日本グリーンウォリアーズ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-23T20:02:56+09:00",
+  "checked_at": "2026-12-24T13:14:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "6f710ca31d12a4ef"
+      "hash": "55306788ceb8b5a9"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "dfabdb1009422957"
+      "hash": "694ff34df965790c"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/",
-      "hash": "7ebac1ee735f9431"
+      "hash": "21d2316c7a02e9aa"
     }
   ],
   "items": [
@@ -30,6 +30,36 @@
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-27/",
       "title": "試合情報",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1224-01/",
+      "title": "EVENT JR東日本グリーンウォリアーズ東葛ジュニア発足に向けた体験会および説明会開催のお知らせ 2026.12.24",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1223-02/",
+      "title": "EVENT まつどDEスポーツ 2026.12.24",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1207-02/",
+      "title": "EVENT 流山市立南流山第二小学校食育交流・ラグビー体験会 2026.12.24",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1204-03/",
+      "title": "EVENT 野田市産業祭 2026.12.24",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1204-02/",
+      "title": "EVENT 中央学院大学祭「あびこ祭」 2026.12.24",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1204-01/",
+      "title": "EVENT 柴青睦ふるさと祭り 2026.12.24",
+      "date": "2026-12-24"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1223-01/",
@@ -48,7 +78,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1221-01/",
-      "title": "EVENT グリウォリ電車 ADトレイン期間延長のお知らせ 2026.12.21",
+      "title": "記事の詳細を見る",
       "date": "2026-12-21"
     },
     {
@@ -83,7 +113,7 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1126-02/",
-      "title": "EVENT グリウォリ電車運行開始のお知らせ 2026.12.02",
+      "title": "記事の詳細を見る",
       "date": "2026-12-02"
     },
     {
@@ -108,12 +138,12 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1113-03/",
-      "title": "EVENT 天王台地区市民まつり 2026.11.19",
+      "title": "記事の詳細を見る",
       "date": "2026-11-19"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1016-01/",
-      "title": "EVENT 【更新】各試合イベント／ホストタウンデーについて 2026.11.18",
+      "title": "記事の詳細を見る",
       "date": "2026-11-18"
     },
     {
@@ -123,12 +153,12 @@
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1113-01/",
-      "title": "EVENT 第1節12月13日（日） 九州電力キューデンヴォルテクス戦 イベント情報 2026.11.13",
+      "title": "記事の詳細を見る",
       "date": "2026-11-13"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1112-01/",
-      "title": "EVENT スポーツドリームかしわ2026 2026.11.11",
+      "title": "記事の詳細を見る",
       "date": "2026-11-11"
     },
     {

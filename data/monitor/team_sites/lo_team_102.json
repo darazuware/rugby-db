@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-23T20:02:56+09:00",
+  "checked_at": "2026-12-24T13:14:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "6d530b6fe13dbb9f"
+      "hash": "653248d7687cf630"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "243028ca20d402ac"
+      "hash": "1fefcc373fa7086e"
     }
   ],
   "items": [
@@ -28,6 +28,11 @@
       "date": "2026-12-26"
     },
     {
+      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261226/#event",
+      "title": "イベント 2026年12月23日 12月26日(土) 第3節 トヨタヴェルブリッツ戦 イベント情報 ニュースを見る",
+      "date": "2026-12-23"
+    },
+    {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261219/",
       "title": "結果詳細",
       "date": "2026-12-19"
@@ -35,11 +40,6 @@
     {
       "url": "https://panasonic.co.jp/sports/wildknights/team/schedule/",
       "title": "チーム 2026年12月18日 1月度チームスケジュール ニュースを見る",
-      "date": "2026-12-18"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261226/#event",
-      "title": "イベント 2026年12月18日 12月26日(土) 第3節 トヨタヴェルブリッツ戦 イベント情報 ニュースを見る",
       "date": "2026-12-18"
     },
     {

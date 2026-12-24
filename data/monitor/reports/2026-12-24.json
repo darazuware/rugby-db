@@ -1,0 +1,490 @@
+{
+  "checked_at": "2026-12-24T13:14:09+09:00",
+  "teams": [
+    {
+      "team_id": "lo_team_100",
+      "league": "league-one-d1",
+      "name": "浦安D-Rocks",
+      "official_url": "https://urayasu-d-rocks.com",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 40,
+      "new_items": [],
+      "changed_pages": [],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_101",
+      "league": "league-one-d1",
+      "name": "コベルコ神戸スティーラーズ",
+      "official_url": "https://www.kobesteelers.com/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 60,
+      "new_items": [
+        {
+          "url": "https://www.kobesteelers.com/news/post37776/",
+          "title": "2026/12/24 イベント・地域連携 【ビジターゲーム情報】NTTリーグワン2026-27 第3節 東京サントリーサンゴリアス戦",
+          "date": "2026-12-24",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.kobesteelers.com/",
+        "https://www.kobesteelers.com/news/",
+        "https://www.kobesteelers.com/news/cat_news/information/",
+        "https://www.kobesteelers.com/news/information-2011-09-108-vs-1/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_102",
+      "league": "league-one-d1",
+      "name": "埼玉パナソニックワイルドナイツ",
+      "official_url": "https://panasonic.co.jp/sports/wildknights/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 36,
+      "new_items": [],
+      "changed_pages": [
+        "https://panasonic.co.jp/sports/wildknights/",
+        "https://panasonic.co.jp/sports/wildknights/news/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_103",
+      "league": "league-one-d1",
+      "name": "東芝ブレイブルーパス武蔵",
+      "official_url": "https://www.bravelupus.com/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 49,
+      "new_items": [
+        {
+          "url": "https://www.bravelupus.com/news/261224/",
+          "title": "【1/9（土）東京SG戦】川崎フロンターレとのホストエリアコラボレーション決定のお知らせ クラブ情報 2026.12.24",
+          "date": "2026-12-24",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.bravelupus.com/",
+        "https://www.bravelupus.com/news/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_104",
+      "league": "league-one-d1",
+      "name": "トヨタヴェルブリッツ",
+      "official_url": "https://verblitz.toyotatimes-sports.toyota/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 10,
+      "new_items": [
+        {
+          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4445/",
+          "title": "2026.12.24 トピックス VOLTsの皆様へお願い | A Kind Request to Our VOLTs Supporters",
+          "date": "2026-12-24",
+          "category": null
+        },
+        {
+          "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4398",
+          "title": "【試合情報・チケット】1/9(土)栃木H戦 3階スペシャルシート with ゴリパラ 販売決定！ チケット・ファンクラブ 2026.11.13",
+          "date": "2026-11-13",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://verblitz.toyotatimes-sports.toyota/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_105",
+      "league": "league-one-d1",
+      "name": "栃木ホンダヒート",
+      "official_url": "http://www.honda-heat.jp",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 29,
+      "new_items": [
+        {
+          "url": "https://www.honda-heat.jp/hostgame/2026_27/20270124.html",
+          "title": "スライダー再生 スライダー停止",
+          "date": "2027-01-24",
+          "category": null
+        },
+        {
+          "url": "https://www.honda-heat.jp/news/2533/",
+          "title": "トピックス 2026.12.24 NTTリーグワン 第3節 『下野新聞 presents マッチデー』開催のお知らせ",
+          "date": "2026-12-24",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.honda-heat.jp/",
+        "https://www.honda-heat.jp/news/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_106",
+      "league": "league-one-d1",
+      "name": "三菱重工相模原ダイナボアーズ",
+      "official_url": "https://dynaboars.mhi.com/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 40,
+      "new_items": [],
+      "changed_pages": [
+        "https://www.mhi.com/jp/company/sports/dynaboars/",
+        "https://www.mhi.com/jp/company/sports/dynaboars/news"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_107",
+      "league": "league-one-d1",
+      "name": "横浜キヤノンイーグルス",
+      "official_url": "https://www.canon-eagles.jp/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 15,
+      "new_items": [],
+      "changed_pages": [],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_108",
+      "league": "league-one-d1",
+      "name": "リコーブラックラムズ東京",
+      "official_url": "https://blackrams-tokyo.com/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 5,
+      "new_items": [],
+      "changed_pages": [
+        "https://blackrams-tokyo.com/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_97",
+      "league": "league-one-d1",
+      "name": "クボタスピアーズ船橋・東京ベイ",
+      "official_url": "http://www.kubota-spears.com/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 60,
+      "new_items": [],
+      "changed_pages": [
+        "https://www.kubota-spears.com/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_98",
+      "league": "league-one-d1",
+      "name": "ヤマハ静岡ブルーレヴズ",
+      "official_url": "https://www.shizuoka-bluerevs.com",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 31,
+      "new_items": [
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3328",
+          "title": "2026.12.24[THU] SPONSOR 12/27(日)は三井住友海上火災保険がブース出展",
+          "date": "2026-12-24",
+          "category": null
+        },
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3309",
+          "title": "2026.12.15[TUE] HOST AREA 【ホストエリア活動】ラグビー講座 ウィークリーレポート（12/8～12/10）",
+          "date": "2026-12-15",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.shizuoka-bluerevs.com/",
+        "https://www.shizuoka-bluerevs.com/news"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_99",
+      "league": "league-one-d1",
+      "name": "東京サントリーサンゴリアス",
+      "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 40,
+      "new_items": [],
+      "changed_pages": [],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_109",
+      "league": "league-one-d2",
+      "name": "JR東日本グリーンウォリアーズ東葛",
+      "official_url": "https://www.jreast.co.jp/greenwarriors/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 50,
+      "new_items": [
+        {
+          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1224-01/",
+          "title": "EVENT JR東日本グリーンウォリアーズ東葛ジュニア発足に向けた体験会および説明会開催のお知らせ 2026.12.24",
+          "date": "2026-12-24",
+          "category": null
+        },
+        {
+          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1223-02/",
+          "title": "EVENT まつどDEスポーツ 2026.12.24",
+          "date": "2026-12-24",
+          "category": null
+        },
+        {
+          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1207-02/",
+          "title": "EVENT 流山市立南流山第二小学校食育交流・ラグビー体験会 2026.12.24",
+          "date": "2026-12-24",
+          "category": null
+        },
+        {
+          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1204-03/",
+          "title": "EVENT 野田市産業祭 2026.12.24",
+          "date": "2026-12-24",
+          "category": null
+        },
+        {
+          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1204-02/",
+          "title": "EVENT 中央学院大学祭「あびこ祭」 2026.12.24",
+          "date": "2026-12-24",
+          "category": null
+        },
+        {
+          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1204-01/",
+          "title": "EVENT 柴青睦ふるさと祭り 2026.12.24",
+          "date": "2026-12-24",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.jreast.co.jp/greenwarriors/",
+        "https://www.jreast.co.jp/greenwarriors/news/2026/",
+        "https://www.jreast.co.jp/greenwarriors/news/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_110",
+      "league": "league-one-d2",
+      "name": "九州電力キューデンヴォルテクス",
+      "official_url": "https://www.kyudenvoltex.com/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 40,
+      "new_items": [
+        {
+          "url": "https://www.kyudenvoltex.com/game/p189",
+          "title": "メンバー",
+          "date": "2026-12-26",
+          "category": null
+        },
+        {
+          "url": "https://www.kyudenvoltex.com/news/1038",
+          "title": "試合情報 2026年12月24日 NEW 【リーグワン | ビジター】1/9(土)清水建設江東ブルーシャークス戦のお知らせ",
+          "date": "2026-12-24",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.kyudenvoltex.com/",
+        "https://www.kyudenvoltex.com/news/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_111",
+      "league": "league-one-d2",
+      "name": "清水建設江東ブルーシャークス",
+      "official_url": "https://blue-sharks.jp/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 48,
+      "new_items": [],
+      "changed_pages": [],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_112",
+      "league": "league-one-d2",
+      "name": "豊田自動織機シャトルズ愛知",
+      "official_url": "https://shuttles-aichi.com/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 7,
+      "new_items": [],
+      "changed_pages": [
+        "https://shuttles-aichi.com/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_114",
+      "league": "league-one-d2",
+      "name": "花園近鉄ライナーズ",
+      "official_url": "https://hanazono-liners.jp/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 29,
+      "new_items": [
+        {
+          "url": "https://hanazono-liners.jp/2026/10/08/2026-27jersey/",
+          "title": "2026.10.08 チーム情報 パートナー 2026-27 ジャージーデザイン決定のお知らせ",
+          "date": "2026-10-08",
+          "category": null
+        },
+        {
+          "url": "https://hanazono-liners.jp/2026/10/06/10-10vsdocomo/",
+          "title": "2026.10.06 試合関連 10月10日(土)レッドハリケーンズ大阪戦についてのお知らせ",
+          "date": "2026-10-06",
+          "category": null
+        },
+        {
+          "url": "https://hanazono-liners.jp/2026/09/07/liners-fanclub-3/",
+          "title": "2026.09.07 ファンクラブ イベント 【LINERS FANCLUB】花園近鉄ライナーズ公式アプリ サービス終了に伴うデジタル会員証の利用について",
+          "date": "2026-09-07",
+          "category": null
+        },
+        {
+          "url": "https://hanazono-liners.jp/2026/09/07/app-fin/",
+          "title": "2026.09.07 その他 花園近鉄ライナーズ公式アプリ サービス終了のお知らせおよび公式LINEアカウント一時休止のご案内",
+          "date": "2026-09-07",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://hanazono-liners.jp/",
+        "https://hanazono-liners.jp/news/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_116",
+      "league": "league-one-d2",
+      "name": "レッドハリケーンズ大阪",
+      "official_url": "https://docomo-rugby.jp/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 41,
+      "new_items": [],
+      "changed_pages": [
+        "https://docomo-rugby.jp/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_117",
+      "league": "league-one-d3",
+      "name": "クリタウォーターガッシュ昭島",
+      "official_url": "https://www.kurita-watergush.jp/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 46,
+      "new_items": [],
+      "changed_pages": [
+        "https://www.kurita-watergush.jp/",
+        "https://www.kurita-watergush.jp/news/"
+      ],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_119",
+      "league": "league-one-d3",
+      "name": "中国電力レッドレグリオンズ",
+      "official_url": "https://rrrfc.red/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 15,
+      "new_items": [],
+      "changed_pages": [],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_121",
+      "league": "league-one-d3",
+      "name": "ヤクルトレビンズ戸田",
+      "official_url": "https://www.yakult.co.jp/sports/rugby/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 0,
+      "new_items": [],
+      "changed_pages": [],
+      "rename_signals": []
+    },
+    {
+      "team_id": "lo_team_122",
+      "league": "league-one-d3",
+      "name": "ルリーロ福岡",
+      "official_url": "https://leriro-fukuoka.com/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 11,
+      "new_items": [],
+      "changed_pages": [],
+      "rename_signals": []
+    }
+  ],
+  "sources": [
+    {
+      "key": "league_one",
+      "name": "リーグワン公式",
+      "url": "https://league-one.jp/news/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 10,
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6428",
+          "title": "クラブ 栃木ホンダヒート、第6節 マッチデーパートナー/マッチデータイトル決定のお知らせ 2026.12.24",
+          "date": "2026-12-24",
+          "category": null
+        }
+      ],
+      "rename_signals": []
+    },
+    {
+      "key": "jrfu",
+      "name": "日本ラグビー協会（ブレイブブロッサムズ）",
+      "url": "https://www.rugby-japan.jp/news/",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 10,
+      "new_items": [],
+      "rename_signals": []
+    },
+    {
+      "key": "pnc",
+      "name": "パシフィック・ネーションズカップ（World Rugby）",
+      "url": "https://www.world.rugby/news",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 0,
+      "new_items": [],
+      "rename_signals": []
+    }
+  ],
+  "highlights": [],
+  "league_rename_news": [],
+  "warnings": [
+    "川越狭山セコムラガッツ: official_url 未設定（discover を先に実行）",
+    "マツダスカイアクティブズ広島: official_url 未設定（discover を先に実行）",
+    "日本製鉄釜石シーウェイブス: official_url 未設定（discover を先に実行）",
+    "日野レッドドルフィンズ: official_url 未設定（discover を先に実行）",
+    "ヤクルトレビンズ戸田: 記事リンクを抽出できない（JS描画の可能性）: https://www.yakult.co.jp/sports/rugby/",
+    "丸和MOMOTARO’S成田: official_url 未設定（discover を先に実行）",
+    "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
+  ]
+}

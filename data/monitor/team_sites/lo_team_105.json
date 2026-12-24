@@ -3,24 +3,34 @@
   "league": "league-one-d1",
   "name": "栃木ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-23T20:02:56+09:00",
+  "checked_at": "2026-12-24T13:14:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "f75568237345fcad"
+      "hash": "7400bbe23beedfe1"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "35732a6eccbd600c"
+      "hash": "e4bf92c1f3a037d4"
     }
   ],
   "items": [
     {
+      "url": "https://www.honda-heat.jp/hostgame/2026_27/20270124.html",
+      "title": "スライダー再生 スライダー停止",
+      "date": "2027-01-24"
+    },
+    {
       "url": "https://www.honda-heat.jp/hostgame/2026_27/20261227.html",
       "title": "スライダー再生 スライダー停止",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2533/",
+      "title": "トピックス 2026.12.24 NTTリーグワン 第3節 『下野新聞 presents マッチデー』開催のお知らせ",
+      "date": "2026-12-24"
     },
     {
       "url": "https://www.honda-heat.jp/news/2534/",
@@ -135,11 +145,6 @@
     {
       "url": "https://www.honda-heat.jp/news/2507/",
       "title": "トピックス 2026.12.1 HEAT BINDER （ホストゲーム会場でのボランティアスタッフ）募集のご案内",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2506/",
-      "title": "トピックス 2026.12.1 「J SPORTSオンデマンド ラグビー シーズンパス2026-27」販売開始のお知らせ",
       "date": "2026-12-01"
     },
     {

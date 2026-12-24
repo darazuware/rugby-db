@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-23T20:02:56+09:00",
+  "checked_at": "2026-12-24T13:14:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "fef6a56f719207f1"
+      "hash": "01bc3dc9f71c51d9"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "447ecc96425a6834"
+      "hash": "1953788deae1e988"
     }
   ],
   "items": [
@@ -21,6 +21,16 @@
       "url": "https://www.kyudenvoltex.com/news/1035",
       "title": "チケット・ 試合情報",
       "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/game/p189",
+      "title": "メンバー",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1038",
+      "title": "試合情報 2026年12月24日 NEW 【リーグワン | ビジター】1/9(土)清水建設江東ブルーシャークス戦のお知らせ",
+      "date": "2026-12-24"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1039",
@@ -183,11 +193,6 @@
       "date": "2026-05-18"
     },
     {
-      "url": "https://www.kyudenvoltex.com/news/981",
-      "title": "試合情報 2026年04月30日 【リーグワン | 最終節】5/9(土)日野レッドドルフィンズ戦のお知らせ(4/30更新)",
-      "date": "2026-04-30"
-    },
-    {
       "url": "https://www.kyudenvoltex.com/news/950",
       "title": "アカデミー 2026年02月13日 キューデンヴォルテクス・ジュニアラグビーアカデミーの休講について",
       "date": "2026-02-13"
@@ -211,11 +216,6 @@
       "url": "https://www.kyudenvoltex.com/news/931",
       "title": "アカデミー 2025年11月20日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第22回",
       "date": "2025-11-20"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/930",
-      "title": "アカデミー 2025年11月18日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第21回",
-      "date": "2025-11-18"
     }
   ]
 }

@@ -3,28 +3,28 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-23T20:02:56+09:00",
+  "checked_at": "2026-12-24T13:14:09+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "512bedd5d8a56058"
+      "hash": "d518f9e64a09cca7"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "9e548fe6ca4b128b"
+      "hash": "3fc308b7e4b37ce6"
     }
   ],
   "items": [
     {
-      "url": "https://www.bravelupus.com/news/261223/",
-      "title": "新商品グッズ販売のお知らせ グッズ 2026.12.23",
-      "date": "2026-12-23"
+      "url": "https://www.bravelupus.com/news/261224/",
+      "title": "【1/9（土）東京SG戦】川崎フロンターレとのホストエリアコラボレーション決定のお知らせ クラブ情報 2026.12.24",
+      "date": "2026-12-24"
     },
     {
-      "url": "https://www.bravelupus.com/news/",
-      "title": "NEWS 一覧",
+      "url": "https://www.bravelupus.com/news/261223/",
+      "title": "新商品グッズ販売のお知らせ グッズ 2026.12.23",
       "date": "2026-12-23"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "url": "https://www.bravelupus.com/news/261217/",
-      "title": "新商品グッズ販売のお知らせ グッズ 2026.12.17",
+      "title": "新商品グッズ販売のお知らせ",
       "date": "2026-12-17"
     },
     {
@@ -256,11 +256,6 @@
       "url": "https://www.bravelupus.com/exclusive/story_206/",
       "title": "物語りVol.206 2026年10月16日 【物語りVol.206】新たなゲームモデルの構築へ",
       "date": "2026-10-16"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/261015/",
-      "title": "2026-27レプリカジャージー先行予約販売のお知らせ",
-      "date": "2026-10-15"
     },
     {
       "url": "https://www.bravelupus.com/exclusive/story_205/",
