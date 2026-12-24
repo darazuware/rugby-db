@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T17:07:32+09:00",
+  "checked_at": "2026-12-24T19:05:38+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6431",
+          "title": "お知らせ 一般社団法人ジャパンラグビーリーグワン 理事および監事決定のお知らせ 2026.12.24",
+          "date": "2026-12-24",
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6429",
+          "title": "お知らせ 一般社団法人ジャパンラグビーリーグワン 2026年9月期(第10期)決算について 2026.12.24",
+          "date": "2026-12-24",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
