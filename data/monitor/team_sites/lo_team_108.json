@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-24T20:03:14+09:00",
+  "checked_at": "2026-12-25T13:13:44+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "59a122bf0756467d"
+      "hash": "289aa09dd87f8ad7"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261225a.html",
+      "title": "第5節「佐賀県presents SSPスペシャルマッチデー」開催決定のお知らせ",
+      "date": "2026-12-25"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261224b.html",
       "title": "年末年始休業期間（冬季休業）のお知らせ",
@@ -32,11 +37,6 @@
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261222a.html",
       "title": "第3節 ヤマハ静岡ブルーレヴズ戦 ブース出店に関するお知らせ",
       "date": "2026-12-22"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261220a.html",
-      "title": "【重要】第2節 コベルコ神戸スティーラーズ戦 試合及び試合成立のお知らせ",
-      "date": "2026-12-20"
     }
   ]
 }

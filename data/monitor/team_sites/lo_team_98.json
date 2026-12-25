@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-24T20:03:14+09:00",
+  "checked_at": "2026-12-25T13:13:44+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "f95a458d8f23208b"
+      "hash": "49f70859df8ee22d"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "e18c3e053843b47e"
+      "hash": "969cebf9789fd4b0"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3333",
+      "title": "2026.12.25[FRI] OTHERS 年末年始休業期間のお知らせ",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3291",
+      "title": "2026.12.25[FRI] SCHOOL 1/24(日)に西ケ谷スポーツディスカバリーフェスを開催",
+      "date": "2026-12-25"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3328",
       "title": "2026.12.24[THU] SPONSOR 12/27(日)は三井住友海上火災保険がブース出展",
@@ -64,7 +74,7 @@
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3318",
-      "title": "GOODS 2026/12/18 【はいチーズ！フォト】NTTリーグワン2026-27公式戦写真を販売",
+      "title": "GOODS 2026/12/18 【はいチーズ！フォト】公式戦写真を販売中",
       "date": "2026-12-18"
     },
     {
@@ -113,13 +123,8 @@
       "date": "2026-12-14"
     },
     {
-      "url": "https://www.shizuoka-bluerevs.com/news/3167",
-      "title": "TEAM 2026/12/8 【12月】トレーニングを一般公開",
-      "date": "2026-12-08"
-    },
-    {
       "url": "https://www.shizuoka-bluerevs.com/news/3301",
-      "title": "EVENT 2026/12/5 1/16(土)はピッチで楽しもう！＜レヴズスポーツパーク＞を開催",
+      "title": "EVENT 2026/12/5 ＜レヴズスポーツパーク＞ピッチ上で楽しもう！",
       "date": "2026-12-05"
     },
     {
@@ -146,11 +151,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3190",
       "title": "OTHERS 2026/9/17 スポンサーセールス担当スタッフ募集(キャリア採用)",
       "date": "2026-09-17"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3165",
-      "title": "2026.9.9[WED] TEAM ホーム開幕は12月20日！NTTジャパンラグビー リーグワン2026-27日程決定！",
-      "date": "2026-09-09"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3039",

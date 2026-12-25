@@ -3,19 +3,44 @@
   "league": "league-one-d1",
   "name": "トヨタヴェルブリッツ",
   "official_url": "https://verblitz.toyotatimes-sports.toyota/",
-  "checked_at": "2026-12-24T20:03:14+09:00",
+  "checked_at": "2026-12-25T13:13:44+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/",
-      "hash": "95e8cf5383c51a54"
+      "hash": "f0b8a3169288c26f"
     }
   ],
   "items": [
     {
+      "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4466",
+      "title": "【グッズ】12/26(土) 埼玉WK戦 出店情報 グッズ 試合情報 2026.12.25",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4475/",
+      "title": "2026.12.25 グッズ 試合情報 【グッズ】12/26(土) 埼玉WK戦 ヴェルガチャ出店情報",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4472/",
+      "title": "2026.12.25 普及・アカデミー トヨタヴェルブリッツアカデミー #26",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4466/",
+      "title": "2026.12.25 グッズ 試合情報 【グッズ】12/26(土) 埼玉WK戦 出店情報",
+      "date": "2026-12-25"
+    },
+    {
       "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4471",
       "title": "年末年始の休業について グッズ チケット・ファンクラブ 2026.12.24",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4474/",
+      "title": "2026.12.24 コラム 第3節プレビュー",
       "date": "2026-12-24"
     },
     {
@@ -32,31 +57,6 @@
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4464/",
       "title": "2026.12.21 Round 2 Match Report vs Kubota Spears Funabashi Tokyo Bay",
       "date": "2026-12-21"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4463/",
-      "title": "2026.12.20 コラム 第2節マッチレポート",
-      "date": "2026-12-20"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4462/",
-      "title": "2026.12.19 コラム ミライマッチ第1戦レポート",
-      "date": "2026-12-19"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4461/",
-      "title": "2026.12.19 MIRAI Match Report vs Toyota Industries Corporation Shuttles Aichi",
-      "date": "2026-12-19"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4460/",
-      "title": "2026.12.18 イベント 試合情報 【試合情報・場外イベント】12月19日(土)S東京ベイ戦 おもてなしヴェルちゃんズ開催！",
-      "date": "2026-12-18"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4398",
-      "title": "【試合情報・チケット】1/9(土)栃木H戦 3階スペシャルシート with ゴリパラ 販売決定！ チケット・ファンクラブ 2026.11.13",
-      "date": "2026-11-13"
     },
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4240",

@@ -3,34 +3,39 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-24T20:03:14+09:00",
+  "checked_at": "2026-12-25T13:13:44+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "d518f9e64a09cca7"
+      "hash": "3dfa7d342cc2454b"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "3fc308b7e4b37ce6"
+      "hash": "623b6fc1c2d8724a"
     }
   ],
   "items": [
+    {
+      "url": "https://www.bravelupus.com/news/all_story/",
+      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.214更新） クラブ情報 2026.12.24",
+      "date": "2026-12-24"
+    },
     {
       "url": "https://www.bravelupus.com/news/261224/",
       "title": "【1/9（土）東京SG戦】川崎フロンターレとのホストエリアコラボレーション決定のお知らせ クラブ情報 2026.12.24",
       "date": "2026-12-24"
     },
     {
+      "url": "https://www.bravelupus.com/exclusive/story_214/",
+      "title": "物語りVol.214 2026年12月24日 【物語りVol.214】試合から学びを得て、シナリオを書いていく",
+      "date": "2026-12-24"
+    },
+    {
       "url": "https://www.bravelupus.com/news/261223/",
       "title": "新商品グッズ販売のお知らせ グッズ 2026.12.23",
       "date": "2026-12-23"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/all_story/",
-      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.213更新） クラブ情報 2026.12.22",
-      "date": "2026-12-22"
     },
     {
       "url": "https://www.bravelupus.com/exclusive/story_213/",
@@ -256,11 +261,6 @@
       "url": "https://www.bravelupus.com/exclusive/story_206/",
       "title": "物語りVol.206 2026年10月16日 【物語りVol.206】新たなゲームモデルの構築へ",
       "date": "2026-10-16"
-    },
-    {
-      "url": "https://www.bravelupus.com/exclusive/story_205/",
-      "title": "物語りVol.205 2026年10月9日 【物語りVol.205】チーム名称を変更!! 『東芝ブレイブルーパス武蔵』に!!",
-      "date": "2026-10-09"
     }
   ]
 }

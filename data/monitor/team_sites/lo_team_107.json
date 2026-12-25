@@ -3,24 +3,29 @@
   "league": "league-one-d1",
   "name": "横浜キヤノンイーグルス",
   "official_url": "https://www.canon-eagles.jp/",
-  "checked_at": "2026-12-24T20:03:14+09:00",
+  "checked_at": "2026-12-25T13:13:44+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.canon-eagles.jp/",
-      "hash": "b7826e5c33666ef1"
+      "hash": "72be80ac7699b090"
     },
     {
       "url": "https://www.canon-eagles.jp/news/",
-      "hash": "d82d9f0d62ceb7f8"
+      "hash": "27094a34c6fe2528"
     },
     {
       "url": "https://www.canon-eagles.jp/news/info/2026.html",
-      "hash": "b7d0258f855a00d8"
+      "hash": "b444d5cd51700d5a"
     }
   ],
   "items": [
+    {
+      "url": "https://www.canon-eagles.jp/news/info/20261214.html",
+      "title": "2026.12.25 TEAM ※申し込み期間延長【1/4まで】（1/9 第4節）2026-27シーズンホストゲームでの託児サービス実施のお知らせ",
+      "date": "2026-12-25"
+    },
     {
       "url": "https://www.canon-eagles.jp/news/supporters/20261224.html",
       "title": "2026.12.24 SUPPORTER サポーターズクラブからのお知らせ（冬期休業について）",
@@ -82,18 +87,8 @@
       "date": "2026-12-16"
     },
     {
-      "url": "https://www.canon-eagles.jp/gameinfo/info/2026-2027/20261220.html#preview",
-      "title": "2026.12.16 GAME 観戦情報 20261220 東京サンゴリアス戦 日産スタジアム（MDP公開）",
-      "date": "2026-12-16"
-    },
-    {
       "url": "https://www.canon-eagles.jp/news/info/20261215.html",
       "title": "2026.12.15 TEAM 横浜スカイビルとの「フードドライブ プロジェクト」実施のお知らせ",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://www.canon-eagles.jp/news/info/20261215-2.html",
-      "title": "2026.12.15 TEAM 横浜スカイビルとの「ブック リサイクル プロジェクト」実施のお知らせ",
       "date": "2026-12-15"
     }
   ]

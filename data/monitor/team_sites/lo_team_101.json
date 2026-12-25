@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-24T20:03:14+09:00",
+  "checked_at": "2026-12-25T13:13:44+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "ce0bb86d47839288"
+      "hash": "d0bbb8dd6f5ba301"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "b78d557cb36f6b1f"
+      "hash": "9bc5a2875236cbeb"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -26,13 +26,38 @@
   ],
   "items": [
     {
+      "url": "https://www.kobesteelers.com/news/post37954/",
+      "title": "試合 NTTリーグワン2026-27 ホストゲーム第7節 特設ページを公開いたしました！ 2026/12/25",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37912/",
+      "title": "2026/12/25 普及 【レポート】神戸市立西郷小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37909/",
+      "title": "2026/12/25 チケット NTTリーグワン2026-27 第4節 新春企画「ジャンボガラポン抽選会」のご案内",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.kobesteelers.com/leagueone-2026_27/round07/",
+      "title": "試合 NTTリーグワン2026-27 ホストゲーム第7節 特設ページを公開いたしました！ 2026/12/25",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.kobesteelers.com/game/post35233/",
+      "title": "2026/12/25 試合 12月27日(日)NTTリーグワン2026-27 第3節 東京サントリーサンゴリアス戦 出場メンバーのお知らせ",
+      "date": "2026-12-25"
+    },
+    {
       "url": "https://www.kobesteelers.com/news/post37890/",
       "title": "2026/12/24 チーム コベルコ神戸スティーラーズが第70回「関西スポーツ賞」を受賞しました",
       "date": "2026-12-24"
     },
     {
       "url": "https://www.kobesteelers.com/news/post37776/",
-      "title": "2026/12/24 イベント・地域連携 【ビジターゲーム情報】NTTリーグワン2026-27 第3節 東京サントリーサンゴリアス戦",
+      "title": "イベント・地域連携 【ビジターゲーム情報】NTTリーグワン2026-27 第3節 東京サントリーサンゴリアス戦 2026/12/24",
       "date": "2026-12-24"
     },
     {
@@ -216,26 +241,6 @@
       "date": "2026-12-07"
     },
     {
-      "url": "https://www.kobesteelers.com/news/post37366/",
-      "title": "2026/12/7 イベント・地域連携 【レポート】神戸三宮センター街でチームPR活動を実施しました",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37342/",
-      "title": "2026/12/7 メディア サンテレビ コベルコ神戸スティーラーズ応援コーナー「KOBE STEELERS+」放送開始のお知らせ",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37260/",
-      "title": "2026/12/7 普及 【レポート】神戸市立多井畑小学校でタグラグビー教室を実施しました",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37253/",
-      "title": "2026/12/7 普及 【レポート】神戸市立北山小学校でタグラグビー教室を実施しました",
-      "date": "2026-12-07"
-    },
-    {
       "url": "https://www.kobesteelers.com/news/post37107/",
       "title": "2026/12/5 お知らせ 2026-27シーズン開幕前にチェック！スティールメイツに聞いたラグビー観戦の持ち物",
       "date": "2026-12-05"
@@ -319,11 +324,6 @@
       "url": "https://www.kobesteelers.com/news/post33454/",
       "title": "2026/5/1 お知らせ フロントスタッフ(業務委託契約)募集について",
       "date": "2026-05-01"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post32945/",
-      "title": "2026/4/1 お知らせ ホストゲームにおけるサービス向上を目的としたWEBアンケートご協力のお願い(プレゼントあり)",
-      "date": "2026-04-01"
     }
   ]
 }
