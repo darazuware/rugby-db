@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T15:09:20+09:00",
+  "checked_at": "2026-12-25T17:07:07+09:00",
   "teams": [],
   "sources": [
     {
@@ -11,10 +11,22 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://league-one.jp/news/6435",
-          "title": "クラブ マツダスカイアクティブズ広島、2026-27シーズン入団選手（追加）および退団スタッフのお知らせ 2026.12.25",
+          "url": "https://league-one.jp/news/6438",
+          "title": "お知らせ クリタウォーターガッシュ昭島 北條耕太選手の行為に対する追加的処分について 2026.12.25",
           "date": "2026-12-25",
-          "category": "roster"
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6437",
+          "title": "お知らせ ジャパンラグビーリーグワン 花園近鉄ライナーズ所属選手に関する今後の対応について 2026.12.25",
+          "date": "2026-12-25",
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6436",
+          "title": "クラブ 花園近鉄ライナーズ、「所属選手に関するSNS上の動画について」のチームの対応措置について 2026.12.25",
+          "date": "2026-12-25",
+          "category": null
         }
       ],
       "rename_signals": []
@@ -26,14 +38,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://www.rugby-japan.jp/news/54400",
-          "title": "男子セブンズ日本代表関連 2027年の活動スケジュールについて 2026.12.25 （金） 男子セブンズ日本代表 男子セブンズ セブンズ SDS 男子セブンズ・デベロップメント・スコッド",
-          "date": "2026-12-25",
-          "category": "squad"
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
@@ -47,22 +52,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "リーグワン公式",
-      "url": "https://league-one.jp/news/6435",
-      "title": "クラブ マツダスカイアクティブズ広島、2026-27シーズン入団選手（追加）および退団スタッフのお知らせ 2026.12.25",
-      "date": "2026-12-25",
-      "category": "roster"
-    },
-    {
-      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
-      "url": "https://www.rugby-japan.jp/news/54400",
-      "title": "男子セブンズ日本代表関連 2027年の活動スケジュールについて 2026.12.25 （金） 男子セブンズ日本代表 男子セブンズ セブンズ SDS 男子セブンズ・デベロップメント・スコッド",
-      "date": "2026-12-25",
-      "category": "squad"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
