@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "栃木ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-25T13:13:44+09:00",
+  "checked_at": "2026-12-25T20:02:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "81b2f4e14c33c3cc"
+      "hash": "eccaf5dfd9313e7e"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
-      "hash": "1ddbfba1fc12882c"
+      "hash": "6147c02c4be23d77"
     }
   ],
   "items": [
@@ -26,6 +26,16 @@
       "url": "https://www.honda-heat.jp/hostgame/2026_27/20261227.html",
       "title": "スライダー再生 スライダー停止",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2536/",
+      "title": "イベント 2026.12.25 『とちぎeスポーツフェスタ 2026』参加のお知らせ",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.honda-heat.jp/news/2532/",
+      "title": "トピックス 2026.12.25 栃木県連携「宇都宮駅西口商店街周遊キャンペーン」実施のお知らせ",
+      "date": "2026-12-25"
     },
     {
       "url": "https://www.honda-heat.jp/news/2535/",
@@ -136,16 +146,6 @@
       "url": "https://www.honda-heat.jp/news/2510/",
       "title": "トピックス 2026.12.5 2026-27シーズン プロモーションビデオ公開！",
       "date": "2026-12-05"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2429/",
-      "title": "試合概要 2026.12.4 【2026/12/04更新】NTTジャパンラグビー リーグワン2026-27 試合日程決定のお知らせ",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.honda-heat.jp/news/2508/",
-      "title": "イベント 2026.12.2 【イベント活動】『ふれる・つくる・考える 学びの杜の冬休み』 参加のお知らせ",
-      "date": "2026-12-02"
     },
     {
       "url": "https://www.honda-heat.jp/news/2474/",

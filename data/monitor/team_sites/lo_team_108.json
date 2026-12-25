@@ -3,19 +3,29 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-25T13:13:44+09:00",
+  "checked_at": "2026-12-25T20:02:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "289aa09dd87f8ad7"
+      "hash": "681e9ea1b5f24e18"
     }
   ],
   "items": [
     {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261225b.html",
+      "title": "第5節 栃木ホンダヒート戦「選手サイン入りポスター付き ピッチサイドシート」追加販売のお知らせ",
+      "date": "2026-12-25"
+    },
+    {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261225a.html",
       "title": "第5節「佐賀県presents SSPスペシャルマッチデー」開催決定のお知らせ",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261225a.html",
+      "title": "第3節 ヤマハ静岡ブルーレヴズ戦 メンバーのお知らせ",
       "date": "2026-12-25"
     },
     {
@@ -27,16 +37,6 @@
       "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261224a.html",
       "title": "【Review】第2節 vs.コベルコ神戸スティーラーズ",
       "date": "2026-12-24"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261223a.html",
-      "title": "ブラックラムズ東京公式ボランティア「Ramgelist」と静岡ブルーレヴズ公式ボランティア「REVS CREW」、合同活動についてのお知らせ",
-      "date": "2026-12-23"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261222a.html",
-      "title": "第3節 ヤマハ静岡ブルーレヴズ戦 ブース出店に関するお知らせ",
-      "date": "2026-12-22"
     }
   ]
 }

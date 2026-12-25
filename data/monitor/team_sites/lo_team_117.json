@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "クリタウォーターガッシュ昭島",
   "official_url": "https://www.kurita-watergush.jp/",
-  "checked_at": "2026-12-25T13:13:44+09:00",
+  "checked_at": "2026-12-25T20:02:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kurita-watergush.jp/",
-      "hash": "ec8a6bf36fddc7b3"
+      "hash": "17c5cc66181636cb"
     },
     {
       "url": "https://www.kurita-watergush.jp/news/",
-      "hash": "850de293f4cadcef"
+      "hash": "8b45e4b697eb559b"
     }
   ],
   "items": [
@@ -53,7 +53,7 @@
       "date": "2026-12-20"
     },
     {
-      "url": "https://www.kurita-watergush.jp/20161217-2/",
+      "url": "https://www.kurita-watergush.jp/20261217-2/",
       "title": "地域貢献 2026/12/20 【地域活動報告】児童の登校見守り活動⑤",
       "date": "2026-12-20"
     },
@@ -241,11 +241,6 @@
       "url": "https://www.kurita-watergush.jp/20261109-2/",
       "title": "私とウォーターガッシュ 公開日：2026/11/09 私とWATER GUSH #26 榎本拓真 CTB この人に任せておけば 今回の”私とWATER GUSH”は加入2年目のCTB榎本拓真選手。CTBの攻守の要を担うポジションで、チームに欠かせ… 続きを読む",
       "date": "2026-11-09"
-    },
-    {
-      "url": "https://www.kurita-watergush.jp/20261108-2/",
-      "title": "私とウォーターガッシュ 公開日：2026/11/08 私とWATER GUSH #25 大谷晃生 PR 仕事もラグビーも、全力で。 今回の”私とWATER GUSH”は今シーズンで2年目を迎えるPRの大谷晃生選手。ポジションはプロップ。ラグビーと… 続きを読む",
-      "date": "2026-11-08"
     }
   ]
 }

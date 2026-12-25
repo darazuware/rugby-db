@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-25T13:13:44+09:00",
+  "checked_at": "2026-12-25T20:02:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "32c383803aeb33b9"
+      "hash": "e5ff2fa8e87c3942"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "e3487c8a4566840c"
+      "hash": "0fe1eff1fa2ea33c"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r3",
+      "title": "2026-12-25 [ チーム ] NTTリーグワン開幕戦・12/27(日) vs東芝ブレイブルーパス武蔵｜試合メンバー・イベント情報更新",
+      "date": "2026-12-25"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r2#result",
       "title": "2026-12-22 静岡BR戦試合レポート｜スクラムの劣勢から逆転負け…それでも見えた光明 攻撃力発揮へ「解決策は自分たちの中にある」",
@@ -210,11 +215,6 @@
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261029.html",
       "title": "2026-10-29 [ チーム ] [ メディア ] 2026-27シーズン公式戦ジャージー発表のお知らせ",
-      "date": "2026-10-29"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/JRLR2026-2",
-      "title": "2026-10-29 [ チーム ] リーグワン ライジング2026 三菱重工相模原ダイナボアーズ 対 レッドハリケーンズ大阪｜試合メンバー等更新",
       "date": "2026-10-29"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T13:13:44+09:00",
+  "checked_at": "2026-12-25T20:02:48+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -10,7 +10,10 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://urayasu-d-rocks.com/",
+        "https://urayasu-d-rocks.com/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -23,32 +26,20 @@
       "item_count": 60,
       "new_items": [
         {
-          "url": "https://www.kobesteelers.com/news/post37954/",
-          "title": "試合 NTTリーグワン2026-27 ホストゲーム第7節 特設ページを公開いたしました！ 2026/12/25",
+          "url": "https://www.kobesteelers.com/news/post37932/",
+          "title": "2026/12/25 メディア NTTリーグワン2026-27 コベルコ神戸スティーラーズ チームCM放映のお知らせ",
           "date": "2026-12-25",
           "category": null
         },
         {
-          "url": "https://www.kobesteelers.com/news/post37912/",
-          "title": "2026/12/25 普及 【レポート】神戸市立西郷小学校でタグラグビー教室を実施しました",
+          "url": "https://www.kobesteelers.com/news/post37911/",
+          "title": "2026/12/25 メディア 12月28日(月)上ノ坊 駿介選手「KOBELCOスポーツスペシャル花園魂(ソウル)！全国高校ラグビー大会ハイライト」出演のお知らせ",
           "date": "2026-12-25",
           "category": null
         },
         {
-          "url": "https://www.kobesteelers.com/news/post37909/",
-          "title": "2026/12/25 チケット NTTリーグワン2026-27 第4節 新春企画「ジャンボガラポン抽選会」のご案内",
-          "date": "2026-12-25",
-          "category": null
-        },
-        {
-          "url": "https://www.kobesteelers.com/leagueone-2026_27/round07/",
-          "title": "試合 NTTリーグワン2026-27 ホストゲーム第7節 特設ページを公開いたしました！ 2026/12/25",
-          "date": "2026-12-25",
-          "category": null
-        },
-        {
-          "url": "https://www.kobesteelers.com/game/post35233/",
-          "title": "2026/12/25 試合 12月27日(日)NTTリーグワン2026-27 第3節 東京サントリーサンゴリアス戦 出場メンバーのお知らせ",
+          "url": "https://www.kobesteelers.com/news/post37857/",
+          "title": "2026/12/25 グッズ 2026-27シーズン オフィシャルグッズ第3弾発売のお知らせ",
           "date": "2026-12-25",
           "category": null
         }
@@ -79,14 +70,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 49,
-      "new_items": [
-        {
-          "url": "https://www.bravelupus.com/exclusive/story_214/",
-          "title": "物語りVol.214 2026年12月24日 【物語りVol.214】試合から学びを得て、シナリオを書いていく",
-          "date": "2026-12-24",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.bravelupus.com/",
         "https://www.bravelupus.com/news/"
@@ -103,32 +87,8 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://verblitz.toyotatimes-sports.toyota/teams/contents/verblitz/news/team_feed-verblitz-blog-4466",
-          "title": "【グッズ】12/26(土) 埼玉WK戦 出店情報 グッズ 試合情報 2026.12.25",
-          "date": "2026-12-25",
-          "category": null
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4475/",
-          "title": "2026.12.25 グッズ 試合情報 【グッズ】12/26(土) 埼玉WK戦 ヴェルガチャ出店情報",
-          "date": "2026-12-25",
-          "category": null
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4472/",
-          "title": "2026.12.25 普及・アカデミー トヨタヴェルブリッツアカデミー #26",
-          "date": "2026-12-25",
-          "category": null
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4466/",
-          "title": "2026.12.25 グッズ 試合情報 【グッズ】12/26(土) 埼玉WK戦 出店情報",
-          "date": "2026-12-25",
-          "category": null
-        },
-        {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4474/",
-          "title": "2026.12.24 コラム 第3節プレビュー",
+          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4482/",
+          "title": "2026.12.24 Round 3 Preview vs Saitama Panasonic Wild Knights",
           "date": "2026-12-24",
           "category": null
         }
@@ -146,8 +106,24 @@
       "status": "ok",
       "first_run": false,
       "item_count": 29,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.honda-heat.jp/news/2536/",
+          "title": "イベント 2026.12.25 『とちぎeスポーツフェスタ 2026』参加のお知らせ",
+          "date": "2026-12-25",
+          "category": null
+        },
+        {
+          "url": "https://www.honda-heat.jp/news/2532/",
+          "title": "トピックス 2026.12.25 栃木県連携「宇都宮駅西口商店街周遊キャンペーン」実施のお知らせ",
+          "date": "2026-12-25",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.honda-heat.jp/",
+        "https://www.honda-heat.jp/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -158,7 +134,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r3",
+          "title": "2026-12-25 [ チーム ] NTTリーグワン開幕戦・12/27(日) vs東芝ブレイブルーパス武蔵｜試合メンバー・イベント情報更新",
+          "date": "2026-12-25",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://www.mhi.com/jp/company/sports/dynaboars/",
         "https://www.mhi.com/jp/company/sports/dynaboars/news"
@@ -172,19 +155,24 @@
       "official_url": "https://www.canon-eagles.jp/",
       "status": "ok",
       "first_run": false,
-      "item_count": 14,
+      "item_count": 16,
       "new_items": [
         {
-          "url": "https://www.canon-eagles.jp/news/info/20261214.html",
-          "title": "2026.12.25 TEAM ※申し込み期間延長【1/4まで】（1/9 第4節）2026-27シーズンホストゲームでの託児サービス実施のお知らせ",
+          "url": "https://www.canon-eagles.jp/gameinfo/info/2026-2027/20261227.html",
+          "title": "詳細・チケット情報",
+          "date": "2026-12-27",
+          "category": null
+        },
+        {
+          "url": "https://www.canon-eagles.jp/news/gameinfo/20261225.html",
+          "title": "2026.12.25 GAME 第3節 （12/27）栃木ホンダヒート戦 出場選手",
           "date": "2026-12-25",
           "category": null
         }
       ],
       "changed_pages": [
         "https://www.canon-eagles.jp/",
-        "https://www.canon-eagles.jp/news/",
-        "https://www.canon-eagles.jp/news/info/2026.html"
+        "https://www.canon-eagles.jp/news/"
       ],
       "rename_signals": []
     },
@@ -198,8 +186,14 @@
       "item_count": 5,
       "new_items": [
         {
-          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261225a.html",
-          "title": "第5節「佐賀県presents SSPスペシャルマッチデー」開催決定のお知らせ",
+          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261225b.html",
+          "title": "第5節 栃木ホンダヒート戦「選手サイン入りポスター付き ピッチサイドシート」追加販売のお知らせ",
+          "date": "2026-12-25",
+          "category": null
+        },
+        {
+          "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261225a.html",
+          "title": "第3節 ヤマハ静岡ブルーレヴズ戦 メンバーのお知らせ",
           "date": "2026-12-25",
           "category": null
         }
@@ -217,8 +211,24 @@
       "status": "ok",
       "first_run": false,
       "item_count": 60,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.kubota-spears.com/news/2026/12/25/141500.html",
+          "title": "2026.12.25 ニュース・トピックス",
+          "date": "2026-12-25",
+          "category": null
+        },
+        {
+          "url": "https://www.kubota-spears.com/news/2026/12/25/140000.html",
+          "title": "2026.12.25 ニュース・トピックス",
+          "date": "2026-12-25",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.kubota-spears.com/",
+        "https://www.kubota-spears.com/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -229,20 +239,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 31,
-      "new_items": [
-        {
-          "url": "https://www.shizuoka-bluerevs.com/news/3333",
-          "title": "2026.12.25[FRI] OTHERS 年末年始休業期間のお知らせ",
-          "date": "2026-12-25",
-          "category": null
-        },
-        {
-          "url": "https://www.shizuoka-bluerevs.com/news/3291",
-          "title": "2026.12.25[FRI] SCHOOL 1/24(日)に西ケ谷スポーツディスカバリーフェスを開催",
-          "date": "2026-12-25",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.shizuoka-bluerevs.com/",
         "https://www.shizuoka-bluerevs.com/news"
@@ -259,14 +256,8 @@
       "item_count": 40,
       "new_items": [
         {
-          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2612-1048.html",
-          "title": "2026年 12月25日 #1048 堀越 康介 『成長し続ける』",
-          "date": "2026-12-25",
-          "category": null
-        },
-        {
-          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r3kksjh.html",
-          "title": "2026年 12月25日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 3 vs コベルコ神戸スティーラーズ メンバー発表",
+          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/8910csa.html",
+          "title": "2026年 12月25日 第8、９、１０節ホストゲーム3連戦「サンゴリアス キャラバンシリーズ supported by京王観光」開催のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 東京サントリーサンゴリアスは、2026…",
           "date": "2026-12-25",
           "category": null
         }
@@ -321,9 +312,23 @@
       "status": "ok",
       "first_run": false,
       "item_count": 7,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://shuttles-aichi.com/news/tokai-city-tomikishima-elementary-school-tag-rugby-visiting-class-held/",
+          "title": "フォトギャラリー お知らせ 26年12月25日 東海市立富木島小学校 タグラグビー訪問授業 実施報告",
+          "date": "2026-12-19",
+          "category": null
+        },
+        {
+          "url": "https://shuttles-aichi.com/news/its-decided-that-akari-suda-nagoya-sports-pr-ambassador-will-appear-as-a-guest/",
+          "title": "26年12月25日 名古屋スポーツ広報大使・須田亜香里さんのゲスト出演決定！",
+          "date": "2026-12-19",
+          "category": null
+        }
+      ],
       "changed_pages": [
-        "https://shuttles-aichi.com/"
+        "https://shuttles-aichi.com/",
+        "https://shuttles-aichi.com/news/"
       ],
       "rename_signals": []
     },
@@ -335,7 +340,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 18,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://hanazono-liners.jp/2026/12/25/news-sns/",
+          "title": "2026.12.25 その他 「所属選手に関するSNS上の動画について」のチームの対応措置について",
+          "date": "2026-12-25",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://hanazono-liners.jp/",
         "https://hanazono-liners.jp/news/"
@@ -350,9 +362,17 @@
       "status": "ok",
       "first_run": false,
       "item_count": 41,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://docomo-rugby.jp/game/report.html?id=357",
+          "title": "試合情報 2026年12月25日 【トレーニングマッチ】 豊田自動織機シャトルズ愛知",
+          "date": "2026-12-25",
+          "category": null
+        }
+      ],
       "changed_pages": [
-        "https://docomo-rugby.jp/"
+        "https://docomo-rugby.jp/",
+        "https://docomo-rugby.jp/news/"
       ],
       "rename_signals": []
     },
@@ -363,8 +383,15 @@
       "official_url": "https://www.kurita-watergush.jp/",
       "status": "ok",
       "first_run": false,
-      "item_count": 46,
-      "new_items": [],
+      "item_count": 45,
+      "new_items": [
+        {
+          "url": "https://www.kurita-watergush.jp/20261217-2/",
+          "title": "地域貢献 2026/12/20 【地域活動報告】児童の登校見守り活動⑤",
+          "date": "2026-12-20",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://www.kurita-watergush.jp/",
         "https://www.kurita-watergush.jp/news/"

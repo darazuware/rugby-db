@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-25T13:13:44+09:00",
+  "checked_at": "2026-12-25T20:02:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "2c0ca9bb64a03641"
+      "hash": "bc9adc15e793584f"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "4831ea659c8de119"
+      "hash": "4ccb5eedba766f9a"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/25/news-sns/",
+      "title": "2026.12.25 その他 「所属選手に関するSNS上の動画について」のチームの対応措置について",
+      "date": "2026-12-25"
+    },
     {
       "url": "https://hanazono-liners.jp/2026/12/24/signevent/",
       "title": "2026.12.24 イベント 全国高校ラグビー大会期間中に花園近鉄ライナーズ選手のサイン会を実施します。 ＠花園中央公園噴水広場",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/19/shotai-teisei/",
-      "title": "2026.12.19 その他 「東大阪市民招待申込日訂正」のお知らせ",
+      "title": "2026-12-19 その他 「東大阪市民招待申込日訂正」のお知らせ",
       "date": "2026-12-19"
     },
     {
@@ -95,11 +100,6 @@
     {
       "url": "https://hanazono-liners.jp/2026/12/08/hanazone-event/",
       "title": "2026.12.08 その他 熱狂を体感しよう！ホストゲーム限定HANAZONEイベント開催決定",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/12/08/12-12new/",
-      "title": "2026-12-08 試合関連 【12/8更新】カワモリ産業 presents 大阪ダービー 試合情報",
       "date": "2026-12-08"
     },
     {

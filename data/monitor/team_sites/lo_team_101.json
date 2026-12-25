@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-25T13:13:44+09:00",
+  "checked_at": "2026-12-25T20:02:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "d0bbb8dd6f5ba301"
+      "hash": "c92cc43fc2f5dc47"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "9bc5a2875236cbeb"
+      "hash": "5ca1c32830d62c8e"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -31,13 +31,28 @@
       "date": "2026-12-25"
     },
     {
+      "url": "https://www.kobesteelers.com/news/post37932/",
+      "title": "2026/12/25 メディア NTTリーグワン2026-27 コベルコ神戸スティーラーズ チームCM放映のお知らせ",
+      "date": "2026-12-25"
+    },
+    {
       "url": "https://www.kobesteelers.com/news/post37912/",
       "title": "2026/12/25 普及 【レポート】神戸市立西郷小学校でタグラグビー教室を実施しました",
       "date": "2026-12-25"
     },
     {
+      "url": "https://www.kobesteelers.com/news/post37911/",
+      "title": "2026/12/25 メディア 12月28日(月)上ノ坊 駿介選手「KOBELCOスポーツスペシャル花園魂(ソウル)！全国高校ラグビー大会ハイライト」出演のお知らせ",
+      "date": "2026-12-25"
+    },
+    {
       "url": "https://www.kobesteelers.com/news/post37909/",
       "title": "2026/12/25 チケット NTTリーグワン2026-27 第4節 新春企画「ジャンボガラポン抽選会」のご案内",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37857/",
+      "title": "2026/12/25 グッズ 2026-27シーズン オフィシャルグッズ第3弾発売のお知らせ",
       "date": "2026-12-25"
     },
     {
@@ -224,21 +239,6 @@
       "url": "https://www.kobesteelers.com/news/2026-27halftime-round01/",
       "title": "2026/12/9 イベント・地域連携 NTTリーグワン2026-27 第1節「お楽しみLINE抽選会」のご案内",
       "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.kobesteelers.com/leagueone-2026_27/round01/",
-      "title": "2026/12/9 試合 【更新】NTTリーグワン2026-27 ホストゲーム第1節 特設ページを公開いたしました！",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37346/",
-      "title": "2026/12/8 試合 第13回全国女子ラグビーフットボール選手権大会 準決勝併催のお知らせ",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37404/",
-      "title": "2026/12/7 チーム 12月4日(金)NTTジャパンラグビー リーグワン2026-27シーズン開幕前記者会見を行いました",
-      "date": "2026-12-07"
     },
     {
       "url": "https://www.kobesteelers.com/news/post37107/",

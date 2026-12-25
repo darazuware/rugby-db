@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "クボタスピアーズ船橋・東京ベイ",
   "official_url": "http://www.kubota-spears.com/",
-  "checked_at": "2026-12-25T13:13:44+09:00",
+  "checked_at": "2026-12-25T20:02:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kubota-spears.com/",
-      "hash": "1033e891370dfc8d"
+      "hash": "0e5ce8da0b8011fe"
     },
     {
       "url": "https://www.kubota-spears.com/news/",
-      "hash": "68a2eba477f72426"
+      "hash": "3a6850779a1250dc"
     }
   ],
   "items": [
+    {
+      "url": "https://www.kubota-spears.com/news/2026/12/25/141500.html",
+      "title": "2026.12.25 ニュース・トピックス",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.kubota-spears.com/news/2026/12/25/140000.html",
+      "title": "2026.12.25 ニュース・トピックス",
+      "date": "2026-12-25"
+    },
     {
       "url": "https://www.kubota-spears.com/hostarea/2026/12/23/120000.html",
       "title": "2026.12.23 ホストエリア活動",
@@ -306,16 +316,6 @@
       "url": "https://www.kubota-spears.com/hostarea/2026/09/11/100000.html",
       "title": "2026.09.11 ホストエリア活動",
       "date": "2026-09-11"
-    },
-    {
-      "url": "https://www.kubota-spears.com/news/2026/09/09/140000.html",
-      "title": "2026.09.09 ニュース・トピックス",
-      "date": "2026-09-09"
-    },
-    {
-      "url": "https://www.kubota-spears.com/news/2026/09/09/120000.html",
-      "title": "2026.09.09 ニュース・トピックス",
-      "date": "2026-09-09"
     }
   ]
 }

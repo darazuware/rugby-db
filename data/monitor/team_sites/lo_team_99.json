@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-25T13:13:44+09:00",
+  "checked_at": "2026-12-25T20:02:48+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "95f9f657b26aef28"
+      "hash": "cacd86aa47ec3df1"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "c5d96572b889e7c0"
+      "hash": "ca8c74705d208833"
     }
   ],
   "items": [
@@ -25,6 +25,11 @@
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r3kksjh.html",
       "title": "2026年 12月25日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 3 vs コベルコ神戸スティーラーズ メンバー発表",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/8910csa.html",
+      "title": "2026年 12月25日 第8、９、１０節ホストゲーム3連戦「サンゴリアス キャラバンシリーズ supported by京王観光」開催のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 東京サントリーサンゴリアスは、2026…",
       "date": "2026-12-25"
     },
     {
@@ -56,11 +61,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r2fs.html",
       "title": "2026年 12月13日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第2節 横浜キヤノンイーグルスvs東京サントリーサンゴリアス戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第2節 ※ビジターゲーム ■試合日時…",
       "date": "2026-12-13"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r1brtch.html",
-      "title": "2026年 12月12日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 1 vs リコーブラックラムズ東京 試合結果",
-      "date": "2026-12-12"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r1fs.html",
