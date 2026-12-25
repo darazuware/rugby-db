@@ -1,11 +1,17 @@
 {
-  "checked_at": "2026-12-25T11:07:55+09:00",
+  "checked_at": "2026-12-25T13:06:41+09:00",
   "url": "https://www.rugby-japan.jp/news/",
   "items": [
     {
+      "url": "https://www.rugby-japan.jp/news/54399",
+      "title": "女子セブンズ日本代表（サクラセブンズ）2027年活動スケジュールのお知らせ 2026.12.25 （金） 女子セブンズ日本代表 女子 セブンズ",
+      "date": "2026-12-25",
+      "category": "squad"
+    },
+    {
       "url": "https://www.rugby-japan.jp/news/54391",
-      "title": "（12/24更新）レポート：2026年度 第3回TIDユースキャンプ（Bigman & Fastman Camp） 2026.12.24 （木） 高校日本代表 高校 TID アカデミー・強化育成",
-      "date": "2026-12-24"
+      "title": "（12/25更新）レポート：2026年度 第3回TIDユースキャンプ（Bigman & Fastman Camp） 2026.12.25 （金） 高校日本代表 高校 TID アカデミー・強化育成",
+      "date": "2026-12-25"
     },
     {
       "url": "https://www.rugby-japan.jp/news/54397",
@@ -45,11 +51,6 @@
     {
       "url": "https://www.rugby-japan.jp/news/54390",
       "title": "【当日情報】第63回全国大学ラグビーフットボール選手権大会 準々決勝 2026.12.18 （金） 大学 大学選手権",
-      "date": "2026-12-18"
-    },
-    {
-      "url": "https://www.rugby-japan.jp/news/54386",
-      "title": "2026年度（公財）日本ラグビーフットボール協会トレーナー研修会（関東）開催のお知らせ 2026.12.18 （金） トレーナー研修会",
       "date": "2026-12-18"
     }
   ]

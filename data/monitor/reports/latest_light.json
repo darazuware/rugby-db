@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T11:07:55+09:00",
+  "checked_at": "2026-12-25T13:06:41+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,14 +9,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://league-one.jp/news/6434",
-          "title": "クラブ JR東日本グリーンウォリアーズ東葛、「JR東日本グリーンウォリアーズ東葛ジュニア」発足に向けた体験会および説明会開催のお知らせ 2026.12.25",
-          "date": "2026-12-25",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
@@ -26,7 +19,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54399",
+          "title": "女子セブンズ日本代表（サクラセブンズ）2027年活動スケジュールのお知らせ 2026.12.25 （金） 女子セブンズ日本代表 女子 セブンズ",
+          "date": "2026-12-25",
+          "category": "squad"
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -40,7 +40,15 @@
       "rename_signals": []
     }
   ],
-  "highlights": [],
+  "highlights": [
+    {
+      "source": "日本ラグビー協会（ブレイブブロッサムズ）",
+      "url": "https://www.rugby-japan.jp/news/54399",
+      "title": "女子セブンズ日本代表（サクラセブンズ）2027年活動スケジュールのお知らせ 2026.12.25 （金） 女子セブンズ日本代表 女子 セブンズ",
+      "date": "2026-12-25",
+      "category": "squad"
+    }
+  ],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
