@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-25T20:02:48+09:00",
+  "checked_at": "2026-12-26T13:12:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "ab167012c53c0f97"
+      "hash": "455b27b9b3660b84"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "a25d542a086d3e77"
+      "hash": "31e0f6a6678baac0"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3332",
+      "title": "2026.12.26[SAT] HOST AREA 【ホストエリア活動】ヤマハ発動機社内タグラグビー交流会を実施しました",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3322",
+      "title": "2026.12.26[SAT] HOST AREA 【ホストエリア活動】ラグビー講座 ウィークリーレポート（12/14～12/15）",
+      "date": "2026-12-26"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3333",
       "title": "2026.12.25[FRI] OTHERS 年末年始休業期間のお知らせ",
@@ -103,11 +113,6 @@
       "date": "2026-12-16"
     },
     {
-      "url": "https://www.shizuoka-bluerevs.com/news/3313",
-      "title": "2026.12.15[TUE] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（12/7～12/11）",
-      "date": "2026-12-15"
-    },
-    {
       "url": "https://www.shizuoka-bluerevs.com/news/3309",
       "title": "2026.12.15[TUE] HOST AREA 【ホストエリア活動】ラグビー講座 ウィークリーレポート（12/8～12/10）",
       "date": "2026-12-15"
@@ -115,11 +120,6 @@
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3314",
       "title": "HOST AREA 2026/12/14 静岡県ふるさと納税に返礼品を登録",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3264",
-      "title": "2026.12.14[MON] FAN CLUB 【CLUB REVS会員限定】来場ポイントはホーム開幕戦からスタート",
       "date": "2026-12-14"
     },
     {

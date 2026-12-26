@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-25T20:02:48+09:00",
+  "checked_at": "2026-12-26T13:12:46+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "01bc3dc9f71c51d9"
+      "hash": "d48c5d38f7445bea"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "1953788deae1e988"
+      "hash": "22dd24bf0c1882e5"
     }
   ],
   "items": [
@@ -34,7 +34,7 @@
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1039",
-      "title": "お知らせ 2026年12月23日 NEW 【1/24(日) リーグワン 第5節 】福岡市民無料招待&福岡県民優待のお知らせ",
+      "title": "お知らせ 2026年12月23日 【1/24(日) リーグワン 第5節 】福岡市民無料招待&福岡県民優待のお知らせ",
       "date": "2026-12-23"
     },
     {
