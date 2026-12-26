@@ -3,23 +3,23 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-26T13:12:46+09:00",
+  "checked_at": "2026-12-26T20:02:40+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "268013441f440bc6"
+      "hash": "b2578532035dc00c"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "9793aa8a352d3870"
+      "hash": "df959f52f4ead779"
     }
   ],
   "items": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r3",
-      "title": "2026-12-25 [ チーム ] NTTリーグワン開幕戦・12/27(日) vs東芝ブレイブルーパス武蔵｜試合メンバー・イベント情報更新",
+      "title": "2026-12-25 NTTリーグワン開幕戦・12/27(日) vs東芝ブレイブルーパス武蔵｜試合メンバー・イベント情報更新",
       "date": "2026-12-25"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261212.html",
-      "title": "2026-12-12 選手長期離脱のお知らせとリーグ登録について",
+      "title": "2026-12-12 [ チーム ] [ メディア ] 選手長期離脱のお知らせとリーグ登録について",
       "date": "2026-12-12"
     },
     {

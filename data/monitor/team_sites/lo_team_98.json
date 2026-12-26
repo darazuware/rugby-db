@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-26T13:12:46+09:00",
+  "checked_at": "2026-12-26T20:02:40+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "455b27b9b3660b84"
+      "hash": "e0c7508b02eb7176"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "31e0f6a6678baac0"
+      "hash": "b212554200dedb21"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3334",
+      "title": "2026.12.26[SAT] TICKET 12/27(日) リコーブラックラムズ東京戦の当日券販売について",
+      "date": "2026-12-26"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3332",
       "title": "2026.12.26[SAT] HOST AREA 【ホストエリア活動】ヤマハ発動機社内タグラグビー交流会を実施しました",
@@ -111,11 +116,6 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3304",
       "title": "2026.12.16[WED] SPONSOR マッチデープログラムを持ってボートレース浜名湖へ！",
       "date": "2026-12-16"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3309",
-      "title": "2026.12.15[TUE] HOST AREA 【ホストエリア活動】ラグビー講座 ウィークリーレポート（12/8～12/10）",
-      "date": "2026-12-15"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3314",

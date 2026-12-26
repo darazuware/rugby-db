@@ -3,28 +3,28 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-26T13:12:46+09:00",
+  "checked_at": "2026-12-26T20:02:40+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "2f19e7f745dc7da9"
+      "hash": "c80166d25c4d28be"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "86dc2c7f91704c13"
+      "hash": "a444b19ccfae6386"
     }
   ],
   "items": [
     {
-      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261226/",
-      "title": "試合詳細",
-      "date": "2026-12-26"
-    },
-    {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/",
       "title": "試合日程一覧",
+      "date": "2027-01-09"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261226/",
+      "title": "結果詳細",
       "date": "2026-12-26"
     },
     {
@@ -49,7 +49,7 @@
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261212/",
-      "title": "結果詳細",
+      "title": "チーム 2026年12月12日 12月12日(土) 第1節 浦安D-Rocks戦 試合結果 ニュースを見る",
       "date": "2026-12-12"
     },
     {

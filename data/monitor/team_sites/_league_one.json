@@ -1,24 +1,27 @@
 {
-  "checked_at": "2026-12-26T13:12:46+09:00",
+  "checked_at": "2026-12-26T20:02:40+09:00",
   "url": "https://league-one.jp/news/",
   "items": [
     {
-      "url": "https://league-one.jp/news/6446",
-      "title": "クラブ コベルコ神戸スティーラーズ、チームCM放映のお知らせ 2026.12.26",
+      "url": "https://league-one.jp/news/6447",
+      "title": "クラブ 東京サントリーサンゴリアス、2月13日からホスト3連戦「キャラバンシリーズ」を開催 2026.12.26",
       "date": "2026-12-26",
       "category": null
     },
     {
+      "url": "https://league-one.jp/news/6446",
+      "title": "クラブ コベルコ神戸スティーラーズ、チームCM放映のお知らせ 2026.12.26",
+      "date": "2026-12-26"
+    },
+    {
       "url": "https://league-one.jp/news/6445",
       "title": "クラブ クボタスピアーズ船橋・東京ベイ、アイザック・ケフ選手入団のお知らせ 2026.12.26",
-      "date": "2026-12-26",
-      "category": "roster"
+      "date": "2026-12-26"
     },
     {
       "url": "https://league-one.jp/news/6444",
       "title": "クラブ クボタスピアーズ船橋・東京ベイ、李智寿選手入団のお知らせ 2026.12.26",
-      "date": "2026-12-26",
-      "category": "roster"
+      "date": "2026-12-26"
     },
     {
       "url": "https://league-one.jp/news/6438",
@@ -49,11 +52,6 @@
       "url": "https://league-one.jp/news/6386",
       "title": "お知らせ 2026-27シーズン 競技規則・規律違反一覧（2026.12.25更新） 2026.12.25",
       "date": "2026-12-25"
-    },
-    {
-      "url": "https://league-one.jp/news/6429",
-      "title": "お知らせ 一般社団法人ジャパンラグビーリーグワン 2026年9月期(第10期)決算について 2026.12.24",
-      "date": "2026-12-24"
     }
   ]
 }
