@@ -3,13 +3,13 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-26T20:02:40+09:00",
+  "checked_at": "2026-12-27T13:12:55+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "c80166d25c4d28be"
+      "hash": "f9208c1074b6445b"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
@@ -23,6 +23,11 @@
       "date": "2027-01-09"
     },
     {
+      "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261226_2/",
+      "title": "結果詳細",
+      "date": "2026-12-26"
+    },
+    {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261226/",
       "title": "結果詳細",
       "date": "2026-12-26"
@@ -34,7 +39,7 @@
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261219/",
-      "title": "結果詳細",
+      "title": "チーム 2026年12月19日 12月19日(土) 第2節 東芝ブレイブルーパス武蔵戦 試合結果 ニュースを見る",
       "date": "2026-12-19"
     },
     {

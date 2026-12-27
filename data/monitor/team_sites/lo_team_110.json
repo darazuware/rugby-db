@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-26T20:02:40+09:00",
+  "checked_at": "2026-12-27T13:12:55+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "f87342be16b49ffa"
+      "hash": "f693cd94a5d82462"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "22dd24bf0c1882e5"
+      "hash": "9832f2bd63db211e"
     }
   ],
   "items": [
