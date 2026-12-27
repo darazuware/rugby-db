@@ -3,28 +3,33 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-27T13:12:55+09:00",
+  "checked_at": "2026-12-27T20:02:49+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "06ae935f9c18649f"
+      "hash": "38174ee4a9a7a2b9"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "ca8c74705d208833"
+      "hash": "df601cf413af0882"
     }
   ],
   "items": [
     {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2612-1048.html",
-      "title": "2026年 12月25日 #1048 堀越 康介 『成長し続ける』",
-      "date": "2026-12-25"
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r3kksjh.html",
+      "title": "2026年 12月27日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 3 vs コベルコ神戸スティーラーズ 試合結果",
+      "date": "2026-12-27"
     },
     {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r3kksjh.html",
-      "title": "2026年 12月25日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 3 vs コベルコ神戸スティーラーズ メンバー発表",
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/261228tmvbrt.html",
+      "title": "2026年 12月27日 2026 TRAINING MATCH vs リコーブラックラムズ東京 メンバー発表",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2612-1048.html",
+      "title": "2026年 12月25日 #1048 堀越 康介 『成長し続ける』",
       "date": "2026-12-25"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/260629NHCR.html",
       "title": "2026年 6月29日 新監督就任のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、2026-27シーズンより指揮…",
       "date": "2026-06-29"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/2526rmmasg.html",
-      "title": "2026年 6月15日 2025-26シーズン 退団選手・スタッフのお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、2025-26シーズンをもって…",
-      "date": "2026-06-15"
     }
   ]
 }

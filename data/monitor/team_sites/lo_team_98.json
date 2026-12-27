@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-27T13:12:55+09:00",
+  "checked_at": "2026-12-27T20:02:49+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "8dd29649bd832e10"
+      "hash": "d81be6577ba45039"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "10c038e1646ffc3b"
+      "hash": "c2d1307efad08ae1"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3323",
+      "title": "2026.12.27[SUN] FAN CLUB 1/16(土)CLUB REVS会員限定イベントの参加者募集",
+      "date": "2026-12-27"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3334",
       "title": "2026.12.26[SAT] TICKET 12/27(日) リコーブラックラムズ東京戦の当日券販売について",
@@ -105,11 +110,6 @@
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3316",
       "title": "2026.12.16[WED] GOODS 【12/20(日) 発売】新グッズ情報（vs.三菱重工相模原ダイナボアーズ／ヤマハスタジアム）",
-      "date": "2026-12-16"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3312",
-      "title": "2026.12.16[WED] SPONSOR ヤマハ発動機株式会社による［来たぜ！ヤマハスタジアム！フォトブース］が設置",
       "date": "2026-12-16"
     },
     {

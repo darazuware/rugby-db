@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T13:12:55+09:00",
+  "checked_at": "2026-12-27T20:02:49+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -10,10 +10,7 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [
-        "https://urayasu-d-rocks.com/",
-        "https://urayasu-d-rocks.com/news/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -25,7 +22,10 @@
       "first_run": false,
       "item_count": 60,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://www.kobesteelers.com/",
+        "https://www.kobesteelers.com/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -36,14 +36,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 36,
-      "new_items": [
-        {
-          "url": "https://panasonic.co.jp/sports/wildknights/match/games/20261226_2/",
-          "title": "結果詳細",
-          "date": "2026-12-26",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://panasonic.co.jp/sports/wildknights/"
       ],
@@ -72,9 +65,7 @@
       "first_run": false,
       "item_count": 10,
       "new_items": [],
-      "changed_pages": [
-        "https://verblitz.toyotatimes-sports.toyota/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -86,7 +77,9 @@
       "first_run": false,
       "item_count": 29,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://www.honda-heat.jp/"
+      ],
       "rename_signals": []
     },
     {
@@ -112,8 +105,17 @@
       "status": "ok",
       "first_run": false,
       "item_count": 15,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.canon-eagles.jp/lp/game/20270109.html",
+          "title": "詳細・チケット情報",
+          "date": "2027-01-09",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.canon-eagles.jp/"
+      ],
       "rename_signals": []
     },
     {
@@ -148,7 +150,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 31,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3323",
+          "title": "2026.12.27[SUN] FAN CLUB 1/16(土)CLUB REVS会員限定イベントの参加者募集",
+          "date": "2026-12-27",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://www.shizuoka-bluerevs.com/",
         "https://www.shizuoka-bluerevs.com/news"
@@ -163,9 +172,17 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/261228tmvbrt.html",
+          "title": "2026年 12月27日 2026 TRAINING MATCH vs リコーブラックラムズ東京 メンバー発表",
+          "date": "2026-12-27",
+          "category": null
+        }
+      ],
       "changed_pages": [
-        "https://www.suntory.co.jp/culture-sports/sungoliath/"
+        "https://www.suntory.co.jp/culture-sports/sungoliath/",
+        "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html"
       ],
       "rename_signals": []
     },
@@ -177,8 +194,19 @@
       "status": "ok",
       "first_run": false,
       "item_count": 50,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.jreast.co.jp/greenwarriors/news/2026/#2026-12-27-01",
+          "title": "MATCH 年末・年始休業のお知らせ 2026.12.27",
+          "date": "2026-12-27",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.jreast.co.jp/greenwarriors/",
+        "https://www.jreast.co.jp/greenwarriors/news/2026/",
+        "https://www.jreast.co.jp/greenwarriors/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -190,10 +218,7 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [
-        "https://www.kyudenvoltex.com/",
-        "https://www.kyudenvoltex.com/news/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -217,9 +242,7 @@
       "first_run": false,
       "item_count": 7,
       "new_items": [],
-      "changed_pages": [
-        "https://shuttles-aichi.com/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -232,8 +255,7 @@
       "item_count": 18,
       "new_items": [],
       "changed_pages": [
-        "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/"
+        "https://hanazono-liners.jp/"
       ],
       "rename_signals": []
     },
@@ -321,7 +343,26 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54358",
+          "title": "（12/27更新）U18花園女子15人制 出場予定選手のお知らせ 2026.12.27 （日） 女子 高校",
+          "date": "2026-12-27",
+          "category": null
+        },
+        {
+          "url": "https://www.rugby-japan.jp/news/54349",
+          "title": "（12/27更新）令和8年度全国高等学校総合体育大会 第106回全国高等学校ラグビーフットボール大会 開催のお知らせ 2026.12.27 （日） 高校",
+          "date": "2026-12-27",
+          "category": null
+        },
+        {
+          "url": "https://www.rugby-japan.jp/news/54326",
+          "title": "第32回全国ジュニアラグビーフットボール大会 試合結果のお知らせ 2026.12.27 （日） 中学 普及育成 全国ジュニア大会 男子 女子",
+          "date": "2026-12-27",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {

@@ -3,32 +3,37 @@
   "league": "league-one-d2",
   "name": "JR東日本グリーンウォリアーズ東葛",
   "official_url": "https://www.jreast.co.jp/greenwarriors/",
-  "checked_at": "2026-12-27T13:12:55+09:00",
+  "checked_at": "2026-12-27T20:02:49+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/",
-      "hash": "6087753af8f4d9c9"
+      "hash": "0d3b01003c39f264"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/",
-      "hash": "9c53c4f8939bcfce"
+      "hash": "83aaca615580746c"
     },
     {
       "url": "https://www.jreast.co.jp/greenwarriors/news/",
-      "hash": "f1055e0b414d370c"
+      "hash": "3039ab1e31e1ca14"
     }
   ],
   "items": [
     {
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2027-01-10/",
-      "title": "STOP 2 Latest result 試合結果 ジャパン ラグビーリーグワン グリーンウォリアーズ東葛の得点 45 2026 12.13 九州電力キューデンヴォルテクスの得点 36 前半 31 - 対 12 後半 14 - 対 24 結果詳細",
+      "title": "STOP 5 Latest result 試合結果 ジャパン ラグビーリーグワン グリーンウォリアーズ東葛の得点 33 2026 12.27 川越狭山セコムラガッツの得点 34 前半 26 - 対 20 後半 7 - 対 14 結果詳細",
       "date": "2027-01-10"
     },
     {
+      "url": "https://www.jreast.co.jp/greenwarriors/news/2026/#2026-12-27-01",
+      "title": "MATCH 年末・年始休業のお知らせ 2026.12.27",
+      "date": "2026-12-27"
+    },
+    {
       "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-27/",
-      "title": "試合情報",
+      "title": "結果詳細",
       "date": "2026-12-27"
     },
     {
@@ -95,11 +100,6 @@
       "url": "https://www.jreast.co.jp/greenwarriors/news/2026/2026-1214-01/",
       "title": "TICKET 第6節 2月6日（土） 花園近鉄ライナーズ戦のチケット販売について 2026.12.14",
       "date": "2026-12-14"
-    },
-    {
-      "url": "https://www.jreast.co.jp/greenwarriors/match/schedule/2026-12-13/",
-      "title": "結果詳細",
-      "date": "2026-12-13"
     },
     {
       "url": "https://www.jreast.co.jp/info/2026/ueno_j/20261211_u01.pdf",
