@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T15:13:05+09:00",
+  "checked_at": "2026-12-28T17:08:14+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,14 +9,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://league-one.jp/news/6452",
-          "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 アーリーエントリーについて 2026.12.28",
-          "date": "2026-12-28",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
@@ -33,7 +26,9 @@
       "key": "pnc",
       "name": "パシフィック・ネーションズカップ（World Rugby）",
       "url": "https://www.world.rugby/news",
-      "status": "unreachable",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 0,
       "new_items": [],
       "rename_signals": []
     }
@@ -41,6 +36,6 @@
   "highlights": [],
   "league_rename_news": [],
   "warnings": [
-    "パシフィック・ネーションズカップ（World Rugby）: ニュース一覧を取得できない"
+    "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
   ]
 }
