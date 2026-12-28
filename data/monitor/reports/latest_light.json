@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T11:08:19+09:00",
+  "checked_at": "2026-12-28T13:07:36+09:00",
   "teams": [],
   "sources": [
     {
@@ -16,8 +16,17 @@
       "key": "jrfu",
       "name": "日本ラグビー協会（ブレイブブロッサムズ）",
       "url": "https://www.rugby-japan.jp/news/",
-      "status": "unreachable",
-      "new_items": [],
+      "status": "ok",
+      "first_run": false,
+      "item_count": 10,
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54402",
+          "title": "ラグビー体験授業（河内長野市） 開催のお知らせ 2026.12.28 （月） 小学生 普及育成",
+          "date": "2026-12-28",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -34,7 +43,6 @@
   "highlights": [],
   "league_rename_news": [],
   "warnings": [
-    "日本ラグビー協会（ブレイブブロッサムズ）: ニュース一覧を取得できない",
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
   ]
 }
