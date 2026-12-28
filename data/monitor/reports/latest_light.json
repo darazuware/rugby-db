@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T13:07:36+09:00",
+  "checked_at": "2026-12-28T15:13:05+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6452",
+          "title": "お知らせ NTTジャパンラグビー リーグワン2026-27 アーリーエントリーについて 2026.12.28",
+          "date": "2026-12-28",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -19,23 +26,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://www.rugby-japan.jp/news/54402",
-          "title": "ラグビー体験授業（河内長野市） 開催のお知らせ 2026.12.28 （月） 小学生 普及育成",
-          "date": "2026-12-28",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
       "key": "pnc",
       "name": "パシフィック・ネーションズカップ（World Rugby）",
       "url": "https://www.world.rugby/news",
-      "status": "ok",
-      "first_run": false,
-      "item_count": 0,
+      "status": "unreachable",
       "new_items": [],
       "rename_signals": []
     }
@@ -43,6 +41,6 @@
   "highlights": [],
   "league_rename_news": [],
   "warnings": [
-    "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
+    "パシフィック・ネーションズカップ（World Rugby）: ニュース一覧を取得できない"
   ]
 }
