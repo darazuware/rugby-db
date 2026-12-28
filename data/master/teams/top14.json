@@ -5,7 +5,7 @@
     "name_ja": "バイヨンヌ",
     "name_en": null,
     "source_url": "https://all.rugby/club/bayonne/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Bayonne, France",
     "home_stadiums": [
       {
@@ -127,7 +127,7 @@
     "name_ja": "ボルドー・ベグル",
     "name_en": null,
     "source_url": "https://all.rugby/club/bordeaux/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Bordeaux, France",
     "home_stadiums": [
       {
@@ -254,7 +254,7 @@
     "name_ja": "カストル",
     "name_en": null,
     "source_url": "https://all.rugby/club/castres/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Castres, France",
     "home_stadiums": [
       {
@@ -300,6 +300,7 @@
       "ar_santiago-arata",
       "ar_louis-le-brun",
       "ar_louka-guilhot",
+      "ar_ross-byrne",
       "ar_theo-vidal",
       "ar_adrea-cocagi",
       "ar_jack-goodhue",
@@ -404,7 +405,7 @@
     "name_ja": "クレルモン",
     "name_en": null,
     "source_url": "https://all.rugby/club/clermont/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Clermont-Ferrand, France",
     "home_stadiums": [
       {
@@ -559,7 +560,7 @@
     "name_ja": "ラ・ロシェル",
     "name_en": null,
     "source_url": "https://all.rugby/club/la-rochelle/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "La Rochelle, France",
     "home_stadiums": [
       {
@@ -676,7 +677,7 @@
     "name_ja": "リヨン",
     "name_en": null,
     "source_url": "https://all.rugby/club/lyon/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Lyon, France",
     "home_stadiums": [
       {
@@ -833,7 +834,7 @@
     "name_ja": "モンペリエ",
     "name_en": null,
     "source_url": "https://all.rugby/club/montpellier/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Montpellier, France",
     "home_stadiums": [
       {
@@ -970,7 +971,7 @@
     "name_ja": "スタッド・フランセ",
     "name_en": null,
     "source_url": "https://all.rugby/club/paris/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Paris, France",
     "home_stadiums": [
       {
@@ -1108,7 +1109,7 @@
     "name_ja": "ポー",
     "name_en": null,
     "source_url": "https://all.rugby/club/pau/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Pau, France",
     "home_stadiums": [
       {
@@ -1253,7 +1254,7 @@
     "name_ja": "ペルピニャン",
     "name_en": null,
     "source_url": "https://all.rugby/club/perpignan/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Perpignan, France",
     "home_stadiums": [
       {
@@ -1385,7 +1386,7 @@
     "name_ja": "ラシン92",
     "name_en": null,
     "source_url": "https://all.rugby/club/racing-92/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Nanterre, France",
     "home_stadiums": [
       {
@@ -1402,7 +1403,6 @@
       "ar_edouard-junior-jabea-njocke",
       "ar_kharaishvili-gia",
       "ar_guram-gogichashvili",
-      "ar_hassane-kolingar",
       "ar_lehopa-leota",
       "ar_liam-couturier",
       "ar_taniela-tupou",
@@ -1410,7 +1410,6 @@
       "ar_benjamin-boudou",
       "ar_diego-escobar",
       "ar_janick-tarrit",
-      "ar_yanis-basse",
       "ar_gagui-margvelashvili",
       "ar_jonny-hill",
       "ar_romain-taofifenua",
@@ -1520,7 +1519,7 @@
     "name_ja": "トゥーロン",
     "name_en": null,
     "source_url": "https://all.rugby/club/toulon/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Toulon, France",
     "home_stadiums": [
       {
@@ -1669,7 +1668,7 @@
     "name_ja": "トゥールーズ",
     "name_en": null,
     "source_url": "https://all.rugby/club/toulouse/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Toulouse, France",
     "home_stadiums": [
       {
@@ -1873,7 +1872,7 @@
     "name_ja": "ヴァンヌ",
     "name_en": null,
     "source_url": "https://all.rugby/club/vannes/squad",
-    "scraped_at": "2026-12-21T07:00:17+09:00",
+    "scraped_at": "2026-12-28T06:56:55+09:00",
     "home_area": "Vannes, France",
     "home_stadiums": [
       {

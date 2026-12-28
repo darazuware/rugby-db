@@ -4175,6 +4175,18 @@
       "name_en": "Jacques NGUIMBOUS",
       "name_ja": null,
       "team_id": "bordeaux"
+    },
+    "ar_hassane-kolingar": {
+      "id": "ar_hassane-kolingar",
+      "name_en": "Hassane KOLINGAR",
+      "name_ja": null,
+      "team_id": "racing-92"
+    },
+    "ar_yanis-basse": {
+      "id": "ar_yanis-basse",
+      "name_en": "Yanis BASSE",
+      "name_ja": null,
+      "team_id": "racing-92"
     }
   },
   "super-rugby": {
@@ -7861,6 +7873,18 @@
       "name_en": "Luke EVANS",
       "name_ja": null,
       "team_id": "exeter"
+    },
+    "ar_cameron-hutchison": {
+      "id": "ar_cameron-hutchison",
+      "name_en": "Cammy HUTCHISON",
+      "name_ja": null,
+      "team_id": "newcastle"
+    },
+    "ar_ross-byrne": {
+      "id": "ar_ross-byrne",
+      "name_en": "Ross BYRNE",
+      "name_ja": null,
+      "team_id": "gloucester"
     }
   },
   "national": {
@@ -10041,12 +10065,6 @@
       "name_ja": "橘 希奈",
       "team_id": null
     },
-    "univ_専修大学__今村琉慈": {
-      "id": "univ_専修大学__今村琉慈",
-      "name_en": null,
-      "name_ja": "今村 琉慈",
-      "team_id": null
-    },
     "univ_東京大学__須貝ののか": {
       "id": "univ_東京大学__須貝ののか",
       "name_en": null,
@@ -10328,6 +10346,24 @@
       "name_en": null,
       "name_ja": "須藤 哲之介",
       "team_id": null
+    },
+    "univ_専修大学__仲宗根弘明": {
+      "id": "univ_専修大学__仲宗根弘明",
+      "name_en": null,
+      "name_ja": "仲宗根 弘明",
+      "team_id": null
+    },
+    "univ_東京大学__田崎篤": {
+      "id": "univ_東京大学__田崎篤",
+      "name_en": null,
+      "name_ja": "田崎 篤",
+      "team_id": null
+    },
+    "univ_龍谷大学__戸田沙耶": {
+      "id": "univ_龍谷大学__戸田沙耶",
+      "name_en": null,
+      "name_ja": "戸田　沙耶",
+      "team_id": null
     }
   },
   "highschool": {
@@ -10473,6 +10509,12 @@
       "id": "hs_流通経済大学付属柏高校__髙梨太吾",
       "name_en": null,
       "name_ja": "髙梨 太吾",
+      "team_id": null
+    },
+    "hs_慶應義塾志木高校__荒山遼介": {
+      "id": "hs_慶應義塾志木高校__荒山遼介",
+      "name_en": null,
+      "name_ja": "荒山 遼介",
       "team_id": null
     }
   }
