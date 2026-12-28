@@ -3,33 +3,38 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-28T13:15:39+09:00",
+  "checked_at": "2026-12-28T20:03:12+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "d973fa83d4fb7e06"
+      "hash": "bc59ae708aa5859f"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "a3791363e7f16cce"
+      "hash": "49e3f622652b9ffe"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/261228tmvbrt.html",
+      "title": "2026年 12月28日 2026 TRAINING MATCH vs リコーブラックラムズ東京 試合結果",
+      "date": "2026-12-28"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r4fs.html",
       "title": "2026年 12月28日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第4節 東芝ブレイブルーパス武蔵vs東京サントリーサンゴリアス戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第4節 ※ビジターゲーム ■試合日時…",
       "date": "2026-12-28"
     },
     {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r3kksjh.html",
-      "title": "2026年 12月27日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 3 vs コベルコ神戸スティーラーズ 試合結果",
-      "date": "2026-12-27"
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/10sjtbst.html",
+      "title": "2026年 12月28日 第10節 S東京ベイ戦戦「貸切新幹線黄援ツアー」開催のお知らせ OBとの交流や参加者限定グッズなど、特別な観戦体験をお届け！ いつも東京サントリーサンゴリアスへの温かいご声…",
+      "date": "2026-12-28"
     },
     {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/261228tmvbrt.html",
-      "title": "2026年 12月27日 2026 TRAINING MATCH vs リコーブラックラムズ東京 メンバー発表",
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r3kksjh.html",
+      "title": "2026年 12月27日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 3 vs コベルコ神戸スティーラーズ 試合結果",
       "date": "2026-12-27"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/JRLO2627DH.html",
       "title": "2026年 7月 1日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 ディビジョン編成および大会日程のお知らせ！ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 NTTジャパンラグビー リーグワン2…",
       "date": "2026-07-01"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/26nfmins.html",
-      "title": "2026年 6月30日 新加入選手のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、2026-27シーズンより、東…",
-      "date": "2026-06-30"
     }
   ]
 }

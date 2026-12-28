@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-28T13:15:39+09:00",
+  "checked_at": "2026-12-28T20:03:12+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "32d05a7a29ecfdf7"
+      "hash": "9c024a700e8a32ee"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "a664d488e2c3682f"
+      "hash": "d267984a2f603081"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/28/new-member/",
+      "title": "2026.12.28 チーム情報 2026-27シーズン新加入選手（追加）のお知らせ",
+      "date": "2026-12-28"
+    },
     {
       "url": "https://hanazono-liners.jp/2026/12/25/news-sns/",
       "title": "2026.12.25 その他 「所属選手に関するSNS上の動画について」のチームの対応措置について",
@@ -34,7 +39,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/23/kikaku-2/",
-      "title": "2026.12.23 その他 【企画チケット】選手解説シート",
+      "title": "2026-12-23 その他 【企画チケット】選手解説シート",
       "date": "2026-12-23"
     },
     {

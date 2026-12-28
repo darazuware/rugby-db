@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-28T13:15:39+09:00",
+  "checked_at": "2026-12-28T20:03:12+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "f693cd94a5d82462"
+      "hash": "8fdec476e7297587"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "9832f2bd63db211e"
+      "hash": "ed92aeb80680eb00"
     }
   ],
   "items": [
@@ -23,8 +23,23 @@
       "date": "2027-01-09"
     },
     {
+      "url": "https://www.kyudenvoltex.com/news/1040",
+      "title": "地域・社会貢献 2026年12月28日 NEW 基山町立若基小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1037",
+      "title": "試合情報 2026年12月28日 NEW 【リーグワン | ホスト】1/17(日)レッドハリケーンズ大阪戦のお知らせ",
+      "date": "2026-12-28"
+    },
+    {
       "url": "https://www.kyudenvoltex.com/news/1035",
       "title": "チケット・ 試合情報",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/game/r189",
+      "title": "試合レポート",
       "date": "2026-12-26"
     },
     {
@@ -133,11 +148,6 @@
       "date": "2026-11-03"
     },
     {
-      "url": "https://www.kyudenvoltex.com/news/1017",
-      "title": "地域・社会貢献 2026年11月02日 唐津市立馬渡小中学校でタグラグビー教室を実施しました",
-      "date": "2026-11-02"
-    },
-    {
       "url": "https://www.kyudenvoltex.com/news/1015",
       "title": "お知らせ 2026年10月26日 大分合宿がスタートしました",
       "date": "2026-10-26"
@@ -156,11 +166,6 @@
       "url": "https://www.kyudenvoltex.com/news/1007",
       "title": "チーム 2026年10月02日 2026-27 シーズンテーマおよび新キャプテン体制のお知らせ",
       "date": "2026-10-02"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/1006",
-      "title": "試合情報 2026年09月29日 【リーグワン ライジング|ホスト】10/10(土)中国RR戦のお知らせ",
-      "date": "2026-09-29"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/996",
@@ -211,11 +216,6 @@
       "url": "https://www.kyudenvoltex.com/news/930",
       "title": "アカデミー 2025年11月18日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第21回",
       "date": "2025-11-18"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/929",
-      "title": "アカデミー 2025年11月17日 第四期 キューデンヴォルテクス・ジュニアラグビーアカデミー 第20回",
-      "date": "2025-11-17"
     }
   ]
 }
