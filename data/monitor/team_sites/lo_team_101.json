@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "コベルコ神戸スティーラーズ",
   "official_url": "https://www.kobesteelers.com/",
-  "checked_at": "2026-12-27T20:02:49+09:00",
+  "checked_at": "2026-12-28T13:15:39+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kobesteelers.com/",
-      "hash": "910bda2f442d6e03"
+      "hash": "9265a85edf6f47f2"
     },
     {
       "url": "https://www.kobesteelers.com/news/",
-      "hash": "56009267ce1089fb"
+      "hash": "3df487f5dc209284"
     },
     {
       "url": "https://www.kobesteelers.com/news/cat_news/information/",
@@ -25,6 +25,36 @@
     }
   ],
   "items": [
+    {
+      "url": "https://www.kobesteelers.com/news/post37980/",
+      "title": "2026/12/28 イベント・地域連携 【ビジターゲームイベントレポート】12月27日(日) NTTリーグワン2026-27 第3節 東京サントリーサンゴリアス戦",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37941/",
+      "title": "2026/12/28 普及 【レポート】神戸市立大沢小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37936/",
+      "title": "グッズ 2026-27シーズン Snoopy × コベルコ神戸スティーラーズ オリジナルタオル発売のお知らせ 2026/12/28",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37854/",
+      "title": "2026/12/28 グッズ NTTリーグワン2026-27 第4節 グッズ会場受取サービスの受付開始のお知らせ",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.kobesteelers.com/news/post37853/",
+      "title": "2026/12/28 グッズ NTTリーグワン2026-27 第4節 グッズショップイベント「サイン会」開催のお知らせ",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://www.kobesteelers.com/interview/post37979/",
+      "title": "2026/12/28 試合 【試合レポート】12月27日(日) NTTリーグワン2026-27 第3節東京サントリーサンゴリアス戦",
+      "date": "2026-12-28"
+    },
     {
       "url": "https://www.kobesteelers.com/news/post37954/",
       "title": "試合 NTTリーグワン2026-27 ホストゲーム第7節 特設ページを公開いたしました！ 2026/12/25",
@@ -209,36 +239,6 @@
       "url": "https://www.kobesteelers.com/news/post37496/",
       "title": "試合 NTTリーグワン2026-27 ホストゲーム第4節 特設ページを公開いたしました！ 2026/12/11",
       "date": "2026-12-11"
-    },
-    {
-      "url": "https://www.kobesteelers.com/leagueone-2026_27/round04/",
-      "title": "試合 NTTリーグワン2026-27 ホストゲーム第4節 特設ページを公開いたしました！ 2026/12/11",
-      "date": "2026-12-11"
-    },
-    {
-      "url": "https://www.kobesteelers.com/game/post35230/",
-      "title": "2026/12/10 試合 12月12日(土)NTTリーグワン2026-27 第1節 トヨタヴェルブリッツ戦 出場メンバーのお知らせ",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37464/",
-      "title": "2026/12/9 チーム 2026-27シーズンオフィシャルスーツTAKEO KIKUCHI（タケオキクチ）新モデルのお知らせ",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37425/",
-      "title": "2026/12/9 社会貢献 神戸市が取り組む「森の未来都市 神戸」のPR動画が完成しました",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/post37421/",
-      "title": "2026/12/9 普及 【レポート】神戸市立樫野台小学校でタグラグビー教室を実施しました",
-      "date": "2026-12-09"
-    },
-    {
-      "url": "https://www.kobesteelers.com/news/2026-27halftime-round01/",
-      "title": "2026/12/9 イベント・地域連携 NTTリーグワン2026-27 第1節「お楽しみLINE抽選会」のご案内",
-      "date": "2026-12-09"
     },
     {
       "url": "https://www.kobesteelers.com/news/post37107/",

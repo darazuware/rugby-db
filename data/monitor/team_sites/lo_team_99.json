@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-27T20:02:49+09:00",
+  "checked_at": "2026-12-28T13:15:39+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "38174ee4a9a7a2b9"
+      "hash": "d973fa83d4fb7e06"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "df601cf413af0882"
+      "hash": "a3791363e7f16cce"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r4fs.html",
+      "title": "2026年 12月28日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第4節 東芝ブレイブルーパス武蔵vs東京サントリーサンゴリアス戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第4節 ※ビジターゲーム ■試合日時…",
+      "date": "2026-12-28"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r3kksjh.html",
       "title": "2026年 12月27日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 3 vs コベルコ神戸スティーラーズ 試合結果",
@@ -211,11 +216,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/26nfmins.html",
       "title": "2026年 6月30日 新加入選手のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、2026-27シーズンより、東…",
       "date": "2026-06-30"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/260629NHCR.html",
-      "title": "2026年 6月29日 新監督就任のお知らせ いつも東京サントリーサンゴリアスへの温かいご声援ありがとうございます。 この度、2026-27シーズンより指揮…",
-      "date": "2026-06-29"
     }
   ]
 }
