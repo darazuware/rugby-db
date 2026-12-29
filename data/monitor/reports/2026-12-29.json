@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T13:22:28+09:00",
+  "checked_at": "2026-12-29T20:02:56+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -45,8 +45,18 @@
       "status": "ok",
       "first_run": false,
       "item_count": 50,
-      "new_items": [],
-      "changed_pages": [],
+      "new_items": [
+        {
+          "url": "https://www.bravelupus.com/news/20261229_01/",
+          "title": "2026-27シーズンオフィシャルスーツ決定のお知らせ クラブ情報 2026.12.29",
+          "date": "2026-12-29",
+          "category": null
+        }
+      ],
+      "changed_pages": [
+        "https://www.bravelupus.com/",
+        "https://www.bravelupus.com/news/"
+      ],
       "rename_signals": []
     },
     {
@@ -108,17 +118,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 5,
-      "new_items": [
-        {
-          "url": "https://blackrams-tokyo.com/news/information/2026-2027/20281228a.html",
-          "title": "【メディア出演情報】1月1日(金・祝) 日本テレビ系「新春シューイチSP2027」にラムまるが生出演します",
-          "date": "2028-12-28",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://blackrams-tokyo.com/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -131,7 +132,7 @@
       "item_count": 60,
       "new_items": [
         {
-          "url": "https://www.kubota-spears.com/news/2026/12/29/120000.html",
+          "url": "https://www.kubota-spears.com/news/2026/12/29/140000.html",
           "title": "2026.12.29 ニュース・トピックス",
           "date": "2026-12-29",
           "category": null
@@ -153,8 +154,8 @@
       "item_count": 31,
       "new_items": [
         {
-          "url": "https://www.shizuoka-bluerevs.com/news/3337",
-          "title": "2026.12.29[TUE] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（12/21）",
+          "url": "https://www.shizuoka-bluerevs.com/news/3339",
+          "title": "2026.12.29[TUE] SDGs 【活動報告】Blue Tiesで681点のスポーツ用品が集まりました",
           "date": "2026-12-29",
           "category": null
         }
@@ -173,18 +174,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r5fs.html",
-          "title": "2026年 12月29日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第5節 東京サントリーサンゴリアスvs埼玉パナソニックワイルドナイツ戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第5節 ※ホストゲーム開幕戦 ■試合…",
-          "date": "2026-12-29",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.suntory.co.jp/culture-sports/sungoliath/",
-        "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -207,18 +198,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://www.kyudenvoltex.com/news/1041",
-          "title": "地域・社会貢献 2026年12月29日 NEW 太良町立大浦小学校でタグラグビー教室を実施しました",
-          "date": "2026-12-29",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.kyudenvoltex.com/",
-        "https://www.kyudenvoltex.com/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -242,9 +223,7 @@
       "first_run": false,
       "item_count": 7,
       "new_items": [],
-      "changed_pages": [
-        "https://shuttles-aichi.com/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -255,7 +234,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 19,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://hanazono-liners.jp/2026/12/29/11-report/",
+          "title": "2026.12.29 その他 【地域連携・普及活動】 2026 年 11月レポート",
+          "date": "2026-12-29",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://hanazono-liners.jp/",
         "https://hanazono-liners.jp/news/"

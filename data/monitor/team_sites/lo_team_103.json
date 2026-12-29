@@ -3,20 +3,30 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-29T13:22:28+09:00",
+  "checked_at": "2026-12-29T20:02:56+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "c8a7909c3c5e5b8e"
+      "hash": "81c5e15936263a7b"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "25f8258f4dae3bf6"
+      "hash": "fe21ba79f302c197"
     }
   ],
   "items": [
+    {
+      "url": "https://www.bravelupus.com/news/20261229_01/",
+      "title": "2026-27シーズンオフィシャルスーツ決定のお知らせ クラブ情報 2026.12.29",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/",
+      "title": "NEWS 一覧",
+      "date": "2026-12-29"
+    },
     {
       "url": "https://www.bravelupus.com/news/261228/",
       "title": "年末年始休業のお知らせ クラブ情報 2026.12.28",
@@ -25,11 +35,6 @@
     {
       "url": "https://www.bravelupus.com/news/261228-2/",
       "title": "グッズ会場受取りサービスのお知らせ グッズ 2026.12.28",
-      "date": "2026-12-28"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/",
-      "title": "NEWS 一覧",
       "date": "2026-12-28"
     },
     {
@@ -59,7 +64,7 @@
     },
     {
       "url": "https://www.bravelupus.com/news/20261218_1/",
-      "title": "2026-27シーズン 新応援コール クラブ情報 2026.12.18",
+      "title": "2026-27シーズン 新応援コール",
       "date": "2026-12-18"
     },
     {
@@ -256,11 +261,6 @@
       "url": "https://www.bravelupus.com/exclusive/story_207/",
       "title": "物語りVol.207 2026年10月20日 【物語りVol.207】2026-27プレシーズンレポート（第2回）",
       "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/261016/",
-      "title": "10/17(土) 埼玉パナソニックワイルドナイツ戦 マッチデープログラム情報",
-      "date": "2026-10-16"
     },
     {
       "url": "https://www.bravelupus.com/exclusive/story_206/",

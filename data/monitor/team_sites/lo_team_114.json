@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "花園近鉄ライナーズ",
   "official_url": "https://hanazono-liners.jp/",
-  "checked_at": "2026-12-29T13:22:28+09:00",
+  "checked_at": "2026-12-29T20:02:56+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://hanazono-liners.jp/",
-      "hash": "1dbf170395f1c90b"
+      "hash": "2f05c52e334d364a"
     },
     {
       "url": "https://hanazono-liners.jp/news/",
-      "hash": "b608b7483cd627d9"
+      "hash": "86ec0e44e5545084"
     }
   ],
   "items": [
+    {
+      "url": "https://hanazono-liners.jp/2026/12/29/11-report/",
+      "title": "2026.12.29 その他 【地域連携・普及活動】 2026 年 11月レポート",
+      "date": "2026-12-29"
+    },
     {
       "url": "https://hanazono-liners.jp/2026/12/28/new-member/",
       "title": "2026.12.28 チーム情報 2026-27シーズン新加入選手（追加）のお知らせ",
@@ -44,7 +49,7 @@
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/23/270124-fcgiveaway/",
-      "title": "2026.12.23 ファンクラブ 【1/24 SA広島戦】ファンクラブ来場特典のお知らせ",
+      "title": "2026-12-23 ファンクラブ 【1/24 SA広島戦】ファンクラブ来場特典のお知らせ",
       "date": "2026-12-23"
     },
     {
@@ -96,11 +101,6 @@
       "url": "https://hanazono-liners.jp/2026/12/10/12-12docomo-member/",
       "title": "2026-12-10 試合関連 チーム情報 【12月12日(土)レッドハリケーンズ大阪戦】メンバーのご案内",
       "date": "2026-12-10"
-    },
-    {
-      "url": "https://hanazono-liners.jp/2026/12/08/kids-station/",
-      "title": "2026-12-08 イベント 今季もホストゲーム全試合で、スタジアム託児所「ライナーズキッズステーション」を開設します",
-      "date": "2026-12-08"
     },
     {
       "url": "https://hanazono-liners.jp/2026/12/08/hanazone-event/",

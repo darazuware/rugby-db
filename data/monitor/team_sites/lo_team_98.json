@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-29T13:22:28+09:00",
+  "checked_at": "2026-12-29T20:02:56+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "1bdadb9074259ea2"
+      "hash": "657804d048b4cc60"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "6d29541e804e3925"
+      "hash": "5a3005f96ba9ae94"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3339",
+      "title": "2026.12.29[TUE] SDGs 【活動報告】Blue Tiesで681点のスポーツ用品が集まりました",
+      "date": "2026-12-29"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3337",
       "title": "2026.12.29[TUE] HOST AREA REVSキャラバン supported by 大興金属 ウィークリーレポート（12/21）",
@@ -105,11 +110,6 @@
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3318",
       "title": "GOODS 2026/12/18 【はいチーズ！フォト】公式戦写真を販売中",
-      "date": "2026-12-18"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3317",
-      "title": "2026.12.18[FRI] SDGs エプソンジャパンとの取組みが［静岡SOIP支援事業］に採択",
       "date": "2026-12-18"
     },
     {
