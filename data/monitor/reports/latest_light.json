@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T19:06:12+09:00",
+  "checked_at": "2026-12-29T11:12:38+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6458",
+          "title": "クラブ 花園近鉄ライナーズ、2026-27シーズン新加入選手（追加）のお知らせ 2026.12.29",
+          "date": "2026-12-29",
+          "category": "roster"
+        },
+        {
+          "url": "https://league-one.jp/news/6382",
+          "title": "お知らせ 2026-27シーズン 累計入場者数（2026.12.27更新） 2026.12.28",
+          "date": "2026-12-27",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -33,7 +46,15 @@
       "rename_signals": []
     }
   ],
-  "highlights": [],
+  "highlights": [
+    {
+      "source": "リーグワン公式",
+      "url": "https://league-one.jp/news/6458",
+      "title": "クラブ 花園近鉄ライナーズ、2026-27シーズン新加入選手（追加）のお知らせ 2026.12.29",
+      "date": "2026-12-29",
+      "category": "roster"
+    }
+  ],
   "league_rename_news": [],
   "warnings": [
     "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
