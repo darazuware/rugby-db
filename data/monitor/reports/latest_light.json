@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T15:09:46+09:00",
+  "checked_at": "2026-12-29T17:08:22+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6460",
+          "title": "お知らせ 川越狭山セコムラガッツ サム・スレイド選手の行為に対する追加的処分について 2026.12.29",
+          "date": "2026-12-29",
+          "category": null
+        },
+        {
+          "url": "https://league-one.jp/news/6459",
+          "title": "お知らせ 三菱重工相模原ダイナボアーズ ティム・カーダル選手の行為に対する追加的処分について 2026.12.29",
+          "date": "2026-12-29",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
