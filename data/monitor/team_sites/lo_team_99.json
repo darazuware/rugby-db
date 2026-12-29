@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-28T20:03:12+09:00",
+  "checked_at": "2026-12-29T13:22:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "bc59ae708aa5859f"
+      "hash": "695903e9d95e4987"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "49e3f622652b9ffe"
+      "hash": "60b29ec9d5c64189"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r5fs.html",
+      "title": "2026年 12月29日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第5節 東京サントリーサンゴリアスvs埼玉パナソニックワイルドナイツ戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第5節 ※ホストゲーム開幕戦 ■試合…",
+      "date": "2026-12-29"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/261228tmvbrt.html",
       "title": "2026年 12月28日 2026 TRAINING MATCH vs リコーブラックラムズ東京 試合結果",
@@ -61,11 +66,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2612-1047.html",
       "title": "2026年 12月18日 #1047 尾﨑 泰雅 『大胆かつ丁寧にプレー』",
       "date": "2026-12-18"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/smilecafe/2026c/825.html",
-      "title": "2026年 12月16日 Day825 『リーグワン開幕戦』",
-      "date": "2026-12-16"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/sgsmcsbms.html",

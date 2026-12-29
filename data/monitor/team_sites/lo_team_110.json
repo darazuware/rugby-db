@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-28T20:03:12+09:00",
+  "checked_at": "2026-12-29T13:22:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "8fdec476e7297587"
+      "hash": "4ddc02ba07fd993c"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "ed92aeb80680eb00"
+      "hash": "c401afc57c8c0229"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://www.kyudenvoltex.com/news/1038",
       "title": "チケット・ 試合情報",
       "date": "2027-01-09"
+    },
+    {
+      "url": "https://www.kyudenvoltex.com/news/1041",
+      "title": "地域・社会貢献 2026年12月29日 NEW 太良町立大浦小学校でタグラグビー教室を実施しました",
+      "date": "2026-12-29"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1040",
@@ -131,11 +136,6 @@
       "url": "https://www.kyudenvoltex.com/news/1021",
       "title": "お知らせ 2026年11月16日 【リーグワン】無料招待&特別優待 ミクニワールドスタジアム北九州開催試合",
       "date": "2026-11-16"
-    },
-    {
-      "url": "https://www.kyudenvoltex.com/news/1018",
-      "title": "地域・社会貢献 2026年11月10日 スタージャンプ福岡2026 2ndに参加しました",
-      "date": "2026-11-10"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1020",

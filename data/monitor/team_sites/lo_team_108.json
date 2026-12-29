@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "リコーブラックラムズ東京",
   "official_url": "https://blackrams-tokyo.com/",
-  "checked_at": "2026-12-28T20:03:12+09:00",
+  "checked_at": "2026-12-29T13:22:28+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blackrams-tokyo.com/",
-      "hash": "681e9ea1b5f24e18"
+      "hash": "07d7bc20a68ae940"
     }
   ],
   "items": [
+    {
+      "url": "https://blackrams-tokyo.com/news/information/2026-2027/20281228a.html",
+      "title": "【メディア出演情報】1月1日(金・祝) 日本テレビ系「新春シューイチSP2027」にラムまるが生出演します",
+      "date": "2028-12-28"
+    },
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261225b.html",
       "title": "第5節 栃木ホンダヒート戦「選手サイン入りポスター付き ピッチサイドシート」追加販売のお知らせ",
@@ -31,11 +36,6 @@
     {
       "url": "https://blackrams-tokyo.com/news/information/2026-2027/20261224b.html",
       "title": "年末年始休業期間（冬季休業）のお知らせ",
-      "date": "2026-12-24"
-    },
-    {
-      "url": "https://blackrams-tokyo.com/news/game/2026-2027/20261224a.html",
-      "title": "【Review】第2節 vs.コベルコ神戸スティーラーズ",
       "date": "2026-12-24"
     }
   ]
