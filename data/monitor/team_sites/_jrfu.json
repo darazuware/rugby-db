@@ -1,7 +1,13 @@
 {
-  "checked_at": "2026-12-29T17:08:22+09:00",
+  "checked_at": "2026-12-29T19:05:45+09:00",
   "url": "https://www.rugby-japan.jp/news/",
   "items": [
+    {
+      "url": "https://www.rugby-japan.jp/news/54367",
+      "title": "（12/29更新）第77回全国地区対抗大学ラグビーフットボール大会 実施概要のお知らせ 2026.12.29 （火） 大学",
+      "date": "2026-12-29",
+      "category": null
+    },
     {
       "url": "https://www.rugby-japan.jp/news/54402",
       "title": "ラグビー体験授業（河内長野市） 開催のお知らせ 2026.12.28 （月） 小学生 普及育成",
@@ -46,11 +52,6 @@
       "url": "https://www.rugby-japan.jp/news/54391",
       "title": "（12/25更新）レポート：2026年度 第3回TIDユースキャンプ（Bigman & Fastman Camp） 2026.12.25 （金） 高校日本代表 高校 TID アカデミー・強化育成",
       "date": "2026-12-25"
-    },
-    {
-      "url": "https://www.rugby-japan.jp/news/54394",
-      "title": "第34回全国クラブラグビーフットボール大会 開催のお知らせ 2026.12.23 （水） クラブ",
-      "date": "2026-12-23"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T17:08:22+09:00",
+  "checked_at": "2026-12-29T19:05:45+09:00",
   "teams": [],
   "sources": [
     {
@@ -11,14 +11,14 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://league-one.jp/news/6460",
-          "title": "お知らせ 川越狭山セコムラガッツ サム・スレイド選手の行為に対する追加的処分について 2026.12.29",
+          "url": "https://league-one.jp/news/6461",
+          "title": "お知らせ JR東日本グリーンウォリアーズ東葛 チャーリー・ギャンブル選手の行為に対する追加的処分について 2026.12.29",
           "date": "2026-12-29",
           "category": null
         },
         {
-          "url": "https://league-one.jp/news/6459",
-          "title": "お知らせ 三菱重工相模原ダイナボアーズ ティム・カーダル選手の行為に対する追加的処分について 2026.12.29",
+          "url": "https://league-one.jp/news/6386",
+          "title": "お知らせ 2026-27シーズン 競技規則・規律違反一覧（2026.12.29更新） 2026.12.29",
           "date": "2026-12-29",
           "category": null
         }
@@ -32,7 +32,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54367",
+          "title": "（12/29更新）第77回全国地区対抗大学ラグビーフットボール大会 実施概要のお知らせ 2026.12.29 （火） 大学",
+          "date": "2026-12-29",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
