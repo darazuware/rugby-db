@@ -1,9 +1,9 @@
 ---
 title: "代表キャップ週間更新まとめ（2026-W53）"
-pubDate: 2026-12-29
+pubDate: 2026-12-30
 category: "NEWS"
 tags: ["代表", "キャップ更新"]
-source_diff: "2026-12-29_national.json"
+source_diff: "2026-12-30_national.json"
 draft: true
 ---
 

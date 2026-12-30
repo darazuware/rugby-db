@@ -1,9 +1,9 @@
 ---
 title: "プレミアシップ所属選手の代表キャップ更新まとめ（2026-W53）"
-pubDate: 2026-12-29
+pubDate: 2026-12-30
 category: "NEWS"
 tags: ["プレミアシップ", "キャップ更新"]
-source_diff: "2026-12-29_premiership.json"
+source_diff: "2026-12-30_premiership.json"
 draft: true
 ---
 
