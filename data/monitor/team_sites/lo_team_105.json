@@ -3,13 +3,13 @@
   "league": "league-one-d1",
   "name": "栃木ホンダヒート",
   "official_url": "http://www.honda-heat.jp",
-  "checked_at": "2026-12-29T20:02:56+09:00",
+  "checked_at": "2026-12-30T13:13:43+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.honda-heat.jp/",
-      "hash": "19116937809ea513"
+      "hash": "3ae1d281095a55ed"
     },
     {
       "url": "https://www.honda-heat.jp/news/",
@@ -24,7 +24,7 @@
     },
     {
       "url": "https://www.honda-heat.jp/hostgame/2026_27/20261227.html",
-      "title": "スライダー再生 スライダー停止",
+      "title": "試合情報",
       "date": "2026-12-27"
     },
     {

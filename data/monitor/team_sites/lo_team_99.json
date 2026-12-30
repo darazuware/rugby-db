@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "東京サントリーサンゴリアス",
   "official_url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-  "checked_at": "2026-12-29T20:02:56+09:00",
+  "checked_at": "2026-12-30T13:13:43+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/",
-      "hash": "695903e9d95e4987"
+      "hash": "db465120892f3ec4"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html",
-      "hash": "60b29ec9d5c64189"
+      "hash": "7496fae7a5efbc6c"
     }
   ],
   "items": [
+    {
+      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026.html",
+      "title": "2026年 12月29日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節～第3節のキックオフ時間が決定しました！",
+      "date": "2026-12-29"
+    },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/jrlo2627r5fs.html",
       "title": "2026年 12月29日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第5節 東京サントリーサンゴリアスvs埼玉パナソニックワイルドナイツ戦のご案内 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第5節 ※ホストゲーム開幕戦 ■試合…",
@@ -61,11 +66,6 @@
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026/jrlo2627r2ycenv.html",
       "title": "2026年 12月20日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 Round 2 vs 横浜キヤノンイーグルス 試合結果",
       "date": "2026-12-20"
-    },
-    {
-      "url": "https://www.suntory.co.jp/culture-sports/sungoliath/spirits/2612-1047.html",
-      "title": "2026年 12月18日 #1047 尾﨑 泰雅 『大胆かつ丁寧にプレー』",
-      "date": "2026-12-18"
     },
     {
       "url": "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026c/sgsmcsbms.html",
