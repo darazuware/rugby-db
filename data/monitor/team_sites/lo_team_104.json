@@ -3,16 +3,21 @@
   "league": "league-one-d1",
   "name": "トヨタヴェルブリッツ",
   "official_url": "https://verblitz.toyotatimes-sports.toyota/",
-  "checked_at": "2026-12-30T13:13:43+09:00",
+  "checked_at": "2026-12-30T20:03:03+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/",
-      "hash": "72c9e5edcdab76e0"
+      "hash": "0652cb473b39cd4d"
     }
   ],
   "items": [
+    {
+      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4485/",
+      "title": "2026.12.28 コラム English Content Round 3 Match Report vs Saitama Panasonic Wild Knights",
+      "date": "2026-12-28"
+    },
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4484/",
       "title": "2026.12.27 コラム 第3節マッチレポート",
@@ -51,11 +56,6 @@
     {
       "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4474/",
       "title": "2026.12.24 コラム 第3節プレビュー",
-      "date": "2026-12-24"
-    },
-    {
-      "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4471/",
-      "title": "2026.12.24 グッズ チケット・ファンクラブ 年末年始の休業について",
       "date": "2026-12-24"
     },
     {

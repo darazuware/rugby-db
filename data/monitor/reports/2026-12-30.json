@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T13:13:43+09:00",
+  "checked_at": "2026-12-30T20:03:03+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -9,18 +9,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://urayasu-d-rocks.com/news/partner/index_2086.html",
-          "title": "2026.11.13 ニュース オリックス株式会社とのシルバーパートナーシップ契約締結のお知らせ",
-          "date": "2026-11-13",
-          "category": "roster"
-        }
-      ],
-      "changed_pages": [
-        "https://urayasu-d-rocks.com/",
-        "https://urayasu-d-rocks.com/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -71,9 +61,9 @@
       "item_count": 10,
       "new_items": [
         {
-          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4484/",
-          "title": "2026.12.27 コラム 第3節マッチレポート",
-          "date": "2026-12-27",
+          "url": "https://verblitz.toyotatimes-sports.toyota/contents/news/team_feed-verblitz-blog-4485/",
+          "title": "2026.12.28 コラム English Content Round 3 Match Report vs Saitama Panasonic Wild Knights",
+          "date": "2026-12-28",
           "category": null
         }
       ],
@@ -91,9 +81,7 @@
       "first_run": false,
       "item_count": 29,
       "new_items": [],
-      "changed_pages": [
-        "https://www.honda-heat.jp/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -104,7 +92,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r3#report",
+          "title": "2026-12-30 B武蔵戦試合レポート｜“低く強く組む”スクラムで引き寄せた流れ 敗戦の中に見いだした成長「下を向いている暇はない」",
+          "date": "2026-12-30",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://www.mhi.com/jp/company/sports/dynaboars/",
         "https://www.mhi.com/jp/company/sports/dynaboars/news"
@@ -155,7 +150,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 31,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.shizuoka-bluerevs.com/news/3341",
+          "title": "2026.12.30[WED] SDGs 活動報告｜ペットボトルキャップ10㎏を寄付しました",
+          "date": "2026-12-30",
+          "category": null
+        }
+      ],
       "changed_pages": [
         "https://www.shizuoka-bluerevs.com/",
         "https://www.shizuoka-bluerevs.com/news"
@@ -170,18 +172,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 40,
-      "new_items": [
-        {
-          "url": "https://www.suntory.co.jp/culture-sports/sungoliath/result/2026.html",
-          "title": "2026年 12月29日 NTT JAPAN RUGBY LEAGUE ONE 2026-27 第1節～第3節のキックオフ時間が決定しました！",
-          "date": "2026-12-29",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.suntory.co.jp/culture-sports/sungoliath/",
-        "https://www.suntory.co.jp/culture-sports/sungoliath/news/2026.html"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -229,9 +221,7 @@
       "first_run": false,
       "item_count": 7,
       "new_items": [],
-      "changed_pages": [
-        "https://shuttles-aichi.com/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -244,8 +234,7 @@
       "item_count": 19,
       "new_items": [],
       "changed_pages": [
-        "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/"
+        "https://hanazono-liners.jp/"
       ],
       "rename_signals": []
     },
@@ -271,14 +260,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 23,
-      "new_items": [
-        {
-          "url": "https://www.kurita-watergush.jp/20261229-2/",
-          "title": "地域貢献 2026/12/29 【地域活動報告】昭島駅周辺清掃活動",
-          "date": "2026-12-29",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.kurita-watergush.jp/",
         "https://www.kurita-watergush.jp/news/"
@@ -340,7 +322,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/51911",
+          "title": "女子ラグビーコミュニティー情報発信番組 「Girls Rugby Channel」 2026.12.30 （水） 女子 日本協会",
+          "date": "2026-12-30",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
@@ -354,15 +343,7 @@
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "浦安D-Rocks",
-      "url": "https://urayasu-d-rocks.com/news/partner/index_2086.html",
-      "title": "2026.11.13 ニュース オリックス株式会社とのシルバーパートナーシップ契約締結のお知らせ",
-      "date": "2026-11-13",
-      "category": "roster"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "川越狭山セコムラガッツ: official_url 未設定（discover を先に実行）",

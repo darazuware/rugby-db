@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-30T13:13:43+09:00",
+  "checked_at": "2026-12-30T20:03:03+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "0a4e403ab15e50b6"
+      "hash": "db3b8df9b317f380"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "39065b9cc166bf3a"
+      "hash": "be695f81cd5d703b"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3341",
+      "title": "2026.12.30[WED] SDGs 活動報告｜ペットボトルキャップ10㎏を寄付しました",
+      "date": "2026-12-30"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3339",
       "title": "2026.12.29[TUE] SDGs 【活動報告】Blue Tiesで681点のスポーツ用品が集まりました",
@@ -110,11 +115,6 @@
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3318",
       "title": "GOODS 2026/12/18 【はいチーズ！フォト】公式戦写真を販売中",
-      "date": "2026-12-18"
-    },
-    {
-      "url": "https://www.shizuoka-bluerevs.com/news/3311",
-      "title": "2026.12.18[FRI] EVENT 静岡県内プロスポーツクラブ初のブックドライブを実施します",
       "date": "2026-12-18"
     },
     {

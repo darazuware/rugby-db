@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-30T13:13:43+09:00",
+  "checked_at": "2026-12-30T20:03:03+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "79fc5cac5ef423b4"
+      "hash": "acf56f053ef11e64"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "166e7ae92a23c100"
+      "hash": "5befb64d0c8db7a4"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r3#report",
+      "title": "2026-12-30 B武蔵戦試合レポート｜“低く強く組む”スクラムで引き寄せた流れ 敗戦の中に見いだした成長「下を向いている暇はない」",
+      "date": "2026-12-30"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r3",
       "title": "2026-12-25 NTTリーグワン開幕戦・12/27(日) vs東芝ブレイブルーパス武蔵｜試合メンバー・イベント情報更新",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r2",
-      "title": "2026-12-14 NTTリーグワン第2節・12/20(日) vsヤマハ静岡ブルーレヴズ｜試合情報掲載（PV、グッズ、無料配信情報）",
+      "title": "2026-12-14 [ チーム ] NTTリーグワン第2節・12/20(日) vsヤマハ静岡ブルーレヴズ｜試合情報掲載（PV、グッズ、無料配信情報）",
       "date": "2026-12-14"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/JRLR2026-2#member",
       "title": "2026-10-30 [ チーム ] リーグワン ライジング2026 三菱重工相模原ダイナボアーズ 対 レッドハリケーンズ大阪｜メンバー変更あり",
       "date": "2026-10-30"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261029.html",
-      "title": "2026-10-29 [ チーム ] [ メディア ] 2026-27シーズン公式戦ジャージー発表のお知らせ",
-      "date": "2026-10-29"
     }
   ]
 }
