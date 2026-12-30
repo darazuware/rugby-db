@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T15:09:28+09:00",
+  "checked_at": "2026-12-30T17:07:34+09:00",
   "teams": [],
   "sources": [
     {
@@ -9,7 +9,14 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://league-one.jp/news/6462",
+          "title": "お知らせ トヨタヴェルブリッツ ヒンガノ・ロロヘア選手の行為に対する追加的処分について 2026.12.30",
+          "date": "2026-12-30",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {
