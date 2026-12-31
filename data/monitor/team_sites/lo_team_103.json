@@ -3,28 +3,38 @@
   "league": "league-one-d1",
   "name": "東芝ブレイブルーパス武蔵",
   "official_url": "https://www.bravelupus.com/",
-  "checked_at": "2026-12-30T20:03:03+09:00",
+  "checked_at": "2026-12-31T13:14:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.bravelupus.com/",
-      "hash": "81c5e15936263a7b"
+      "hash": "3264d1a34f29b5b9"
     },
     {
       "url": "https://www.bravelupus.com/news/",
-      "hash": "fe21ba79f302c197"
+      "hash": "9669b5500c609bf7"
     }
   ],
   "items": [
     {
-      "url": "https://www.bravelupus.com/news/20261229_01/",
-      "title": "2026-27シーズンオフィシャルスーツ決定のお知らせ クラブ情報 2026.12.29",
-      "date": "2026-12-29"
+      "url": "https://www.bravelupus.com/news/all_story/",
+      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.215更新） クラブ情報 2026.12.31",
+      "date": "2026-12-31"
     },
     {
       "url": "https://www.bravelupus.com/news/",
       "title": "NEWS 一覧",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://www.bravelupus.com/exclusive/story_215/",
+      "title": "物語りVol.215 2026年12月31日 【物語りVol.215】リーグワン第3節レビュー「東芝のDNA」を発揮して",
+      "date": "2026-12-31"
+    },
+    {
+      "url": "https://www.bravelupus.com/news/20261229_01/",
+      "title": "2026-27シーズンオフィシャルスーツ決定のお知らせ クラブ情報 2026.12.29",
       "date": "2026-12-29"
     },
     {
@@ -36,11 +46,6 @@
       "url": "https://www.bravelupus.com/news/261228-2/",
       "title": "グッズ会場受取りサービスのお知らせ グッズ 2026.12.28",
       "date": "2026-12-28"
-    },
-    {
-      "url": "https://www.bravelupus.com/news/all_story/",
-      "title": "【連載企画】東芝ブレイブルーパス武蔵「物語り」（Vol.214更新） クラブ情報 2026.12.24",
-      "date": "2026-12-24"
     },
     {
       "url": "https://www.bravelupus.com/news/261224/",
@@ -261,11 +266,6 @@
       "url": "https://www.bravelupus.com/exclusive/story_207/",
       "title": "物語りVol.207 2026年10月20日 【物語りVol.207】2026-27プレシーズンレポート（第2回）",
       "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.bravelupus.com/exclusive/story_206/",
-      "title": "物語りVol.206 2026年10月16日 【物語りVol.206】新たなゲームモデルの構築へ",
-      "date": "2026-10-16"
     }
   ]
 }

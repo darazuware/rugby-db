@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-30T20:03:03+09:00",
+  "checked_at": "2026-12-31T13:14:00+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "db3b8df9b317f380"
+      "hash": "1ad8715433da3d18"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "be695f81cd5d703b"
+      "hash": "b401ecadfbce7942"
     }
   ],
   "items": [
@@ -121,6 +121,11 @@
       "url": "https://www.shizuoka-bluerevs.com/news/3314",
       "title": "HOST AREA 2026/12/14 静岡県ふるさと納税に返礼品を登録",
       "date": "2026-12-14"
+    },
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3307",
+      "title": "2026.12.6[SUN] TICKET 【広告をご覧の方限定】12/20(日) ホーム開幕戦に50組100名様を無料ご招待！",
+      "date": "2026-12-06"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3301",
