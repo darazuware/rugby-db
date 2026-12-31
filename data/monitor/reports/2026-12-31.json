@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T13:14:00+09:00",
+  "checked_at": "2026-12-31T20:02:59+09:00",
   "teams": [
     {
       "team_id": "lo_team_100",
@@ -33,18 +33,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 37,
-      "new_items": [
-        {
-          "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261231_01/",
-          "title": "チーム 2026年12月31日 新加入スタッフおよび退団スタッフのお知らせ ニュースを見る",
-          "date": "2026-12-31",
-          "category": "roster"
-        }
-      ],
-      "changed_pages": [
-        "https://panasonic.co.jp/sports/wildknights/",
-        "https://panasonic.co.jp/sports/wildknights/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -55,18 +45,8 @@
       "status": "ok",
       "first_run": false,
       "item_count": 50,
-      "new_items": [
-        {
-          "url": "https://www.bravelupus.com/exclusive/story_215/",
-          "title": "物語りVol.215 2026年12月31日 【物語りVol.215】リーグワン第3節レビュー「東芝のDNA」を発揮して",
-          "date": "2026-12-31",
-          "category": null
-        }
-      ],
-      "changed_pages": [
-        "https://www.bravelupus.com/",
-        "https://www.bravelupus.com/news/"
-      ],
+      "new_items": [],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -117,7 +97,9 @@
       "first_run": false,
       "item_count": 15,
       "new_items": [],
-      "changed_pages": [],
+      "changed_pages": [
+        "https://www.canon-eagles.jp/"
+      ],
       "rename_signals": []
     },
     {
@@ -152,14 +134,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 32,
-      "new_items": [
-        {
-          "url": "https://www.shizuoka-bluerevs.com/news/3307",
-          "title": "2026.12.6[SUN] TICKET 【広告をご覧の方限定】12/20(日) ホーム開幕戦に50組100名様を無料ご招待！",
-          "date": "2026-12-06",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "changed_pages": [
         "https://www.shizuoka-bluerevs.com/",
         "https://www.shizuoka-bluerevs.com/news"
@@ -199,10 +174,7 @@
       "first_run": false,
       "item_count": 40,
       "new_items": [],
-      "changed_pages": [
-        "https://www.kyudenvoltex.com/",
-        "https://www.kyudenvoltex.com/news/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -226,9 +198,7 @@
       "first_run": false,
       "item_count": 7,
       "new_items": [],
-      "changed_pages": [
-        "https://shuttles-aichi.com/"
-      ],
+      "changed_pages": [],
       "rename_signals": []
     },
     {
@@ -241,8 +211,7 @@
       "item_count": 19,
       "new_items": [],
       "changed_pages": [
-        "https://hanazono-liners.jp/",
-        "https://hanazono-liners.jp/news/"
+        "https://hanazono-liners.jp/"
       ],
       "rename_signals": []
     },
@@ -337,20 +306,14 @@
       "key": "pnc",
       "name": "パシフィック・ネーションズカップ（World Rugby）",
       "url": "https://www.world.rugby/news",
-      "status": "unreachable",
+      "status": "ok",
+      "first_run": false,
+      "item_count": 0,
       "new_items": [],
       "rename_signals": []
     }
   ],
-  "highlights": [
-    {
-      "source": "埼玉パナソニックワイルドナイツ",
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261231_01/",
-      "title": "チーム 2026年12月31日 新加入スタッフおよび退団スタッフのお知らせ ニュースを見る",
-      "date": "2026-12-31",
-      "category": "roster"
-    }
-  ],
+  "highlights": [],
   "league_rename_news": [],
   "warnings": [
     "川越狭山セコムラガッツ: official_url 未設定（discover を先に実行）",
@@ -359,6 +322,6 @@
     "日野レッドドルフィンズ: official_url 未設定（discover を先に実行）",
     "ヤクルトレビンズ戸田: 記事リンクを抽出できない（JS描画の可能性）: https://www.yakult.co.jp/sports/rugby/",
     "丸和MOMOTARO’S成田: official_url 未設定（discover を先に実行）",
-    "パシフィック・ネーションズカップ（World Rugby）: ニュース一覧を取得できない"
+    "パシフィック・ネーションズカップ（World Rugby）: 記事リンクを抽出できない（JS描画の可能性）"
   ]
 }
