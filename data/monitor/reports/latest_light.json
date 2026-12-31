@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T19:05:43+09:00",
+  "checked_at": "2026-12-31T11:07:56+09:00",
   "teams": [],
   "sources": [
     {
@@ -19,7 +19,20 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [],
+      "new_items": [
+        {
+          "url": "https://www.rugby-japan.jp/news/54403",
+          "title": "【当日情報】第63回全国大学ラグビーフットボール選手権大会 準決勝 2026.12.31 （木） 大学 大学選手権",
+          "date": "2026-12-31",
+          "category": null
+        },
+        {
+          "url": "https://www.rugby-japan.jp/news/54362",
+          "title": "（12/30更新）【チケット情報】第63回全国大学ラグビーフットボール選手権大会 準決勝・決勝 2026.12.30 （水） 大学 チケット 大学選手権",
+          "date": "2026-12-30",
+          "category": null
+        }
+      ],
       "rename_signals": []
     },
     {

@@ -1,12 +1,28 @@
 {
-  "checked_at": "2026-12-30T20:03:03+09:00",
+  "checked_at": "2026-12-31T11:07:56+09:00",
   "url": "https://www.rugby-japan.jp/news/",
   "items": [
     {
-      "url": "https://www.rugby-japan.jp/news/51911",
-      "title": "女子ラグビーコミュニティー情報発信番組 「Girls Rugby Channel」 2026.12.30 （水） 女子 日本協会",
+      "url": "https://www.rugby-japan.jp/news/54403",
+      "title": "【当日情報】第63回全国大学ラグビーフットボール選手権大会 準決勝 2026.12.31 （木） 大学 大学選手権",
+      "date": "2026-12-31",
+      "category": null
+    },
+    {
+      "url": "https://www.rugby-japan.jp/news/54362",
+      "title": "（12/30更新）【チケット情報】第63回全国大学ラグビーフットボール選手権大会 準決勝・決勝 2026.12.30 （水） 大学 チケット 大学選手権",
       "date": "2026-12-30",
       "category": null
+    },
+    {
+      "url": "https://www.rugby-japan.jp/news/54349",
+      "title": "（12/30更新）令和8年度全国高等学校総合体育大会 第106回全国高等学校ラグビーフットボール大会 開催のお知らせ 2026.12.30 （水） 高校",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://www.rugby-japan.jp/news/51911",
+      "title": "女子ラグビーコミュニティー情報発信番組 「Girls Rugby Channel」 2026.12.30 （水） 女子 日本協会",
+      "date": "2026-12-30"
     },
     {
       "url": "https://www.rugby-japan.jp/news/54367",
@@ -16,11 +32,6 @@
     {
       "url": "https://www.rugby-japan.jp/news/54402",
       "title": "ラグビー体験授業（河内長野市） 開催のお知らせ 2026.12.28 （月） 小学生 普及育成",
-      "date": "2026-12-28"
-    },
-    {
-      "url": "https://www.rugby-japan.jp/news/54349",
-      "title": "（12/28更新）令和8年度全国高等学校総合体育大会 第106回全国高等学校ラグビーフットボール大会 開催のお知らせ 2026.12.28 （月） 高校",
       "date": "2026-12-28"
     },
     {
@@ -41,16 +52,6 @@
     {
       "url": "https://www.rugby-japan.jp/news/54401",
       "title": "WHITE RIBBON RUN2027 東京神宮外苑拠点 開催のお知らせ 2026.12.25 （金） 女子 D&I",
-      "date": "2026-12-25"
-    },
-    {
-      "url": "https://www.rugby-japan.jp/news/54400",
-      "title": "男子セブンズ日本代表関連 2027年の活動スケジュールについて 2026.12.25 （金） 男子セブンズ日本代表 男子セブンズ セブンズ SDS 男子セブンズ・デベロップメント・スコッド",
-      "date": "2026-12-25"
-    },
-    {
-      "url": "https://www.rugby-japan.jp/news/54391",
-      "title": "（12/25更新）レポート：2026年度 第3回TIDユースキャンプ（Bigman & Fastman Camp） 2026.12.25 （金） 高校日本代表 高校 TID アカデミー・強化育成",
       "date": "2026-12-25"
     }
   ]
