@@ -3,21 +3,21 @@
   "league": "league-one-d3",
   "name": "中国電力レッドレグリオンズ",
   "official_url": "https://rrrfc.red/",
-  "checked_at": "2026-12-31T20:02:59+09:00",
+  "checked_at": "2027-01-01T13:13:38+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://rrrfc.red/",
-      "hash": "fe338003e1d17954"
+      "hash": "20b95220fcca3a07"
     },
     {
       "url": "https://rrrfc.red/blog/",
-      "hash": "41ff1efd8eb19ed1"
+      "hash": "9c96aa66d00fecb8"
     },
     {
       "url": "https://rrrfc.red/categories/news/",
-      "hash": "284ac58ca6af4ef4"
+      "hash": "603d7062c0841674"
     }
   ],
   "items": [

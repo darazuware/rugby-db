@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "ヤマハ静岡ブルーレヴズ",
   "official_url": "https://www.shizuoka-bluerevs.com",
-  "checked_at": "2026-12-31T20:02:59+09:00",
+  "checked_at": "2027-01-01T13:13:38+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.shizuoka-bluerevs.com/",
-      "hash": "70359bc0b8b2a0f2"
+      "hash": "e11935a629118af4"
     },
     {
       "url": "https://www.shizuoka-bluerevs.com/news",
-      "hash": "2cb9117dcea32991"
+      "hash": "76e7629cf7818af4"
     }
   ],
   "items": [
+    {
+      "url": "https://www.shizuoka-bluerevs.com/news/3331",
+      "title": "2027.1.1[FRI] OTHERS 新年のご挨拶",
+      "date": "2027-01-01"
+    },
     {
       "url": "https://www.shizuoka-bluerevs.com/news/3341",
       "title": "2026.12.30[WED] SDGs 活動報告｜ペットボトルキャップ10㎏を寄付しました",

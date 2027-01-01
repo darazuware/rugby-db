@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2026-12-31T20:02:59+09:00",
+  "checked_at": "2027-01-01T13:13:38+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "ead443dc967da107"
+      "hash": "37b09c163921791d"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "ec3b5530e42e65de"
+      "hash": "79f8409c61f14d02"
     }
   ],
   "items": [
+    {
+      "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20270101.html",
+      "title": "2027-01-01 あけましておめでとうございます。新年のご挨拶｜ひつじは何人？ 2027年の年男を探せ",
+      "date": "2027-01-01"
+    },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r3#report",
       "title": "2026-12-30 B武蔵戦試合レポート｜“低く強く組む”スクラムで引き寄せた流れ 敗戦の中に見いだした成長「下を向いている暇はない」",
@@ -54,7 +59,7 @@
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/2627r1#report",
-      "title": "2026-12-15 横浜E戦試合レポート｜試合の“入り方”に失敗して開幕戦を落とす 持ち味発揮の後半に猛反撃…反省を活かして初勝利へ",
+      "title": "2026-12-15 [ メディア ] 横浜E戦試合レポート｜試合の“入り方”に失敗して開幕戦を落とす 持ち味発揮の後半に猛反撃…反省を活かして初勝利へ",
       "date": "2026-12-15"
     },
     {
@@ -211,11 +216,6 @@
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news/20261102.html",
       "title": "2026-11-02 [ グッズ ] 2026-27シーズン選手タオル 第1回受注販売のお知らせ",
       "date": "2026-11-02"
-    },
-    {
-      "url": "https://www.mhi.com/jp/company/sports/dynaboars/JRLR2026-2#member",
-      "title": "2026-10-30 [ チーム ] リーグワン ライジング2026 三菱重工相模原ダイナボアーズ 対 レッドハリケーンズ大阪｜メンバー変更あり",
-      "date": "2026-10-30"
     }
   ]
 }

@@ -3,17 +3,17 @@
   "league": "league-one-d2",
   "name": "九州電力キューデンヴォルテクス",
   "official_url": "https://www.kyudenvoltex.com/",
-  "checked_at": "2026-12-31T20:02:59+09:00",
+  "checked_at": "2027-01-01T13:13:38+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kyudenvoltex.com/",
-      "hash": "2f30b611ea723913"
+      "hash": "e3773251ade076df"
     },
     {
       "url": "https://www.kyudenvoltex.com/news/",
-      "hash": "8f3c3ff4908280ef"
+      "hash": "a20fe016aa49b3e2"
     }
   ],
   "items": [
@@ -24,7 +24,7 @@
     },
     {
       "url": "https://www.kyudenvoltex.com/news/1041",
-      "title": "地域・社会貢献 2026年12月29日 NEW 太良町立大浦小学校でタグラグビー教室を実施しました",
+      "title": "地域・社会貢献 2026年12月29日 太良町立大浦小学校でタグラグビー教室を実施しました",
       "date": "2026-12-29"
     },
     {

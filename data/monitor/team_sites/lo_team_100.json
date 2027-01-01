@@ -3,20 +3,25 @@
   "league": "league-one-d1",
   "name": "浦安D-Rocks",
   "official_url": "https://urayasu-d-rocks.com",
-  "checked_at": "2026-12-31T20:02:59+09:00",
+  "checked_at": "2027-01-01T13:13:38+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://urayasu-d-rocks.com/",
-      "hash": "3e93011370938922"
+      "hash": "299efe2b1a001410"
     },
     {
       "url": "https://urayasu-d-rocks.com/news/",
-      "hash": "17f66cf50d02faa9"
+      "hash": "ca6585e2657ee3fe"
     }
   ],
   "items": [
+    {
+      "url": "https://urayasu-d-rocks.com/news/team/index_2143.html",
+      "title": "チーム 2027.01.01 新年のご挨拶",
+      "date": "2027-01-01"
+    },
     {
       "url": "https://urayasu-d-rocks.com/news/game/index_2139.html",
       "title": "ゲーム 2026.12.24 【メンバー発表】NTTジャパンラグビー リーグワン 2026-27 ディビジョン1 第3節 クボタスピアーズ船橋・東京ベイ戦（12月26日）",
@@ -44,7 +49,7 @@
     },
     {
       "url": "https://urayasu-d-rocks.com/news/game/index_2117.html",
-      "title": "ゲーム 2026.12.14 【1月9日(土) BR東京戦】TVアニメ『SAKAMOTO DAYS』×浦安D-Rocks コラボマッチ限定うちわ配布のお知らせ",
+      "title": "2026.12.14 ニュース 【1月9日(土) BR東京戦】TVアニメ『SAKAMOTO DAYS』×浦安D-Rocks コラボマッチ限定うちわ配布のお知らせ",
       "date": "2026-12-14"
     },
     {
@@ -210,11 +215,6 @@
     {
       "url": "https://urayasu-d-rocks.com/news/partner/index_2087.html",
       "title": "2026.11.13 ニュース 2026.10.30 浦安D-Rocks 2026-27シーズン キックオフパーティーを開催しました",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://urayasu-d-rocks.com/news/partner/index_2086.html",
-      "title": "2026.11.13 ニュース オリックス株式会社とのシルバーパートナーシップ契約締結のお知らせ",
       "date": "2026-11-13"
     }
   ]

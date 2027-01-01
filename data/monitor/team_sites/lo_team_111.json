@@ -3,21 +3,21 @@
   "league": "league-one-d2",
   "name": "清水建設江東ブルーシャークス",
   "official_url": "https://blue-sharks.jp/",
-  "checked_at": "2026-12-31T20:02:59+09:00",
+  "checked_at": "2027-01-01T13:13:38+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://blue-sharks.jp/",
-      "hash": "03aab9971ca20796"
+      "hash": "0dad54368638a810"
     },
     {
       "url": "https://blue-sharks.jp/topics/",
-      "hash": "19930dfd04c9a246"
+      "hash": "047fccd6f34c7ddc"
     },
     {
       "url": "https://blue-sharks.jp/category/news/",
-      "hash": "d4ce2cb7746cb3f6"
+      "hash": "9c36830c9aee6ee2"
     }
   ],
   "items": [

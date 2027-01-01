@@ -3,20 +3,25 @@
   "league": "league-one-d2",
   "name": "レッドハリケーンズ大阪",
   "official_url": "https://docomo-rugby.jp/",
-  "checked_at": "2026-12-31T20:02:59+09:00",
+  "checked_at": "2027-01-01T13:13:38+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://docomo-rugby.jp/",
-      "hash": "9c7147ccc272e988"
+      "hash": "9f57523eb839960f"
     },
     {
       "url": "https://docomo-rugby.jp/news/",
-      "hash": "c3aec5599dd6dca3"
+      "hash": "cecce4294df5c22a"
     }
   ],
   "items": [
+    {
+      "url": "https://docomo-rugby.jp/news/detail.html?id=9062",
+      "title": "お知らせ 2027年1月1日 2027年 新年のご挨拶",
+      "date": "2027-01-01"
+    },
     {
       "url": "https://docomo-rugby.jp/game/report.html?id=357",
       "title": "試合情報 2026年12月25日 【トレーニングマッチ】 豊田自動織機シャトルズ愛知",
@@ -216,11 +221,6 @@
       "url": "https://docomo-rugby.jp/csr/detail.html?id=8938",
       "title": "SUSTAINABILITY 2026年10月28日 おおきに商店presents第17回ドコモカップの開催について",
       "date": "2026-10-28"
-    },
-    {
-      "url": "https://docomo-rugby.jp/game/report.html?id=353",
-      "title": "試合情報 2026年10月26日 【プレシーズンマッチ】 豊田自動織機シャトルズ愛知に勝利",
-      "date": "2026-10-26"
     }
   ]
 }

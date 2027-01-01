@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "埼玉パナソニックワイルドナイツ",
   "official_url": "https://panasonic.co.jp/sports/wildknights/",
-  "checked_at": "2026-12-31T20:02:59+09:00",
+  "checked_at": "2027-01-01T13:13:38+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://panasonic.co.jp/sports/wildknights/",
-      "hash": "168da63022ab2214"
+      "hash": "a1d85bcd45e3c4b7"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/",
-      "hash": "99a701b8e730c476"
+      "hash": "bc5b52828e94a915"
     }
   ],
   "items": [
@@ -21,6 +21,11 @@
       "url": "https://panasonic.co.jp/sports/wildknights/match/games/",
       "title": "試合日程一覧",
       "date": "2027-01-09"
+    },
+    {
+      "url": "https://panasonic.co.jp/sports/wildknights/news/2027/20270101_01/",
+      "title": "お知らせ 2027年01月01日 新年のごあいさつ ニュースを見る",
+      "date": "2027-01-01"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2026/20261231_01/",
@@ -186,11 +191,6 @@
       "url": "https://panasonic.co.jp/sports/wildknights/news/2025/20251227_03/",
       "title": "ファンクラブ 2025年12月27日 【高校生以下限定】試合日ファンクラブ限定イベント実施のお知らせ（第4節・ファンク... ニュースを見る",
       "date": "2025-12-27"
-    },
-    {
-      "url": "https://panasonic.co.jp/sports/wildknights/news/2025/20251030_01/",
-      "title": "お知らせ 2025年10月30日 深谷市とパナソニック スポーツ株式会社との地域活性化に関する包括連携協定の締結の... ニュースを見る",
-      "date": "2025-10-30"
     },
     {
       "url": "https://panasonic.co.jp/sports/wildknights/news/2025/20250421_01/",
