@@ -1,7 +1,13 @@
 {
-  "checked_at": "2026-12-31T20:02:59+09:00",
+  "checked_at": "2027-01-01T11:07:59+09:00",
   "url": "https://www.rugby-japan.jp/news/",
   "items": [
+    {
+      "url": "https://www.rugby-japan.jp/news/54405",
+      "title": "新年のご挨拶 2027.1.01 （金）",
+      "date": "2027-01-01",
+      "category": null
+    },
     {
       "url": "https://www.rugby-japan.jp/news/54403",
       "title": "【当日情報】第63回全国大学ラグビーフットボール選手権大会 準決勝 2026.12.31 （木） 大学 大学選手権",
@@ -46,11 +52,6 @@
       "url": "https://www.rugby-japan.jp/news/54325",
       "title": "（12/27更新）第32回全国ジュニアラグビーフットボール大会 開催のお知らせ 2026.12.27 （日） 中学 普及育成 全国ジュニア大会 男子 女子",
       "date": "2026-12-27"
-    },
-    {
-      "url": "https://www.rugby-japan.jp/news/54401",
-      "title": "WHITE RIBBON RUN2027 東京神宮外苑拠点 開催のお知らせ 2026.12.25 （金） 女子 D&I",
-      "date": "2026-12-25"
     }
   ]
 }
