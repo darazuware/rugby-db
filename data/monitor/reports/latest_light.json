@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T11:07:59+09:00",
+  "checked_at": "2027-01-01T21:07:22+09:00",
   "teams": [],
   "sources": [
     {
@@ -19,14 +19,7 @@
       "status": "ok",
       "first_run": false,
       "item_count": 10,
-      "new_items": [
-        {
-          "url": "https://www.rugby-japan.jp/news/54405",
-          "title": "新年のご挨拶 2027.1.01 （金）",
-          "date": "2027-01-01",
-          "category": null
-        }
-      ],
+      "new_items": [],
       "rename_signals": []
     },
     {
