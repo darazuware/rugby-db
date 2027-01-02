@@ -3,17 +3,17 @@
   "league": "league-one-d1",
   "name": "三菱重工相模原ダイナボアーズ",
   "official_url": "https://dynaboars.mhi.com/",
-  "checked_at": "2027-01-01T20:02:43+09:00",
+  "checked_at": "2027-01-02T20:16:22+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/",
-      "hash": "9bcd2af5848f1980"
+      "hash": "2b064bfd1ccd6560"
     },
     {
       "url": "https://www.mhi.com/jp/company/sports/dynaboars/news",
-      "hash": "01012faaca709632"
+      "hash": "bfe96a9ba797b36f"
     }
   ],
   "items": [

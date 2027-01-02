@@ -3,17 +3,17 @@
   "league": "league-one-d3",
   "name": "クリタウォーターガッシュ昭島",
   "official_url": "https://www.kurita-watergush.jp/",
-  "checked_at": "2027-01-01T20:02:43+09:00",
+  "checked_at": "2027-01-02T20:16:22+09:00",
   "status": "ok",
   "relocated_to": null,
   "pages": [
     {
       "url": "https://www.kurita-watergush.jp/",
-      "hash": "9454d4a3f6a5d4b2"
+      "hash": "55393e5c902872eb"
     },
     {
       "url": "https://www.kurita-watergush.jp/news/",
-      "hash": "914e7192f93b475d"
+      "hash": "a16cd2c3826c4163"
     }
   ],
   "items": [
